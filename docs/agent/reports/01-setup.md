@@ -91,3 +91,21 @@ See that file. In short: `model_openai.py` replaced; three one-line additions (`
 - Run the real smoke test (section 3, item 1) and add its log path and conversation to this report.
 - After that is approved: Phase 2 (`02-models.md`), and Phase 4a can start in parallel.
 - Nothing is committed yet. Say when you want a commit.
+
+## 5. Windows set-up (added 2026-11-25, on the Windows desktop)
+
+What was done:
+- Pulled `main`, made the venv (`py -3.12 -m venv .venv`) and ran `pip install -r requirements.txt`. **Every pinned package installed on Windows with no change to the pins.**
+- Windows llama.cpp is `G:\Agents\llama-cpp\llama-server.exe`, version 0.4.1-dev, build 11039 (commit 542348a35). The Mac build is 12359, so the two machines run different builds. `serve.py simulator` started it with all its flags (`--alias --jinja -np -c -ngl --cache-ram 0`) and the server answered. No change was needed.
+- Simulator Qwen3.8-27B IQ3_S, context 16,384, all layers on the GPU: **13,319 MiB of 16,311 MiB GPU memory in use** (`nvidia-smi`; 939 MiB was in use before loading). It fits, with about 3 GB to spare. For this test I started the server on `127.0.0.1` only (same flags otherwise), because the firewall rule is not approved yet.
+- **Thinking is off on the real simulator.** One short test: with `chat_template_kwargs: {enable_thinking: false}` the reply had no thinking text; the same question without it came back with thinking text. This is one call, not the smoke test. The full check (empty `reasoning_text` in every `simulator_calls` entry) still has to be done in the smoke test.
+- Speed on short replies: about 20 to 30 tokens per second (llama-server `timings`).
+- File hashes (`certutil -hashfile ... SHA256`): simulator `64b53b64c7aa39f20a7e54bd80582fe595b1d745624ee8a72e92508c0326d810`; Windows Gemma copy `3962624dcd25b947d889dc9ae1bf275b61db6cd4dbe694057f34fffef1671509`, **the same as the Mac copy**. Both are in `configs/config.yaml` / `STATE.md`.
+
+What is NOT done:
+- **The real smoke test has not run.** You said to build now and run later. I stopped the simulator afterwards.
+- **Firewall: no rule was made.** It is only needed if the tested model runs on the Mac.
+- **Open question A (where each piece runs) is still open.** `endpoints.simulator` is still `127.0.0.1`. Facts to decide with: the simulator uses 13.3 GB of the 16 GB GPU, so Gemma 4 12B (7.7 GB file) cannot also fit on the GPU; on Windows it would run partly on the CPU and be slower (a guess, not measured).
+- Open question B (Gemma thinking on or off) is still open.
+
+To run the smoke test later: `python scripts/serve.py simulator`, start the tested model, then `python src/run_conversations.py --phase smoke --model gemma4-12b --problems 3 --settings full sharded --runs 1`.

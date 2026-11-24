@@ -13,8 +13,8 @@ Each agent reads this first and updates it before stopping. Only facts and file 
 ## Model files
 | Model | File | SHA256 | Quant | Licence | Machine |
 | --- | --- | --- | --- | --- | --- |
-| gemma4-12b | `/Users/orion-abrar/Code/masters/Thesis/models/gemma4/gemma-4-12B-it-Q4_K_M.gguf` (read in place; Windows copy at `G:/Code/MSc/abrar-thesis/models/gemma4/`) | `3962624dcd25b947d889dc9ae1bf275b61db6cd4dbe694057f34fffef1671509` (Mac copy; `shasum -a 256`, 2026-11-24) | Q4_K_M | not checked yet | Mac |
-| qwen3.8-27b-iq3_s (simulator) | `G:/Agents/models/Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf` | not measured | IQ3_S | not checked yet | Windows |
+| gemma4-12b | `/Users/orion-abrar/Code/masters/Thesis/models/gemma4/gemma-4-12B-it-Q4_K_M.gguf` (read in place; Windows copy at `G:/Code/MSc/abrar-thesis/models/gemma4/`) | `3962624dcd25b947d889dc9ae1bf275b61db6cd4dbe694057f34fffef1671509` (Mac copy; `shasum -a 256`, 2026-11-24). The Windows copy has the same hash (`certutil`, 2026-11-25) | Q4_K_M | not checked yet | Mac |
+| qwen3.8-27b-iq3_s (simulator) | `G:/Agents/models/Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf` | `64b53b64c7aa39f20a7e54bd80582fe595b1d745624ee8a72e92508c0326d810` (`certutil`, 2026-11-25) | IQ3_S | not checked yet | Windows |
 
 ## Counts
 - Upstream math items: 103 (`upstream/data/sharded_instructions_600.json`, items with `task == "math"`)
@@ -24,6 +24,12 @@ Each agent reads this first and updates it before stopping. Only facts and file 
 - Gemma 4 12B Q4_K_M, context 16,384, all layers on GPU: about 13.3 GB total in use with `--cache-ram 0` (11.7 GB wired GPU memory from `vm_stat`, 1.56 GB process from `footprint`). Without `--cache-ram 0`, llama-server's RAM prompt cache (default 8 GiB) grows on top, reaching ~20 GB+. An earlier figure of 8.2 GB (`ps` RSS) was wrong: it misses GPU memory.
 - Gemma generation speed about 30 tokens/s (`results/serve_gemma.log`, not in git).
 - Gemma 4 12B writes thinking text by default (returned as `reasoning_content`).
+
+## Measured on Windows (Phase 1)
+- llama.cpp on Windows: `G:\Agents\llama-cpp\llama-server.exe` is version 0.4.1-dev, build 11039 (commit 542348a35). The Mac build is 12359. Every flag in `serve.py` was accepted.
+- Simulator Qwen3.8-27B IQ3_S, context 16,384, all layers on the GPU, `--cache-ram 0`: GPU memory in use 13,319 MiB of 16,311 MiB (`nvidia-smi`; 939 MiB was in use before loading). Fits.
+- Thinking off works on Qwen3.8-27B: with `chat_template_kwargs: {enable_thinking: false}` the reply had no `reasoning_content`; without it the reply had thinking text. One short test, not the full smoke test.
+- Speed: about 20 to 30 tokens/s on short replies (llama-server `timings`).
 
 ## Dataset freeze
 - File: _(path)_
@@ -40,4 +46,4 @@ _(date, decision, who approved)_
 ## Phase status
 | Phase | Status | Report |
 | --- | --- | --- |
-| 01 setup | Code done; dry run passed with a stand-in simulator. **Real smoke test waiting on the Windows simulator and firewall approval.** | `docs/agent/reports/01-setup.md` |
+| 01 setup | Code done; dry run passed with a stand-in simulator. **Windows side set up and checked (2026-11-25): simulator fits and thinking is off. Real smoke test not run yet (person said to run it later); where each piece runs is still undecided.** | `docs/agent/reports/01-setup.md` |
