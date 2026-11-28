@@ -1,6 +1,6 @@
-# 04b. Pilot: pick the tested models
+# 04b. Pilot: pick the tested models and decide 100 or 200 problems
 
-Read `00-context.md` and `STATE.md` first. Use the frozen dataset (check its hash).
+Read `00-context.md` and `STATE.md` first. Use the frozen pilot file `data/final/pilot.json` (check its hash). None of these runs count towards the main results.
 
 ## Tasks
 
@@ -10,8 +10,31 @@ Read `00-context.md` and `STATE.md` first. Use the frozen dataset (check its has
 
 3. **Cut-off check:** report the share of replies cut off by the token limit, per model. If it is above 1%, raise the limit and rerun before deciding.
 
-4. **How many problems do we need?** Use the pilot results to estimate how wide the 95% range for Δ would be with 100 problems. If it would likely be too wide to tell anything, propose a larger main set. That is a design change, so **ask**.
+4. **Noise run.** Step 1 alone can't tell how noisy Δ is, because Δ needs CONCAT and SHARDED in both languages.
+   - Pick **one** kept model: the one whose Bangla pilot accuracy is closest to 50%. Scores near 50% vary the most, so this errs on the safe side.
+   - Run it on the 50 pilot problems × {English, Bangla} × {CONCAT, SHARDED} × 3 runs (600 conversations).
+   - Before running, give a time estimate from the Phase 2 speeds.
+
+5. **How wide would the 95% range for Δ be?** For the code:
+   - For each pilot problem, compute its own Δ: (CONCAT − SHARDED) in Bangla minus the same in English, using the mean over its runs.
+   - For N = 100 and N = 200: draw N problems with replacement from the 50, take the mean Δ, and repeat 10,000 times with a fixed seed.
+   - The expected half-width is (97.5th − 2.5th percentile) / 2.
+   - With 3 runs per problem here and 5 in the main runs, this overstates the noise slightly. That is fine; say so.
+
+6. **Decide 100 or 200** (rule approved 2026-11-28):
+
+   | Expected half-width at 100 problems | Decision |
+   | --- | --- |
+   | ±5 points or narrower | Keep **100** |
+   | Wider than ±5 points | Grow to **200** (main + reserve) |
+
+   - The ±5 is a starting value. The team may change it at this checkpoint, before seeing any main-run numbers.
+   - If even 200 stays wider than ±5, still use 200 (it is the most we have) and say so plainly.
+   - Growing to 200 doubles the main runs. Recompute the time estimate. If it no longer fits before the deadline, propose cuts (for example 3 runs for FULL and CONCAT, or one fewer model) and **ask**. Those cuts are a design change.
+   - Record the decision, the half-widths and the threshold in `STATE.md`, then 04a does the main freeze.
 
 ## Checkpoint 4b report
 - the pilot table: model, accuracy, cut-off rate, kept or not
-- the estimate from step 4, in plain words
+- the noise run: which model, and its CONCAT and SHARDED accuracy per language
+- the expected half-width at 100 and at 200 problems, and the decision, in plain words (for example: "with 100 problems we would likely know Bangla's extra loss only to within about ±7 points")
+- the new time estimate if the set grows
