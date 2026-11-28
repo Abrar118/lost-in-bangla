@@ -7,14 +7,18 @@ Each agent reads this first and updates it before stopping. Only facts and file 
 - Our edits: see `upstream/OUR_CHANGES.md`
 
 ## Endpoints
-- Simulator (Windows): not running yet. `configs/config.yaml` `endpoints.simulator` is a placeholder (`127.0.0.1:8081`); set it to the desktop's LAN address. Start with `python scripts/serve.py simulator`.
-- Tested models (Mac): `http://127.0.0.1:8080/v1`. Start with `python scripts/serve.py <model-key>`.
+- Simulator (Windows desktop): `http://192.168.0.229:8081/v1` (`configs/config.yaml`; address given by the user 2026-11-29). Not running yet; start with `python scripts/serve.py simulator`. Needs a Windows firewall rule for 8081 from the Mac only (not approved yet).
+- Tested models (Mac): `http://127.0.0.1:8080/v1`. The runner is on the Mac and calls both servers, so the Mac opens no port. Start with `python scripts/serve.py <model-key>`.
+- Smoke test uses `llama3.1-8b` (user approved 2026-11-29; no thinking text, so it does not depend on the Gemma thinking decision).
 
 ## Model files
 | Model | File | SHA256 | Quant | Licence | Machine |
 | --- | --- | --- | --- | --- | --- |
 | gemma4-12b | `/Users/orion-abrar/Code/masters/Thesis/models/gemma4/gemma-4-12B-it-Q4_K_M.gguf` (read in place; Windows copy at `G:/Code/MSc/abrar-thesis/models/gemma4/`) | `3962624dcd25b947d889dc9ae1bf275b61db6cd4dbe694057f34fffef1671509` (Mac copy; `shasum -a 256`, 2026-11-24). The Windows copy has the same hash (`certutil`, 2026-11-25) | Q4_K_M | not checked yet | Mac |
 | qwen3.8-27b-iq3_s (simulator) | `G:/Agents/models/Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf` | `64b53b64c7aa39f20a7e54bd80582fe595b1d745624ee8a72e92508c0326d810` (`certutil`, 2026-11-25) | IQ3_S | not checked yet | Windows |
+| llama3.1-8b | `/Users/orion-abrar/models/lost-in-bangla/llama3.1-8b/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf` | `7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c` | Q4_K_M | Llama 3.1 Community (accepted 2026-11-28); from bartowski/Meta-Llama-3.1-8B-Instruct-GGUF | Mac |
+| phi4 | `/Users/orion-abrar/models/lost-in-bangla/phi4/phi-4-Q4_K_M.gguf` | `009aba717c09d4a35890c7d35eb59d54e1dba884c7c526e7197d9c13ab5911d9` | Q4_K_M | MIT; from bartowski/phi-4-GGUF | Mac |
+| gpt-oss-20b | `/Users/orion-abrar/models/lost-in-bangla/gpt-oss-20b/gpt-oss-20b-MXFP4.gguf` | `27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901` | MXFP4 (native) | Apache-2.0; from ggml-org/gpt-oss-20b-GGUF | Mac |
 
 ## Counts
 - Upstream math items: 103 (`upstream/data/sharded_instructions_600.json`, items with `task == "math"`)
@@ -32,6 +36,9 @@ Each agent reads this first and updates it before stopping. Only facts and file 
 - Thinking off works on Qwen3.8-27B: with `chat_template_kwargs: {enable_thinking: false}` the reply had no `reasoning_content`; without it the reply had thinking text. One short test, not the full smoke test.
 - Speed: about 20 to 30 tokens/s on short replies (llama-server `timings`).
 
+## Measured on the Mac (machine check, 2026-11-29)
+- Apple M5 Pro, 24 GB unified memory (`sysctl hw.memsize` = 25,769,803,776 bytes), macOS 27.2.1, Python 3.12.10, llama.cpp build 12359 (`b1b770d90`) at `/opt/homebrew/bin/llama-server`. Wi-Fi/LAN address `192.168.0.197` (`ipconfig getifaddr en0`; may change, check again before using). macOS firewall is on.
+
 ## Dataset freeze
 - File: _(path)_
 - SHA256: _(hash)_
@@ -45,6 +52,7 @@ _(date, decision, who approved)_
 - 2026-11-24: JSON calls always go to the simulator; plain chat calls must name a tested-model key (user reviewed: right).
 - 2026-11-28: analyses 1–4 added to the plan (`04d-analysis.md`): how the model gets lost, language drift, token cost, one overall test (conditional logistic regression grouped by problem). Approved by the user; the regression choice and the drift rule (80% / 20% Bangla letters) were reviewed by the user: right.
 - 2026-11-28: main set is 100 problems, growing to 200 if the 04b noise check puts the expected 95% range for Δ at 100 problems wider than ±5 points (the team may change ±5 at Checkpoint 4b). All 250 MGSM-Rev2 problems are split up front into pilot 50 / main 100 / reserve 100. Approved by the user; the ±5 threshold, the 50/100/100 split and the noise run (one kept model, closest to 50% Bangla pilot accuracy, CONCAT + SHARDED both languages, 3 runs) were reviewed by the user: right. Any cuts needed to fit 200 still need approval.
+- 2026-11-28: placement: simulator on the Windows desktop (port 8081), tested models on the Mac (port 8080), each port allowed only from the other machine's address on the private network (relayed by the user from another session; the firewall rules themselves still need approval).
 - 2026-11-28: `turn_checks` (per-turn answer checks) added to the log format; must be in the runner before Phase 4 runs.
 
 ## Phase status

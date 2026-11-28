@@ -1,7 +1,7 @@
 """Run conversations with upstream's simulators and log each one in our JSONL format.
 
 Example (smoke test):
-    python src/run_conversations.py --phase smoke --model gemma4-12b --problems 3 --settings full sharded --runs 1
+    python src/run_conversations.py --phase smoke --model llama3.1-8b --problems 3 --settings full sharded --runs 1
 
 Needs the tested-model server and the simulator server running (scripts/serve.py).
 Upstream code expects to run from the upstream/ folder, so this script changes into it.

@@ -1,7 +1,7 @@
 """Print one logged conversation in readable form.
 
-    python scripts/show_conversation.py results/logs/smoke_gemma4-12b.jsonl <conversation_id> [--calls]
-    python scripts/show_conversation.py results/logs/smoke_gemma4-12b.jsonl            (lists the ids)
+    python scripts/show_conversation.py results/logs/smoke_llama3.1-8b.jsonl <conversation_id> [--calls]
+    python scripts/show_conversation.py results/logs/smoke_llama3.1-8b.jsonl            (lists the ids)
 """
 import argparse
 import json
