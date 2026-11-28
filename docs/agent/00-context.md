@@ -22,6 +22,14 @@ A 6-person student group (MIST, CSE 6701 Advanced AI). Research question: **does
 
 **Second result:** the *share* of the score lost, (CONCAT − SHARDED) / CONCAT, per language. Reason: a weak score cannot fall far, so counting points alone can make the weaker language look "less lost" than it is.
 
+**Why and how sure (analyses 1–4, details in `04d-analysis.md`):**
+1. **How the model gets lost**, per language: how early it tries an answer, how many tries, how long its replies grow, and whether it sticks to its own wrong answer.
+2. **Language drift:** how often the model stops replying in Bangla, and whether that goes with failing.
+3. **Token cost:** whether Bangla's longer token counts explain any extra loss.
+4. **One overall test** that gives every problem its own difficulty, as a check on Δ.
+
+These turn "Bangla is worse" into "this is how and why". They mostly reuse the main-run logs; no extra settings.
+
 ## Hard rules
 
 1. **No paid API calls, ever** (OpenAI, Azure, Anthropic, Google, ...). If any code path would call one, disable it and say so in the report.
@@ -100,13 +108,16 @@ Code comments and agent-to-agent notes may be technical.
 
 **Runs and checks**
 - **Runs:** 5 per setting. If the Phase 2 time estimate leaves room, use 10 for SHARDED, since "best vs worst run" numbers are shaky with 5. The team decides at Checkpoint 2.
+- **Main set size (approved 2026-11-28):** 100 problems, growing to **200** if the noise check in `04b-pilot.md` shows 100 cannot pin Δ down. All 250 MGSM-Rev2 problems are split up front: 50 pilot, 100 main, 100 reserve (`04a-dataset.md`). If growing to 200 needs cuts elsewhere to fit the time (fewer runs, fewer models), those cuts still need team approval.
 - **Gate after Phase 3:** SHARDED must be at least **10 points below FULL for both models**. If not, stop and report.
 - **Scope:** math first. Other upstream tasks only if time allows (`05-extra-tasks.md`).
 - **Licence:** our released dataset is CC BY-SA 4.0, because MGSM-Rev2 requires it.
 
 ## Log format (one JSONL line per conversation)
 
-`conversation_id, phase, task, setting, language, problem_id, run_id, tested_model, tested_quant, tested_file_sha256, simulator_model, simulator_quant, seed, sampling (dict), max_tokens, shard_order (list), turns (list of {role, text, reasoning_text?, finish_reason?, tokens}), extracted_answer, correct_upstream, correct_ours, simulator_calls (list of {purpose, prompt, output}), started_at, ended_at, error`
+`conversation_id, phase, task, setting, language, problem_id, run_id, tested_model, tested_quant, tested_file_sha256, simulator_model, simulator_quant, seed, sampling (dict), max_tokens, shard_order (list), turns (list of {role, text, reasoning_text?, finish_reason?, tokens}), turn_checks (list, one per assistant turn: {turn, shards_revealed, strategy, is_answer_attempt, extracted_answer, correct_upstream, correct_ours}), extracted_answer, correct_upstream, correct_ours, simulator_calls (list of {purpose, prompt, output}), started_at, ended_at, error`
+
+- `turn_checks` comes from upstream's per-turn `system-verification` and `answer-evaluation` trace entries. It is needed for analysis 1 (`04d-analysis.md`). Phase 1 logs only the last answer; add this field before Phase 4 runs (`04c-main-runs.md`).
 
 - Append one line as each conversation finishes.
 - A rerun skips conversations that are already logged, so a crash loses nothing.

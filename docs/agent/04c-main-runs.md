@@ -2,9 +2,14 @@
 
 Read `00-context.md` and `STATE.md` first. Check the dataset hash before starting.
 
+## Before the first run
+
+- **Add `turn_checks` to the log** (format in `00-context.md`). Fill it from upstream's per-turn trace entries (`system-verification` gives the reply type; `answer-evaluation` gives the extracted answer and whether it's correct), plus our checker on each extracted answer. Analysis 1 in `04d-analysis.md` can't be done without it.
+- Test it on 2 SHARDED conversations per language and print them with `scripts/show_conversation.py`.
+
 ## Tasks
 
-1. Each kept model × {English, Bangla} × {FULL, CONCAT, SHARDED} × the chosen number of runs, on the main set.
+1. Each kept model × {English, Bangla} × {FULL, CONCAT, SHARDED} × the chosen number of runs, on the main set (100 or 200 problems, as decided in 04b and recorded in `STATE.md`).
 
 2. **SNOWBALL** on a fixed random 30 main-set problems:
    - pick them once with a fixed seed and save the list to `data/final/snowball_30.json`

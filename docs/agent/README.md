@@ -16,10 +16,10 @@ These files replace `docs/AGENT_PROMPT.md` as the instructions for coding agents
 | `01-setup.md` | Repo layout, Python env, servers, model client, smoke test | nothing |
 | `02-models.md` | Get the models, measure speed and memory, time estimate | 01 |
 | `03-reproduce.md` | Rerun the paper's math test (English, Llama + Phi-4) | 02 |
-| `04a-dataset.md` | Build the English–Bangla dataset, native-speaker review | 01 (simulator server only) |
-| `04b-pilot.md` | Pick the tested models on 50 Bangla problems | 03 passed, 04a frozen |
-| `04c-main-runs.md` | All main runs | 04b |
-| `04d-analysis.md` | Tables, ranges, plots, summary | 04c |
+| `04a-dataset.md` | Build the English–Bangla dataset (pilot, main, reserve), native-speaker review | 01 (simulator server only) |
+| `04b-pilot.md` | Pick the tested models; measure noise; decide 100 or 200 main problems | 03 passed, pilot set frozen |
+| `04c-main-runs.md` | All main runs | 04b, main set frozen |
+| `04d-analysis.md` | Tables, ranges, plots, analyses 1–4, summary | 04c |
 | `05-extra-tasks.md` | Optional: the other upstream tasks, only if time allows | 03 |
 
 **Start 04a early.** It only needs the simulator server, and the native-speaker review takes days because it waits on people. Run it beside 02 and 03.
