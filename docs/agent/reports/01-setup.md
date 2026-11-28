@@ -109,3 +109,18 @@ What is NOT done:
 - Open question B (Gemma thinking on or off) is still open.
 
 To run the smoke test later: `python scripts/serve.py simulator`, start the tested model, then `python src/run_conversations.py --phase smoke --model gemma4-12b --problems 3 --settings full sharded --runs 1`.
+
+## 6. Real smoke test (run 2026-11-29 on the Mac, simulator on the Windows desktop)
+
+Set-up: Llama-3.1-8B Q4_K_M on the Mac (`127.0.0.1:8080`), Qwen3.8-27B IQ3_S simulator on the desktop (`192.168.0.229:8081`, over the home network). Llama replaced Gemma for this test (user approved): it writes no thinking text, so the test does not depend on the open Gemma thinking decision.
+
+Command: `python src/run_conversations.py --phase smoke --model llama3.1-8b --problems 3 --settings full sharded --runs 1`
+
+- Log: `results/logs/smoke_llama3.1-8b.jsonl` (on the Mac only, git-ignored).
+- **6 of 6 conversations finished with no error.** The whole run took about 2 minutes.
+- Upstream checker: 4 right, 2 wrong (one problem, wrong in both FULL and SHARDED). Three problems is far too few to say anything about accuracy; this only checks that the pipeline works.
+- **Network:** every simulator call (28 in total) went to the desktop and came back. The log names the simulator `qwen3.8-27b-iq3_s` / IQ3_S, read from the server itself.
+- **Thinking is off on Qwen3.8-27B:** `reasoning_text` is empty in all 28 simulator calls. (Llama also wrote no thinking text.)
+- **No reply was cut off:** every reply, tested and simulator, ended with `finish_reason: stop`. The longest Llama reply was 1,666 tokens, well under the 4,096 limit. This is English only; Bangla is checked in Phase 2.
+- One full SHARDED conversation (7 turns, answer right) is in `docs/agent/reports/01-smoke-llama-sharded-conversation.txt`. It shows the three shards revealed one at a time, the simulator's turn check ("hedge", then "answer_attempt"), and the answer extraction ("$4.50", then "$4").
+- Still open: Gemma thinking on or off. The desktop's firewall rule (TCP 8081, from the Mac's address only, Private profile only) was created by the person and is recorded in `STATE.md`. Checkpoint 1 was approved on 2026-11-29.
