@@ -1,44 +1,36 @@
-# Handoff part 2: Mac Claude to Windows Claude
+# Handoff part 3: Mac Claude to Windows Claude
 
-Written 2026-11-29 on the Mac. This replaces the first handoff. Read `docs/agent/00-context.md`, `docs/agent/STATE.md` and `docs/agent/reports/01-setup.md` too. The hard rules in `00-context.md` still apply (no paid APIs, ask a person before anything outside the repo, never invent numbers, plain English in anything people read).
+Written 2026-11-29 on the Mac. This replaces part 2. Read `docs/agent/00-context.md`, `docs/agent/STATE.md` and `docs/agent/reports/02-models.md` too. The hard rules in `00-context.md` still apply (no paid APIs, ask a person before anything outside the repo, never invent numbers, plain English in anything people read).
 
 ## Where things stand
 
-- Your Windows set-up (venv, build 11039, simulator fits at 13.3 GB, thinking off on one call) is merged on the Mac. Thanks.
-- **The Mac side is ready.** Three more tested models are downloaded and checked (Llama-3.1-8B, Phi-4, gpt-oss-20b, in `~/models/lost-in-bangla/` on the Mac only; you do not need them). `endpoints.simulator` in `configs/config.yaml` now points to this desktop: `http://192.168.0.229:8081/v1`.
-- **Placement is decided.** The simulator runs here on the desktop. The tested model and the runner run on the Mac. The Mac calls this desktop; this desktop never calls the Mac. So **the Mac needs no open port and no firewall change**. Only this desktop opens one port.
-- **The smoke test now uses Llama-3.1-8B** (`llama3.1-8b`), not Gemma. Llama does not write thinking text, so the smoke test does not depend on the open Gemma thinking decision.
-- The Mac cannot reach this desktop yet: ping gets no answer and port 8081 is closed (expected, since the simulator is not running and no rule exists).
+- **Phase 1 is approved.** The real smoke test passed on 2026-11-29: Llama-3.1-8B on the Mac, the simulator (Qwen3.8-27B IQ3_S) on this desktop, over the network, 6 of 6 conversations, no errors, simulator thinking empty. Your firewall rule (`lost-in-bangla simulator 8081`, TCP 8081, from `192.168.0.197` only, Private profile) is in place.
+- **Phase 2 is done** (report: `docs/agent/reports/02-models.md`). The Mac measured speed, memory, parallel speed-up and the token limit for all four tested models. The simulator was timed from the Mac while you had it running: 1.54 s per call in English, 1.77 s in Bangla (stand-in text), network round trip 12 ms. Nothing more is needed from this desktop for Phase 2.
+- **Frozen by the user (2026-11-29):** Gemma 4 12B with thinking off; gpt-oss-20b at reasoning medium; 5 SHARDED runs. Do not reopen these.
+- **Simulator slots:** a second slot (`-np 2`) was **not** tested and the estimate says it is not needed (the simulator is busy about a third of the time). Do not change `parallel` in `configs/config.yaml` or restart the simulator with more slots unless the person asks. Only about 3 GB of GPU memory is spare.
+- Nothing is running on the Mac now. Start the simulator here only when the person asks.
 
-## What you do (in order)
+## What you do next
 
-1. `git pull` on `main`. Check `endpoints.simulator` in `configs/config.yaml` still says `192.168.0.229`. If the desktop has a different address now (`ipconfig`), tell the person and fix it.
-2. **Firewall: ask the person first** (rule 4). Proposed rule: allow inbound TCP **8081**, only from the Mac's address **192.168.0.197**, **private network profile only**. Do not open it wider; llama-server has no login, so this rule is the only access control. Check that the network profile of this connection really is "Private" (`Get-NetConnectionProfile`). If it is "Public", tell the person; do not change it yourself.
-   Example (run only after approval, as administrator): `New-NetFirewallRule -DisplayName "lost-in-bangla simulator 8081" -Direction Inbound -Protocol TCP -LocalPort 8081 -RemoteAddress 192.168.0.197 -Profile Private -Action Allow`
-3. Start the simulator: `.venv\Scripts\python scripts\serve.py simulator`. It listens on `0.0.0.0:8081`. Leave it running. If its command line shows another host or port, stop and tell the person.
-4. Check it from this desktop: `curl http://127.0.0.1:8081/health` should say `{"status":"ok"}`. Then tell the person to run the next step on the Mac. You cannot do it for them.
-5. The Mac then runs `curl http://192.168.0.229:8081/health`. If that fails while step 4 worked, the cause is the firewall rule, the network profile, or a changed address. Fix that, not the code.
-6. While the smoke test runs, watch `nvidia-smi` and the server window. Note the peak GPU memory and any error. Do not stop the server until the Mac says the test is done.
-7. After the smoke test: stop the simulator, record anything you saw in `docs/agent/STATE.md` (Windows section), then stop and wait. Do not start Phase 2 or Phase 4a.
+1. `git pull` on `main`. Check the desktop's address still matches `endpoints.simulator` in `configs/config.yaml` (`192.168.0.229`; DHCP, so it can change).
+2. **Wait for the person's instruction.** The next phase that can start is **04a** (English-Bangla dataset: `docs/agent/04a-dataset.md`). It only needs the simulator, so it is the natural job for this desktop. Phase 3 (reproduce the paper) needs the Mac and the simulator together and has not been started either. Do not start either one without the person's go-ahead.
+3. **If 04a runs on this desktop:** the simulator is local here (`http://127.0.0.1:8081/v1`), but `configs/config.yaml` points to the LAN address, and there must stay **one** config file (rule 5). Ask the person how to handle this (for example, use the LAN address from here too, or add one clearly named setting). Do not copy the config.
+4. 04a's first step is to find MGSM-Rev2 and **show the person the source, licence and version before using it**. Nothing is downloaded or translated before that.
+5. Do not touch sleep or power settings. Long overnight runs will need both machines awake. That is outside the repo, so ask the person first (rule 4).
 
 ## What the Mac does (for your information)
 
-`python scripts/serve.py llama3.1-8b`, then `python src/run_conversations.py --phase smoke --model llama3.1-8b --problems 3 --settings full sharded --runs 1`. It checks that `reasoning_text` is empty in every simulator call, prints one SHARDED conversation, and writes the result into `docs/agent/reports/01-setup.md`.
-
-## Open questions (do not decide these yourself)
-
-- **Gemma thinking on or off.** Still open. Needs the person and, if wanted, a 50-problem comparison later.
-- **Phase 2 and the parallel check:** how many conversations each server can handle at once. Not now.
+The Mac runs the tested models (one at a time, port 8080, `127.0.0.1` only, no open port) and the conversation runner, which calls this desktop's simulator. Its models are in `~/models/lost-in-bangla/` on the Mac only.
 
 ## Things that will bite you
 
-- **Memory:** llama-server's RAM prompt cache (default 8 GiB) grows to the cap. `--cache-ram 0` is already in the config for both servers. Measure GPU memory with `nvidia-smi`.
-- **Run from the right folder.** `src/run_conversations.py` changes into `upstream/` itself; run it from the repo root. (The runner runs on the Mac, so this only matters if you test locally.)
+- **Memory:** llama-server's RAM prompt cache (default 8 GiB) grows to the cap. `--cache-ram 0` is already in the config for both servers. Measure GPU memory with `nvidia-smi`. The simulator uses about 13.3 GB of the 16 GB.
+- **Run from the right folder.** `src/run_conversations.py` changes into `upstream/` itself; run it from the repo root.
 - **Routing:** `generate_json` calls (simulated user, turn check, answer extraction) always go to the simulator. `generate` (the tested model) needs a key from `tested_models`.
-- **Simulator reply limit** is 1,024 tokens (a guess). If you see `finish_reason: length` on a simulator call, report it.
+- **Simulator reply limit** is 1,024 tokens (no simulator call has been cut off so far). If you see `finish_reason: length` on a simulator call, report it.
 - **Simulator sampling** apart from temperature is llama-server's default. It is logged; do not hide it.
-- **`results/` is git-ignored.** Logs do not travel through git.
-- **The address 192.168.0.197 (Mac) and 192.168.0.229 (this desktop) come from DHCP.** If a rule or an endpoint suddenly stops working after a restart, check the addresses first.
+- **`results/` is git-ignored.** Logs do not travel through git. The Phase 2 raw results are on the Mac only.
+- **The address 192.168.0.197 (Mac) and 192.168.0.229 (this desktop) come from DHCP.** If the rule or the endpoint suddenly stops working after a restart, check the addresses first.
 - Upstream prints harmless `SyntaxWarning` lines at start. Ignore them.
 
 ## When you finish
