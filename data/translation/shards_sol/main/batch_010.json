@@ -1,0 +1,151 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/146",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many pineapples John can harvest within a year"
+        },
+        {
+          "shard_id": 2,
+          "shard": "John can harvest his pineapples every 3 months"
+        },
+        {
+          "shard_id": 3,
+          "shard": "there are 100 pineapples per hectare"
+        },
+        {
+          "shard_id": 4,
+          "shard": "John has 10 hectares of a pineapple field"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/149",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many dollars Brittany's mom gave the cashier"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Brittany's mom got $8 in change"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Brittany's mom gave the cashier money for 1 adult ticket"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Brittany's mom gave the cashier money for 1 child ticket"
+        },
+        {
+          "shard_id": 5,
+          "shard": "museum admission is $12 for adults"
+        },
+        {
+          "shard_id": 6,
+          "shard": "museum admission is $10 for children"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Brittany and her mom go to the museum"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/151",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how long the race winner waits at home before the loser finishes"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Steve lives 3 miles from school"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Steve can bike at 440 feet per minute"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Tim lives 2 miles from school"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Tim can skateboard at 264 feet per minute"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Steve and Tim race to see who gets home from school first"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Steve is allowed to bike because he lives farther from school than Tim"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/157",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many bananas the zookeeper needs to order to last 2 months"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the monkeys need 200 bananas every month"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the gorillas need 400 bananas every month"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the baboons need 100 bananas every month"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the zookeeper orders all the bananas every 2 months"
+        },
+        {
+          "shard_id": 6,
+          "shard": "the zookeeper orders the bananas from a local farm"
+        },
+        {
+          "shard_id": 7,
+          "shard": "the zookeeper feeds all the apes in the zoo"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/160",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many tadpoles Finn can see in the pond now"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Finn starts out watching 11 tadpoles swimming in the pond"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Finn suddenly sees 6 tadpoles come out of hiding from under a lily pad"
+        },
+        {
+          "shard_id": 4,
+          "shard": "then Finn sees 2 of the tadpoles hide under a rock"
+        }
+      ],
+      "note": "The question does not say explicitly whether the two tadpoles that hide are among the six that just came out."
+    }
+  ]
+}

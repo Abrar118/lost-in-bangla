@@ -1,0 +1,284 @@
+{
+ "reviewer": {
+  "model": "claude-opus-5-5 (medium)",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/227#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/227#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/227#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/227#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/227#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/227#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/227#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/227#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/228#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/228#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/228#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/228#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/228#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/228#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/228#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/228#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/228#9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/228#10",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/229#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/229#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/229#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/229#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/231#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/231#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/231#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/231#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/231#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/232#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/232#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/232#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/232#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/232#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/236#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/236#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/236#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/236#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/236#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/237#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/237#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/237#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/237#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/237#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/237#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/240#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/240#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/240#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/240#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/240#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/240#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/240#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/244#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/244#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/244#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/244#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/244#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/246#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/246#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/246#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/246#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/246#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/247#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/247#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/247#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/247#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/247#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/247#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/247#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "instruction#system",
+   "verdict": "ok"
+  },
+  {
+   "id": "instruction#qa_template",
+   "verdict": "ok"
+  }
+ ]
+}

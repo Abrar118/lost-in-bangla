@@ -1,0 +1,135 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/129",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Dillon’s total cost at the store"
+        },
+        {
+          "shard_id": 2,
+          "shard": "each pepper costs $15"
+        },
+        {
+          "shard_id": 3,
+          "shard": "a watermelon costs three times as much as a pepper"
+        },
+        {
+          "shard_id": 4,
+          "shard": "an orange costs 5 less than a watermelon"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Dillon is sent to the store to buy 4 watermelons"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Dillon is also sent to buy 20 peppers"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Dillon is also sent to buy 10 oranges"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Well’s mother sells watermelons, peppers, and oranges at the local store"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/131",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many of Nissa’s elves are left"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Nissa hires 60 seasonal workers to play elves in her department store’s Santa village"
+        },
+        {
+          "shard_id": 3,
+          "shard": "a third of Nissa’s elves quit after kids vomit on them"
+        },
+        {
+          "shard_id": 4,
+          "shard": "then 10 of Nissa’s remaining elves quit after kids kick their shins"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/132",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Joseph’s total spending for May and June"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Joseph spent $500 in May"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Joseph spent $60 less in June than in May"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/133",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many tickets Pam and Fred used that day"
+        },
+        {
+          "shard_id": 2,
+          "shard": "each ride cost 6 tickets"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Pam rode the roller coaster 2 times"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Fred rode the roller coaster 4 times"
+        },
+        {
+          "shard_id": 5,
+          "shard": "after the roller coaster, Pam and Fred each decided to ride the luge 2 times"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Pam and Fred went to a carnival"
+        }
+      ],
+      "note": "The question says Pam and Fred decided to ride the luge twice each, but it does not explicitly say they took those rides."
+    },
+    {
+      "id": "mgsm-rev2/134",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many miles Walt walked on Wednesday"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Walt walked 41 miles total from Monday through Wednesday"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Walt walked 4 miles on Monday"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Walt walked 6 times as many miles on Tuesday as on Monday"
+        }
+      ]
+    }
+  ]
+}

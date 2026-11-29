@@ -1,0 +1,25 @@
+{
+ "set": "main",
+ "items": [
+  {
+   "id": "mgsm-rev2/187",
+   "question": "Russell works at a pet store and is distributing straw among the rodents. The rats are kept in 3 cages in equal groups and each rat is given 6 pieces of straw. There are 10 cages of hamsters that are kept alone and each hamster is given 5 pieces of straw. There is also a pen of rabbits where 20 pieces of straw are distributed among the rabbits. No straw is used anywhere else in the store. If 160 pieces of straw have been distributed among the small rodents, how many rats are in each cage?"
+  },
+  {
+   "id": "mgsm-rev2/188",
+   "question": "Mandy owes Benedict $100. They agreed to have monthly interest of 2% of the initial amount. If Mandy was able to pay it after 3 months, how much should she give to Benedict?"
+  },
+  {
+   "id": "mgsm-rev2/189",
+   "question": "A trader buys some bags of wheat from a farmer at a rate of $20 per bag. If it costs $2 to transport each bag from the farm to the warehouse, and the trader made a total profit of $400 after selling all the bags at a rate of $30 each, how many bags did he sell?"
+  },
+  {
+   "id": "mgsm-rev2/198",
+   "question": "In the city of Soda, there are exactly 23786 inhabitants. They include 8417 men and 9092 women. The rest of the population is made up of children. How many kids are there in Soda?"
+  },
+  {
+   "id": "mgsm-rev2/200",
+   "question": "Mark is a copy-editor. He edits an equal number of sentences each week for two different publishers, who each pay him a different rate per sentence. Publisher B pays Mark twice what Publisher A pays. Mark edits a total number of 1000 sentences each week, and Publisher A pays him 5 cents per sentence. How much does Mark make in a week, in cents?"
+  }
+ ]
+}

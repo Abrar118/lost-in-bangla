@@ -1,0 +1,61 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/35",
+      "shards": [
+        {"shard_id": 1, "shard": "how many jewels Siobhan has"},
+        {"shard_id": 2, "shard": "Siobhan has 2 fewer jewels than Aaron"},
+        {"shard_id": 3, "shard": "Aaron has 5 more jewels than half of Raymond's jewels"},
+        {"shard_id": 4, "shard": "Raymond has 40 jewels"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/36",
+      "shards": [
+        {"shard_id": 1, "shard": "Mike's total ping pong points"},
+        {"shard_id": 2, "shard": "Mike scores 4 points in the first 20 minutes"},
+        {"shard_id": 3, "shard": "Mike scores 25% more points in the second 20 minutes than in the first 20 minutes"},
+        {"shard_id": 4, "shard": "Mike plays ping pong for 40 minutes"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/37",
+      "shards": [
+        {"shard_id": 1, "shard": "Terry's yogurt spending over 30 days"},
+        {"shard_id": 2, "shard": "Terry eats 2 yogurts a day"},
+        {"shard_id": 3, "shard": "yogurts are on sale now at 4 for $5.00"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/40",
+      "shards": [
+        {"shard_id": 1, "shard": "how many miles Dana can travel in six hours"},
+        {"shard_id": 2, "shard": "Dana spends one-third of the travel time running"},
+        {"shard_id": 3, "shard": "Dana spends two-thirds of the travel time walking"},
+        {"shard_id": 4, "shard": "Dana runs four times faster than she walks"},
+        {"shard_id": 5, "shard": "Dana skips half as fast as she runs"},
+        {"shard_id": 6, "shard": "Dana can skip at 3 miles per hour"}
+      ],
+      "note": "The phrase \"four times faster\" could describe the full running speed or the increase over walking speed."
+    },
+    {
+      "id": "mgsm-rev2/42",
+      "shards": [
+        {"shard_id": 1, "shard": "how far beyond Perg's flames Polly can stand and still hit Perg with the gold javelin while holding the sapphire gemstone"},
+        {"shard_id": 2, "shard": "Perg breathes fire on anything within 1000 feet"},
+        {"shard_id": 3, "shard": "with the sapphire gemstone in hand, Polly can throw the gold javelin three times farther than without it"},
+        {"shard_id": 4, "shard": "Polly can throw the gold javelin 400 feet without holding the sapphire gemstone"},
+        {"shard_id": 5, "shard": "Polly's gold javelin range without the sapphire gemstone is well within reach of Perg's flames"},
+        {"shard_id": 6, "shard": "the gold javelin is the only known weapon that can slay Perg"},
+        {"shard_id": 7, "shard": "Perg is a great dragon"},
+        {"shard_id": 8, "shard": "Perg sits high atop Mount Farbo"}
+      ],
+      "note": "The phrase \"three times farther\" could describe the full throw distance or the increase over the throw distance without the gemstone."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/230",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "watermelons still unready for harvest when Ashlyn came back"
+        },
+        {
+          "shard_id": 2,
+          "shard": "3/4 of the remaining watermelons were ready when Ashlyn came back"
+        },
+        {
+          "shard_id": 3,
+          "shard": "30% of the watermelons were ready for harvest on Ashlyn’s first visit"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the farm produced 120 baby watermelons"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Ashlyn took the ready watermelons home on her first visit"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Ashlyn came back to the farm two weeks after her first visit"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Ashlyn first went to the watermelon farm after two months"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Ashlyn harvested the ready watermelons on her return visit"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/234",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "penguins still sunbathing"
+        },
+        {
+          "shard_id": 2,
+          "shard": "36 penguins were sunbathing in the snow at first"
+        },
+        {
+          "shard_id": 3,
+          "shard": "one-third of the sunbathing penguins jump into the ocean and swim"
+        },
+        {
+          "shard_id": 4,
+          "shard": "another one-third of the sunbathing penguins go inside the cave to eat dinner"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/239",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "sum of Mary, Joan, and Jessa’s ages"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Mary is two years younger than Joan"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Joan is five years older than Jessa"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Jessa is 20 years old"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/245",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many fries Ginger gave Griffin"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Griffin ended up with 27 fries"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Griffin started with 24 french fries"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Kyle took 5 of Griffin’s fries"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Billy took twice as many of Griffin’s fries as Kyle did"
+        },
+        {
+          "shard_id": 6,
+          "shard": "after Ginger gave Griffin fries, Colby took 3 fewer fries from Griffin than Kyle did"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Ginger gave Griffin a handful of her own fries"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/248",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "dollars each person paid for the party supplies"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Isabelle split the cost evenly three ways with her two parents"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Isabelle spent $43 on birthday presents"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Isabelle spent $22 on goodie bags for the party guests"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Isabelle spent $15 on decorations"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Isabelle spent $12 on ingredients for the cake"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Isabelle spent $4 on invitations"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Isabelle bought party supplies for her little sister’s birthday party"
+        }
+      ]
+    }
+  ]
+}

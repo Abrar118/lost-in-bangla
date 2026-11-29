@@ -1,0 +1,152 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/177",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of girls on the Chinese team"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the Chinese team had 60 boys"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the race had 240 Asian participants"
+        },
+        {
+          "shard_id": 4,
+          "shard": "80 of the Asian participants were Japanese"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the Asian participants who weren't Japanese were Chinese"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/181",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "votes the losing candidate got"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the winner got 3/4 of the votes"
+        },
+        {
+          "shard_id": 3,
+          "shard": "80 students in the class voted"
+        },
+        {
+          "shard_id": 4,
+          "shard": "two candidates are running for class representative at Sarai's school"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/182",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "red roses Fred must deliver by 5 pm to keep Sandra's business"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Sandra ordered four times as many red roses as white carnations"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the pink calla lilies Sandra ordered were five times the number of white carnations"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Sandra ordered 200 pink calla lilies"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Sandra threatened to switch suppliers if the missing red roses aren't delivered by 5 pm"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Sandra's really upset that Fred's order delivery was incomplete"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Sandra is the florist around the corner"
+        }
+      ],
+      "note": "The question doesn't say how many red roses, if any, Fred already delivered."
+    },
+    {
+      "id": "mgsm-rev2/183",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Jean's age"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Jean is two years older than Mark"
+        },
+        {
+          "shard_id": 3,
+          "shard": "two years ago Mark was 5 years older than half Jan's age"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Jan is 30"
+        }
+      ],
+      "note": "It's unclear whether half Jan's age refers to Jan's age two years ago or to the stated age of 30."
+    },
+    {
+      "id": "mgsm-rev2/184",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "winning margin in seconds for the faster relay team"
+        },
+        {
+          "shard_id": 2,
+          "shard": "each runner on the very well-rounded team takes exactly 55 seconds for their leg"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the less well-rounded team's first runner takes 60 seconds for their leg"
+        },
+        {
+          "shard_id": 4,
+          "shard": "each later runner on the less well-rounded team is 3 seconds faster than the previous runner"
+        },
+        {
+          "shard_id": 5,
+          "shard": "each relay team has four members"
+        },
+        {
+          "shard_id": 6,
+          "shard": "each team member runs 400 meters"
+        },
+        {
+          "shard_id": 7,
+          "shard": "400 meters is one lap around the standard track"
+        },
+        {
+          "shard_id": 8,
+          "shard": "it's a 4 by 400 meter relay"
+        },
+        {
+          "shard_id": 9,
+          "shard": "two track teams are racing each other"
+        }
+      ]
+    }
+  ]
+}

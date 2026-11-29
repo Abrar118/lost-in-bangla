@@ -1,0 +1,412 @@
+{
+ "reviewer": {
+  "model": "claude-opus-5-5 (medium)",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/1#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/1#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/1#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/1#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/1#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/1#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/3#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/3#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/3#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/3#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/3#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#1",
+   "verdict": "fix",
+   "fixed_bangla": "দিনের শেষ বেলার খাবারে মুরগিগুলোর জন্য ওয়েন্ডির কত কাপ খাবার লাগবে",
+   "reason": "'শেষ বেলার জন্য' without a word for meal can read as 'late in the day'; make 'final meal' explicit."
+  },
+  {
+   "id": "mgsm-rev2/5#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#10",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/15#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/15#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/15#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/15#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/15#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/16#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/16#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/16#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/16#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/16#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/16#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/22#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/22#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/22#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/22#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/22#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/35#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/35#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/35#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/35#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/36#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/36#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/36#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/36#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/37#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/37#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/37#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/41#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/41#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/41#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/41#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#4",
+   "verdict": "fix",
+   "fixed_bangla": "নীলকান্তমণি হাতে না নিয়ে পলি সোনার বর্শাটা 400 ফুট দূরে ছুড়তে পারে",
+   "reason": "'না নিয়েও' adds an 'even without' emphasis not in the English."
+  },
+  {
+   "id": "mgsm-rev2/42#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/45#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/45#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/45#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/45#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/45#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/51#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/51#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/51#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/51#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/52#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/52#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/52#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/52#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/56#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/56#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/56#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/56#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/57#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/57#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/57#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/57#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/57#5",
+   "verdict": "ok"
+  }
+ ]
+}

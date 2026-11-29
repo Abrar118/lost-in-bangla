@@ -1,0 +1,25 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/88",
+   "question": "A company gives its employees a starting salary of $600 per month. The company's policy is to reward long-term employees: after completing five years of service, an employee's salary is increased every year. This annual raise is always a fixed amount, calculated as 10% of their initial annual salary. If Sylvie just completed her fifth year at the company, what will her annual salary be after working for three additional years?"
+  },
+  {
+   "id": "mgsm-rev2/91",
+   "question": "Ted the T-Rex was planning to bring potato salad to the dinosaur picnic.  He knows that an adult dinosaur will eat 10 lbs of potato salad, and a child will eat half as much as an adult.  If there will be 20 adults and 5 children at the picnic, how many pounds of potato salad does Ted need to bring to the picnic if he hopes to have enough to feed everyone?"
+  },
+  {
+   "id": "mgsm-rev2/92",
+   "question": "Jan has three times the number of pets as Marcia. Marcia has two more pets than Cindy. If Cindy has four pets, how many total pets do the three have?"
+  },
+  {
+   "id": "mgsm-rev2/93",
+   "question": "Emily has 4 kids named Amy, Jackson, Corey, and James. Amy is 5 years older than Jackson and 2 years younger than Corey. If James is 10 and is 1 year younger than Corey, how old is Jackson?"
+  },
+  {
+   "id": "mgsm-rev2/95",
+   "question": "In a neighborhood, the number of rabbits pets is twelve less than the combined number of pet dogs and cats. If there are two cats for every dog, and the number of dogs is 60, how many pets in total are in the neighborhood?"
+  }
+ ]
+}

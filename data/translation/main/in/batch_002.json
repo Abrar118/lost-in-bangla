@@ -1,0 +1,505 @@
+{
+ "set": "main",
+ "items": [
+  {
+   "id": "mgsm-rev2/68#1",
+   "kind": "shard",
+   "english": "total number of gems in the chest"
+  },
+  {
+   "id": "mgsm-rev2/68#2",
+   "kind": "shard",
+   "english": "the chest had 175 diamonds"
+  },
+  {
+   "id": "mgsm-rev2/68#3",
+   "kind": "shard",
+   "english": "the chest had 35 fewer rubies than diamonds"
+  },
+  {
+   "id": "mgsm-rev2/68#4",
+   "kind": "shard",
+   "english": "the chest had twice as many emeralds as rubies"
+  },
+  {
+   "id": "mgsm-rev2/68#5",
+   "kind": "shard",
+   "english": "a treasure hunter found the buried treasure chest filled with gems"
+  },
+  {
+   "id": "mgsm-rev2/69#1",
+   "kind": "shard",
+   "english": "number of teachers at Dr. Wertz's school"
+  },
+  {
+   "id": "mgsm-rev2/69#2",
+   "kind": "shard",
+   "english": "there are 5 students for every teacher at Dr. Wertz's school"
+  },
+  {
+   "id": "mgsm-rev2/69#3",
+   "kind": "shard",
+   "english": "there are 60 girls at Dr. Wertz's school"
+  },
+  {
+   "id": "mgsm-rev2/69#4",
+   "kind": "shard",
+   "english": "the school has twice as many boys as girls"
+  },
+  {
+   "id": "mgsm-rev2/70#1",
+   "kind": "shard",
+   "english": "Bailey's starting amount of money"
+  },
+  {
+   "id": "mgsm-rev2/70#2",
+   "kind": "shard",
+   "english": "Bailey had $100 total at the end of the 8 weeks"
+  },
+  {
+   "id": "mgsm-rev2/70#3",
+   "kind": "shard",
+   "english": "Bailey got $5 a week in allowance"
+  },
+  {
+   "id": "mgsm-rev2/70#4",
+   "kind": "shard",
+   "english": "Bailey got the weekly allowance for 8 weeks"
+  },
+  {
+   "id": "mgsm-rev2/71#1",
+   "kind": "shard",
+   "english": "Judy's dance class earnings in 1 week"
+  },
+  {
+   "id": "mgsm-rev2/71#2",
+   "kind": "shard",
+   "english": "Judy charges $15.00 per student"
+  },
+  {
+   "id": "mgsm-rev2/71#3",
+   "kind": "shard",
+   "english": "each of Judy's dance classes has 15 students"
+  },
+  {
+   "id": "mgsm-rev2/71#4",
+   "kind": "shard",
+   "english": "Judy teaches 5 dance classes each weekday"
+  },
+  {
+   "id": "mgsm-rev2/71#5",
+   "kind": "shard",
+   "english": "Judy teaches 8 dance classes on Saturday"
+  },
+  {
+   "id": "mgsm-rev2/78#1",
+   "kind": "shard",
+   "english": "difference in pounds of laundry Raymond and David do"
+  },
+  {
+   "id": "mgsm-rev2/78#2",
+   "kind": "shard",
+   "english": "Sarah does 400 pounds of laundry"
+  },
+  {
+   "id": "mgsm-rev2/78#3",
+   "kind": "shard",
+   "english": "Raymond does half as much laundry as Sarah"
+  },
+  {
+   "id": "mgsm-rev2/78#4",
+   "kind": "shard",
+   "english": "Sarah does 4 times as much laundry as David"
+  },
+  {
+   "id": "mgsm-rev2/81#1",
+   "kind": "shard",
+   "english": "liters of water left"
+  },
+  {
+   "id": "mgsm-rev2/81#2",
+   "kind": "shard",
+   "english": "there were 24 liters of water to start"
+  },
+  {
+   "id": "mgsm-rev2/81#3",
+   "kind": "shard",
+   "english": "two girls each got 1/6 of the water"
+  },
+  {
+   "id": "mgsm-rev2/81#4",
+   "kind": "shard",
+   "english": "then a boy got 6 liters of water"
+  },
+  {
+   "id": "mgsm-rev2/82#1",
+   "kind": "shard",
+   "english": "stickers Charlie has left"
+  },
+  {
+   "id": "mgsm-rev2/82#2",
+   "kind": "shard",
+   "english": "Charlie started with 10 stickers"
+  },
+  {
+   "id": "mgsm-rev2/82#3",
+   "kind": "shard",
+   "english": "Charlie bought 21 stickers from a store in the mall"
+  },
+  {
+   "id": "mgsm-rev2/82#4",
+   "kind": "shard",
+   "english": "Charlie got 23 stickers for his birthday"
+  },
+  {
+   "id": "mgsm-rev2/82#5",
+   "kind": "shard",
+   "english": "then Charlie gave 9 stickers to his sister"
+  },
+  {
+   "id": "mgsm-rev2/82#6",
+   "kind": "shard",
+   "english": "Charlie also used 28 stickers to decorate a greeting card"
+  },
+  {
+   "id": "mgsm-rev2/87#1",
+   "kind": "shard",
+   "english": "total times Greg’s alarm rang today"
+  },
+  {
+   "id": "mgsm-rev2/87#2",
+   "kind": "shard",
+   "english": "Greg’s alarm rang four times the first time it went off today"
+  },
+  {
+   "id": "mgsm-rev2/87#3",
+   "kind": "shard",
+   "english": "the second time Greg’s alarm went off, it rang three times as long as the first time"
+  },
+  {
+   "id": "mgsm-rev2/87#4",
+   "kind": "shard",
+   "english": "the third time Greg’s alarm went off, it rang half as long as the second time"
+  },
+  {
+   "id": "mgsm-rev2/87#5",
+   "kind": "shard",
+   "english": "Greg’s alarm is set to go off three times a day as a reminder"
+  },
+  {
+   "id": "mgsm-rev2/87#6",
+   "kind": "shard",
+   "english": "when Greg’s alarm goes off, it keeps ringing until Greg turns it off"
+  },
+  {
+   "id": "mgsm-rev2/89#1",
+   "kind": "shard",
+   "english": "copies Harald sold"
+  },
+  {
+   "id": "mgsm-rev2/89#2",
+   "kind": "shard",
+   "english": "Marilyn’s first record sold 10 times as many copies as Harald’s record"
+  },
+  {
+   "id": "mgsm-rev2/89#3",
+   "kind": "shard",
+   "english": "Marilyn and Harald sold 88,000 copies combined"
+  },
+  {
+   "id": "mgsm-rev2/90#1",
+   "kind": "shard",
+   "english": "total cost of Christina’s birthday party gift bags"
+  },
+  {
+   "id": "mgsm-rev2/90#2",
+   "kind": "shard",
+   "english": "the gift bags for Christina’s birthday party cost $2 each"
+  },
+  {
+   "id": "mgsm-rev2/90#3",
+   "kind": "shard",
+   "english": "Christina is making one gift bag for each expected guest"
+  },
+  {
+   "id": "mgsm-rev2/90#4",
+   "kind": "shard",
+   "english": "Christina expects only 75% of her invited friends to come to her birthday party"
+  },
+  {
+   "id": "mgsm-rev2/90#5",
+   "kind": "shard",
+   "english": "Christina invited 16 friends to her birthday party"
+  },
+  {
+   "id": "mgsm-rev2/100#1",
+   "kind": "shard",
+   "english": "how many potted plants Mary will have left"
+  },
+  {
+   "id": "mgsm-rev2/100#2",
+   "kind": "shard",
+   "english": "Mary already has 2 potted plants on each window ledge"
+  },
+  {
+   "id": "mgsm-rev2/100#3",
+   "kind": "shard",
+   "english": "Mary's large country home has 40 window ledges"
+  },
+  {
+   "id": "mgsm-rev2/100#4",
+   "kind": "shard",
+   "english": "tomorrow Mary plans to give 1 potted plant from each window ledge to friends and family"
+  },
+  {
+   "id": "mgsm-rev2/100#5",
+   "kind": "shard",
+   "english": "yesterday Mary got 18 new potted plants from her favorite plant nursery"
+  },
+  {
+   "id": "mgsm-rev2/100#6",
+   "kind": "shard",
+   "english": "Mary decided to give away plants because she felt generous"
+  },
+  {
+   "id": "mgsm-rev2/100#7",
+   "kind": "shard",
+   "english": "Mary is an avid gardener"
+  },
+  {
+   "id": "mgsm-rev2/103#1",
+   "kind": "shard",
+   "english": "glasses of water John drinks in a week"
+  },
+  {
+   "id": "mgsm-rev2/103#2",
+   "kind": "shard",
+   "english": "John follows his water routine every weekday"
+  },
+  {
+   "id": "mgsm-rev2/103#3",
+   "kind": "shard",
+   "english": "on weekends John likes a soda with dinner instead of water"
+  },
+  {
+   "id": "mgsm-rev2/103#4",
+   "kind": "shard",
+   "english": "John likes a glass of water with breakfast"
+  },
+  {
+   "id": "mgsm-rev2/103#5",
+   "kind": "shard",
+   "english": "John likes a glass of water with lunch"
+  },
+  {
+   "id": "mgsm-rev2/103#6",
+   "kind": "shard",
+   "english": "John likes a glass of water with dinner"
+  },
+  {
+   "id": "mgsm-rev2/103#7",
+   "kind": "shard",
+   "english": "John also drinks a glass of water before bed"
+  },
+  {
+   "id": "mgsm-rev2/103#8",
+   "kind": "shard",
+   "english": "John likes to relax on weekends"
+  },
+  {
+   "id": "mgsm-rev2/105#1",
+   "kind": "shard",
+   "english": "jigsaw pieces Poppy and her mom have left to place"
+  },
+  {
+   "id": "mgsm-rev2/105#2",
+   "kind": "shard",
+   "english": "Poppy is solving a 1000-piece jigsaw puzzle"
+  },
+  {
+   "id": "mgsm-rev2/105#3",
+   "kind": "shard",
+   "english": "Poppy puts a quarter of the jigsaw pieces on the board"
+  },
+  {
+   "id": "mgsm-rev2/105#4",
+   "kind": "shard",
+   "english": "then Poppy's mom puts down a third of the jigsaw pieces Poppy left unplaced"
+  },
+  {
+   "id": "mgsm-rev2/106#1",
+   "kind": "shard",
+   "english": "total cookies Cody and Amir eat together"
+  },
+  {
+   "id": "mgsm-rev2/106#2",
+   "kind": "shard",
+   "english": "Cody eats three times as many cookies as Amir"
+  },
+  {
+   "id": "mgsm-rev2/106#3",
+   "kind": "shard",
+   "english": "Amir eats 5 cookies"
+  },
+  {
+   "id": "mgsm-rev2/108#1",
+   "kind": "shard",
+   "english": "how many 30-minute episodes Frankie watched on Wednesday"
+  },
+  {
+   "id": "mgsm-rev2/108#2",
+   "kind": "shard",
+   "english": "Frankie watched 7 hours of TV in all"
+  },
+  {
+   "id": "mgsm-rev2/108#3",
+   "kind": "shard",
+   "english": "on Wednesday, Frankie watched a few episodes of a 30-minute show"
+  },
+  {
+   "id": "mgsm-rev2/108#4",
+   "kind": "shard",
+   "english": "Frankie watched a 1-hour episode of his favorite show each night on Monday and Tuesday"
+  },
+  {
+   "id": "mgsm-rev2/108#5",
+   "kind": "shard",
+   "english": "Frankie watched two 1-hour episodes on Friday"
+  },
+  {
+   "id": "mgsm-rev2/108#6",
+   "kind": "shard",
+   "english": "Frankie watched a 1-hour episode on Thursday"
+  },
+  {
+   "id": "mgsm-rev2/108#7",
+   "kind": "shard",
+   "english": "Frankie also watched a 30-minute show on Thursday"
+  },
+  {
+   "id": "mgsm-rev2/108#8",
+   "kind": "shard",
+   "english": "Frankie watches TV after finishing his homework every night"
+  },
+  {
+   "id": "mgsm-rev2/108#9",
+   "kind": "shard",
+   "english": "Frankie finished his homework early on Thursday"
+  },
+  {
+   "id": "mgsm-rev2/108#10",
+   "kind": "shard",
+   "english": "Frankie watched the Friday episodes because he got to stay up late for the weekend"
+  },
+  {
+   "id": "mgsm-rev2/116#1",
+   "kind": "shard",
+   "english": "Sasha's profit if she sells all her leftover lumber"
+  },
+  {
+   "id": "mgsm-rev2/116#2",
+   "kind": "shard",
+   "english": "Sasha noticed lumber prices went up 50% in the last few months after she bought some lumber"
+  },
+  {
+   "id": "mgsm-rev2/116#3",
+   "kind": "shard",
+   "english": "Sasha paid $10 each for the 2 x 4 x 10 boards she has left"
+  },
+  {
+   "id": "mgsm-rev2/116#4",
+   "kind": "shard",
+   "english": "Sasha paid $16 each for the 4 x 4 x 10 boards she has left"
+  },
+  {
+   "id": "mgsm-rev2/116#5",
+   "kind": "shard",
+   "english": "Sasha has ten 2 x 4 x 10 boards left"
+  },
+  {
+   "id": "mgsm-rev2/116#6",
+   "kind": "shard",
+   "english": "Sasha has five 4 x 4 x 10 boards left"
+  },
+  {
+   "id": "mgsm-rev2/116#7",
+   "kind": "shard",
+   "english": "Sasha decided to sell the lumber because she had some left over"
+  },
+  {
+   "id": "mgsm-rev2/118#1",
+   "kind": "shard",
+   "english": "total John paid for the shoes"
+  },
+  {
+   "id": "mgsm-rev2/118#2",
+   "kind": "shard",
+   "english": "John buys 2 pairs of shoes per child"
+  },
+  {
+   "id": "mgsm-rev2/118#3",
+   "kind": "shard",
+   "english": "John is buying shoes for all 3 of his children"
+  },
+  {
+   "id": "mgsm-rev2/118#4",
+   "kind": "shard",
+   "english": "the pairs of shoes cost $60 each"
+  },
+  {
+   "id": "mgsm-rev2/119#1",
+   "kind": "shard",
+   "english": "number of containers imported on the second day"
+  },
+  {
+   "id": "mgsm-rev2/119#2",
+   "kind": "shard",
+   "english": "the port had 30 vehicles total on the second day"
+  },
+  {
+   "id": "mgsm-rev2/119#3",
+   "kind": "shard",
+   "english": "a customs officer at the main port of SeaSide clearances counted 2 containers of imported vehicles on the first day"
+  },
+  {
+   "id": "mgsm-rev2/119#4",
+   "kind": "shard",
+   "english": "each container the customs officer counted had 5 vehicles"
+  },
+  {
+   "id": "mgsm-rev2/119#5",
+   "kind": "shard",
+   "english": "assume all the containers have 5 vehicles each"
+  },
+  {
+   "id": "mgsm-rev2/119#6",
+   "kind": "shard",
+   "english": "more containers were brought to the port the next day"
+  },
+  {
+   "id": "mgsm-rev2/120#1",
+   "kind": "shard",
+   "english": "Adrien and Lylah's combined salary four years later"
+  },
+  {
+   "id": "mgsm-rev2/120#2",
+   "kind": "shard",
+   "english": "four years later, Adrien was earning 40% more than he did four years earlier"
+  },
+  {
+   "id": "mgsm-rev2/120#3",
+   "kind": "shard",
+   "english": "Adrien earned $40000 four years earlier"
+  },
+  {
+   "id": "mgsm-rev2/120#4",
+   "kind": "shard",
+   "english": "Lylah's total salary was 30 percent lower than Adrien's four years earlier"
+  },
+  {
+   "id": "mgsm-rev2/120#5",
+   "kind": "shard",
+   "english": "Adrien's and Lylah's salaries went up at the same time"
+  }
+ ]
+}

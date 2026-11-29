@@ -1,0 +1,147 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/2",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total bolts of fiber needed for a robe"
+        },
+        {
+          "shard_id": 2,
+          "shard": "a robe takes 2 bolts of blue fiber"
+        },
+        {
+          "shard_id": 3,
+          "shard": "a robe takes half as much white fiber as blue fiber"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/8",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total time for Carla to download the file"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Carla has to start the download again from the beginning after the restart"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Windows forces a restart to install updates when Carla's download is 40% complete"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Carla's file is 200 GB"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Carla normally downloads at 2 GB per minute"
+        },
+        {
+          "shard_id": 6,
+          "shard": "the Windows restart to install updates takes 20 minutes"
+        }
+      ],
+      "note": "The source asks \"How load does it take to download the file?\" The word \"load\" appears to be a typo."
+    },
+    {
+      "id": "mgsm-rev2/9",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "John's distance from home after 4 hours heading back"
+        },
+        {
+          "shard_id": 2,
+          "shard": "John turns around after his initial drive"
+        },
+        {
+          "shard_id": 3,
+          "shard": "John drives for 3 hours before turning around"
+        },
+        {
+          "shard_id": 4,
+          "shard": "John drives at 60 mph before turning around"
+        },
+        {
+          "shard_id": 5,
+          "shard": "John spends the first 2 hours of the return trip in standstill traffic"
+        },
+        {
+          "shard_id": 6,
+          "shard": "John drives at 30 mph for the next half-hour after the standstill"
+        },
+        {
+          "shard_id": 7,
+          "shard": "John drives at 80 mph for the rest of the 4 hours after the half-hour at 30 mph"
+        },
+        {
+          "shard_id": 8,
+          "shard": "John is trying to get home in 4 hours"
+        },
+        {
+          "shard_id": 9,
+          "shard": "John turns around because he realizes he left something very important at home"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/10",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Eliza's total earnings this week"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Eliza worked 45 hours this week"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Eliza earns $10 an hour for the first 40 hours she works each week"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Eliza's overtime pays 1.2 times her regular hourly rate"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/13",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "first year Carlos makes an overall profit on the lemon tree"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Carlos's lemon tree costs $90 to plant"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Carlos's tree grows 7 lemons each year"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Carlos can sell the lemons for $1.50 each"
+        },
+        {
+          "shard_id": 5,
+          "shard": "watering and feeding Carlos's lemon tree costs $3 a year"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Carlos is planting a lemon tree"
+        }
+      ]
+    }
+  ]
+}

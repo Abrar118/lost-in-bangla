@@ -1,0 +1,65 @@
+{
+ "model": {
+  "name": "gpt-6.2-sol",
+  "date": "2026-11-29",
+  "instructions": "docs/translation/shard_instructions.md"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/25",
+   "shards": [
+    {"shard_id": 1, "shard": "original price of Kyle's book"},
+    {"shard_id": 2, "shard": "Kyle paid $19.50 for the book"},
+    {"shard_id": 3, "shard": "Kyle got 25% off the book's original price"},
+    {"shard_id": 4, "shard": "Kyle bought last year's best-selling book"}
+   ]
+  },
+  {
+   "id": "mgsm-rev2/26",
+   "shards": [
+    {"shard_id": 1, "shard": "how many boxes of pizza Marie ordered"},
+    {"shard_id": 2, "shard": "Marie paid $50 total"},
+    {"shard_id": 3, "shard": "each box of pizza costs $8.50"},
+    {"shard_id": 4, "shard": "Marie ordered 1 chicken meal"},
+    {"shard_id": 5, "shard": "the chicken meal costs $12"},
+    {"shard_id": 6, "shard": "Marie ordered 5 packs of milk"},
+    {"shard_id": 7, "shard": "each pack of milk costs $3"},
+    {"shard_id": 8, "shard": "Marie ordered 4 apples"},
+    {"shard_id": 9, "shard": "each apple costs $1.50"},
+    {"shard_id": 10, "shard": "Marie ordered some boxes of pizza too"}
+   ]
+  },
+  {
+   "id": "mgsm-rev2/27",
+   "shards": [
+    {"shard_id": 1, "shard": "total dollars Mishka spent on all the clothing items"},
+    {"shard_id": 2, "shard": "Mishka bought 3 pairs of shorts"},
+    {"shard_id": 3, "shard": "each pair of shorts costs $16.50"},
+    {"shard_id": 4, "shard": "Mishka bought 3 pairs of pants"},
+    {"shard_id": 5, "shard": "each pair of pants costs $22.50"},
+    {"shard_id": 6, "shard": "Mishka bought 3 pairs of shoes"},
+    {"shard_id": 7, "shard": "each pair of shoes costs $42"}
+   ]
+  },
+  {
+   "id": "mgsm-rev2/28",
+   "shards": [
+    {"shard_id": 1, "shard": "Cynthia's total ice cream spending after 60 days"},
+    {"shard_id": 2, "shard": "Cynthia eats 1 serving of ice cream every night"},
+    {"shard_id": 3, "shard": "Cynthia buys ice cream in cartons"},
+    {"shard_id": 4, "shard": "each carton of ice cream has 15 servings"},
+    {"shard_id": 5, "shard": "each carton of ice cream costs $4.00"}
+   ]
+  },
+  {
+   "id": "mgsm-rev2/29",
+   "shards": [
+    {"shard_id": 1, "shard": "miles Henry biked between his first and second stops"},
+    {"shard_id": 2, "shard": "Henry first stopped 20 miles into the bike trip"},
+    {"shard_id": 3, "shard": "Henry's second stop was 15 miles before the end of the bike trip"},
+    {"shard_id": 4, "shard": "Henry's bike trip was 60 miles long"},
+    {"shard_id": 5, "shard": "Henry made 2 stops on the bike trip"}
+   ]
+  }
+ ]
+}

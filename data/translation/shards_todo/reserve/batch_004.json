@@ -1,0 +1,25 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/31",
+   "question": "Darrell and Allen's ages are in the ratio of 7:11. If their total age now is 162, calculate Allen's age 10 years from now."
+  },
+  {
+   "id": "mgsm-rev2/34",
+   "question": "Gretchen has 110 coins. There are 30 more gold coins than silver coins. How many gold coins does Gretchen have?"
+  },
+  {
+   "id": "mgsm-rev2/38",
+   "question": "John plans to sell all his toys and use the money to buy video games. He has 13 lego sets and he got $15 for each he sold. He ends up buying 8 video games for $20 each and has $5 left. How many lego sets does he still have?"
+  },
+  {
+   "id": "mgsm-rev2/43",
+   "question": "Grandma Jones baked 5 apple pies for the fireman's luncheon.  She cut each pie into 8 pieces and set the five pies out on the buffet table for the guests to serve themselves.  At the end of the evening, after the guests had taken and eaten their pieces of pie, there were 14 pieces of pie remaining.  How many pieces were taken by the guests?"
+  },
+  {
+   "id": "mgsm-rev2/44",
+   "question": "According to its nutritional info, a bag of chips has 250 calories per serving. If a 300g bag has 5 servings, how many grams can you eat if your daily calorie target is 2000 and you have already consumed 1800 calories?"
+  }
+ ]
+}

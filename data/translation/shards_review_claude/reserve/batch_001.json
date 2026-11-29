@@ -1,0 +1,108 @@
+{
+ "reviewer": {
+  "model": "claude-opus-5-5 (medium)",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/10",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/13",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/17",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/19",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/20",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/21",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/23",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/25",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/26",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/27",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/28",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/29",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/31",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/34",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/38",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/43",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/44",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/46",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/48",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/54",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/55",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/58",
+   "verdict": "ok"
+  }
+ ]
+}

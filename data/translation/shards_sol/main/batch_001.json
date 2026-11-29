@@ -1,0 +1,167 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/1",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Janet's daily earnings in dollars at the farmers' market"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Janet sells the leftover duck eggs at the farmers' market every day"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Janet gets $2 per fresh duck egg at the farmers' market"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Janet's ducks lay 16 eggs per day"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Janet eats 3 duck eggs for breakfast every morning"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Janet uses 4 duck eggs to bake muffins for her friends every day"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/5",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "cups of feed Wendi needs for her chickens' final meal of the day"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Wendi's flock has 20 chickens"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Wendi gives each chicken 3 cups of mixed chicken feed per day"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Wendi gives the flock another 25 cups of feed in the afternoon"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Wendi gives the flock 15 cups of feed in the morning"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Wendi gives the chickens their feed in 3 separate meals each day"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Wendi's mixed chicken feed contains seeds"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Wendi's mixed chicken feed contains mealworms"
+        },
+        {
+          "shard_id": 9,
+          "shard": "Wendi's mixed chicken feed contains vegetables"
+        },
+        {
+          "shard_id": 10,
+          "shard": "Wendi's mixed chicken feed helps keep the chickens healthy"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/16",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "maximum profit the merchant could make by the end of this month from one purchase plan"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the merchant can buy jewelry worth $5,000"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the merchant's financial advisor thinks the jewelry market will go up 2.5% within this month"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the merchant can buy electronic gadgets worth $8,000"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the merchant's financial advisor thinks the electronic gadgets market will rise 1.2% within the same month"
+        },
+        {
+          "shard_id": 6,
+          "shard": "the merchant is choosing between 2 purchase plans"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/18",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Jill's annual salary"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Jill is paid $20 per hour to teach"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Jill is paid $30 to be a cheerleading coach"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Jill teaches 35 hours a week"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Jill coaches cheerleading 15 hours a week"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Jill works 50 weeks a year"
+        }
+      ],
+      "note": "The question gives $30 for coaching without specifying the pay period."
+    },
+    {
+      "id": "mgsm-rev2/22",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many years ago Raymond's son was born"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Raymond had a son at age 23"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Samantha is now 31"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Raymond was born 6 years before Samantha"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Raymond and Samantha are cousins"
+        }
+      ]
+    }
+  ]
+}

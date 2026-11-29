@@ -1,0 +1,50 @@
+{
+  "reviewer": {
+    "model": "Gemini 4 Neon (Medium)",
+    "date": "2026-11-29"
+  },
+  "items": [
+    {"id": "mgsm-rev2/217#1", "verdict": "ok"},
+    {"id": "mgsm-rev2/217#2", "verdict": "ok"},
+    {"id": "mgsm-rev2/217#3", "verdict": "ok"},
+    {"id": "mgsm-rev2/217#4", "verdict": "ok"},
+    {"id": "mgsm-rev2/217#5", "verdict": "ok"},
+    {"id": "mgsm-rev2/218#1", "verdict": "ok"},
+    {"id": "mgsm-rev2/218#2", "verdict": "ok"},
+    {"id": "mgsm-rev2/218#3", "verdict": "ok"},
+    {"id": "mgsm-rev2/219#1", "verdict": "ok"},
+    {"id": "mgsm-rev2/219#2", "verdict": "ok"},
+    {"id": "mgsm-rev2/219#3", "verdict": "ok"},
+    {"id": "mgsm-rev2/219#4", "verdict": "ok"},
+    {"id": "mgsm-rev2/222#1", "verdict": "ok"},
+    {"id": "mgsm-rev2/222#2", "verdict": "ok"},
+    {"id": "mgsm-rev2/222#3", "verdict": "ok"},
+    {"id": "mgsm-rev2/222#4", "verdict": "ok"},
+    {"id": "mgsm-rev2/222#5", "verdict": "ok"},
+    {"id": "mgsm-rev2/233#1", "verdict": "ok"},
+    {"id": "mgsm-rev2/233#2", "verdict": "ok"},
+    {"id": "mgsm-rev2/233#3", "verdict": "ok"},
+    {"id": "mgsm-rev2/241#1", "verdict": "ok"},
+    {"id": "mgsm-rev2/241#2", "verdict": "ok"},
+    {
+      "id": "mgsm-rev2/241#3",
+      "verdict": "fix",
+      "fixed_bangla": "রবার্টের কাছে যতগুলো আছে, জনের কাছে তার দ্বিগুণ আছে",
+      "reason": "'জনের সংখ্যা' literally reads as 'the number of people' or 'the number of Johns' and is an unnatural literal calque of 'John's count'."
+    },
+    {"id": "mgsm-rev2/241#4", "verdict": "ok"},
+    {"id": "mgsm-rev2/242#1", "verdict": "ok"},
+    {"id": "mgsm-rev2/242#2", "verdict": "ok"},
+    {"id": "mgsm-rev2/242#3", "verdict": "ok"},
+    {"id": "mgsm-rev2/242#4", "verdict": "ok"},
+    {"id": "mgsm-rev2/243#1", "verdict": "ok"},
+    {"id": "mgsm-rev2/243#2", "verdict": "ok"},
+    {"id": "mgsm-rev2/243#3", "verdict": "ok"},
+    {"id": "mgsm-rev2/243#4", "verdict": "ok"},
+    {"id": "mgsm-rev2/243#5", "verdict": "ok"},
+    {"id": "mgsm-rev2/243#6", "verdict": "ok"},
+    {"id": "mgsm-rev2/243#7", "verdict": "ok"},
+    {"id": "instruction#system", "verdict": "ok"},
+    {"id": "instruction#qa_template", "verdict": "ok"}
+  ]
+}

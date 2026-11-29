@@ -1,0 +1,111 @@
+{
+  "reviewer": {
+    "model": "Gemini 4 Neon (Medium)",
+    "date": "2026-11-29"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/139",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/141",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/142",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/144",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/145",
+      "verdict": "fix",
+      "issues": [
+        "Missing condition: the shards omit that bleach and cloths are Kim's only expenses."
+      ]
+    },
+    {
+      "id": "mgsm-rev2/146",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/149",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/151",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/157",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/159",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/160",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/167",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/168",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/171",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/173",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/176",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/177",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/179",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/181",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/182",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/183",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/184",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/187",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/188",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/189",
+      "verdict": "ok"
+    }
+  ]
+}

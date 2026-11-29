@@ -1,0 +1,25 @@
+{
+ "set": "main",
+ "items": [
+  {
+   "id": "mgsm-rev2/81",
+   "question": "Two girls each got 1/6 of the 24 liters of water. Then a boy got 6 liters of water. How many liters of water were left?"
+  },
+  {
+   "id": "mgsm-rev2/82",
+   "question": "Charlie had 10 stickers. He bought 21 stickers from a store in the mall and got 23 stickers for his birthday. Then Charlie gave 9 of the stickers to his sister and used 28 to decorate a greeting card. How many stickers does Charlie have left?"
+  },
+  {
+   "id": "mgsm-rev2/87",
+   "question": "Greg has an alarm set to ring three times a day as a reminder. When the alarm goes off, it continues to ring until Greg turns it off. The first time it went off today, it rang four times. The second time it went off, it rang for three times as long as the first time. The third time, it rang for half as long as the second time. How many times did the alarm ring in all?"
+  },
+  {
+   "id": "mgsm-rev2/89",
+   "question": "Marilyn's first record sold 10 times as many copies as Harald's. If they sold 88,000 copies combined, how many copies did Harald sell?"
+  },
+  {
+   "id": "mgsm-rev2/90",
+   "question": "Christina invited 16 friends to her birthday party. She expects that only 75% of them will attend, so she is preparing one gift bag for each expected guest. If the gift bags cost $2 each, what will be the total cost of the gift bags?"
+  }
+ ]
+}

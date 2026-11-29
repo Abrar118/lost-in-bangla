@@ -1,0 +1,117 @@
+{
+  "reviewer": {
+    "model": "Gemini 4 Neon",
+    "date": "2026-11-29"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/1",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/3",
+      "verdict": "fix",
+      "issues": [
+        "Shard 5 drops 'original' from 'the original value of the house', making it ambiguous whether the 150% increase applies to $80,000 or to $80,000 plus $50,000 in repairs."
+      ]
+    },
+    {
+      "id": "mgsm-rev2/5",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/15",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/16",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/18",
+      "verdict": "fix",
+      "issues": [
+        "Shard 3 omits 'per hour' ('paid $30 to be a cheerleading coach'), which loses the rate unit once separated from Shard 2 and could mislead a model."
+      ]
+    },
+    {
+      "id": "mgsm-rev2/22",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/35",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/36",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/37",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/40",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/41",
+      "verdict": "fix",
+      "issues": [
+        "Shard 2 changes 'four times as old as' to '4 times older than', which can be interpreted as 5x instead of 4x."
+      ]
+    },
+    {
+      "id": "mgsm-rev2/42",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/45",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/51",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/52",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/53",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/56",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/57",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/68",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/69",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/70",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/71",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/78",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/81",
+      "verdict": "ok"
+    }
+  ]
+}

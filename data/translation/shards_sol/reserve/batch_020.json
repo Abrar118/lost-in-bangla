@@ -1,0 +1,156 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/237",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total pens Ram gets to have"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Ram buys 25 pens"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Ram can mix the ink from five empty pens to make one full pen"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Ram uses the pens to make new ones when the ink runs low"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Ram found that making pens this way saves him money"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Ram uses a lot of pens"
+        }
+      ],
+      "note": "The question leaves open whether Ram reuses the pens he makes as inputs for more new pens."
+    },
+    {
+      "id": "mgsm-rev2/240",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of students who left through exit C"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the rest of the students went out through exit C"
+        },
+        {
+          "shard_id": 3,
+          "shard": "3/5 of the students remaining after exit A went out through exit B"
+        },
+        {
+          "shard_id": 4,
+          "shard": "after a meeting, 30% of the students went out of the building through exit A"
+        },
+        {
+          "shard_id": 5,
+          "shard": "there were 1000 students in the school hall"
+        },
+        {
+          "shard_id": 6,
+          "shard": "the school hall's entrances also served as exits"
+        },
+        {
+          "shard_id": 7,
+          "shard": "the school hall had 3 entrances, A, B, and C"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/244",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "minutes Jason has left this month"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Jason's phone plan gives him 1000 minutes per month"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Jason has a 15-minute call with his boss every day"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Jason spent an extra 300 minutes on calls to other people this month"
+        },
+        {
+          "shard_id": 5,
+          "shard": "this month has 30 days"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/246",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "fish count in each aquarium"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the difference between the two aquariums' snail counts is twice the number of fish in both aquariums"
+        },
+        {
+          "shard_id": 3,
+          "shard": "both aquariums have the same number of fish"
+        },
+        {
+          "shard_id": 4,
+          "shard": "one aquarium has 4 snails"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the other aquarium has 32 snails"
+        }
+      ],
+      "note": "The phrase “fish in both aquariums” could refer to the combined fish count or the count in each aquarium."
+    },
+    {
+      "id": "mgsm-rev2/247",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total Jean paid for makeup"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Jean's makeup artist charges her $250 an hour"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Jean's makeup takes 6 hours to do each day she gets it done"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Jean needs her makeup done 4 times a week"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the movie takes 5 weeks to finish"
+        },
+        {
+          "shard_id": 6,
+          "shard": "after the movie is done, the makeup artist gives Jean a 10% discount because of how much work was done"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Jean needs very expensive makeup for a movie she's in"
+        }
+      ]
+    }
+  ]
+}

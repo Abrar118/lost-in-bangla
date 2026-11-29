@@ -1,0 +1,123 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/68",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total number of gems in the chest"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the chest had 175 diamonds"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the chest had 35 fewer rubies than diamonds"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the chest had twice as many emeralds as rubies"
+        },
+        {
+          "shard_id": 5,
+          "shard": "a treasure hunter found the buried treasure chest filled with gems"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/69",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of teachers at Dr. Wertz's school"
+        },
+        {
+          "shard_id": 2,
+          "shard": "there are 5 students for every teacher at Dr. Wertz's school"
+        },
+        {
+          "shard_id": 3,
+          "shard": "there are 60 girls at Dr. Wertz's school"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the school has twice as many boys as girls"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/70",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Bailey's starting amount of money"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Bailey had $100 total at the end of the 8 weeks"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Bailey got $5 a week in allowance"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Bailey got the weekly allowance for 8 weeks"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/71",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how much money Judy makes in one week"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Judy charges $15.00 per student"
+        },
+        {
+          "shard_id": 3,
+          "shard": "each of Judy's dance classes has 15 students"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Judy teaches 5 dance classes each weekday"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Judy teaches 8 dance classes on Saturday"
+        }
+      ],
+      "note": "The question does not say whether Judy teaches any dance classes on Sunday."
+    },
+    {
+      "id": "mgsm-rev2/78",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "difference in pounds of laundry Raymond and David do"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Sarah does 400 pounds of laundry"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Raymond does half as much laundry as Sarah"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Sarah does 4 times as much laundry as David"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/155",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "hours Kimo spends in class in one semester"
+        },
+        {
+          "shard_id": 2,
+          "shard": "a semester has 16 weeks of school"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Kimo has 3 classes each Monday, Wednesday, and Friday"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Kimo's Monday, Wednesday, and Friday classes are 1 hour each"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Kimo has 2 classes each Tuesday and Thursday"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Kimo's Tuesday and Thursday classes are 2 hours each"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Kimo is a college student"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/194",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many more pink than white plastic flamingos in Sue's front yard at noon Sunday"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Friday morning the neighbors put 18 pink plastic flamingos in Sue's front yard"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Saturday morning the neighbors took back one third of the flamingos from Sue's front yard"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Saturday morning the neighbors painted the flamingos they took back white"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Saturday morning the neighbors put the newly painted white flamingos back in Sue's front yard"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Sunday morning the neighbors added another 18 pink plastic flamingos to Sue's front yard"
+        },
+        {
+          "shard_id": 7,
+          "shard": "the neighbors decided to prank Sue one weekend"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Sue lives in a fun neighborhood"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/206",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "sixth test score Brinley needs for an average of 93"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Mr. Bert lets students leave their lowest test score out of the average each semester"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Mr. Bert gives 6 tests each semester"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Brinley's first five test scores were 89, 71, 92, 100, and 86"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Brinley is in Mr. Bert's math class"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/222",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "liters of water in the tank now"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the tank started out filled with 120 liters of water"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Celine used 90 liters of water from the tank"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Celine then collected twice as much rainwater as the water left in the tank"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Celine used the 90 liters from the tank to water her small garden"
+        }
+      ],
+      "note": "The question does not say whether Celine put the collected rainwater in the tank."
+    },
+    {
+      "id": "mgsm-rev2/243",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "hours Mike spends writing letters per week"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Mike can write a page every 6 minutes"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Mike replies in kind to his pen pals' letters"
+        },
+        {
+          "shard_id": 4,
+          "shard": "each of Mike's remaining pen pals sends him 2 letters a week"
+        },
+        {
+          "shard_id": 5,
+          "shard": "each letter from Mike's remaining pen pals is 5 pages long"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Mike started with 5 pen pals"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Mike stopped being pen pals with 2 of those people"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "reviewer": {
+    "model": "Gemini 4 Neon (Medium)",
+    "date": "2026-11-29"
+  },
+  "items": [
+    {"id": "mgsm-rev2/33", "verdict": "ok"},
+    {"id": "mgsm-rev2/49", "verdict": "ok"},
+    {"id": "mgsm-rev2/94", "verdict": "ok"},
+    {"id": "mgsm-rev2/104", "verdict": "ok"},
+    {"id": "mgsm-rev2/110", "verdict": "ok"},
+    {"id": "mgsm-rev2/111", "verdict": "ok"},
+    {"id": "mgsm-rev2/112", "verdict": "ok"},
+    {"id": "mgsm-rev2/115", "verdict": "ok"},
+    {"id": "mgsm-rev2/130", "verdict": "ok"},
+    {"id": "mgsm-rev2/143", "verdict": "ok"},
+    {"id": "mgsm-rev2/155", "verdict": "ok"},
+    {"id": "mgsm-rev2/194", "verdict": "ok"},
+    {"id": "mgsm-rev2/206", "verdict": "ok"},
+    {"id": "mgsm-rev2/222", "verdict": "ok"},
+    {"id": "mgsm-rev2/243", "verdict": "ok"}
+  ]
+}

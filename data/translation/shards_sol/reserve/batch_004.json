@@ -1,0 +1,62 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/31",
+      "shards": [
+        {"shard_id": 1, "shard": "Allen's age 10 years from now"},
+        {"shard_id": 2, "shard": "Darrell's age to Allen's age is 7:11"},
+        {"shard_id": 3, "shard": "Darrell and Allen's ages add up to 162 right now"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/34",
+      "shards": [
+        {"shard_id": 1, "shard": "number of gold coins Gretchen has"},
+        {"shard_id": 2, "shard": "Gretchen has 30 more gold coins than silver coins"},
+        {"shard_id": 3, "shard": "Gretchen has 110 coins total"}
+      ],
+      "note": "The question doesn't say whether all of Gretchen's coins are gold or silver."
+    },
+    {
+      "id": "mgsm-rev2/38",
+      "shards": [
+        {"shard_id": 1, "shard": "how many lego sets John still has"},
+        {"shard_id": 2, "shard": "John started with 13 lego sets"},
+        {"shard_id": 3, "shard": "John got $15 for each lego set he sold"},
+        {"shard_id": 4, "shard": "John had $5 left after buying the video games"},
+        {"shard_id": 5, "shard": "John bought 8 video games"},
+        {"shard_id": 6, "shard": "John paid $20 per video game"},
+        {"shard_id": 7, "shard": "John planned to use the toy sale money to buy video games"},
+        {"shard_id": 8, "shard": "John planned to sell all his toys"}
+      ],
+      "note": "The question doesn't say whether John earned money from selling any toys besides lego sets."
+    },
+    {
+      "id": "mgsm-rev2/43",
+      "shards": [
+        {"shard_id": 1, "shard": "number of apple pie pieces the guests took"},
+        {"shard_id": 2, "shard": "Grandma Jones cut each apple pie into 8 pieces"},
+        {"shard_id": 3, "shard": "Grandma Jones baked 5 apple pies"},
+        {"shard_id": 4, "shard": "14 apple pie pieces were left at the end of the evening"},
+        {"shard_id": 5, "shard": "Grandma Jones put all five apple pies on the buffet table for guests to serve themselves"},
+        {"shard_id": 6, "shard": "the guests ate the apple pie pieces they took before the end of the evening"},
+        {"shard_id": 7, "shard": "Grandma Jones baked the apple pies for the fireman's luncheon"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/44",
+      "shards": [
+        {"shard_id": 1, "shard": "how many grams of chips can I eat within my daily calorie target"},
+        {"shard_id": 2, "shard": "the chips' nutrition info says 250 calories per serving"},
+        {"shard_id": 3, "shard": "a 300 g bag of chips has 5 servings"},
+        {"shard_id": 4, "shard": "my daily target is 2000 calories"},
+        {"shard_id": 5, "shard": "I've already had 1800 calories"}
+      ]
+    }
+  ]
+}

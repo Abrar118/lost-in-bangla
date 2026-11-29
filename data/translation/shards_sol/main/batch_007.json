@@ -1,0 +1,131 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/119",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of containers imported on the second day"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the port had 30 vehicles total after the second day's delivery"
+        },
+        {
+          "shard_id": 3,
+          "shard": "all the containers held 5 vehicles each"
+        },
+        {
+          "shard_id": 4,
+          "shard": "a customs officer counted 2 containers of imported vehicles on the first day at the main port of SeaSide clearances"
+        },
+        {
+          "shard_id": 5,
+          "shard": "more containers were brought to the port the next day"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/120",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Adrien and Lylah's combined salary four years later"
+        },
+        {
+          "shard_id": 2,
+          "shard": "four years later, Adrien was earning 40% more than he did four years earlier"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Adrien earned $40000 four years earlier"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Lylah's total salary was 30 percent lower than Adrien's four years earlier"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Adrien's and Lylah's salaries went up at the same time"
+        }
+      ],
+      "note": "The raises happened at the same time. The question does not specify Lylah's raise or say whether her salary stayed 30 percent below Adrien's."
+    },
+    {
+      "id": "mgsm-rev2/122",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total fruits Morisette and Kael have together"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Morisette brought 5 apples"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Kael brought twice as many apples as Morisette"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Morisette brought 8 oranges"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Kael brought half as many oranges as Morisette"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Morisette and Kael were asked to bring fruits"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/127",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total sausages Dylan bought"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Dylan bought 38 chicken sausages"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Dylan bought 6 more fish sausages than chicken sausages"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Dylan needed chicken sausages and fish sausages to make sausage buns at a party"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/128",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total friends Lily and Amy have together"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Amy made 20 more friends than Lily"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Lily made 50 friends"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Amy's friend count is from after she transferred to a new school"
+        }
+      ]
+    }
+  ]
+}

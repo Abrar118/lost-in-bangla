@@ -1,0 +1,131 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/81",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "liters of water left"
+        },
+        {
+          "shard_id": 2,
+          "shard": "there were 24 liters of water to start"
+        },
+        {
+          "shard_id": 3,
+          "shard": "two girls each got 1/6 of the water"
+        },
+        {
+          "shard_id": 4,
+          "shard": "then a boy got 6 liters of water"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/82",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "stickers Charlie has left"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Charlie started with 10 stickers"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Charlie bought 21 stickers from a store in the mall"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Charlie got 23 stickers for his birthday"
+        },
+        {
+          "shard_id": 5,
+          "shard": "then Charlie gave 9 stickers to his sister"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Charlie also used 28 stickers to decorate a greeting card"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/87",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total times Greg’s alarm rang today"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Greg’s alarm rang four times the first time it went off today"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the second time Greg’s alarm went off, it rang three times as long as the first time"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the third time Greg’s alarm went off, it rang half as long as the second time"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Greg’s alarm is set to go off three times a day as a reminder"
+        },
+        {
+          "shard_id": 6,
+          "shard": "when Greg’s alarm goes off, it keeps ringing until Greg turns it off"
+        }
+      ],
+      "note": "The first alarm episode is described by its number of rings. The later episodes are described by duration, and the question leaves the relation between duration and ring count unspecified."
+    },
+    {
+      "id": "mgsm-rev2/89",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "copies Harald sold"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Marilyn’s first record sold 10 times as many copies as Harald’s record"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Marilyn and Harald sold 88,000 copies combined"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/90",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total cost of Christina’s birthday party gift bags"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the gift bags for Christina’s birthday party cost $2 each"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Christina is making one gift bag for each expected guest"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Christina expects only 75% of her invited friends to come to her birthday party"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Christina invited 16 friends to her birthday party"
+        }
+      ]
+    }
+  ]
+}

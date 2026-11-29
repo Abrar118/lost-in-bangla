@@ -1,0 +1,24 @@
+{
+  "reviewer": {
+    "model": "Gemini 4 Neon",
+    "date": "2026-11-29"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/18",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/71",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/119",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/184",
+      "verdict": "ok"
+    }
+  ]
+}

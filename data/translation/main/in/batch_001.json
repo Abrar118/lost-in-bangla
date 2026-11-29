@@ -1,0 +1,505 @@
+{
+ "set": "main",
+ "items": [
+  {
+   "id": "mgsm-rev2/1#1",
+   "kind": "shard",
+   "english": "Janet's daily earnings in dollars at the farmers' market"
+  },
+  {
+   "id": "mgsm-rev2/1#2",
+   "kind": "shard",
+   "english": "Janet sells the leftover duck eggs at the farmers' market every day"
+  },
+  {
+   "id": "mgsm-rev2/1#3",
+   "kind": "shard",
+   "english": "Janet gets $2 per fresh duck egg at the farmers' market"
+  },
+  {
+   "id": "mgsm-rev2/1#4",
+   "kind": "shard",
+   "english": "Janet's ducks lay 16 eggs per day"
+  },
+  {
+   "id": "mgsm-rev2/1#5",
+   "kind": "shard",
+   "english": "Janet eats 3 duck eggs for breakfast every morning"
+  },
+  {
+   "id": "mgsm-rev2/1#6",
+   "kind": "shard",
+   "english": "Janet uses 4 duck eggs to bake muffins for her friends every day"
+  },
+  {
+   "id": "mgsm-rev2/3#1",
+   "kind": "shard",
+   "english": "Josh’s profit from flipping a house"
+  },
+  {
+   "id": "mgsm-rev2/3#2",
+   "kind": "shard",
+   "english": "the repairs increased the house’s original value by 150%"
+  },
+  {
+   "id": "mgsm-rev2/3#3",
+   "kind": "shard",
+   "english": "Josh bought the house for $80,000"
+  },
+  {
+   "id": "mgsm-rev2/3#4",
+   "kind": "shard",
+   "english": "Josh then spent $50,000 on repairs"
+  },
+  {
+   "id": "mgsm-rev2/3#5",
+   "kind": "shard",
+   "english": "Josh decided to try flipping a house"
+  },
+  {
+   "id": "mgsm-rev2/5#1",
+   "kind": "shard",
+   "english": "cups of feed Wendi needs for her chickens' final meal of the day"
+  },
+  {
+   "id": "mgsm-rev2/5#2",
+   "kind": "shard",
+   "english": "Wendi's flock has 20 chickens"
+  },
+  {
+   "id": "mgsm-rev2/5#3",
+   "kind": "shard",
+   "english": "Wendi gives each chicken 3 cups of mixed chicken feed per day"
+  },
+  {
+   "id": "mgsm-rev2/5#4",
+   "kind": "shard",
+   "english": "Wendi gives the flock another 25 cups of feed in the afternoon"
+  },
+  {
+   "id": "mgsm-rev2/5#5",
+   "kind": "shard",
+   "english": "Wendi gives the flock 15 cups of feed in the morning"
+  },
+  {
+   "id": "mgsm-rev2/5#6",
+   "kind": "shard",
+   "english": "Wendi gives the chickens their feed in 3 separate meals each day"
+  },
+  {
+   "id": "mgsm-rev2/5#7",
+   "kind": "shard",
+   "english": "Wendi's mixed chicken feed contains seeds"
+  },
+  {
+   "id": "mgsm-rev2/5#8",
+   "kind": "shard",
+   "english": "Wendi's mixed chicken feed contains mealworms"
+  },
+  {
+   "id": "mgsm-rev2/5#9",
+   "kind": "shard",
+   "english": "Wendi's mixed chicken feed contains vegetables"
+  },
+  {
+   "id": "mgsm-rev2/5#10",
+   "kind": "shard",
+   "english": "Wendi's mixed chicken feed helps keep the chickens healthy"
+  },
+  {
+   "id": "mgsm-rev2/15#1",
+   "kind": "shard",
+   "english": "what percentage of students enrolled in hip-hop dance?"
+  },
+  {
+   "id": "mgsm-rev2/15#2",
+   "kind": "shard",
+   "english": "there are 20 students in the dance class"
+  },
+  {
+   "id": "mgsm-rev2/15#3",
+   "kind": "shard",
+   "english": "20% of the students chose contemporary dance"
+  },
+  {
+   "id": "mgsm-rev2/15#4",
+   "kind": "shard",
+   "english": "of the remaining students, 25% opted for jazz dance"
+  },
+  {
+   "id": "mgsm-rev2/15#5",
+   "kind": "shard",
+   "english": "and the rest of the students are in the hip-hop dance group"
+  },
+  {
+   "id": "mgsm-rev2/16#1",
+   "kind": "shard",
+   "english": "maximum profit the merchant could make by the end of this month from one purchase plan"
+  },
+  {
+   "id": "mgsm-rev2/16#2",
+   "kind": "shard",
+   "english": "the merchant can buy jewelry worth $5,000"
+  },
+  {
+   "id": "mgsm-rev2/16#3",
+   "kind": "shard",
+   "english": "the merchant's financial advisor thinks the jewelry market will go up 2.5% within this month"
+  },
+  {
+   "id": "mgsm-rev2/16#4",
+   "kind": "shard",
+   "english": "the merchant can buy electronic gadgets worth $8,000"
+  },
+  {
+   "id": "mgsm-rev2/16#5",
+   "kind": "shard",
+   "english": "the merchant's financial advisor thinks the electronic gadgets market will rise 1.2% within the same month"
+  },
+  {
+   "id": "mgsm-rev2/16#6",
+   "kind": "shard",
+   "english": "the merchant is choosing between 2 purchase plans"
+  },
+  {
+   "id": "mgsm-rev2/18#1",
+   "kind": "shard",
+   "english": "Jill's annual salary"
+  },
+  {
+   "id": "mgsm-rev2/18#2",
+   "kind": "shard",
+   "english": "Jill gets $20 per hour for teaching"
+  },
+  {
+   "id": "mgsm-rev2/18#3",
+   "kind": "shard",
+   "english": "Jill gets $30 per hour for coaching cheerleading"
+  },
+  {
+   "id": "mgsm-rev2/18#4",
+   "kind": "shard",
+   "english": "Jill teaches 35 hours a week"
+  },
+  {
+   "id": "mgsm-rev2/18#5",
+   "kind": "shard",
+   "english": "Jill coaches cheerleading 15 hours a week"
+  },
+  {
+   "id": "mgsm-rev2/18#6",
+   "kind": "shard",
+   "english": "Jill works 50 weeks a year"
+  },
+  {
+   "id": "mgsm-rev2/22#1",
+   "kind": "shard",
+   "english": "how many years ago Raymond's son was born"
+  },
+  {
+   "id": "mgsm-rev2/22#2",
+   "kind": "shard",
+   "english": "Raymond had a son at age 23"
+  },
+  {
+   "id": "mgsm-rev2/22#3",
+   "kind": "shard",
+   "english": "Samantha is now 31"
+  },
+  {
+   "id": "mgsm-rev2/22#4",
+   "kind": "shard",
+   "english": "Raymond was born 6 years before Samantha"
+  },
+  {
+   "id": "mgsm-rev2/22#5",
+   "kind": "shard",
+   "english": "Raymond and Samantha are cousins"
+  },
+  {
+   "id": "mgsm-rev2/35#1",
+   "kind": "shard",
+   "english": "how many jewels Siobhan has"
+  },
+  {
+   "id": "mgsm-rev2/35#2",
+   "kind": "shard",
+   "english": "Siobhan has 2 fewer jewels than Aaron"
+  },
+  {
+   "id": "mgsm-rev2/35#3",
+   "kind": "shard",
+   "english": "Aaron has 5 more jewels than half of Raymond's jewels"
+  },
+  {
+   "id": "mgsm-rev2/35#4",
+   "kind": "shard",
+   "english": "Raymond has 40 jewels"
+  },
+  {
+   "id": "mgsm-rev2/36#1",
+   "kind": "shard",
+   "english": "Mike's total ping pong points"
+  },
+  {
+   "id": "mgsm-rev2/36#2",
+   "kind": "shard",
+   "english": "Mike scores 4 points in the first 20 minutes"
+  },
+  {
+   "id": "mgsm-rev2/36#3",
+   "kind": "shard",
+   "english": "Mike scores 25% more points in the second 20 minutes than in the first 20 minutes"
+  },
+  {
+   "id": "mgsm-rev2/36#4",
+   "kind": "shard",
+   "english": "Mike plays ping pong for 40 minutes"
+  },
+  {
+   "id": "mgsm-rev2/37#1",
+   "kind": "shard",
+   "english": "Terry's yogurt spending over 30 days"
+  },
+  {
+   "id": "mgsm-rev2/37#2",
+   "kind": "shard",
+   "english": "Terry eats 2 yogurts a day"
+  },
+  {
+   "id": "mgsm-rev2/37#3",
+   "kind": "shard",
+   "english": "yogurts are on sale now at 4 for $5.00"
+  },
+  {
+   "id": "mgsm-rev2/40#1",
+   "kind": "shard",
+   "english": "how many miles Dana can travel in six hours"
+  },
+  {
+   "id": "mgsm-rev2/40#2",
+   "kind": "shard",
+   "english": "Dana spends one-third of the travel time running"
+  },
+  {
+   "id": "mgsm-rev2/40#3",
+   "kind": "shard",
+   "english": "Dana spends two-thirds of the travel time walking"
+  },
+  {
+   "id": "mgsm-rev2/40#4",
+   "kind": "shard",
+   "english": "Dana runs four times faster than she walks"
+  },
+  {
+   "id": "mgsm-rev2/40#5",
+   "kind": "shard",
+   "english": "Dana skips half as fast as she runs"
+  },
+  {
+   "id": "mgsm-rev2/40#6",
+   "kind": "shard",
+   "english": "Dana can skip at 3 miles per hour"
+  },
+  {
+   "id": "mgsm-rev2/41#1",
+   "kind": "shard",
+   "english": "age of Brandon’s iPhone"
+  },
+  {
+   "id": "mgsm-rev2/41#2",
+   "kind": "shard",
+   "english": "Brandon’s iPhone is four times as old as Ben’s iPhone"
+  },
+  {
+   "id": "mgsm-rev2/41#3",
+   "kind": "shard",
+   "english": "Ben’s iPhone is twice as old as Suzy’s iPhone"
+  },
+  {
+   "id": "mgsm-rev2/41#4",
+   "kind": "shard",
+   "english": "Suzy’s iPhone is 1 year old"
+  },
+  {
+   "id": "mgsm-rev2/42#1",
+   "kind": "shard",
+   "english": "how far beyond Perg's flames Polly can stand and still hit Perg with the gold javelin while holding the sapphire gemstone"
+  },
+  {
+   "id": "mgsm-rev2/42#2",
+   "kind": "shard",
+   "english": "Perg breathes fire on anything within 1000 feet"
+  },
+  {
+   "id": "mgsm-rev2/42#3",
+   "kind": "shard",
+   "english": "with the sapphire gemstone in hand, Polly can throw the gold javelin three times farther than without it"
+  },
+  {
+   "id": "mgsm-rev2/42#4",
+   "kind": "shard",
+   "english": "Polly can throw the gold javelin 400 feet without holding the sapphire gemstone"
+  },
+  {
+   "id": "mgsm-rev2/42#5",
+   "kind": "shard",
+   "english": "Polly's gold javelin range without the sapphire gemstone is well within reach of Perg's flames"
+  },
+  {
+   "id": "mgsm-rev2/42#6",
+   "kind": "shard",
+   "english": "the gold javelin is the only known weapon that can slay Perg"
+  },
+  {
+   "id": "mgsm-rev2/42#7",
+   "kind": "shard",
+   "english": "Perg is a great dragon"
+  },
+  {
+   "id": "mgsm-rev2/42#8",
+   "kind": "shard",
+   "english": "Perg sits high atop Mount Farbo"
+  },
+  {
+   "id": "mgsm-rev2/45#1",
+   "kind": "shard",
+   "english": "calculate Charlie's net profit from selling 20 candles"
+  },
+  {
+   "id": "mgsm-rev2/45#2",
+   "kind": "shard",
+   "english": "Charlie is starting to sell beeswax candles."
+  },
+  {
+   "id": "mgsm-rev2/45#3",
+   "kind": "shard",
+   "english": "each pound of beeswax produces 10 candles."
+  },
+  {
+   "id": "mgsm-rev2/45#4",
+   "kind": "shard",
+   "english": "the supplies for 1 pound of beeswax and the wicks cost $10."
+  },
+  {
+   "id": "mgsm-rev2/45#5",
+   "kind": "shard",
+   "english": "each candle sells for $2."
+  },
+  {
+   "id": "mgsm-rev2/51#1",
+   "kind": "shard",
+   "english": "Lloyd's egg earnings per week"
+  },
+  {
+   "id": "mgsm-rev2/51#2",
+   "kind": "shard",
+   "english": "Lloyd sells the eggs for $2 per dozen"
+  },
+  {
+   "id": "mgsm-rev2/51#3",
+   "kind": "shard",
+   "english": "Lloyd's chickens lay 252 eggs per day"
+  },
+  {
+   "id": "mgsm-rev2/51#4",
+   "kind": "shard",
+   "english": "Lloyd has an egg farm"
+  },
+  {
+   "id": "mgsm-rev2/52#1",
+   "kind": "shard",
+   "english": "Tom's return sailing time"
+  },
+  {
+   "id": "mgsm-rev2/52#2",
+   "kind": "shard",
+   "english": "Tom travels back at 6 mph"
+  },
+  {
+   "id": "mgsm-rev2/52#3",
+   "kind": "shard",
+   "english": "Tom sails out from 1 to 4 PM"
+  },
+  {
+   "id": "mgsm-rev2/52#4",
+   "kind": "shard",
+   "english": "Tom's ship can travel at 10 miles per hour"
+  },
+  {
+   "id": "mgsm-rev2/53#1",
+   "kind": "shard",
+   "english": "how many toys Uriah needs to remove from his book bag"
+  },
+  {
+   "id": "mgsm-rev2/53#2",
+   "kind": "shard",
+   "english": "Uriah needs to take 15 pounds out of his book bag"
+  },
+  {
+   "id": "mgsm-rev2/53#3",
+   "kind": "shard",
+   "english": "Uriah is taking out 30 comic books"
+  },
+  {
+   "id": "mgsm-rev2/53#4",
+   "kind": "shard",
+   "english": "Uriah's toys weigh 1/2 pound each"
+  },
+  {
+   "id": "mgsm-rev2/53#5",
+   "kind": "shard",
+   "english": "Uriah's comic books weigh 1/4 pound each"
+  },
+  {
+   "id": "mgsm-rev2/53#6",
+   "kind": "shard",
+   "english": "Uriah's book bag is getting too heavy for him"
+  },
+  {
+   "id": "mgsm-rev2/56#1",
+   "kind": "shard",
+   "english": "how many bags Jean can fill with lollipops"
+  },
+  {
+   "id": "mgsm-rev2/56#2",
+   "kind": "shard",
+   "english": "Jean wants to pack the remaining lollipops 2 per bag"
+  },
+  {
+   "id": "mgsm-rev2/56#3",
+   "kind": "shard",
+   "english": "Jean eats 2 of the lollipops"
+  },
+  {
+   "id": "mgsm-rev2/56#4",
+   "kind": "shard",
+   "english": "Jean starts with 30 lollipops"
+  },
+  {
+   "id": "mgsm-rev2/57#1",
+   "kind": "shard",
+   "english": "how many times Peter can go to the movies this week"
+  },
+  {
+   "id": "mgsm-rev2/57#2",
+   "kind": "shard",
+   "english": "Peter has $42 for the week"
+  },
+  {
+   "id": "mgsm-rev2/57#3",
+   "kind": "shard",
+   "english": "Peter always gets a $7 movie ticket"
+  },
+  {
+   "id": "mgsm-rev2/57#4",
+   "kind": "shard",
+   "english": "Peter always gets $7 popcorn when he goes to the movies"
+  },
+  {
+   "id": "mgsm-rev2/57#5",
+   "kind": "shard",
+   "english": "Peter plans to go to the movies this week"
+  }
+ ]
+}

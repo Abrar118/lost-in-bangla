@@ -1,0 +1,400 @@
+{
+ "reviewer": {
+  "model": "claude-opus-5-5 (medium)",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/124#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/124#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/124#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/124#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/125#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/125#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/125#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/125#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/125#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/125#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/126#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/126#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/126#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/126#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/126#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/126#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/126#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/126#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/126#9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/137#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/137#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/137#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/137#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/147#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/147#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/147#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/147#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/147#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/148#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/148#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/148#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/148#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/148#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/148#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/150#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/150#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/150#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/150#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/152#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/152#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/152#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/152#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/152#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/152#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/152#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/154#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/154#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/154#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/154#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/154#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/154#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/154#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/154#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/154#9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/158#1",
+   "verdict": "fix",
+   "fixed_bangla": "বিজয়ী পরাজিতের চেয়ে কতটা বেশি দূর দৌড়েছে",
+   "reason": "The chained relative clauses are hard to parse; simpler wording with the same meaning."
+  },
+  {
+   "id": "mgsm-rev2/158#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/158#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/158#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/158#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/158#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/158#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/158#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/161#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/161#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/161#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/161#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/162#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/162#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/162#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/162#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/162#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/162#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/162#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/162#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/163#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/163#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/163#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/165#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/165#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/165#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/165#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/166#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/166#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/166#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/166#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/166#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/166#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/166#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/166#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/166#9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/166#10",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/169#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/169#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/169#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/170#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/170#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/170#3",
+   "verdict": "fix",
+   "fixed_bangla": "সপ্তাহান্তের দিনগুলো ব্যতিক্রম, তখন পাঞ্চো 10 মাইল হাঁটে",
+   "reason": "'সপ্তাহের শেষের দিনগুলোতে ব্যতিক্রম' is ungrammatical; weekend is better as সপ্তাহান্তের দিনগুলো as the subject."
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+ "set": "main",
+ "items": [
+  {
+   "id": "mgsm-rev2/122#1",
+   "kind": "shard",
+   "english": "total fruits Morisette and Kael have together"
+  },
+  {
+   "id": "mgsm-rev2/122#2",
+   "kind": "shard",
+   "english": "Morisette brought 5 apples"
+  },
+  {
+   "id": "mgsm-rev2/122#3",
+   "kind": "shard",
+   "english": "Kael brought twice as many apples as Morisette"
+  },
+  {
+   "id": "mgsm-rev2/122#4",
+   "kind": "shard",
+   "english": "Morisette brought 8 oranges"
+  },
+  {
+   "id": "mgsm-rev2/122#5",
+   "kind": "shard",
+   "english": "Kael brought half as many oranges as Morisette"
+  },
+  {
+   "id": "mgsm-rev2/122#6",
+   "kind": "shard",
+   "english": "Morisette and Kael were asked to bring fruits"
+  },
+  {
+   "id": "mgsm-rev2/123#1",
+   "kind": "shard",
+   "english": "calculate Sadie's total sleep hours for the week"
+  },
+  {
+   "id": "mgsm-rev2/123#2",
+   "kind": "shard",
+   "english": "first, Sadie slept 8 hours on Monday"
+  },
+  {
+   "id": "mgsm-rev2/123#3",
+   "kind": "shard",
+   "english": "then, for the next two days, she slept 2 hours less each day"
+  },
+  {
+   "id": "mgsm-rev2/123#4",
+   "kind": "shard",
+   "english": "this happened because she had assignments to finish"
+  },
+  {
+   "id": "mgsm-rev2/123#5",
+   "kind": "shard",
+   "english": "and for the rest of the week, she slept 1 hour more per day than she did on those two days"
+  },
+  {
+   "id": "mgsm-rev2/127#1",
+   "kind": "shard",
+   "english": "total sausages Dylan bought"
+  },
+  {
+   "id": "mgsm-rev2/127#2",
+   "kind": "shard",
+   "english": "Dylan bought 38 chicken sausages"
+  },
+  {
+   "id": "mgsm-rev2/127#3",
+   "kind": "shard",
+   "english": "Dylan bought 6 more fish sausages than chicken sausages"
+  },
+  {
+   "id": "mgsm-rev2/127#4",
+   "kind": "shard",
+   "english": "Dylan needed chicken sausages and fish sausages to make sausage buns at a party"
+  },
+  {
+   "id": "mgsm-rev2/128#1",
+   "kind": "shard",
+   "english": "total friends Lily and Amy have together"
+  },
+  {
+   "id": "mgsm-rev2/128#2",
+   "kind": "shard",
+   "english": "Amy made 20 more friends than Lily"
+  },
+  {
+   "id": "mgsm-rev2/128#3",
+   "kind": "shard",
+   "english": "Lily made 50 friends"
+  },
+  {
+   "id": "mgsm-rev2/128#4",
+   "kind": "shard",
+   "english": "Amy's friend count is from after she transferred to a new school"
+  },
+  {
+   "id": "mgsm-rev2/129#1",
+   "kind": "shard",
+   "english": "Dillon’s total cost at the store"
+  },
+  {
+   "id": "mgsm-rev2/129#2",
+   "kind": "shard",
+   "english": "each pepper costs $15"
+  },
+  {
+   "id": "mgsm-rev2/129#3",
+   "kind": "shard",
+   "english": "a watermelon costs three times as much as a pepper"
+  },
+  {
+   "id": "mgsm-rev2/129#4",
+   "kind": "shard",
+   "english": "an orange costs 5 less than a watermelon"
+  },
+  {
+   "id": "mgsm-rev2/129#5",
+   "kind": "shard",
+   "english": "Dillon is sent to the store to buy 4 watermelons"
+  },
+  {
+   "id": "mgsm-rev2/129#6",
+   "kind": "shard",
+   "english": "Dillon is also sent to buy 20 peppers"
+  },
+  {
+   "id": "mgsm-rev2/129#7",
+   "kind": "shard",
+   "english": "Dillon is also sent to buy 10 oranges"
+  },
+  {
+   "id": "mgsm-rev2/129#8",
+   "kind": "shard",
+   "english": "Well’s mother sells watermelons, peppers, and oranges at the local store"
+  },
+  {
+   "id": "mgsm-rev2/131#1",
+   "kind": "shard",
+   "english": "how many of Nissa’s elves are left"
+  },
+  {
+   "id": "mgsm-rev2/131#2",
+   "kind": "shard",
+   "english": "Nissa hires 60 seasonal workers to play elves in her department store’s Santa village"
+  },
+  {
+   "id": "mgsm-rev2/131#3",
+   "kind": "shard",
+   "english": "a third of Nissa’s elves quit after kids vomit on them"
+  },
+  {
+   "id": "mgsm-rev2/131#4",
+   "kind": "shard",
+   "english": "then 10 of Nissa’s remaining elves quit after kids kick their shins"
+  },
+  {
+   "id": "mgsm-rev2/132#1",
+   "kind": "shard",
+   "english": "Joseph’s total spending for May and June"
+  },
+  {
+   "id": "mgsm-rev2/132#2",
+   "kind": "shard",
+   "english": "Joseph spent $500 in May"
+  },
+  {
+   "id": "mgsm-rev2/132#3",
+   "kind": "shard",
+   "english": "Joseph spent $60 less in June than in May"
+  },
+  {
+   "id": "mgsm-rev2/133#1",
+   "kind": "shard",
+   "english": "how many tickets Pam and Fred used that day"
+  },
+  {
+   "id": "mgsm-rev2/133#2",
+   "kind": "shard",
+   "english": "each ride cost 6 tickets"
+  },
+  {
+   "id": "mgsm-rev2/133#3",
+   "kind": "shard",
+   "english": "Pam rode the roller coaster 2 times"
+  },
+  {
+   "id": "mgsm-rev2/133#4",
+   "kind": "shard",
+   "english": "Fred rode the roller coaster 4 times"
+  },
+  {
+   "id": "mgsm-rev2/133#5",
+   "kind": "shard",
+   "english": "after the roller coaster, Pam and Fred each decided to ride the luge 2 times"
+  },
+  {
+   "id": "mgsm-rev2/133#6",
+   "kind": "shard",
+   "english": "Pam and Fred went to a carnival"
+  },
+  {
+   "id": "mgsm-rev2/134#1",
+   "kind": "shard",
+   "english": "how many miles Walt walked on Wednesday"
+  },
+  {
+   "id": "mgsm-rev2/134#2",
+   "kind": "shard",
+   "english": "Walt walked 41 miles total from Monday through Wednesday"
+  },
+  {
+   "id": "mgsm-rev2/134#3",
+   "kind": "shard",
+   "english": "Walt walked 4 miles on Monday"
+  },
+  {
+   "id": "mgsm-rev2/134#4",
+   "kind": "shard",
+   "english": "Walt walked 6 times as many miles on Tuesday as on Monday"
+  },
+  {
+   "id": "mgsm-rev2/135#1",
+   "kind": "shard",
+   "english": "Tom’s yearly car wash cost"
+  },
+  {
+   "id": "mgsm-rev2/135#2",
+   "kind": "shard",
+   "english": "Tom gets 4 car washes a month"
+  },
+  {
+   "id": "mgsm-rev2/135#3",
+   "kind": "shard",
+   "english": "each car wash costs $15"
+  },
+  {
+   "id": "mgsm-rev2/136#1",
+   "kind": "shard",
+   "english": "Bobby’s video game count"
+  },
+  {
+   "id": "mgsm-rev2/136#2",
+   "kind": "shard",
+   "english": "Bobby has 5 fewer video games than 3 times Brian’s count"
+  },
+  {
+   "id": "mgsm-rev2/136#3",
+   "kind": "shard",
+   "english": "Brian lost 5 video games right before the comparison"
+  },
+  {
+   "id": "mgsm-rev2/136#4",
+   "kind": "shard",
+   "english": "Brian has 20 video games"
+  },
+  {
+   "id": "mgsm-rev2/136#5",
+   "kind": "shard",
+   "english": "Bobby is Brian’s friend"
+  },
+  {
+   "id": "mgsm-rev2/138#1",
+   "kind": "shard",
+   "english": "total cost of Rory’s delivery order"
+  },
+  {
+   "id": "mgsm-rev2/138#2",
+   "kind": "shard",
+   "english": "there’s a 20% delivery fee added at checkout"
+  },
+  {
+   "id": "mgsm-rev2/138#3",
+   "kind": "shard",
+   "english": "Rory wants to add a $5.00 tip"
+  },
+  {
+   "id": "mgsm-rev2/138#4",
+   "kind": "shard",
+   "english": "Rory orders 2 subs"
+  },
+  {
+   "id": "mgsm-rev2/138#5",
+   "kind": "shard",
+   "english": "the subs cost $7.50 each"
+  },
+  {
+   "id": "mgsm-rev2/138#6",
+   "kind": "shard",
+   "english": "Rory orders 2 bags of chips"
+  },
+  {
+   "id": "mgsm-rev2/138#7",
+   "kind": "shard",
+   "english": "the bags of chips cost $1.50 each"
+  },
+  {
+   "id": "mgsm-rev2/138#8",
+   "kind": "shard",
+   "english": "Rory orders 2 cookies"
+  },
+  {
+   "id": "mgsm-rev2/138#9",
+   "kind": "shard",
+   "english": "the cookies cost $1.00 each"
+  },
+  {
+   "id": "mgsm-rev2/139#1",
+   "kind": "shard",
+   "english": "questions Mark left incomplete across both tests"
+  },
+  {
+   "id": "mgsm-rev2/139#2",
+   "kind": "shard",
+   "english": "Mark completed yesterday’s test at 5 questions per hour"
+  },
+  {
+   "id": "mgsm-rev2/139#3",
+   "kind": "shard",
+   "english": "Mark took today’s test at the same rate as yesterday’s"
+  },
+  {
+   "id": "mgsm-rev2/139#4",
+   "kind": "shard",
+   "english": "Mark had 8 hours to complete yesterday’s test"
+  },
+  {
+   "id": "mgsm-rev2/139#5",
+   "kind": "shard",
+   "english": "Mark had 6 hours to complete today’s test"
+  },
+  {
+   "id": "mgsm-rev2/139#6",
+   "kind": "shard",
+   "english": "yesterday’s test had 75 questions"
+  },
+  {
+   "id": "mgsm-rev2/139#7",
+   "kind": "shard",
+   "english": "today’s test had 100 questions"
+  },
+  {
+   "id": "mgsm-rev2/141#1",
+   "kind": "shard",
+   "english": "what percentage of cars are semi-automatic?"
+  },
+  {
+   "id": "mgsm-rev2/141#2",
+   "kind": "shard",
+   "english": "there are 20 cars available for rent"
+  },
+  {
+   "id": "mgsm-rev2/141#3",
+   "kind": "shard",
+   "english": "12 of them are automatic"
+  },
+  {
+   "id": "mgsm-rev2/141#4",
+   "kind": "shard",
+   "english": "4 of them are manual cars"
+  },
+  {
+   "id": "mgsm-rev2/141#5",
+   "kind": "shard",
+   "english": "the remaining cars are semi-automatic"
+  },
+  {
+   "id": "mgsm-rev2/142#1",
+   "kind": "shard",
+   "english": "number of worker bees in the hive"
+  },
+  {
+   "id": "mgsm-rev2/142#2",
+   "kind": "shard",
+   "english": "there are twice as many worker bees as baby bees"
+  },
+  {
+   "id": "mgsm-rev2/142#3",
+   "kind": "shard",
+   "english": "there are twice as many baby bees as queens"
+  },
+  {
+   "id": "mgsm-rev2/142#4",
+   "kind": "shard",
+   "english": "there are 700 bees in the hive"
+  },
+  {
+   "id": "mgsm-rev2/144#1",
+   "kind": "shard",
+   "english": "how much did John spend in total?"
+  },
+  {
+   "id": "mgsm-rev2/144#2",
+   "kind": "shard",
+   "english": "John purchased milk for $2."
+  },
+  {
+   "id": "mgsm-rev2/144#3",
+   "kind": "shard",
+   "english": "He also bought eggs for $3."
+  },
+  {
+   "id": "mgsm-rev2/144#4",
+   "kind": "shard",
+   "english": "He spent $3 on light bulbs."
+  },
+  {
+   "id": "mgsm-rev2/144#5",
+   "kind": "shard",
+   "english": "He bought cups, which cost $3."
+  },
+  {
+   "id": "mgsm-rev2/144#6",
+   "kind": "shard",
+   "english": "The roach traps cost him $4."
+  },
+  {
+   "id": "mgsm-rev2/144#7",
+   "kind": "shard",
+   "english": "Don't forget, there's a 10% tax on all non-food items."
+  },
+  {
+   "id": "mgsm-rev2/145#1",
+   "kind": "shard",
+   "english": "Kim’s weekly profit in dollars (income left after expenses)"
+  },
+  {
+   "id": "mgsm-rev2/145#2",
+   "kind": "shard",
+   "english": "Kim expects $92 in total income each week"
+  },
+  {
+   "id": "mgsm-rev2/145#3",
+   "kind": "shard",
+   "english": "bleach and cloths are Kim’s only expenses"
+  },
+  {
+   "id": "mgsm-rev2/145#4",
+   "kind": "shard",
+   "english": "Kim already has 3 clients"
+  },
+  {
+   "id": "mgsm-rev2/145#5",
+   "kind": "shard",
+   "english": "Kim is talking to 5 more potential clients and feels confident enough to count them"
+  },
+  {
+   "id": "mgsm-rev2/145#6",
+   "kind": "shard",
+   "english": "Kim needs 2 bottles of bleach to clean each client’s home"
+  },
+  {
+   "id": "mgsm-rev2/145#7",
+   "kind": "shard",
+   "english": "Kim needs a pack of cloths to clean each client’s home"
+  },
+  {
+   "id": "mgsm-rev2/145#8",
+   "kind": "shard",
+   "english": "bleach costs $2 per bottle"
+  },
+  {
+   "id": "mgsm-rev2/145#9",
+   "kind": "shard",
+   "english": "cloths cost $5 per pack"
+  },
+  {
+   "id": "mgsm-rev2/145#10",
+   "kind": "shard",
+   "english": "Kim just started his own housekeeping business"
+  },
+  {
+   "id": "mgsm-rev2/146#1",
+   "kind": "shard",
+   "english": "how many pineapples John can harvest within a year"
+  },
+  {
+   "id": "mgsm-rev2/146#2",
+   "kind": "shard",
+   "english": "John can harvest his pineapples every 3 months"
+  },
+  {
+   "id": "mgsm-rev2/146#3",
+   "kind": "shard",
+   "english": "there are 100 pineapples per hectare"
+  },
+  {
+   "id": "mgsm-rev2/146#4",
+   "kind": "shard",
+   "english": "John has 10 hectares of a pineapple field"
+  }
+ ]
+}

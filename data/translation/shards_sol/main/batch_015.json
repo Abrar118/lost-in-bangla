@@ -1,0 +1,59 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/213",
+      "shards": [
+        {"shard_id": 1, "shard": "hours Gary spends walking"},
+        {"shard_id": 2, "shard": "Gary likes to walk around the edge of the local park"},
+        {"shard_id": 3, "shard": "Gary walks at 3 miles/hour"},
+        {"shard_id": 4, "shard": "the local park is rectangular"},
+        {"shard_id": 5, "shard": "one dimension of the local park is 1.5 miles"},
+        {"shard_id": 6, "shard": "the other dimension of the local park is 6 miles"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/220",
+      "shards": [
+        {"shard_id": 1, "shard": "Jojo's board game points"},
+        {"shard_id": 2, "shard": "the students scored 251 points total in the board game"},
+        {"shard_id": 3, "shard": "Naomi scored 68 points"},
+        {"shard_id": 4, "shard": "Yuri scored 10 points more than half of Naomi's points"},
+        {"shard_id": 5, "shard": "Brianna scored 17 points more than Naomi"},
+        {"shard_id": 6, "shard": "four students scored points in the board game"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/223",
+      "shards": [
+        {"shard_id": 1, "shard": "total flowers Andy plants"},
+        {"shard_id": 2, "shard": "Andy plants 90 geraniums"},
+        {"shard_id": 3, "shard": "Andy plants 40 fewer petunias than geraniums"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/224",
+      "shards": [
+        {"shard_id": 1, "shard": "company's total advertising spend over two years"},
+        {"shard_id": 2, "shard": "the company spends $15000 on advertising for the first year"},
+        {"shard_id": 3, "shard": "the company spends a third as much on advertising the next year"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/226",
+      "note": "The car travel time is given for New Jersey to Rochester, while Andrew plans to travel by car in the reverse direction. The question does not state whether the two car travel times are the same.",
+      "shards": [
+        {"shard_id": 1, "shard": "total travel days for Andrew's round trip"},
+        {"shard_id": 2, "shard": "Andrew plans to take the bus to Rochester"},
+        {"shard_id": 3, "shard": "Andrew plans to return from Rochester by car"},
+        {"shard_id": 4, "shard": "New Jersey to Rochester takes 6 days by bus"},
+        {"shard_id": 5, "shard": "New Jersey to Rochester takes half as many days by car as by bus"},
+        {"shard_id": 6, "shard": "Andrew's road trip starts in New Jersey and goes to Rochester"}
+      ]
+    }
+  ]
+}

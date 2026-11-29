@@ -1,0 +1,64 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/161",
+      "shards": [
+        {"shard_id": 1, "shard": "tank water depth in feet on Wednesday"},
+        {"shard_id": 2, "shard": "the tank's water depth on Wednesday is two thirds of its depth on Tuesday"},
+        {"shard_id": 3, "shard": "the tank had 7 feet more water on Tuesday than on Monday"},
+        {"shard_id": 4, "shard": "the tank's water was 17 feet deep on Monday"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/162",
+      "shards": [
+        {"shard_id": 1, "shard": "total fish Anakin and Locsin caught"},
+        {"shard_id": 2, "shard": "Anakin caught 10 flounder"},
+        {"shard_id": 3, "shard": "Locsin caught 5 fewer flounder than Anakin"},
+        {"shard_id": 4, "shard": "Anakin caught 6 sea horses"},
+        {"shard_id": 5, "shard": "Locsin caught 3 fewer sea horses than Anakin"},
+        {"shard_id": 6, "shard": "Anakin caught 3 clownfish"},
+        {"shard_id": 7, "shard": "Locsin caught 2 more clownfish than Anakin"},
+        {"shard_id": 8, "shard": "Anakin and Locsin went to the beach today"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/163",
+      "shards": [
+        {"shard_id": 1, "shard": "price of a bag of marbles after 36 months"},
+        {"shard_id": 2, "shard": "the price of a bag of marbles goes up by 20% of its original price every two months"},
+        {"shard_id": 3, "shard": "a bag of marbles originally costs $20"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/165",
+      "shards": [
+        {"shard_id": 1, "shard": "how much more money Jackie has hiring an accountant versus doing her own taxes"},
+        {"shard_id": 2, "shard": "the accountant charges Jackie $90 to do her taxes"},
+        {"shard_id": 3, "shard": "doing her own taxes leaves Jackie with 3 fewer hours of freelance work"},
+        {"shard_id": 4, "shard": "Jackie loses $35 in income per missed hour of freelance work"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/166",
+      "note": "The opening says “his 30th birthday,” while the rest of the question refers to Elvira as “she” and “her.”",
+      "shards": [
+        {"shard_id": 1, "shard": "money Elvira has left for clothing"},
+        {"shard_id": 2, "shard": "Elvira's budget is €1500"},
+        {"shard_id": 3, "shard": "Elvira picks a €1090 computer at a computer store"},
+        {"shard_id": 4, "shard": "Elvira also gets a scanner for €157"},
+        {"shard_id": 5, "shard": "Elvira also gets a CD burner for €74"},
+        {"shard_id": 6, "shard": "Elvira also gets a printer for €102"},
+        {"shard_id": 7, "shard": "Elvira's computer comes with a screen, keyboard and mouse"},
+        {"shard_id": 8, "shard": "Elvira's whole family chipped in for the budget"},
+        {"shard_id": 9, "shard": "Elvira chose a new computer with lots of accessories as a 30th birthday gift"},
+        {"shard_id": 10, "shard": "Elvira thinks there'll be enough left to buy a garment"}
+      ]
+    }
+  ]
+}

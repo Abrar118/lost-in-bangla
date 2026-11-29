@@ -1,0 +1,63 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/169",
+      "shards": [
+        {"shard_id": 1, "shard": "how much money Jimmy has"},
+        {"shard_id": 2, "shard": "Jimmy has $2 more than twice what Ethel has"},
+        {"shard_id": 3, "shard": "Ethel has $8"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/170",
+      "shards": [
+        {"shard_id": 1, "shard": "how many miles Pancho walks in a week"},
+        {"shard_id": 2, "shard": "Pancho usually walks 20 miles a day"},
+        {"shard_id": 3, "shard": "weekends are the exception, when Pancho walks 10 miles"}
+      ],
+      "note": "The question leaves it implicit whether 10 miles is per weekend day or for the whole weekend."
+    },
+    {
+      "id": "mgsm-rev2/172",
+      "shards": [
+        {"shard_id": 1, "shard": "total legs Jake sees"},
+        {"shard_id": 2, "shard": "Jake sees 80 spiders"},
+        {"shard_id": 3, "shard": "each spider has 8 legs"},
+        {"shard_id": 4, "shard": "Jake sees 90 insects"},
+        {"shard_id": 5, "shard": "each insect has 6 legs"},
+        {"shard_id": 6, "shard": "Jake sees 3 rare mutant invertebrates"},
+        {"shard_id": 7, "shard": "each rare mutant invertebrate has 10 legs"},
+        {"shard_id": 8, "shard": "Jake's walking through the Museum of Entomology"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/174",
+      "shards": [
+        {"shard_id": 1, "shard": "how much Jessica pays on all her debts in a year"},
+        {"shard_id": 2, "shard": "Jessica wants to pay 50% more than the minimum"},
+        {"shard_id": 3, "shard": "the minimum on Jessica's student loans is $300 a month"},
+        {"shard_id": 4, "shard": "Jessica's credit card minimum is $200 a month"},
+        {"shard_id": 5, "shard": "Jessica's mortgage minimum is $500 a month"},
+        {"shard_id": 6, "shard": "Jessica is figuring out what to pay on all her debts each month"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/175",
+      "shards": [
+        {"shard_id": 1, "shard": "minutes for Billy to finish prepping the potatoes"},
+        {"shard_id": 2, "shard": "Billy has 60 potatoes to prep because it's a big barbecue"},
+        {"shard_id": 3, "shard": "Billy takes about a minute and a half to peel a potato"},
+        {"shard_id": 4, "shard": "Billy takes only about 5 seconds to cut up a potato"},
+        {"shard_id": 5, "shard": "peeling and cutting takes Billy about the same amount of time for each potato"},
+        {"shard_id": 6, "shard": "Billy's prep time per potato is consistent because the potatoes are roughly the same size"},
+        {"shard_id": 7, "shard": "Billy's peeling and cutting the potatoes to make potato salad"},
+        {"shard_id": 8, "shard": "the potato salad is for Billy's big family reunion barbecue"}
+      ]
+    }
+  ]
+}

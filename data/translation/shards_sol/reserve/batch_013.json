@@ -1,0 +1,172 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/148",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "bees Debra saw return to the hive in the last 6 hours of the day"
+        },
+        {
+          "shard_id": 2,
+          "shard": "in the last 6 hours, every bee that had left earlier and hadn't already returned came back to the hive"
+        },
+        {
+          "shard_id": 3,
+          "shard": "30 bees left the hive in the first 6 hours"
+        },
+        {
+          "shard_id": 4,
+          "shard": "in the next 6 hours after the first departures, half as many bees came back as had left in the first 6 hours"
+        },
+        {
+          "shard_id": 5,
+          "shard": "in the 6 hours after those returns, twice as many bees flew out of the hive as had left in the first 6 hours"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Debra is watching the hive to see how many bees come and go in a day"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/150",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of James's Facebook friends"
+        },
+        {
+          "shard_id": 2,
+          "shard": "James has four times as many Facebook friends as Dorothy"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Charlie has three times as many Facebook friends as Dorothy"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Charlie has 12 Facebook friends"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/152",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "dollars Shawnda made on the first day of her bike inflation service"
+        },
+        {
+          "shard_id": 2,
+          "shard": "it costs 25 cents to inflate each tire"
+        },
+        {
+          "shard_id": 3,
+          "shard": "on day one, 5 people came by on bicycles to get both tires inflated"
+        },
+        {
+          "shard_id": 4,
+          "shard": "on day one, 3 people came by to get all their tricycle tires inflated"
+        },
+        {
+          "shard_id": 5,
+          "shard": "one person came by on a unicycle on day one"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Shawnda decided to charge by the tire"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Shawnda thought the neighborhood kids could use a bike inflation service"
+        }
+      ],
+      "note": "The question says someone came by on a unicycle but does not explicitly say whether its tire was inflated."
+    },
+    {
+      "id": "mgsm-rev2/154",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of french fries in Dave's large pack when he bought it"
+        },
+        {
+          "shard_id": 2,
+          "shard": "five fries were left after the ants took a fry"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the ants carried off one last french fry after the raccoon took its share"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the raccoon later stole two thirds of the fries left after the pigeons ate"
+        },
+        {
+          "shard_id": 5,
+          "shard": "each pigeon ate three fries"
+        },
+        {
+          "shard_id": 6,
+          "shard": "three pigeons bullied the seagull away from the fries after the seagull ate"
+        },
+        {
+          "shard_id": 7,
+          "shard": "when the seagull landed, it ate half as many french fries as Dave had eaten"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Dave ate fourteen french fries before the seagull stole the pack"
+        },
+        {
+          "shard_id": 9,
+          "shard": "a hungry seagull stole the pack of fries out of Dave's hand"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/158",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how much farther the winner ran than the loser"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Blake and Kelly ran on a football field 100 yards long"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Blake ran back and forth 15 times"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Kelly ran back and forth once before switching routes"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Kelly's new route went to the 40-yard line and back"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Kelly did the 40-yard-line route 34 times"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Blake and Kelly were competing to see who could run the most in 15 minutes"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Kelly switched routes because she didn't want to run next to Blake"
+        }
+      ],
+      "note": "The question does not specify Kelly's starting point or which 40-yard line she ran to."
+    }
+  ]
+}

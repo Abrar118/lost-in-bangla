@@ -32,7 +32,7 @@ These turn "Bangla is worse" into "this is how and why". They mostly reuse the m
 
 ## Hard rules
 
-1. **No paid API calls, ever** (OpenAI, Azure, Anthropic, Google, ...). If any code path would call one, disable it and say so in the report.
+1. **No paid API calls, ever** (OpenAI, Azure, Anthropic, Google, ...). If any code path would call one, disable it and say so in the report. **One exception, approved by the user on 2026-11-29: in 04a, the English sharding of problems and the Bangla translation of the shards and of the instruction message may be done by stronger outside models through subscriptions the user already has (Codex CLI GPT-6.2-Sol for both; Claude and Gemini Neon only to review), no API key, no pay-per-call. Everything else stays local: the user simulator, answer checking and all tested models.**
 2. **Serving:** `llama-server` from llama.cpp, behind its OpenAI-compatible endpoint. No Ollama.
 3. **Upstream code:** copy it into `upstream/` and record the commit hash. **Editing upstream files is allowed.** List every edit, with the reason, in `upstream/OUR_CHANGES.md`.
 4. **Ask a person before you:**

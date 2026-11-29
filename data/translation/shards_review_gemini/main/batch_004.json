@@ -1,0 +1,114 @@
+{
+  "reviewer": {
+    "model": "Gemini 4 Neon",
+    "date": "2026-11-29"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/190",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/198",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/200",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/201",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/202",
+      "verdict": "fix",
+      "issues": [
+        "Missing the condition that John received the award on the first day of the year, so it is unclear how much of the year the 5% salary raise applies to."
+      ]
+    },
+    {
+      "id": "mgsm-rev2/205",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/207",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/210",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/212",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/213",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/215",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/216",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/220",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/223",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/224",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/226",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/230",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/234",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/235",
+      "verdict": "fix",
+      "issues": [
+        "Shard 3 states Steve grows cherry tomatoes to supply his own needs, omitting that he is growing them for both his girlfriend and himself, which changes the answer."
+      ]
+    },
+    {
+      "id": "mgsm-rev2/238",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/239",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/245",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/248",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/249",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/250",
+      "verdict": "ok"
+    }
+  ]
+}

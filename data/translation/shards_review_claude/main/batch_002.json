@@ -1,0 +1,115 @@
+{
+ "reviewer": {
+  "model": "claude-opus-5-5 (medium)",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/82",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/87",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/89",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/90",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/100",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/103",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/105",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/106",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/108",
+   "verdict": "fix",
+   "issues": [
+    "Shards 2-7 refer to 'he' but Frankie is never named in any shard, so the pronoun has no referent.",
+    "Shard 1 asks how many episodes without saying they are the 30-minute episodes (minor, but loses the question's precision)."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/116",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/118",
+   "verdict": "fix",
+   "issues": [
+    "Shards 2-3 split '2 pairs for each of his 3 children' into 'John purchased 2 pairs of shoes' and 'he bought those shoes for each of his 3 kids', which reads as 2 pairs total shared among the kids (answer 120 instead of 360)."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/119",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/120",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/122",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/123",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/127",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/128",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/129",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/131",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/132",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/133",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/134",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/135",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/136",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/138",
+   "verdict": "ok"
+  }
+ ]
+}

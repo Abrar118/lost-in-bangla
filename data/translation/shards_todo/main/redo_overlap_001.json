@@ -1,0 +1,59 @@
+{
+ "set": "main",
+ "items": [
+  {
+   "id": "mgsm-rev2/41",
+   "question": "Brandon's iPhone is four times as old as Ben's iPhone. Ben's iPhone is twice as old as Suzy's iPhone. If Suzy’s iPhone is 1 year old, how old is Brandon’s iPhone?",
+   "issues": [
+    "claude: Shard 2 says Brandon's iPhone is '4 times older than' Ben's, which can be read as 5 times as old; the question says 'four times as old as'.",
+    "gemini: Shard 2 changes 'four times as old as' to '4 times older than', which can be interpreted as 5x instead of 4x."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/108",
+   "question": "Frankie watches TV after he finishes his homework every night. On Monday and Tuesday, he watched a 1-hour episode of his favorite show each night. On Wednesday, he watched a few episodes of a 30-minute show. On Thursday, he finished homework early and watched a 1-hour episode and a 30-minute show. On Friday, he got to stay up late for the weekend, so he watched two 1-hour episodes. If he watched 7 hours of TV in all, how many 30-minute episodes did he watch on Wednesday?",
+   "issues": [
+    "claude: Shards 2-7 refer to 'he' but Frankie is never named in any shard, so the pronoun has no referent. Shard 1 asks how many episodes without saying they are the 30-minute episodes (minor, but loses the question's precision)."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/118",
+   "question": "John buys 2 pairs of shoes for each of his 3 children.  They cost $60 each.  How much did he pay?",
+   "issues": [
+    "claude: Shards 2-3 split '2 pairs for each of his 3 children' into 'John purchased 2 pairs of shoes' and 'he bought those shoes for each of his 3 kids', which reads as 2 pairs total shared among the kids (answer 120 instead of 360).",
+    "gemini: Shard 2 misleadingly states John purchased 2 pairs of shoes total, and Shard 3 ('he bought those shoes for each of his 3 kids') is ambiguously worded in a way that can confuse whether he bought 2 pairs total or 2 pairs per child."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/145",
+   "question": "Kim has started his own housekeeping business and is calculating how much profit he will make from his clients. He already has 3 clients, but is talking to another 5 potential clients and feels confident enough to include them in his calculations. Each client’s home will need 2 bottles of bleach and a pack of cloths to clean. Bottles of bleach will cost $2 each and packs of cloths will cost $5 each. These are his only expenses. He calculates that his total income each week will be $92. Profit is the difference between total income and total expenses, so how much profit, in dollars, will Kim make each week?",
+   "issues": [
+    "claude: The condition 'These are his only expenses' (bleach and cloths are the only costs) is missing from all shards, so total expenses are not fully determined.",
+    "gemini: Missing condition: the shards omit that bleach and cloths are Kim's only expenses."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/202",
+   "question": "John wins an award at work.  The award has a 1 time monetary reward of $5000 and a 5% raise in salary.  If he makes 2000 a week, every week of the year and he got the award on the first day of the year how much money did he make that year?",
+   "issues": [
+    "claude: Missing condition: no shard says John got the award on the first day of the year, so it is unclear the 5% raise applies to every week.",
+    "gemini: Missing the condition that John received the award on the first day of the year, so it is unclear how much of the year the 5% salary raise applies to."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/235",
+   "question": "Steve decides to start eating more tomatoes and decides to grows his own cherry tomatoes for his girlfriend and himself. He eats twice as much as his girlfriend. He eats 6 per day. If a vine can produce 3 tomatoes per week how many vines does he need?",
+   "issues": [
+    "claude: Shard 3 says the tomatoes supply 'his needs' and drops that Steve grows them for his girlfriend and himself, so a model could count only Steve's 6 per day (14 vines instead of 21).",
+    "gemini: Shard 3 states Steve grows cherry tomatoes to supply his own needs, omitting that he is growing them for both his girlfriend and himself, which changes the answer."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/3",
+   "question": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs. This increased the original value of the house by 150%. How much profit did he make?",
+   "issues": [
+    "gemini: Shard 5 drops 'original' from 'the original value of the house', making it ambiguous whether the 150% increase applies to $80,000 or to $80,000 plus $50,000 in repairs."
+   ]
+  }
+ ]
+}

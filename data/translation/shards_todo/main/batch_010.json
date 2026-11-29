@@ -1,0 +1,25 @@
+{
+ "set": "main",
+ "items": [
+  {
+   "id": "mgsm-rev2/146",
+   "question": "John has 10 hectares of a pineapple field. There are 100 pineapples per hectare. John can harvest his pineapples every 3 months. How many pineapples can John harvest within a year?"
+  },
+  {
+   "id": "mgsm-rev2/149",
+   "question": "Brittany and her mom go to the museum. The cost of admission is $12 for adults and $10 for children. Brittany's mom gives the cashier money for 1 child ticket and 1 adult ticket. If she received $8 in change, how much money, in dollars, did she give the cashier?"
+  },
+  {
+   "id": "mgsm-rev2/151",
+   "question": "Steve and Tim decide to see who can get home from school the fastest. Steve lives further away than Tim, so he is allowed to ride his bike. Steve lives 3 miles from the school and can bike at 440 feet per minute. Tim lives 2 miles away from the school. If Tim can ride his skateboard at 264 feet per minute, how long will the winner be waiting at their house before the loser finishes the race?"
+  },
+  {
+   "id": "mgsm-rev2/157",
+   "question": "The zookeeper feeds all the apes in the zoo. He orders all the bananas from a local farm every 2 months. If the monkeys need 200 bananas, the gorillas need 400 bananas, and the baboons need 100 bananas every month, how many bananas does he need to order to last for 2 months?"
+  },
+  {
+   "id": "mgsm-rev2/160",
+   "question": "Finn watches 11 tadpoles swimming in the pond. Suddenly he sees 6 tadpoles come out of hiding from under a lily pad, then he sees 2 of them hide under a rock. How many tadpoles can Finn see in the pond now?"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/211",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "lawn mowings Sara needs to afford the jacket and shoes"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Sara's parents pay her $4 each time she mows the lawn"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the new jacket Sara wants costs $30"
+        },
+        {
+          "shard_id": 4,
+          "shard": "each pair of shoes costs $20"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Sara wants to buy herself 2 pairs of shoes"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Sara earns $5 each time she babysits the neighbor's kids"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Sara babysits the neighbor's kids 4 times"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Sara had $10 saved before she started babysitting"
+        },
+        {
+          "shard_id": 9,
+          "shard": "Sara wants to buy herself a new jacket"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/214",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "customers Sloane counted at the dollar store on the third day"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the total number of dollar store customers by the third day was 500"
+        },
+        {
+          "shard_id": 3,
+          "shard": "on the second day, Sloane counted 50 more dollar store customers than on the first day"
+        },
+        {
+          "shard_id": 4,
+          "shard": "on the first day, Sloane counted 100 customers entering the dollar store"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/221",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total minutes Carmen spent playing crossword and sudoku over the weekend"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Carmen solved 3 crossword puzzles over the weekend"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Carmen takes 10 minutes per crossword puzzle"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Carmen solved 8 sudoku puzzles over the weekend"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Carmen takes 5 minutes per sudoku puzzle"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/225",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total cost of Carlos's and Benji's rentals"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Carlos rents a canoe for $30 an hour"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Carlos uses the canoe for 3 hours"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Benji rents a banana boat raft for $18 an hour"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Benji uses the banana boat raft for 5 hours"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Carlos and Benji are at the beach"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/227",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "percent chance of a random water-type draw from James's Pokémon cards"
+        },
+        {
+          "shard": "round the percentage to the nearest integer",
+          "shard_id": 2
+        },
+        {
+          "shard_id": 3,
+          "shard": "James starts with 40 water-type Pokémon cards"
+        },
+        {
+          "shard_id": 4,
+          "shard": "James loses 8 water-type Pokémon cards"
+        },
+        {
+          "shard_id": 5,
+          "shard": "James starts with 30 fire-type Pokémon cards"
+        },
+        {
+          "shard_id": 6,
+          "shard": "James starts with 20 grass-type Pokémon cards"
+        },
+        {
+          "shard_id": 7,
+          "shard": "James buys 14 grass-type Pokémon cards"
+        },
+        {
+          "shard_id": 8,
+          "shard": "James is counting his Pokémon cards"
+        }
+      ]
+    }
+  ]
+}

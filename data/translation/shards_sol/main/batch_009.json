@@ -1,0 +1,149 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/135",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Tom’s yearly car wash cost"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Tom gets 4 car washes a month"
+        },
+        {
+          "shard_id": 3,
+          "shard": "each car wash costs $15"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/136",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Bobby’s video game count"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Bobby has 5 fewer video games than 3 times Brian’s count"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Brian lost 5 video games right before the comparison"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Brian has 20 video games"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Bobby is Brian’s friend"
+        }
+      ],
+      "note": "The question doesn’t explicitly say whether Brian’s count of 20 is from before or after he lost 5 video games."
+    },
+    {
+      "id": "mgsm-rev2/138",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total cost of Rory’s delivery order"
+        },
+        {
+          "shard_id": 2,
+          "shard": "there’s a 20% delivery fee added at checkout"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Rory wants to add a $5.00 tip"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Rory orders 2 subs"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the subs cost $7.50 each"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Rory orders 2 bags of chips"
+        },
+        {
+          "shard_id": 7,
+          "shard": "the bags of chips cost $1.50 each"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Rory orders 2 cookies"
+        },
+        {
+          "shard_id": 9,
+          "shard": "the cookies cost $1.00 each"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/139",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "questions Mark left incomplete across both tests"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Mark completed yesterday’s test at 5 questions per hour"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Mark took today’s test at the same rate as yesterday’s"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Mark had 8 hours to complete yesterday’s test"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Mark had 6 hours to complete today’s test"
+        },
+        {
+          "shard_id": 6,
+          "shard": "yesterday’s test had 75 questions"
+        },
+        {
+          "shard_id": 7,
+          "shard": "today’s test had 100 questions"
+        }
+      ],
+      "note": "The question says Mark completed yesterday’s test, but also asks how many questions he left incomplete across the two tests."
+    },
+    {
+      "id": "mgsm-rev2/142",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of worker bees in the hive"
+        },
+        {
+          "shard_id": 2,
+          "shard": "there are twice as many worker bees as baby bees"
+        },
+        {
+          "shard_id": 3,
+          "shard": "there are twice as many baby bees as queens"
+        },
+        {
+          "shard_id": 4,
+          "shard": "there are 700 bees in the hive"
+        }
+      ],
+      "note": "The question doesn’t explicitly say whether all 700 bees are workers, babies, or queens."
+    }
+  ]
+}

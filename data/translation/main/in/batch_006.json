@@ -1,0 +1,305 @@
+{
+ "set": "main",
+ "items": [
+  {
+   "id": "mgsm-rev2/226#1",
+   "kind": "shard",
+   "english": "total travel days for Andrew's round trip"
+  },
+  {
+   "id": "mgsm-rev2/226#2",
+   "kind": "shard",
+   "english": "Andrew plans to take the bus to Rochester"
+  },
+  {
+   "id": "mgsm-rev2/226#3",
+   "kind": "shard",
+   "english": "Andrew plans to return from Rochester by car"
+  },
+  {
+   "id": "mgsm-rev2/226#4",
+   "kind": "shard",
+   "english": "New Jersey to Rochester takes 6 days by bus"
+  },
+  {
+   "id": "mgsm-rev2/226#5",
+   "kind": "shard",
+   "english": "New Jersey to Rochester takes half as many days by car as by bus"
+  },
+  {
+   "id": "mgsm-rev2/226#6",
+   "kind": "shard",
+   "english": "Andrew's road trip starts in New Jersey and goes to Rochester"
+  },
+  {
+   "id": "mgsm-rev2/230#1",
+   "kind": "shard",
+   "english": "watermelons still unready for harvest when Ashlyn came back"
+  },
+  {
+   "id": "mgsm-rev2/230#2",
+   "kind": "shard",
+   "english": "3/4 of the remaining watermelons were ready when Ashlyn came back"
+  },
+  {
+   "id": "mgsm-rev2/230#3",
+   "kind": "shard",
+   "english": "30% of the watermelons were ready for harvest on Ashlyn’s first visit"
+  },
+  {
+   "id": "mgsm-rev2/230#4",
+   "kind": "shard",
+   "english": "the farm produced 120 baby watermelons"
+  },
+  {
+   "id": "mgsm-rev2/230#5",
+   "kind": "shard",
+   "english": "Ashlyn took the ready watermelons home on her first visit"
+  },
+  {
+   "id": "mgsm-rev2/230#6",
+   "kind": "shard",
+   "english": "Ashlyn came back to the farm two weeks after her first visit"
+  },
+  {
+   "id": "mgsm-rev2/230#7",
+   "kind": "shard",
+   "english": "Ashlyn first went to the watermelon farm after two months"
+  },
+  {
+   "id": "mgsm-rev2/230#8",
+   "kind": "shard",
+   "english": "Ashlyn harvested the ready watermelons on her return visit"
+  },
+  {
+   "id": "mgsm-rev2/234#1",
+   "kind": "shard",
+   "english": "penguins still sunbathing"
+  },
+  {
+   "id": "mgsm-rev2/234#2",
+   "kind": "shard",
+   "english": "36 penguins were sunbathing in the snow at first"
+  },
+  {
+   "id": "mgsm-rev2/234#3",
+   "kind": "shard",
+   "english": "one-third of the sunbathing penguins jump into the ocean and swim"
+  },
+  {
+   "id": "mgsm-rev2/234#4",
+   "kind": "shard",
+   "english": "another one-third of the sunbathing penguins go inside the cave to eat dinner"
+  },
+  {
+   "id": "mgsm-rev2/235#1",
+   "kind": "shard",
+   "english": "how many cherry tomato vines Steve needs"
+  },
+  {
+   "id": "mgsm-rev2/235#2",
+   "kind": "shard",
+   "english": "one vine can produce 3 tomatoes per week"
+  },
+  {
+   "id": "mgsm-rev2/235#3",
+   "kind": "shard",
+   "english": "Steve eats 6 cherry tomatoes per day"
+  },
+  {
+   "id": "mgsm-rev2/235#4",
+   "kind": "shard",
+   "english": "Steve eats twice as many cherry tomatoes as his girlfriend"
+  },
+  {
+   "id": "mgsm-rev2/235#5",
+   "kind": "shard",
+   "english": "Steve is growing his own cherry tomatoes for himself and his girlfriend"
+  },
+  {
+   "id": "mgsm-rev2/235#6",
+   "kind": "shard",
+   "english": "Steve decided to start eating more tomatoes"
+  },
+  {
+   "id": "mgsm-rev2/238#1",
+   "kind": "shard",
+   "english": "how much money did Johnny have after a year?"
+  },
+  {
+   "id": "mgsm-rev2/238#2",
+   "kind": "shard",
+   "english": "Johnny started with a $20 allowance."
+  },
+  {
+   "id": "mgsm-rev2/238#3",
+   "kind": "shard",
+   "english": "He also added $10 more to this amount."
+  },
+  {
+   "id": "mgsm-rev2/238#4",
+   "kind": "shard",
+   "english": "He took the total and invested it."
+  },
+  {
+   "id": "mgsm-rev2/238#5",
+   "kind": "shard",
+   "english": "This investment tripled in value after a year."
+  },
+  {
+   "id": "mgsm-rev2/239#1",
+   "kind": "shard",
+   "english": "sum of Mary, Joan, and Jessa’s ages"
+  },
+  {
+   "id": "mgsm-rev2/239#2",
+   "kind": "shard",
+   "english": "Mary is two years younger than Joan"
+  },
+  {
+   "id": "mgsm-rev2/239#3",
+   "kind": "shard",
+   "english": "Joan is five years older than Jessa"
+  },
+  {
+   "id": "mgsm-rev2/239#4",
+   "kind": "shard",
+   "english": "Jessa is 20 years old"
+  },
+  {
+   "id": "mgsm-rev2/245#1",
+   "kind": "shard",
+   "english": "how many fries Ginger gave Griffin"
+  },
+  {
+   "id": "mgsm-rev2/245#2",
+   "kind": "shard",
+   "english": "Griffin ended up with 27 fries"
+  },
+  {
+   "id": "mgsm-rev2/245#3",
+   "kind": "shard",
+   "english": "Griffin started with 24 french fries"
+  },
+  {
+   "id": "mgsm-rev2/245#4",
+   "kind": "shard",
+   "english": "Kyle took 5 of Griffin’s fries"
+  },
+  {
+   "id": "mgsm-rev2/245#5",
+   "kind": "shard",
+   "english": "Billy took twice as many of Griffin’s fries as Kyle did"
+  },
+  {
+   "id": "mgsm-rev2/245#6",
+   "kind": "shard",
+   "english": "after Ginger gave Griffin fries, Colby took 3 fewer fries from Griffin than Kyle did"
+  },
+  {
+   "id": "mgsm-rev2/245#7",
+   "kind": "shard",
+   "english": "Ginger gave Griffin a handful of her own fries"
+  },
+  {
+   "id": "mgsm-rev2/248#1",
+   "kind": "shard",
+   "english": "dollars each person paid for the party supplies"
+  },
+  {
+   "id": "mgsm-rev2/248#2",
+   "kind": "shard",
+   "english": "Isabelle split the cost evenly three ways with her two parents"
+  },
+  {
+   "id": "mgsm-rev2/248#3",
+   "kind": "shard",
+   "english": "Isabelle spent $43 on birthday presents"
+  },
+  {
+   "id": "mgsm-rev2/248#4",
+   "kind": "shard",
+   "english": "Isabelle spent $22 on goodie bags for the party guests"
+  },
+  {
+   "id": "mgsm-rev2/248#5",
+   "kind": "shard",
+   "english": "Isabelle spent $15 on decorations"
+  },
+  {
+   "id": "mgsm-rev2/248#6",
+   "kind": "shard",
+   "english": "Isabelle spent $12 on ingredients for the cake"
+  },
+  {
+   "id": "mgsm-rev2/248#7",
+   "kind": "shard",
+   "english": "Isabelle spent $4 on invitations"
+  },
+  {
+   "id": "mgsm-rev2/248#8",
+   "kind": "shard",
+   "english": "Isabelle bought party supplies for her little sister’s birthday party"
+  },
+  {
+   "id": "mgsm-rev2/249#1",
+   "kind": "shard",
+   "english": "calculate how much the chef spent on onions"
+  },
+  {
+   "id": "mgsm-rev2/249#2",
+   "kind": "shard",
+   "english": "the chef bought 4 bags of onions"
+  },
+  {
+   "id": "mgsm-rev2/249#3",
+   "kind": "shard",
+   "english": "each of those bags weighs 50 pounds"
+  },
+  {
+   "id": "mgsm-rev2/249#4",
+   "kind": "shard",
+   "english": "and each pound of onions costs $1.50"
+  },
+  {
+   "id": "mgsm-rev2/250#1",
+   "kind": "shard",
+   "english": "how many more calories Sue ate than her sister"
+  },
+  {
+   "id": "mgsm-rev2/250#2",
+   "kind": "shard",
+   "english": "Sue ate 4 times as many cookies as her sister on Monday"
+  },
+  {
+   "id": "mgsm-rev2/250#3",
+   "kind": "shard",
+   "english": "Sue ate twice as many cookies as her sister on Tuesday"
+  },
+  {
+   "id": "mgsm-rev2/250#4",
+   "kind": "shard",
+   "english": "Sue's sister ate 5 cookies on Monday"
+  },
+  {
+   "id": "mgsm-rev2/250#5",
+   "kind": "shard",
+   "english": "Sue's sister ate 13 cookies on Tuesday"
+  },
+  {
+   "id": "mgsm-rev2/250#6",
+   "kind": "shard",
+   "english": "1 cookie has 200 calories"
+  },
+  {
+   "id": "instruction#system",
+   "kind": "instruction",
+   "english": "As an expert problem solver solve step by step the following mathematical questions."
+  },
+  {
+   "id": "instruction#qa_template",
+   "kind": "instruction",
+   "english": "Q: [[QUESTION]]\nA:"
+  }
+ ]
+}

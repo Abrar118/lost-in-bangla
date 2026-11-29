@@ -1,0 +1,144 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/88",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Sylvie’s annual salary after 3 more years at the company"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Sylvie just finished her fifth year at the company"
+        },
+        {
+          "shard_id": 3,
+          "shard": "employees get a raise every year after completing 5 years of service"
+        },
+        {
+          "shard_id": 4,
+          "shard": "each annual raise is 10% of the employee’s starting annual salary"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the company’s starting salary is $600 per month"
+        },
+        {
+          "shard_id": 6,
+          "shard": "the annual raise is always the same dollar amount for an employee"
+        },
+        {
+          "shard_id": 7,
+          "shard": "the company’s policy is to reward long-term employees"
+        }
+      ],
+      "note": "The policy does not specify whether the first raise occurs upon completing five years of service or one year later."
+    },
+    {
+      "id": "mgsm-rev2/91",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "pounds of potato salad to bring for everyone at the dinosaur picnic"
+        },
+        {
+          "shard_id": 2,
+          "shard": "each adult dinosaur eats 10 pounds of potato salad"
+        },
+        {
+          "shard_id": 3,
+          "shard": "each dinosaur child eats half as much potato salad as an adult dinosaur"
+        },
+        {
+          "shard_id": 4,
+          "shard": "20 adult dinosaurs will be at the picnic"
+        },
+        {
+          "shard_id": 5,
+          "shard": "5 dinosaur children will be at the picnic"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Ted the T-Rex plans to bring potato salad to the dinosaur picnic"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/92",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total pets Jan, Marcia, and Cindy have"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Jan has 3 times as many pets as Marcia"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Marcia has 2 more pets than Cindy"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Cindy has 4 pets"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/93",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Jackson’s age in years"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Amy is 5 years older than Jackson"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Amy is 2 years younger than Corey"
+        },
+        {
+          "shard_id": 4,
+          "shard": "James is 1 year younger than Corey"
+        },
+        {
+          "shard_id": 5,
+          "shard": "James is 10 years old"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Emily’s 4 kids are Amy, Jackson, Corey, and James"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/95",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total pets in the neighborhood"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the neighborhood has 12 fewer pet rabbits than pet dogs and cats combined"
+        },
+        {
+          "shard_id": 3,
+          "shard": "there are 2 pet cats for every pet dog in the neighborhood"
+        },
+        {
+          "shard_id": 4,
+          "shard": "there are 60 pet dogs in the neighborhood"
+        }
+      ],
+      "note": "The question asks for all pets in the neighborhood but does not say whether there are pets besides rabbits, dogs, and cats."
+    }
+  ]
+}

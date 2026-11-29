@@ -1,0 +1,115 @@
+{
+ "reviewer": {
+  "model": "Gemini 4 Neon (Medium)",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/11",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/12",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/14",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/24",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/30",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/32",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/33",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/39",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/47",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/49",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/50",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/65",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/66",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/77",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/83",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/84",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/86",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/94",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/104",
+   "verdict": "fix",
+   "issues": [
+    "Shard 1 omits the requested unit (minutes) and reads awkwardly, so a model could answer in hours instead of 140 minutes."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/109",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/110",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/111",
+   "verdict": "fix",
+   "issues": [
+    "Shards 2-5 replace \"roll-ups\" with \"units\" without clarifying that one unit equals one fruit roll-up.",
+    "Shard 7 uses a robotic \"Context:\" prefix and adds no useful information."
+   ]
+  }
+ ]
+}

@@ -4,7 +4,7 @@ Read `00-context.md` and `STATE.md` first. This phase only needs the simulator s
 
 ## Tasks
 
-1. **Find MGSM-Rev2.** Show a person the source (link, licence, version) **before** using it. Save the raw files under `data/raw/mgsm_rev2/`, with the source URL and download date.
+1. **Find MGSM-Rev2.** **Done 2026-11-29** (user asked for the download): files, source URL, commit, licence (CC BY-SA 4.0) and date are in `data/raw/mgsm_rev2/SOURCE.md`. Note: its Bangla text was produced by retranslating with Gemini and then checked for solvability (upstream README); a person should still know this when reading the paper.
 
 2. **Measure the overlap first:** how many of the upstream math items are also MGSM-Rev2 problems? Match on question text and answer. Record the count in `STATE.md`. (A hint, not a result: 19 upstream math items have `sharded-GSM8K/N` with N below 250, and MGSM uses the first 250 GSM8K test problems. Confirm by text.)
 
@@ -21,12 +21,14 @@ Read `00-context.md` and `STATE.md` first. This phase only needs the simulator s
 4. **English shards:**
    - **Overlapping problems:** reuse upstream's shards, then check that their facts and answer match the MGSM-Rev2 English text.
    - **Other problems:** make shards with upstream's math sharding prompts (`prompts/math/`) and its verification prompt (`prompts/lazification_verification.txt`), run on the simulator.
+   - **Who shards (user decision 2026-11-29):** Codex GPT-6.2-Sol (medium), following upstream's three prompts (`docs/translation/shard_instructions.md`), not the local simulator. Claude and Gemini Neon review (`docs/translation/shard_review_instructions.md`, `scripts/shard_review.py`); flagged problems are redone by Sol and reviewed again. Overlap problems keep upstream's shards.
    - **Automatic checks:** shard 1 states the goal; all shards together hold every fact; the answer is unchanged.
    - Flag anything that fails, for a person to review.
 
 5. **Bangla:**
-   - Translate each English shard with the simulator, keeping the same shard boundaries.
+   - Translate each English shard, keeping the same shard boundaries. **The translator is a stronger outside model, not the local simulator** (user decision 2026-11-29: a small local model translates Bangla too poorly). Use the user's subscription only, no API key. Record the translator's name, the date and the exact prompt in the report. Native speakers review every translation (step 6).
    - Translate upstream's math instruction (system) message too.
+   - **How:** the pipeline is set up (not run yet): `docs/translation/README.md`. Stages: Codex CLI (GPT) translates, Claude reviews, Gemini reviews, then humans (step 6). The helper is `scripts/translation.py`; its self-test is `scripts/test_translation.py`.
    - Bangla FULL uses the MGSM-Rev2 Bangla text as it is.
 
 6. **Review sheet:** a CSV with columns `problem_id, shard_id, english, bangla, answer, ok (yes/no), fixed_bangla, notes`.

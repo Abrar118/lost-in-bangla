@@ -1,0 +1,153 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/201",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "liters of water Baldur gets per day"
+        },
+        {
+          "shard_id": 2,
+          "shard": "each pail holds 5 liters of water"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Baldur gets 5 pails of water every morning"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Baldur gets 6 pails of water every afternoon"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Baldur gets his water from a well"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/205",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many pens Janet has now"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Janet bought 6 bags of blue pens after that"
+        },
+        {
+          "shard_id": 3,
+          "shard": "each bag of blue pens had 9 pens"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Janet also bought 2 bags of red pens"
+        },
+        {
+          "shard_id": 5,
+          "shard": "each bag of red pens had 6 pens"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Janet started with 22 green pens"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Janet started with 10 yellow pens"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/207",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total kilometers Micheal biked"
+        },
+        {
+          "shard_id": 2,
+          "shard": "at first Micheal rode his bike at least 5 times a week"
+        },
+        {
+          "shard_id": 3,
+          "shard": "each ride at first was 25 kilometers"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Micheal kept up that first biking routine for 4 weeks"
+        },
+        {
+          "shard_id": 5,
+          "shard": "then Micheal decided to bike only 2 times a week"
+        },
+        {
+          "shard_id": 6,
+          "shard": "each ride in Micheal's new routine was 60 kilometers"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Micheal kept up the new biking routine for 3 weeks"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Micheal loves riding his bike"
+        }
+      ],
+      "note": "The first routine specifies at least 5 rides a week, so the exact number of rides is unspecified."
+    },
+    {
+      "id": "mgsm-rev2/210",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total cost of buying each cup"
+        },
+        {
+          "shard_id": 2,
+          "shard": "20 dozen cups cost $1200 less than half a dozen plates cost in total"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the plates sold for $6000 each"
+        }
+      ],
+      "note": "The wording combines “total cost” with “each cup,” leaving it unclear whether it asks for the price per cup or the cost of all the cups."
+    },
+    {
+      "id": "mgsm-rev2/212",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many red chickens Jerry has"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Jerry has two more white chickens than red chickens"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Jerry collects 42 eggs every day"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the red chickens produce 3 eggs a day"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the white chickens produce 5 eggs a day"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Jerry has a flock of chickens"
+        }
+      ],
+      "note": "The wording leaves it unclear whether the daily egg rates apply to each chicken or to each color group."
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+ "set": "main",
+ "items": [
+  {
+   "id": "mgsm-rev2/187#1",
+   "kind": "shard",
+   "english": "number of rats in each cage"
+  },
+  {
+   "id": "mgsm-rev2/187#2",
+   "kind": "shard",
+   "english": "Russell hands out 160 pieces of straw among the small rodents at the pet store where he works"
+  },
+  {
+   "id": "mgsm-rev2/187#3",
+   "kind": "shard",
+   "english": "each rat gets 6 pieces of straw"
+  },
+  {
+   "id": "mgsm-rev2/187#4",
+   "kind": "shard",
+   "english": "the rats are kept in 3 cages"
+  },
+  {
+   "id": "mgsm-rev2/187#5",
+   "kind": "shard",
+   "english": "the rat cages all have the same number of rats"
+  },
+  {
+   "id": "mgsm-rev2/187#6",
+   "kind": "shard",
+   "english": "each hamster gets 5 pieces of straw"
+  },
+  {
+   "id": "mgsm-rev2/187#7",
+   "kind": "shard",
+   "english": "there are 10 hamster cages"
+  },
+  {
+   "id": "mgsm-rev2/187#8",
+   "kind": "shard",
+   "english": "the hamsters are housed alone"
+  },
+  {
+   "id": "mgsm-rev2/187#9",
+   "kind": "shard",
+   "english": "20 pieces of straw go to the rabbits in a pen"
+  },
+  {
+   "id": "mgsm-rev2/187#10",
+   "kind": "shard",
+   "english": "no straw is used anywhere else in the store"
+  },
+  {
+   "id": "mgsm-rev2/188#1",
+   "kind": "shard",
+   "english": "how much Mandy should pay Benedict"
+  },
+  {
+   "id": "mgsm-rev2/188#2",
+   "kind": "shard",
+   "english": "Mandy owes Benedict $100"
+  },
+  {
+   "id": "mgsm-rev2/188#3",
+   "kind": "shard",
+   "english": "Mandy and Benedict agreed on monthly interest of 2% of the initial amount"
+  },
+  {
+   "id": "mgsm-rev2/188#4",
+   "kind": "shard",
+   "english": "Mandy was able to pay the debt after 3 months"
+  },
+  {
+   "id": "mgsm-rev2/189#1",
+   "kind": "shard",
+   "english": "number of bags of wheat the trader sold"
+  },
+  {
+   "id": "mgsm-rev2/189#2",
+   "kind": "shard",
+   "english": "the trader made $400 in total profit after selling all the wheat bags"
+  },
+  {
+   "id": "mgsm-rev2/189#3",
+   "kind": "shard",
+   "english": "the trader sold the wheat for $30 per bag"
+  },
+  {
+   "id": "mgsm-rev2/189#4",
+   "kind": "shard",
+   "english": "the trader bought the wheat from a farmer for $20 per bag"
+  },
+  {
+   "id": "mgsm-rev2/189#5",
+   "kind": "shard",
+   "english": "it costs $2 per bag to take the wheat from the farm to the warehouse"
+  },
+  {
+   "id": "mgsm-rev2/190#1",
+   "kind": "shard",
+   "english": "how much did each friend pay for the fair?"
+  },
+  {
+   "id": "mgsm-rev2/190#2",
+   "kind": "shard",
+   "english": "the three friends spent $20.25 on 3 fair tickets together"
+  },
+  {
+   "id": "mgsm-rev2/190#3",
+   "kind": "shard",
+   "english": "on food, they spent $4.50 less than the cost of the tickets"
+  },
+  {
+   "id": "mgsm-rev2/190#4",
+   "kind": "shard",
+   "english": "they went on two rides at the fair"
+  },
+  {
+   "id": "mgsm-rev2/190#5",
+   "kind": "shard",
+   "english": "each of the rides was $33"
+  },
+  {
+   "id": "mgsm-rev2/190#6",
+   "kind": "shard",
+   "english": "all the costs were split evenly between the three friends"
+  },
+  {
+   "id": "mgsm-rev2/198#1",
+   "kind": "shard",
+   "english": "number of kids in Soda"
+  },
+  {
+   "id": "mgsm-rev2/198#2",
+   "kind": "shard",
+   "english": "the city of Soda has exactly 23786 residents"
+  },
+  {
+   "id": "mgsm-rev2/198#3",
+   "kind": "shard",
+   "english": "8417 of Soda's residents are men"
+  },
+  {
+   "id": "mgsm-rev2/198#4",
+   "kind": "shard",
+   "english": "9092 of Soda's residents are women"
+  },
+  {
+   "id": "mgsm-rev2/198#5",
+   "kind": "shard",
+   "english": "the rest of Soda's residents are children"
+  },
+  {
+   "id": "mgsm-rev2/200#1",
+   "kind": "shard",
+   "english": "Mark's weekly earnings in cents"
+  },
+  {
+   "id": "mgsm-rev2/200#2",
+   "kind": "shard",
+   "english": "Mark edits 1000 sentences total each week"
+  },
+  {
+   "id": "mgsm-rev2/200#3",
+   "kind": "shard",
+   "english": "Mark edits the same number of sentences for each publisher every week"
+  },
+  {
+   "id": "mgsm-rev2/200#4",
+   "kind": "shard",
+   "english": "Publisher A pays Mark 5 cents per sentence"
+  },
+  {
+   "id": "mgsm-rev2/200#5",
+   "kind": "shard",
+   "english": "Publisher B pays Mark twice as much per sentence as Publisher A"
+  },
+  {
+   "id": "mgsm-rev2/200#6",
+   "kind": "shard",
+   "english": "Mark does copy-editing for two different publishers"
+  },
+  {
+   "id": "mgsm-rev2/200#7",
+   "kind": "shard",
+   "english": "the publishers pay Mark different rates per sentence"
+  },
+  {
+   "id": "mgsm-rev2/201#1",
+   "kind": "shard",
+   "english": "liters of water Baldur gets per day"
+  },
+  {
+   "id": "mgsm-rev2/201#2",
+   "kind": "shard",
+   "english": "each pail holds 5 liters of water"
+  },
+  {
+   "id": "mgsm-rev2/201#3",
+   "kind": "shard",
+   "english": "Baldur gets 5 pails of water every morning"
+  },
+  {
+   "id": "mgsm-rev2/201#4",
+   "kind": "shard",
+   "english": "Baldur gets 6 pails of water every afternoon"
+  },
+  {
+   "id": "mgsm-rev2/201#5",
+   "kind": "shard",
+   "english": "Baldur gets his water from a well"
+  },
+  {
+   "id": "mgsm-rev2/202#1",
+   "kind": "shard",
+   "english": "how much money John made that year"
+  },
+  {
+   "id": "mgsm-rev2/202#2",
+   "kind": "shard",
+   "english": "John makes 2000 a week, every week of the year"
+  },
+  {
+   "id": "mgsm-rev2/202#3",
+   "kind": "shard",
+   "english": "John’s work award came with a 5% salary raise"
+  },
+  {
+   "id": "mgsm-rev2/202#4",
+   "kind": "shard",
+   "english": "John got the work award on the first day of the year"
+  },
+  {
+   "id": "mgsm-rev2/202#5",
+   "kind": "shard",
+   "english": "John’s work award came with a one-time $5000 reward"
+  },
+  {
+   "id": "mgsm-rev2/205#1",
+   "kind": "shard",
+   "english": "how many pens Janet has now"
+  },
+  {
+   "id": "mgsm-rev2/205#2",
+   "kind": "shard",
+   "english": "Janet bought 6 bags of blue pens after that"
+  },
+  {
+   "id": "mgsm-rev2/205#3",
+   "kind": "shard",
+   "english": "each bag of blue pens had 9 pens"
+  },
+  {
+   "id": "mgsm-rev2/205#4",
+   "kind": "shard",
+   "english": "Janet also bought 2 bags of red pens"
+  },
+  {
+   "id": "mgsm-rev2/205#5",
+   "kind": "shard",
+   "english": "each bag of red pens had 6 pens"
+  },
+  {
+   "id": "mgsm-rev2/205#6",
+   "kind": "shard",
+   "english": "Janet started with 22 green pens"
+  },
+  {
+   "id": "mgsm-rev2/205#7",
+   "kind": "shard",
+   "english": "Janet started with 10 yellow pens"
+  },
+  {
+   "id": "mgsm-rev2/207#1",
+   "kind": "shard",
+   "english": "total kilometers Micheal biked"
+  },
+  {
+   "id": "mgsm-rev2/207#2",
+   "kind": "shard",
+   "english": "at first Micheal rode his bike at least 5 times a week"
+  },
+  {
+   "id": "mgsm-rev2/207#3",
+   "kind": "shard",
+   "english": "each ride at first was 25 kilometers"
+  },
+  {
+   "id": "mgsm-rev2/207#4",
+   "kind": "shard",
+   "english": "Micheal kept up that first biking routine for 4 weeks"
+  },
+  {
+   "id": "mgsm-rev2/207#5",
+   "kind": "shard",
+   "english": "then Micheal decided to bike only 2 times a week"
+  },
+  {
+   "id": "mgsm-rev2/207#6",
+   "kind": "shard",
+   "english": "each ride in Micheal's new routine was 60 kilometers"
+  },
+  {
+   "id": "mgsm-rev2/207#7",
+   "kind": "shard",
+   "english": "Micheal kept up the new biking routine for 3 weeks"
+  },
+  {
+   "id": "mgsm-rev2/207#8",
+   "kind": "shard",
+   "english": "Micheal loves riding his bike"
+  },
+  {
+   "id": "mgsm-rev2/210#1",
+   "kind": "shard",
+   "english": "total cost of buying each cup"
+  },
+  {
+   "id": "mgsm-rev2/210#2",
+   "kind": "shard",
+   "english": "20 dozen cups cost $1200 less than half a dozen plates cost in total"
+  },
+  {
+   "id": "mgsm-rev2/210#3",
+   "kind": "shard",
+   "english": "the plates sold for $6000 each"
+  },
+  {
+   "id": "mgsm-rev2/212#1",
+   "kind": "shard",
+   "english": "how many red chickens Jerry has"
+  },
+  {
+   "id": "mgsm-rev2/212#2",
+   "kind": "shard",
+   "english": "Jerry has two more white chickens than red chickens"
+  },
+  {
+   "id": "mgsm-rev2/212#3",
+   "kind": "shard",
+   "english": "Jerry collects 42 eggs every day"
+  },
+  {
+   "id": "mgsm-rev2/212#4",
+   "kind": "shard",
+   "english": "the red chickens produce 3 eggs a day"
+  },
+  {
+   "id": "mgsm-rev2/212#5",
+   "kind": "shard",
+   "english": "the white chickens produce 5 eggs a day"
+  },
+  {
+   "id": "mgsm-rev2/212#6",
+   "kind": "shard",
+   "english": "Jerry has a flock of chickens"
+  },
+  {
+   "id": "mgsm-rev2/213#1",
+   "kind": "shard",
+   "english": "hours Gary spends walking"
+  },
+  {
+   "id": "mgsm-rev2/213#2",
+   "kind": "shard",
+   "english": "Gary likes to walk around the edge of the local park"
+  },
+  {
+   "id": "mgsm-rev2/213#3",
+   "kind": "shard",
+   "english": "Gary walks at 3 miles/hour"
+  },
+  {
+   "id": "mgsm-rev2/213#4",
+   "kind": "shard",
+   "english": "the local park is rectangular"
+  },
+  {
+   "id": "mgsm-rev2/213#5",
+   "kind": "shard",
+   "english": "one dimension of the local park is 1.5 miles"
+  },
+  {
+   "id": "mgsm-rev2/213#6",
+   "kind": "shard",
+   "english": "the other dimension of the local park is 6 miles"
+  },
+  {
+   "id": "mgsm-rev2/215#1",
+   "kind": "shard",
+   "english": "how much water remains in the small pool now?"
+  },
+  {
+   "id": "mgsm-rev2/215#2",
+   "kind": "shard",
+   "english": "the scenario involves Jerry and his two pools."
+  },
+  {
+   "id": "mgsm-rev2/215#3",
+   "kind": "shard",
+   "english": "both pools lose water at a rate of 4 gallons per minute due to leaks."
+  },
+  {
+   "id": "mgsm-rev2/215#4",
+   "kind": "shard",
+   "english": "4 minutes ago, the big pool had twice as much water as the small pool."
+  },
+  {
+   "id": "mgsm-rev2/215#5",
+   "kind": "shard",
+   "english": "at this moment, the big pool has four times as much water as the small pool."
+  },
+  {
+   "id": "mgsm-rev2/216#1",
+   "kind": "shard",
+   "english": "how many hours does Lori need to work to afford her purchase?"
+  },
+  {
+   "id": "mgsm-rev2/216#2",
+   "kind": "shard",
+   "english": "Lori plans to purchase a pair of shoes worth $320.00."
+  },
+  {
+   "id": "mgsm-rev2/216#3",
+   "kind": "shard",
+   "english": "She also wants to get a matching belt priced at $32.00."
+  },
+  {
+   "id": "mgsm-rev2/216#4",
+   "kind": "shard",
+   "english": "Lori earns $8.00 per hour from her part-time job."
+  },
+  {
+   "id": "mgsm-rev2/220#1",
+   "kind": "shard",
+   "english": "Jojo's board game points"
+  },
+  {
+   "id": "mgsm-rev2/220#2",
+   "kind": "shard",
+   "english": "the students scored 251 points total in the board game"
+  },
+  {
+   "id": "mgsm-rev2/220#3",
+   "kind": "shard",
+   "english": "Naomi scored 68 points"
+  },
+  {
+   "id": "mgsm-rev2/220#4",
+   "kind": "shard",
+   "english": "Yuri scored 10 points more than half of Naomi's points"
+  },
+  {
+   "id": "mgsm-rev2/220#5",
+   "kind": "shard",
+   "english": "Brianna scored 17 points more than Naomi"
+  },
+  {
+   "id": "mgsm-rev2/220#6",
+   "kind": "shard",
+   "english": "four students scored points in the board game"
+  },
+  {
+   "id": "mgsm-rev2/223#1",
+   "kind": "shard",
+   "english": "total flowers Andy plants"
+  },
+  {
+   "id": "mgsm-rev2/223#2",
+   "kind": "shard",
+   "english": "Andy plants 90 geraniums"
+  },
+  {
+   "id": "mgsm-rev2/223#3",
+   "kind": "shard",
+   "english": "Andy plants 40 fewer petunias than geraniums"
+  },
+  {
+   "id": "mgsm-rev2/224#1",
+   "kind": "shard",
+   "english": "company's total advertising spend over two years"
+  },
+  {
+   "id": "mgsm-rev2/224#2",
+   "kind": "shard",
+   "english": "the company spends $15000 on advertising for the first year"
+  },
+  {
+   "id": "mgsm-rev2/224#3",
+   "kind": "shard",
+   "english": "the company spends a third as much on advertising the next year"
+  }
+ ]
+}

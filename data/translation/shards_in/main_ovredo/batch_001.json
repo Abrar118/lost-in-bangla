@@ -1,0 +1,230 @@
+{
+ "set": "main_ovredo",
+ "items": [
+  {
+   "id": "mgsm-rev2/3",
+   "question": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs. This increased the original value of the house by 150%. How much profit did he make?",
+   "answer": "70000",
+   "shards": [
+    {
+     "shard_id": 1,
+     "shard": "Josh’s profit from flipping a house"
+    },
+    {
+     "shard_id": 2,
+     "shard": "the repairs increased the house’s original value by 150%"
+    },
+    {
+     "shard_id": 3,
+     "shard": "Josh bought the house for $80,000"
+    },
+    {
+     "shard_id": 4,
+     "shard": "Josh then spent $50,000 on repairs"
+    },
+    {
+     "shard_id": 5,
+     "shard": "Josh decided to try flipping a house"
+    }
+   ]
+  },
+  {
+   "id": "mgsm-rev2/41",
+   "question": "Brandon's iPhone is four times as old as Ben's iPhone. Ben's iPhone is twice as old as Suzy's iPhone. If Suzy’s iPhone is 1 year old, how old is Brandon’s iPhone?",
+   "answer": "8",
+   "shards": [
+    {
+     "shard_id": 1,
+     "shard": "age of Brandon’s iPhone"
+    },
+    {
+     "shard_id": 2,
+     "shard": "Brandon’s iPhone is four times as old as Ben’s iPhone"
+    },
+    {
+     "shard_id": 3,
+     "shard": "Ben’s iPhone is twice as old as Suzy’s iPhone"
+    },
+    {
+     "shard_id": 4,
+     "shard": "Suzy’s iPhone is 1 year old"
+    }
+   ]
+  },
+  {
+   "id": "mgsm-rev2/108",
+   "question": "Frankie watches TV after he finishes his homework every night. On Monday and Tuesday, he watched a 1-hour episode of his favorite show each night. On Wednesday, he watched a few episodes of a 30-minute show. On Thursday, he finished homework early and watched a 1-hour episode and a 30-minute show. On Friday, he got to stay up late for the weekend, so he watched two 1-hour episodes. If he watched 7 hours of TV in all, how many 30-minute episodes did he watch on Wednesday?",
+   "answer": "3",
+   "shards": [
+    {
+     "shard_id": 1,
+     "shard": "how many 30-minute episodes Frankie watched on Wednesday"
+    },
+    {
+     "shard_id": 2,
+     "shard": "Frankie watched 7 hours of TV in all"
+    },
+    {
+     "shard_id": 3,
+     "shard": "on Wednesday, Frankie watched a few episodes of a 30-minute show"
+    },
+    {
+     "shard_id": 4,
+     "shard": "Frankie watched a 1-hour episode of his favorite show each night on Monday and Tuesday"
+    },
+    {
+     "shard_id": 5,
+     "shard": "Frankie watched two 1-hour episodes on Friday"
+    },
+    {
+     "shard_id": 6,
+     "shard": "Frankie watched a 1-hour episode on Thursday"
+    },
+    {
+     "shard_id": 7,
+     "shard": "Frankie also watched a 30-minute show on Thursday"
+    },
+    {
+     "shard_id": 8,
+     "shard": "Frankie watches TV after finishing his homework every night"
+    },
+    {
+     "shard_id": 9,
+     "shard": "Frankie finished his homework early on Thursday"
+    },
+    {
+     "shard_id": 10,
+     "shard": "Frankie watched the Friday episodes because he got to stay up late for the weekend"
+    }
+   ]
+  },
+  {
+   "id": "mgsm-rev2/118",
+   "question": "John buys 2 pairs of shoes for each of his 3 children.  They cost $60 each.  How much did he pay?",
+   "answer": "360",
+   "shards": [
+    {
+     "shard_id": 1,
+     "shard": "total John paid for the shoes"
+    },
+    {
+     "shard_id": 2,
+     "shard": "John buys 2 pairs of shoes per child"
+    },
+    {
+     "shard_id": 3,
+     "shard": "John is buying shoes for all 3 of his children"
+    },
+    {
+     "shard_id": 4,
+     "shard": "the pairs of shoes cost $60 each"
+    }
+   ]
+  },
+  {
+   "id": "mgsm-rev2/145",
+   "question": "Kim has started his own housekeeping business and is calculating how much profit he will make from his clients. He already has 3 clients, but is talking to another 5 potential clients and feels confident enough to include them in his calculations. Each client’s home will need 2 bottles of bleach and a pack of cloths to clean. Bottles of bleach will cost $2 each and packs of cloths will cost $5 each. These are his only expenses. He calculates that his total income each week will be $92. Profit is the difference between total income and total expenses, so how much profit, in dollars, will Kim make each week?",
+   "answer": "20",
+   "shards": [
+    {
+     "shard_id": 1,
+     "shard": "Kim’s weekly profit in dollars (income left after expenses)"
+    },
+    {
+     "shard_id": 2,
+     "shard": "Kim expects $92 in total income each week"
+    },
+    {
+     "shard_id": 3,
+     "shard": "bleach and cloths are Kim’s only expenses"
+    },
+    {
+     "shard_id": 4,
+     "shard": "Kim already has 3 clients"
+    },
+    {
+     "shard_id": 5,
+     "shard": "Kim is talking to 5 more potential clients and feels confident enough to count them"
+    },
+    {
+     "shard_id": 6,
+     "shard": "Kim needs 2 bottles of bleach to clean each client’s home"
+    },
+    {
+     "shard_id": 7,
+     "shard": "Kim needs a pack of cloths to clean each client’s home"
+    },
+    {
+     "shard_id": 8,
+     "shard": "bleach costs $2 per bottle"
+    },
+    {
+     "shard_id": 9,
+     "shard": "cloths cost $5 per pack"
+    },
+    {
+     "shard_id": 10,
+     "shard": "Kim just started his own housekeeping business"
+    }
+   ]
+  },
+  {
+   "id": "mgsm-rev2/202",
+   "question": "John wins an award at work.  The award has a 1 time monetary reward of $5000 and a 5% raise in salary.  If he makes 2000 a week, every week of the year and he got the award on the first day of the year how much money did he make that year?",
+   "answer": "114,200",
+   "shards": [
+    {
+     "shard_id": 1,
+     "shard": "how much money John made that year"
+    },
+    {
+     "shard_id": 2,
+     "shard": "John makes 2000 a week, every week of the year"
+    },
+    {
+     "shard_id": 3,
+     "shard": "John’s work award came with a 5% salary raise"
+    },
+    {
+     "shard_id": 4,
+     "shard": "John got the work award on the first day of the year"
+    },
+    {
+     "shard_id": 5,
+     "shard": "John’s work award came with a one-time $5000 reward"
+    }
+   ]
+  },
+  {
+   "id": "mgsm-rev2/235",
+   "question": "Steve decides to start eating more tomatoes and decides to grows his own cherry tomatoes for his girlfriend and himself. He eats twice as much as his girlfriend. He eats 6 per day. If a vine can produce 3 tomatoes per week how many vines does he need?",
+   "answer": "21",
+   "shards": [
+    {
+     "shard_id": 1,
+     "shard": "how many cherry tomato vines Steve needs"
+    },
+    {
+     "shard_id": 2,
+     "shard": "one vine can produce 3 tomatoes per week"
+    },
+    {
+     "shard_id": 3,
+     "shard": "Steve eats 6 cherry tomatoes per day"
+    },
+    {
+     "shard_id": 4,
+     "shard": "Steve eats twice as many cherry tomatoes as his girlfriend"
+    },
+    {
+     "shard_id": 5,
+     "shard": "Steve is growing his own cherry tomatoes for himself and his girlfriend"
+    },
+    {
+     "shard_id": 6,
+     "shard": "Steve decided to start eating more tomatoes"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/100",
+      "shards": [
+        {"shard_id": 1, "shard": "how many potted plants Mary will have left"},
+        {"shard_id": 2, "shard": "Mary already has 2 potted plants on each window ledge"},
+        {"shard_id": 3, "shard": "Mary's large country home has 40 window ledges"},
+        {"shard_id": 4, "shard": "tomorrow Mary plans to give 1 potted plant from each window ledge to friends and family"},
+        {"shard_id": 5, "shard": "yesterday Mary got 18 new potted plants from her favorite plant nursery"},
+        {"shard_id": 6, "shard": "Mary decided to give away plants because she felt generous"},
+        {"shard_id": 7, "shard": "Mary is an avid gardener"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/103",
+      "shards": [
+        {"shard_id": 1, "shard": "glasses of water John drinks in a week"},
+        {"shard_id": 2, "shard": "John follows his water routine every weekday"},
+        {"shard_id": 3, "shard": "on weekends John likes a soda with dinner instead of water"},
+        {"shard_id": 4, "shard": "John likes a glass of water with breakfast"},
+        {"shard_id": 5, "shard": "John likes a glass of water with lunch"},
+        {"shard_id": 6, "shard": "John likes a glass of water with dinner"},
+        {"shard_id": 7, "shard": "John also drinks a glass of water before bed"},
+        {"shard_id": 8, "shard": "John likes to relax on weekends"}
+      ],
+      "note": "The question describes a weekend dinner substitution and leaves the other weekend water habits implicit."
+    },
+    {
+      "id": "mgsm-rev2/105",
+      "shards": [
+        {"shard_id": 1, "shard": "jigsaw pieces Poppy and her mom have left to place"},
+        {"shard_id": 2, "shard": "Poppy is solving a 1000-piece jigsaw puzzle"},
+        {"shard_id": 3, "shard": "Poppy puts a quarter of the jigsaw pieces on the board"},
+        {"shard_id": 4, "shard": "then Poppy's mom puts down a third of the jigsaw pieces Poppy left unplaced"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/106",
+      "shards": [
+        {"shard_id": 1, "shard": "total cookies Cody and Amir eat together"},
+        {"shard_id": 2, "shard": "Cody eats three times as many cookies as Amir"},
+        {"shard_id": 3, "shard": "Amir eats 5 cookies"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/116",
+      "shards": [
+        {"shard_id": 1, "shard": "Sasha's profit if she sells all her leftover lumber"},
+        {"shard_id": 2, "shard": "Sasha noticed lumber prices went up 50% in the last few months after she bought some lumber"},
+        {"shard_id": 3, "shard": "Sasha paid $10 each for the 2 x 4 x 10 boards she has left"},
+        {"shard_id": 4, "shard": "Sasha paid $16 each for the 4 x 4 x 10 boards she has left"},
+        {"shard_id": 5, "shard": "Sasha has ten 2 x 4 x 10 boards left"},
+        {"shard_id": 6, "shard": "Sasha has five 4 x 4 x 10 boards left"},
+        {"shard_id": 7, "shard": "Sasha decided to sell the lumber because she had some left over"}
+      ],
+      "note": "The question gives the market price increase and leaves Sasha's selling prices implicit."
+    }
+  ]
+}

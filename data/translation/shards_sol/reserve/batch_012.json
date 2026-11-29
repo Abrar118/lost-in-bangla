@@ -1,0 +1,148 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/124",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "miles Rosie can run in 7 hours"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Rosie can start out running at 10 miles per hour"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Rosie can keep up her starting pace for 3 hours"
+        },
+        {
+          "shard_id": 4,
+          "shard": "after her starting pace ends, Rosie runs at 5 miles per hour"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/125",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of letters in Jennie's stamped pile when she began"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Jennie's already-stamped pile now has 30 letters"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Jennie stamps one-third of the letters that need stamps"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Jennie starts with 60 letters that need stamps"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Jennie starts with a separate pile of already-stamped letters"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Jennie's helping at her mom's office"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/126",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of spoons in the package Julia bought"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Julia has 12 spoons total when she goes to set the table later"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Julia's husband buys a package of 5 new spoons after Julia buys hers"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Julia uses 3 of the spoons to taste the stew while making it"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Julia's husband gives the spoons he bought to Julia"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Julia's out of plastic spoons before she buys her package"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Julia buys a new package of spoons"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Julia's planning to serve stew at the dinner party"
+        },
+        {
+          "shard_id": 9,
+          "shard": "Julia's getting ready for a dinner party at her house"
+        }
+      ],
+      "note": "The question doesn't explicitly say whether the 12 spoons include the spoons Julia used to taste the stew."
+    },
+    {
+      "id": "mgsm-rev2/137",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of female Scottish unicorns"
+        },
+        {
+          "shard_id": 2,
+          "shard": "two thirds of the Scottish unicorns are female"
+        },
+        {
+          "shard_id": 3,
+          "shard": "one third of the world's remaining unicorns are in the Scottish Highlands"
+        },
+        {
+          "shard_id": 4,
+          "shard": "there are 27 unicorns left in the world"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/147",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of blocks Johnny picks up if he picks up all the legos"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Johnny dumped a lego boxed set with 500 pieces on his room floor"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Johnny dumped another lego boxed set with 3 times more pieces than the 500-piece set on his room floor"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Johnny dumped another lego boxed set with 1/4 the number of pieces on his room floor"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Johnny's picking up toys from his room floor"
+        }
+      ],
+      "note": "The wording '3 times more' is ambiguous, and the question doesn't say which set '1/4 the number of pieces' refers to."
+    }
+  ]
+}

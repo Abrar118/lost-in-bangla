@@ -1,0 +1,500 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/43#1",
+   "kind": "shard",
+   "english": "number of apple pie pieces the guests took"
+  },
+  {
+   "id": "mgsm-rev2/43#2",
+   "kind": "shard",
+   "english": "Grandma Jones cut each apple pie into 8 pieces"
+  },
+  {
+   "id": "mgsm-rev2/43#3",
+   "kind": "shard",
+   "english": "Grandma Jones baked 5 apple pies"
+  },
+  {
+   "id": "mgsm-rev2/43#4",
+   "kind": "shard",
+   "english": "14 apple pie pieces were left at the end of the evening"
+  },
+  {
+   "id": "mgsm-rev2/43#5",
+   "kind": "shard",
+   "english": "Grandma Jones put all five apple pies on the buffet table for guests to serve themselves"
+  },
+  {
+   "id": "mgsm-rev2/43#6",
+   "kind": "shard",
+   "english": "the guests ate the apple pie pieces they took before the end of the evening"
+  },
+  {
+   "id": "mgsm-rev2/43#7",
+   "kind": "shard",
+   "english": "Grandma Jones baked the apple pies for the fireman's luncheon"
+  },
+  {
+   "id": "mgsm-rev2/44#1",
+   "kind": "shard",
+   "english": "how many grams of chips can I eat within my daily calorie target"
+  },
+  {
+   "id": "mgsm-rev2/44#2",
+   "kind": "shard",
+   "english": "the chips' nutrition info says 250 calories per serving"
+  },
+  {
+   "id": "mgsm-rev2/44#3",
+   "kind": "shard",
+   "english": "a 300 g bag of chips has 5 servings"
+  },
+  {
+   "id": "mgsm-rev2/44#4",
+   "kind": "shard",
+   "english": "my daily target is 2000 calories"
+  },
+  {
+   "id": "mgsm-rev2/44#5",
+   "kind": "shard",
+   "english": "I've already had 1800 calories"
+  },
+  {
+   "id": "mgsm-rev2/46#1",
+   "kind": "shard",
+   "english": "Meredith's total article-writing hours over the three days"
+  },
+  {
+   "id": "mgsm-rev2/46#2",
+   "kind": "shard",
+   "english": "Meredith averages 4 hours to research and write a blog article"
+  },
+  {
+   "id": "mgsm-rev2/46#3",
+   "kind": "shard",
+   "english": "Meredith wrote 5 articles on Monday last week"
+  },
+  {
+   "id": "mgsm-rev2/46#4",
+   "kind": "shard",
+   "english": "last week Meredith wrote 2/5 times more articles on Tuesday than on Monday"
+  },
+  {
+   "id": "mgsm-rev2/46#5",
+   "kind": "shard",
+   "english": "last week Meredith wrote twice as many articles on Wednesday as on Tuesday"
+  },
+  {
+   "id": "mgsm-rev2/46#6",
+   "kind": "shard",
+   "english": "Meredith is a freelance blogger"
+  },
+  {
+   "id": "mgsm-rev2/46#7",
+   "kind": "shard",
+   "english": "freelance blogging is Meredith's permanent job"
+  },
+  {
+   "id": "mgsm-rev2/46#8",
+   "kind": "shard",
+   "english": "Meredith writes about health topics"
+  },
+  {
+   "id": "mgsm-rev2/46#9",
+   "kind": "shard",
+   "english": "Meredith submits her articles to clients each day"
+  },
+  {
+   "id": "mgsm-rev2/48#1",
+   "kind": "shard",
+   "english": "John's total spending on ties"
+  },
+  {
+   "id": "mgsm-rev2/48#2",
+   "kind": "shard",
+   "english": "John spent $200 on blue ties"
+  },
+  {
+   "id": "mgsm-rev2/48#3",
+   "kind": "shard",
+   "english": "John buys twice as many red ties as blue ties"
+  },
+  {
+   "id": "mgsm-rev2/48#4",
+   "kind": "shard",
+   "english": "red ties cost 50% more than blue ties"
+  },
+  {
+   "id": "mgsm-rev2/48#5",
+   "kind": "shard",
+   "english": "John's blue ties cost $40 each"
+  },
+  {
+   "id": "mgsm-rev2/54#1",
+   "kind": "shard",
+   "english": "how much more the mechanic earned on the higher-revenue day"
+  },
+  {
+   "id": "mgsm-rev2/54#2",
+   "kind": "shard",
+   "english": "the mechanic charges $60 per truck tire repaired"
+  },
+  {
+   "id": "mgsm-rev2/54#3",
+   "kind": "shard",
+   "english": "the mechanic charges $40 per car tire repaired"
+  },
+  {
+   "id": "mgsm-rev2/54#4",
+   "kind": "shard",
+   "english": "the mechanic repairs 6 truck tires on Thursday"
+  },
+  {
+   "id": "mgsm-rev2/54#5",
+   "kind": "shard",
+   "english": "the mechanic repairs 4 car tires on Thursday"
+  },
+  {
+   "id": "mgsm-rev2/54#6",
+   "kind": "shard",
+   "english": "the mechanic repairs 12 car tires on Friday"
+  },
+  {
+   "id": "mgsm-rev2/54#7",
+   "kind": "shard",
+   "english": "the mechanic repairs no truck tires on Friday"
+  },
+  {
+   "id": "mgsm-rev2/54#8",
+   "kind": "shard",
+   "english": "the mechanic charges different repair rates for truck tires and car tires"
+  },
+  {
+   "id": "mgsm-rev2/55#1",
+   "kind": "shard",
+   "english": "how many kittens the Doubtfire family has now"
+  },
+  {
+   "id": "mgsm-rev2/55#2",
+   "kind": "shard",
+   "english": "the Doubtfire sisters have 7 adopted kittens with them"
+  },
+  {
+   "id": "mgsm-rev2/55#3",
+   "kind": "shard",
+   "english": "Patchy, the first Doubtfire house cat, had 3 times as many kittens as were adopted"
+  },
+  {
+   "id": "mgsm-rev2/55#4",
+   "kind": "shard",
+   "english": "Trixie, the other Doubtfire house cat, had 12 kittens"
+  },
+  {
+   "id": "mgsm-rev2/55#5",
+   "kind": "shard",
+   "english": "both of the Doubtfires' two house cats just had kittens"
+  },
+  {
+   "id": "mgsm-rev2/55#6",
+   "kind": "shard",
+   "english": "the adopted kittens came from the local animal shelter"
+  },
+  {
+   "id": "mgsm-rev2/55#7",
+   "kind": "shard",
+   "english": "the Doubtfire sisters are driving home with the adopted kittens"
+  },
+  {
+   "id": "mgsm-rev2/55#8",
+   "kind": "shard",
+   "english": "the Doubtfire sisters' mom calls during the drive home to tell them the house cats just had kittens"
+  },
+  {
+   "id": "mgsm-rev2/58#1",
+   "kind": "shard",
+   "english": "max boxes on the delivery truck within the bridge's weight limit"
+  },
+  {
+   "id": "mgsm-rev2/58#2",
+   "kind": "shard",
+   "english": "the wooden bridge can carry at most 5000 pounds"
+  },
+  {
+   "id": "mgsm-rev2/58#3",
+   "kind": "shard",
+   "english": "the driver and empty delivery truck weigh 3755 pounds combined"
+  },
+  {
+   "id": "mgsm-rev2/58#4",
+   "kind": "shard",
+   "english": "each box weighs 15 pounds"
+  },
+  {
+   "id": "mgsm-rev2/58#5",
+   "kind": "shard",
+   "english": "the delivery truck will cross the wooden bridge filled with boxes"
+  },
+  {
+   "id": "mgsm-rev2/58#6",
+   "kind": "shard",
+   "english": "the boxes in the delivery truck are identical"
+  },
+  {
+   "id": "mgsm-rev2/59#1",
+   "kind": "shard",
+   "english": "Stephen's final grocery price after fees"
+  },
+  {
+   "id": "mgsm-rev2/59#2",
+   "kind": "shard",
+   "english": "Stephen's grocery bill came to $40.00 before the extras"
+  },
+  {
+   "id": "mgsm-rev2/59#3",
+   "kind": "shard",
+   "english": "the delivery vendor added a 25% fee to Stephen's $40.00 grocery total"
+  },
+  {
+   "id": "mgsm-rev2/59#4",
+   "kind": "shard",
+   "english": "the delivery vendor charged Stephen $3.00 for delivery"
+  },
+  {
+   "id": "mgsm-rev2/59#5",
+   "kind": "shard",
+   "english": "Stephen added a $4.00 tip"
+  },
+  {
+   "id": "mgsm-rev2/59#6",
+   "kind": "shard",
+   "english": "Stephen ordered his groceries online"
+  },
+  {
+   "id": "mgsm-rev2/60#1",
+   "kind": "shard",
+   "english": "total raspberries on the bush"
+  },
+  {
+   "id": "mgsm-rev2/60#2",
+   "kind": "shard",
+   "english": "the raspberry bush has 6 fruit clusters"
+  },
+  {
+   "id": "mgsm-rev2/60#3",
+   "kind": "shard",
+   "english": "each cluster has 20 raspberries"
+  },
+  {
+   "id": "mgsm-rev2/60#4",
+   "kind": "shard",
+   "english": "there are also 67 individual raspberries scattered across the bush"
+  },
+  {
+   "id": "mgsm-rev2/61#1",
+   "kind": "shard",
+   "english": "how many oranges in the basket are good"
+  },
+  {
+   "id": "mgsm-rev2/61#2",
+   "kind": "shard",
+   "english": "there are 25 oranges in the basket"
+  },
+  {
+   "id": "mgsm-rev2/61#3",
+   "kind": "shard",
+   "english": "20% of the oranges in the basket are unripe"
+  },
+  {
+   "id": "mgsm-rev2/61#4",
+   "kind": "shard",
+   "english": "2 of the oranges in the basket are sour"
+  },
+  {
+   "id": "mgsm-rev2/61#5",
+   "kind": "shard",
+   "english": "1 of the oranges in the basket is bad"
+  },
+  {
+   "id": "mgsm-rev2/61#6",
+   "kind": "shard",
+   "english": "the rest of the oranges in the basket are good"
+  },
+  {
+   "id": "mgsm-rev2/62#1",
+   "kind": "shard",
+   "english": "total amount Janet paid for the brooch"
+  },
+  {
+   "id": "mgsm-rev2/62#2",
+   "kind": "shard",
+   "english": "afterward Janet pays 10% of the prior cost to insure the brooch"
+  },
+  {
+   "id": "mgsm-rev2/62#3",
+   "kind": "shard",
+   "english": "Janet pays another $800 for the jeweler to make the brooch"
+  },
+  {
+   "id": "mgsm-rev2/62#4",
+   "kind": "shard",
+   "english": "Janet pays $500 for the material to make the brooch"
+  },
+  {
+   "id": "mgsm-rev2/62#5",
+   "kind": "shard",
+   "english": "Janet buys the brooch for her daughter"
+  },
+  {
+   "id": "mgsm-rev2/63#1",
+   "kind": "shard",
+   "english": "Marcy's annual pension when she leaves"
+  },
+  {
+   "id": "mgsm-rev2/63#2",
+   "kind": "shard",
+   "english": "Marcy leaves after exactly 30 years of work"
+  },
+  {
+   "id": "mgsm-rev2/63#3",
+   "kind": "shard",
+   "english": "at Marcy's company each full year worked after the 20-year mark earns 5% of the full pension"
+  },
+  {
+   "id": "mgsm-rev2/63#4",
+   "kind": "shard",
+   "english": "the full annual pension at Marcy's company is $50,000"
+  },
+  {
+   "id": "mgsm-rev2/63#5",
+   "kind": "shard",
+   "english": "pension benefits at Marcy's company start vesting after 20 years of service"
+  },
+  {
+   "id": "mgsm-rev2/63#6",
+   "kind": "shard",
+   "english": "employees at Marcy's company get the full pension after 40 years of service"
+  },
+  {
+   "id": "mgsm-rev2/64#1",
+   "kind": "shard",
+   "english": "total Aleena paid for streaming by year-end"
+  },
+  {
+   "id": "mgsm-rev2/64#2",
+   "kind": "shard",
+   "english": "Aleena's streaming subscription starts at $140 per month"
+  },
+  {
+   "id": "mgsm-rev2/64#3",
+   "kind": "shard",
+   "english": "Aleena gets charged 10% less for streaming in the second half of the year"
+  },
+  {
+   "id": "mgsm-rev2/64#4",
+   "kind": "shard",
+   "english": "Aleena gets charged the original monthly rate for streaming in the first half of the year"
+  },
+  {
+   "id": "mgsm-rev2/67#1",
+   "kind": "shard",
+   "english": "total people all schools sent to the basketball tournament"
+  },
+  {
+   "id": "mgsm-rev2/67#2",
+   "kind": "shard",
+   "english": "each basketball team has 5 players"
+  },
+  {
+   "id": "mgsm-rev2/67#3",
+   "kind": "shard",
+   "english": "each school sent a coach for each team"
+  },
+  {
+   "id": "mgsm-rev2/67#4",
+   "kind": "shard",
+   "english": "each school sent a girls’ basketball team"
+  },
+  {
+   "id": "mgsm-rev2/67#5",
+   "kind": "shard",
+   "english": "each school sent a boys’ basketball team"
+  },
+  {
+   "id": "mgsm-rev2/67#6",
+   "kind": "shard",
+   "english": "four schools are competing in the basketball tournament"
+  },
+  {
+   "id": "mgsm-rev2/72#1",
+   "kind": "shard",
+   "english": "how many instructions Kelian needs to read to prepare both dishes"
+  },
+  {
+   "id": "mgsm-rev2/72#2",
+   "kind": "shard",
+   "english": "Kelian's first recipe has 20 instructions"
+  },
+  {
+   "id": "mgsm-rev2/72#3",
+   "kind": "shard",
+   "english": "Kelian's second recipe has twice as many instructions as the first"
+  },
+  {
+   "id": "mgsm-rev2/72#4",
+   "kind": "shard",
+   "english": "Kelian has two recipes for preparing the dishes"
+  },
+  {
+   "id": "mgsm-rev2/73#1",
+   "kind": "shard",
+   "english": "how much money Tommy raises for his charity"
+  },
+  {
+   "id": "mgsm-rev2/73#2",
+   "kind": "shard",
+   "english": "Tommy sells brownies for $3 a slice"
+  },
+  {
+   "id": "mgsm-rev2/73#3",
+   "kind": "shard",
+   "english": "Tommy sells 43 brownies"
+  },
+  {
+   "id": "mgsm-rev2/73#4",
+   "kind": "shard",
+   "english": "Tommy sells cheesecake for $4 a slice"
+  },
+  {
+   "id": "mgsm-rev2/73#5",
+   "kind": "shard",
+   "english": "Tommy sells 23 slices of cheesecake"
+  },
+  {
+   "id": "mgsm-rev2/74#1",
+   "kind": "shard",
+   "english": "Shiela's payment each month for 3 months"
+  },
+  {
+   "id": "mgsm-rev2/74#2",
+   "kind": "shard",
+   "english": "each cell phone cost $150"
+  },
+  {
+   "id": "mgsm-rev2/74#3",
+   "kind": "shard",
+   "english": "Shiela bought five cell phones"
+  },
+  {
+   "id": "mgsm-rev2/74#4",
+   "kind": "shard",
+   "english": "there's a 2% interest charge on each cell phone"
+  },
+  {
+   "id": "mgsm-rev2/74#5",
+   "kind": "shard",
+   "english": "Shiela bought the cell phones on a 3-month installment plan"
+  }
+ ]
+}

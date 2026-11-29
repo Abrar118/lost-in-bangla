@@ -1,0 +1,159 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/187",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of rats in each cage"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Russell hands out 160 pieces of straw among the small rodents at the pet store where he works"
+        },
+        {
+          "shard_id": 3,
+          "shard": "each rat gets 6 pieces of straw"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the rats are kept in 3 cages"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the rat cages all have the same number of rats"
+        },
+        {
+          "shard_id": 6,
+          "shard": "each hamster gets 5 pieces of straw"
+        },
+        {
+          "shard_id": 7,
+          "shard": "there are 10 hamster cages"
+        },
+        {
+          "shard_id": 8,
+          "shard": "the hamsters are housed alone"
+        },
+        {
+          "shard_id": 9,
+          "shard": "20 pieces of straw go to the rabbits in a pen"
+        },
+        {
+          "shard_id": 10,
+          "shard": "no straw is used anywhere else in the store"
+        }
+      ],
+      "note": "It's unclear whether the 160 pieces include the straw for the rabbits because rabbits aren't rodents."
+    },
+    {
+      "id": "mgsm-rev2/188",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how much Mandy should pay Benedict"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Mandy owes Benedict $100"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Mandy and Benedict agreed on monthly interest of 2% of the initial amount"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Mandy was able to pay the debt after 3 months"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/189",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of bags of wheat the trader sold"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the trader made $400 in total profit after selling all the wheat bags"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the trader sold the wheat for $30 per bag"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the trader bought the wheat from a farmer for $20 per bag"
+        },
+        {
+          "shard_id": 5,
+          "shard": "it costs $2 per bag to take the wheat from the farm to the warehouse"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/198",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of kids in Soda"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the city of Soda has exactly 23786 residents"
+        },
+        {
+          "shard_id": 3,
+          "shard": "8417 of Soda's residents are men"
+        },
+        {
+          "shard_id": 4,
+          "shard": "9092 of Soda's residents are women"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the rest of Soda's residents are children"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/200",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Mark's weekly earnings in cents"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Mark edits 1000 sentences total each week"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Mark edits the same number of sentences for each publisher every week"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Publisher A pays Mark 5 cents per sentence"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Publisher B pays Mark twice as much per sentence as Publisher A"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Mark does copy-editing for two different publishers"
+        },
+        {
+          "shard_id": 7,
+          "shard": "the publishers pay Mark different rates per sentence"
+        }
+      ]
+    }
+  ]
+}

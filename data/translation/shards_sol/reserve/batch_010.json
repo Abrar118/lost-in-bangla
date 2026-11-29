@@ -1,0 +1,61 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/96",
+      "shards": [
+        {"shard_id": 1, "shard": "number of Grade 5 girls not in the girl scout"},
+        {"shard_id": 2, "shard": "2/3 of the Grade 5 girls are in the girl scout"},
+        {"shard_id": 3, "shard": "2/5 of the Grade 5 students are boys"},
+        {"shard_id": 4, "shard": "there are 200 Grade 5 students"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/97",
+      "shards": [
+        {"shard_id": 1, "shard": "how many more hours Harry slept than James"},
+        {"shard_id": 2, "shard": "Harry's friend James slept only 2/3 as long as Harry"},
+        {"shard_id": 3, "shard": "Harry slept 9 hours last night"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/98",
+      "shards": [
+        {"shard_id": 1, "shard": "number of tomatoes Freda used in her last batch of tomato sauce"},
+        {"shard_id": 2, "shard": "Freda's last batch made 32 ounces of tomato sauce"},
+        {"shard_id": 3, "shard": "the canned tomatoes lose half their volume when Freda cooks them into sauce"},
+        {"shard_id": 4, "shard": "Freda uses 16-ounce cans of tomatoes"},
+        {"shard_id": 5, "shard": "each can of tomatoes Freda uses has three tomatoes"}
+      ],
+      "note": "The question describes a loss of volume but does not specify whether the ounces on the cans and the ounces of sauce measure weight or volume."
+    },
+    {
+      "id": "mgsm-rev2/99",
+      "shards": [
+        {"shard_id": 1, "shard": "number of cars that drove through the traffic jam in the first 15 minutes"},
+        {"shard_id": 2, "shard": "there were originally 30 cars on the motorway"},
+        {"shard_id": 3, "shard": "20 more cars drove through the traffic jam in its remaining 15 minutes"},
+        {"shard_id": 4, "shard": "5 cars from the line took an exit to avoid driving through the traffic jam"},
+        {"shard_id": 5, "shard": "some cars drove through the traffic jam in its first 15 minutes"},
+        {"shard_id": 6, "shard": "cars had lined up on the motorway"}
+      ],
+      "note": "The question gives the original count for the motorway and does not explicitly say all 30 cars were in the line or that the line emptied by the end."
+    },
+    {
+      "id": "mgsm-rev2/101",
+      "shards": [
+        {"shard_id": 1, "shard": "total doorbell rings from Jerome's visiting friends"},
+        {"shard_id": 2, "shard": "Jerome's first friend rang the doorbell 20 times before Jerome opened up"},
+        {"shard_id": 3, "shard": "Jerome's second friend rang the doorbell 125% as many times as the first friend"},
+        {"shard_id": 4, "shard": "Jerome's fourth friend rang the doorbell 60 times"},
+        {"shard_id": 5, "shard": "Jerome's third friend rang the doorbell 10 times more than the fourth friend"},
+        {"shard_id": 6, "shard": "4 friends came to visit Jerome on the same day"}
+      ],
+      "note": "The wording ‘10 times more’ can refer to ten extra presses or a multiplicative comparison."
+    }
+  ]
+}

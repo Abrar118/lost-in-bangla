@@ -1,0 +1,111 @@
+{
+ "reviewer": {
+  "model": "claude-opus-5-5 (medium)",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/11",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/12",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/14",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/24",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/30",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/32",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/33",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/39",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/47",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/49",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/50",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/65",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/66",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/77",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/83",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/84",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/86",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/94",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/104",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/109",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/110",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/111",
+   "verdict": "fix",
+   "issues": [
+    "Shards 2-5 measure the sheets in 'units' instead of roll-ups, so it is no longer stated that each unit is one roll-up, which the count (and the answer 45) depends on."
+   ]
+  }
+ ]
+}

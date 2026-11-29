@@ -1,0 +1,505 @@
+{
+ "set": "pilot",
+ "items": [
+  {
+   "id": "mgsm-rev2/4#1",
+   "kind": "shard",
+   "english": "total meters run per week"
+  },
+  {
+   "id": "mgsm-rev2/4#2",
+   "kind": "shard",
+   "english": "Each sprint is 60 meters long"
+  },
+  {
+   "id": "mgsm-rev2/4#3",
+   "kind": "shard",
+   "english": "He runs 3 sprints in each session"
+  },
+  {
+   "id": "mgsm-rev2/4#4",
+   "kind": "shard",
+   "english": "He does this routine 3 times a week"
+  },
+  {
+   "id": "mgsm-rev2/6#1",
+   "kind": "shard",
+   "english": "calculate total cost for 16 glasses"
+  },
+  {
+   "id": "mgsm-rev2/6#2",
+   "kind": "shard",
+   "english": "The quantity is 16 glasses"
+  },
+  {
+   "id": "mgsm-rev2/6#3",
+   "kind": "shard",
+   "english": "The base price for a glass is $5"
+  },
+  {
+   "id": "mgsm-rev2/6#4",
+   "kind": "shard",
+   "english": "Every second glass is discounted to 60% of the base price"
+  },
+  {
+   "id": "mgsm-rev2/7#1",
+   "kind": "shard",
+   "english": "total sheep in Toulouse, Charleston, and Seattle"
+  },
+  {
+   "id": "mgsm-rev2/7#2",
+   "kind": "shard",
+   "english": "Seattle has 20 sheep"
+  },
+  {
+   "id": "mgsm-rev2/7#3",
+   "kind": "shard",
+   "english": "Charleston has 4 times as many sheep as Seattle"
+  },
+  {
+   "id": "mgsm-rev2/7#4",
+   "kind": "shard",
+   "english": "Toulouse has twice as many sheep as Charleston"
+  },
+  {
+   "id": "mgsm-rev2/11#1",
+   "kind": "shard",
+   "english": "total program downloads over three months"
+  },
+  {
+   "id": "mgsm-rev2/11#2",
+   "kind": "shard",
+   "english": "The program had 60 downloads in the first month"
+  },
+  {
+   "id": "mgsm-rev2/11#3",
+   "kind": "shard",
+   "english": "Second month downloads were three times the first month"
+  },
+  {
+   "id": "mgsm-rev2/11#4",
+   "kind": "shard",
+   "english": "Third month downloads were reduced by 30% from the second month"
+  },
+  {
+   "id": "mgsm-rev2/12#1",
+   "kind": "shard",
+   "english": "total cost of pastries"
+  },
+  {
+   "id": "mgsm-rev2/12#2",
+   "kind": "shard",
+   "english": "3 dozen donuts"
+  },
+  {
+   "id": "mgsm-rev2/12#3",
+   "kind": "shard",
+   "english": "donuts are $68 per dozen"
+  },
+  {
+   "id": "mgsm-rev2/12#4",
+   "kind": "shard",
+   "english": "2 dozen mini cupcakes"
+  },
+  {
+   "id": "mgsm-rev2/12#5",
+   "kind": "shard",
+   "english": "mini cupcakes are $80 per dozen"
+  },
+  {
+   "id": "mgsm-rev2/12#6",
+   "kind": "shard",
+   "english": "6 dozen mini cheesecakes"
+  },
+  {
+   "id": "mgsm-rev2/12#7",
+   "kind": "shard",
+   "english": "mini cheesecakes are $55 per dozen"
+  },
+  {
+   "id": "mgsm-rev2/14#1",
+   "kind": "shard",
+   "english": "how many vacuum cleaners did Melanie start with"
+  },
+  {
+   "id": "mgsm-rev2/14#2",
+   "kind": "shard",
+   "english": "She has 5 vacuum cleaners remaining at the end"
+  },
+  {
+   "id": "mgsm-rev2/14#3",
+   "kind": "shard",
+   "english": "At the orange house, she sold half of the vacuum cleaners she had left from the previous stops"
+  },
+  {
+   "id": "mgsm-rev2/14#4",
+   "kind": "shard",
+   "english": "At the red house, she sold 2 vacuum cleaners"
+  },
+  {
+   "id": "mgsm-rev2/14#5",
+   "kind": "shard",
+   "english": "At the green house, she sold one-third of her total vacuum cleaners"
+  },
+  {
+   "id": "mgsm-rev2/24#1",
+   "kind": "shard",
+   "english": "candle length reduction"
+  },
+  {
+   "id": "mgsm-rev2/24#2",
+   "kind": "shard",
+   "english": "The burning time is from 1:00 PM to 5:00 PM"
+  },
+  {
+   "id": "mgsm-rev2/24#3",
+   "kind": "shard",
+   "english": "The melting rate is 2 centimeters per hour"
+  },
+  {
+   "id": "mgsm-rev2/30#1",
+   "kind": "shard",
+   "english": "price of the boots"
+  },
+  {
+   "id": "mgsm-rev2/30#2",
+   "kind": "shard",
+   "english": "One pair of heels is $33"
+  },
+  {
+   "id": "mgsm-rev2/30#3",
+   "kind": "shard",
+   "english": "The other pair of heels costs twice as much as the first"
+  },
+  {
+   "id": "mgsm-rev2/30#4",
+   "kind": "shard",
+   "english": "The total cost of the two pairs of heels is $5 less than the boots"
+  },
+  {
+   "id": "mgsm-rev2/32#1",
+   "kind": "shard",
+   "english": "Calculate average guess"
+  },
+  {
+   "id": "mgsm-rev2/32#2",
+   "kind": "shard",
+   "english": "First guess is 80"
+  },
+  {
+   "id": "mgsm-rev2/32#3",
+   "kind": "shard",
+   "english": "Third guess is 25% more than the first guess"
+  },
+  {
+   "id": "mgsm-rev2/32#4",
+   "kind": "shard",
+   "english": "Second guess is 20 more than half of the first guess"
+  },
+  {
+   "id": "mgsm-rev2/33#1",
+   "kind": "shard",
+   "english": "John's dog care hours per week"
+  },
+  {
+   "id": "mgsm-rev2/33#2",
+   "kind": "shard",
+   "english": "John takes care of 10 dogs"
+  },
+  {
+   "id": "mgsm-rev2/33#3",
+   "kind": "shard",
+   "english": "each dog takes 0.5 hours a day to walk and do its business"
+  },
+  {
+   "id": "mgsm-rev2/39#1",
+   "kind": "shard",
+   "english": "calculate running speed"
+  },
+  {
+   "id": "mgsm-rev2/39#2",
+   "kind": "shard",
+   "english": "Total distance is 60 miles per week"
+  },
+  {
+   "id": "mgsm-rev2/39#3",
+   "kind": "shard",
+   "english": "He runs for 3 hours on the first day"
+  },
+  {
+   "id": "mgsm-rev2/39#4",
+   "kind": "shard",
+   "english": "He runs for half the time of the first day on the other two days"
+  },
+  {
+   "id": "mgsm-rev2/39#5",
+   "kind": "shard",
+   "english": "He runs on 3 days per week"
+  },
+  {
+   "id": "mgsm-rev2/47#1",
+   "kind": "shard",
+   "english": "calculate number of post-it notes in purchased package"
+  },
+  {
+   "id": "mgsm-rev2/47#2",
+   "kind": "shard",
+   "english": "She used 220 post-it notes on coffee cups"
+  },
+  {
+   "id": "mgsm-rev2/47#3",
+   "kind": "shard",
+   "english": "23 post-it notes were left at the end"
+  },
+  {
+   "id": "mgsm-rev2/47#4",
+   "kind": "shard",
+   "english": "She started with 80 post-it notes"
+  },
+  {
+   "id": "mgsm-rev2/47#5",
+   "kind": "shard",
+   "english": "She bought an additional package of post-it notes"
+  },
+  {
+   "id": "mgsm-rev2/49#1",
+   "kind": "shard",
+   "english": "how many wire pieces Tracy got"
+  },
+  {
+   "id": "mgsm-rev2/49#2",
+   "kind": "shard",
+   "english": "Tracy's wire was 4 feet long"
+  },
+  {
+   "id": "mgsm-rev2/49#3",
+   "kind": "shard",
+   "english": "Tracy's wire was cut into pieces 6 inches long"
+  },
+  {
+   "id": "mgsm-rev2/49#4",
+   "kind": "shard",
+   "english": "Tracy used the wire to support tomato plants in the garden"
+  },
+  {
+   "id": "mgsm-rev2/50#1",
+   "kind": "shard",
+   "english": "total number of unoccupied units in building"
+  },
+  {
+   "id": "mgsm-rev2/50#2",
+   "kind": "shard",
+   "english": "3/4 of the units are occupied"
+  },
+  {
+   "id": "mgsm-rev2/50#3",
+   "kind": "shard",
+   "english": "there are 8 units per floor"
+  },
+  {
+   "id": "mgsm-rev2/50#4",
+   "kind": "shard",
+   "english": "the building has 15 floors"
+  },
+  {
+   "id": "mgsm-rev2/65#1",
+   "kind": "shard",
+   "english": "calculate miles per full tank of gas"
+  },
+  {
+   "id": "mgsm-rev2/65#2",
+   "kind": "shard",
+   "english": "She drove 100 miles before refueling"
+  },
+  {
+   "id": "mgsm-rev2/65#3",
+   "kind": "shard",
+   "english": "It took 4 gallons to refill the tank"
+  },
+  {
+   "id": "mgsm-rev2/65#4",
+   "kind": "shard",
+   "english": "The total tank capacity is 12 gallons"
+  },
+  {
+   "id": "mgsm-rev2/66#1",
+   "kind": "shard",
+   "english": "total hours on TV and reading in 4 weeks"
+  },
+  {
+   "id": "mgsm-rev2/66#2",
+   "kind": "shard",
+   "english": "Jim watches TV for 2 hours each session"
+  },
+  {
+   "id": "mgsm-rev2/66#3",
+   "kind": "shard",
+   "english": "He reads for half the duration of his TV time"
+  },
+  {
+   "id": "mgsm-rev2/66#4",
+   "kind": "shard",
+   "english": "This routine happens 3 times per week"
+  },
+  {
+   "id": "mgsm-rev2/77#1",
+   "kind": "shard",
+   "english": "calculate bags of dog food used in first year"
+  },
+  {
+   "id": "mgsm-rev2/77#2",
+   "kind": "shard",
+   "english": "Each bag holds 110 cups of food"
+  },
+  {
+   "id": "mgsm-rev2/77#3",
+   "kind": "shard",
+   "english": "The puppy eats 1 cup per day initially"
+  },
+  {
+   "id": "mgsm-rev2/77#4",
+   "kind": "shard",
+   "english": "This 1-cup rate applies for the first 180 days"
+  },
+  {
+   "id": "mgsm-rev2/77#5",
+   "kind": "shard",
+   "english": "The puppy eats 2 cups per day after the initial period"
+  },
+  {
+   "id": "mgsm-rev2/77#6",
+   "kind": "shard",
+   "english": "This 2-cup rate applies for the remainder of the first year"
+  },
+  {
+   "id": "mgsm-rev2/83#1",
+   "kind": "shard",
+   "english": "combined weights of Grace and Alex"
+  },
+  {
+   "id": "mgsm-rev2/83#2",
+   "kind": "shard",
+   "english": "Alex's weight is calculated as 2 pounds less than 4 times Grace's weight"
+  },
+  {
+   "id": "mgsm-rev2/83#3",
+   "kind": "shard",
+   "english": "Grace weighs 125 pounds"
+  },
+  {
+   "id": "mgsm-rev2/84#1",
+   "kind": "shard",
+   "english": "total number of thorns"
+  },
+  {
+   "id": "mgsm-rev2/84#2",
+   "kind": "shard",
+   "english": "Dan has 3 rose bushes"
+  },
+  {
+   "id": "mgsm-rev2/84#3",
+   "kind": "shard",
+   "english": "Each rose bush contains 25 roses"
+  },
+  {
+   "id": "mgsm-rev2/84#4",
+   "kind": "shard",
+   "english": "Each rose has 8 thorns"
+  },
+  {
+   "id": "mgsm-rev2/86#1",
+   "kind": "shard",
+   "english": "total number of quilt blocks Gene has"
+  },
+  {
+   "id": "mgsm-rev2/86#2",
+   "kind": "shard",
+   "english": "He goes on 4 vacations every year"
+  },
+  {
+   "id": "mgsm-rev2/86#3",
+   "kind": "shard",
+   "english": "He started collecting shirts in the year he turned 23"
+  },
+  {
+   "id": "mgsm-rev2/86#4",
+   "kind": "shard",
+   "english": "He has collected shirts up to, but not including, the current year (age 34)"
+  },
+  {
+   "id": "mgsm-rev2/86#5",
+   "kind": "shard",
+   "english": "He has one shirt for each vacation taken"
+  },
+  {
+   "id": "mgsm-rev2/86#6",
+   "kind": "shard",
+   "english": "Gene is sewing a quilt out of old souvenir t-shirts"
+  },
+  {
+   "id": "mgsm-rev2/94#1",
+   "kind": "shard",
+   "english": "Gerald's 400-meter hurdles time in seconds after changing his diet"
+  },
+  {
+   "id": "mgsm-rev2/94#2",
+   "kind": "shard",
+   "english": "Lee runs the 400-meter hurdles in 38 seconds"
+  },
+  {
+   "id": "mgsm-rev2/94#3",
+   "kind": "shard",
+   "english": "Lee used to run the 400-meter hurdles two seconds faster than Gerald"
+  },
+  {
+   "id": "mgsm-rev2/94#4",
+   "kind": "shard",
+   "english": "Gerald's diet change improved his speed by 10%"
+  },
+  {
+   "id": "mgsm-rev2/104#1",
+   "kind": "shard",
+   "english": "minutes for the fog bank to cover the whole city"
+  },
+  {
+   "id": "mgsm-rev2/104#2",
+   "kind": "shard",
+   "english": "the fog bank takes 10 minutes to cover every 3 miles of the city"
+  },
+  {
+   "id": "mgsm-rev2/104#3",
+   "kind": "shard",
+   "english": "the city is 42 miles across from the oceanfront to the opposite inland edge"
+  },
+  {
+   "id": "mgsm-rev2/104#4",
+   "kind": "shard",
+   "english": "the fog bank rolls in from the ocean"
+  },
+  {
+   "id": "mgsm-rev2/109#1",
+   "kind": "shard",
+   "english": "calculate cookies baked last year"
+  },
+  {
+   "id": "mgsm-rev2/109#2",
+   "kind": "shard",
+   "english": "He currently has 110 cookies"
+  },
+  {
+   "id": "mgsm-rev2/109#3",
+   "kind": "shard",
+   "english": "He dropped 5 cookies"
+  },
+  {
+   "id": "mgsm-rev2/109#4",
+   "kind": "shard",
+   "english": "He baked 15 more than intended"
+  },
+  {
+   "id": "mgsm-rev2/109#5",
+   "kind": "shard",
+   "english": "Intended amount was twice last year's amount"
+  }
+ ]
+}

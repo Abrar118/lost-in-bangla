@@ -1,0 +1,25 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/59",
+   "question": "Stephen placed an online order for groceries.  His final bill came to $40.00.  Because this was through a delivery vendor, they tacked on a 25% fee to his final total and charged him $3.00 in delivery fees.  Stephen also added a $4.00 tip.  After the extra fees, what was the final price of Stephen's groceries?"
+  },
+  {
+   "id": "mgsm-rev2/60",
+   "question": "A raspberry bush has 6 clusters of 20 fruit each and 67 individual fruit scattered across the bush. How many raspberries are there total?"
+  },
+  {
+   "id": "mgsm-rev2/61",
+   "question": "A basket contains 25 oranges among which 1 is bad, 20% are unripe, 2 are sour and the rest are good. How many oranges are good?"
+  },
+  {
+   "id": "mgsm-rev2/62",
+   "question": "Janet buys a brooch for her daughter.  She pays $500 for the material to make it and then another $800 for the jeweler to construct it.  After that, she pays 10% of that to get it insured.  How much did she pay?"
+  },
+  {
+   "id": "mgsm-rev2/63",
+   "question": "After 40 years of service, an employee at Marcy's company receives a full annual pension of $50,000. The pension benefits begin to vest after 20 years of service. For each full year worked after the 20-year mark, the employee earns 5% of the full pension amount. If Marcy leaves after working for exactly 30 years, what will her annual pension be?"
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/124#1",
+   "kind": "shard",
+   "english": "miles Rosie can run in 7 hours"
+  },
+  {
+   "id": "mgsm-rev2/124#2",
+   "kind": "shard",
+   "english": "Rosie can start out running at 10 miles per hour"
+  },
+  {
+   "id": "mgsm-rev2/124#3",
+   "kind": "shard",
+   "english": "Rosie can keep up her starting pace for 3 hours"
+  },
+  {
+   "id": "mgsm-rev2/124#4",
+   "kind": "shard",
+   "english": "after her starting pace ends, Rosie runs at 5 miles per hour"
+  },
+  {
+   "id": "mgsm-rev2/125#1",
+   "kind": "shard",
+   "english": "number of letters in Jennie's stamped pile when she began"
+  },
+  {
+   "id": "mgsm-rev2/125#2",
+   "kind": "shard",
+   "english": "Jennie's already-stamped pile now has 30 letters"
+  },
+  {
+   "id": "mgsm-rev2/125#3",
+   "kind": "shard",
+   "english": "Jennie stamps one-third of the letters that need stamps"
+  },
+  {
+   "id": "mgsm-rev2/125#4",
+   "kind": "shard",
+   "english": "Jennie starts with 60 letters that need stamps"
+  },
+  {
+   "id": "mgsm-rev2/125#5",
+   "kind": "shard",
+   "english": "Jennie starts with a separate pile of already-stamped letters"
+  },
+  {
+   "id": "mgsm-rev2/125#6",
+   "kind": "shard",
+   "english": "Jennie's helping at her mom's office"
+  },
+  {
+   "id": "mgsm-rev2/126#1",
+   "kind": "shard",
+   "english": "number of spoons in the package Julia bought"
+  },
+  {
+   "id": "mgsm-rev2/126#2",
+   "kind": "shard",
+   "english": "Julia has 12 spoons total when she goes to set the table later"
+  },
+  {
+   "id": "mgsm-rev2/126#3",
+   "kind": "shard",
+   "english": "Julia's husband buys a package of 5 new spoons after Julia buys hers"
+  },
+  {
+   "id": "mgsm-rev2/126#4",
+   "kind": "shard",
+   "english": "Julia uses 3 of the spoons to taste the stew while making it"
+  },
+  {
+   "id": "mgsm-rev2/126#5",
+   "kind": "shard",
+   "english": "Julia's husband gives the spoons he bought to Julia"
+  },
+  {
+   "id": "mgsm-rev2/126#6",
+   "kind": "shard",
+   "english": "Julia's out of plastic spoons before she buys her package"
+  },
+  {
+   "id": "mgsm-rev2/126#7",
+   "kind": "shard",
+   "english": "Julia buys a new package of spoons"
+  },
+  {
+   "id": "mgsm-rev2/126#8",
+   "kind": "shard",
+   "english": "Julia's planning to serve stew at the dinner party"
+  },
+  {
+   "id": "mgsm-rev2/126#9",
+   "kind": "shard",
+   "english": "Julia's getting ready for a dinner party at her house"
+  },
+  {
+   "id": "mgsm-rev2/137#1",
+   "kind": "shard",
+   "english": "number of female Scottish unicorns"
+  },
+  {
+   "id": "mgsm-rev2/137#2",
+   "kind": "shard",
+   "english": "two thirds of the Scottish unicorns are female"
+  },
+  {
+   "id": "mgsm-rev2/137#3",
+   "kind": "shard",
+   "english": "one third of the world's remaining unicorns are in the Scottish Highlands"
+  },
+  {
+   "id": "mgsm-rev2/137#4",
+   "kind": "shard",
+   "english": "there are 27 unicorns left in the world"
+  },
+  {
+   "id": "mgsm-rev2/147#1",
+   "kind": "shard",
+   "english": "how many blocks Johnny picks up if he picks up all the Legos"
+  },
+  {
+   "id": "mgsm-rev2/147#2",
+   "kind": "shard",
+   "english": "Johnny dumped a boxed Lego set with 500 pieces on his room floor"
+  },
+  {
+   "id": "mgsm-rev2/147#3",
+   "kind": "shard",
+   "english": "Johnny dumped another boxed Lego set with 3 times more pieces than the 500-piece set"
+  },
+  {
+   "id": "mgsm-rev2/147#4",
+   "kind": "shard",
+   "english": "Johnny dumped another boxed Lego set with 1/4 the number of pieces"
+  },
+  {
+   "id": "mgsm-rev2/147#5",
+   "kind": "shard",
+   "english": "Johnny's picking up toys on his room floor"
+  },
+  {
+   "id": "mgsm-rev2/148#1",
+   "kind": "shard",
+   "english": "how many bees Debra saw return to the hive in the last 6 hours of the day"
+  },
+  {
+   "id": "mgsm-rev2/148#2",
+   "kind": "shard",
+   "english": "Debra saw 30 bees leave the hive in the first 6 hours"
+  },
+  {
+   "id": "mgsm-rev2/148#3",
+   "kind": "shard",
+   "english": "in the last 6 hours, every bee that had left the hive and hadn't already returned came back"
+  },
+  {
+   "id": "mgsm-rev2/148#4",
+   "kind": "shard",
+   "english": "in the 6 hours after the first group left, Debra saw 1/2 as many bees return to the hive as had left in the first 6 hours"
+  },
+  {
+   "id": "mgsm-rev2/148#5",
+   "kind": "shard",
+   "english": "in the 6 hours after that return, Debra saw twice as many bees leave the hive as she'd seen leave in the first 6 hours"
+  },
+  {
+   "id": "mgsm-rev2/148#6",
+   "kind": "shard",
+   "english": "Debra's watching a beehive to see how many bees come and go in a day"
+  },
+  {
+   "id": "mgsm-rev2/150#1",
+   "kind": "shard",
+   "english": "number of James's Facebook friends"
+  },
+  {
+   "id": "mgsm-rev2/150#2",
+   "kind": "shard",
+   "english": "James has four times as many Facebook friends as Dorothy"
+  },
+  {
+   "id": "mgsm-rev2/150#3",
+   "kind": "shard",
+   "english": "Charlie has three times as many Facebook friends as Dorothy"
+  },
+  {
+   "id": "mgsm-rev2/150#4",
+   "kind": "shard",
+   "english": "Charlie has 12 Facebook friends"
+  },
+  {
+   "id": "mgsm-rev2/152#1",
+   "kind": "shard",
+   "english": "dollars Shawnda made on the first day of her bike inflation service"
+  },
+  {
+   "id": "mgsm-rev2/152#2",
+   "kind": "shard",
+   "english": "it costs 25 cents to inflate each tire"
+  },
+  {
+   "id": "mgsm-rev2/152#3",
+   "kind": "shard",
+   "english": "on day one, 5 people came by on bicycles to get both tires inflated"
+  },
+  {
+   "id": "mgsm-rev2/152#4",
+   "kind": "shard",
+   "english": "on day one, 3 people came by to get all their tricycle tires inflated"
+  },
+  {
+   "id": "mgsm-rev2/152#5",
+   "kind": "shard",
+   "english": "one person came by on a unicycle on day one"
+  },
+  {
+   "id": "mgsm-rev2/152#6",
+   "kind": "shard",
+   "english": "Shawnda decided to charge by the tire"
+  },
+  {
+   "id": "mgsm-rev2/152#7",
+   "kind": "shard",
+   "english": "Shawnda thought the neighborhood kids could use a bike inflation service"
+  },
+  {
+   "id": "mgsm-rev2/154#1",
+   "kind": "shard",
+   "english": "number of french fries in Dave's large pack when he bought it"
+  },
+  {
+   "id": "mgsm-rev2/154#2",
+   "kind": "shard",
+   "english": "five fries were left after the ants took a fry"
+  },
+  {
+   "id": "mgsm-rev2/154#3",
+   "kind": "shard",
+   "english": "the ants carried off one last french fry after the raccoon took its share"
+  },
+  {
+   "id": "mgsm-rev2/154#4",
+   "kind": "shard",
+   "english": "the raccoon later stole two thirds of the fries left after the pigeons ate"
+  },
+  {
+   "id": "mgsm-rev2/154#5",
+   "kind": "shard",
+   "english": "each pigeon ate three fries"
+  },
+  {
+   "id": "mgsm-rev2/154#6",
+   "kind": "shard",
+   "english": "three pigeons bullied the seagull away from the fries after the seagull ate"
+  },
+  {
+   "id": "mgsm-rev2/154#7",
+   "kind": "shard",
+   "english": "when the seagull landed, it ate half as many french fries as Dave had eaten"
+  },
+  {
+   "id": "mgsm-rev2/154#8",
+   "kind": "shard",
+   "english": "Dave ate fourteen french fries before the seagull stole the pack"
+  },
+  {
+   "id": "mgsm-rev2/154#9",
+   "kind": "shard",
+   "english": "a hungry seagull stole the pack of fries out of Dave's hand"
+  },
+  {
+   "id": "mgsm-rev2/158#1",
+   "kind": "shard",
+   "english": "how much farther the winner ran than the loser"
+  },
+  {
+   "id": "mgsm-rev2/158#2",
+   "kind": "shard",
+   "english": "Blake and Kelly ran on a football field 100 yards long"
+  },
+  {
+   "id": "mgsm-rev2/158#3",
+   "kind": "shard",
+   "english": "Blake ran back and forth 15 times"
+  },
+  {
+   "id": "mgsm-rev2/158#4",
+   "kind": "shard",
+   "english": "Kelly ran back and forth once before switching routes"
+  },
+  {
+   "id": "mgsm-rev2/158#5",
+   "kind": "shard",
+   "english": "Kelly's new route went to the 40-yard line and back"
+  },
+  {
+   "id": "mgsm-rev2/158#6",
+   "kind": "shard",
+   "english": "Kelly did the 40-yard-line route 34 times"
+  },
+  {
+   "id": "mgsm-rev2/158#7",
+   "kind": "shard",
+   "english": "Blake and Kelly were competing to see who could run the most in 15 minutes"
+  },
+  {
+   "id": "mgsm-rev2/158#8",
+   "kind": "shard",
+   "english": "Kelly switched routes because she didn't want to run next to Blake"
+  },
+  {
+   "id": "mgsm-rev2/161#1",
+   "kind": "shard",
+   "english": "tank water depth in feet on Wednesday"
+  },
+  {
+   "id": "mgsm-rev2/161#2",
+   "kind": "shard",
+   "english": "the tank's water depth on Wednesday is two thirds of its depth on Tuesday"
+  },
+  {
+   "id": "mgsm-rev2/161#3",
+   "kind": "shard",
+   "english": "the tank had 7 feet more water on Tuesday than on Monday"
+  },
+  {
+   "id": "mgsm-rev2/161#4",
+   "kind": "shard",
+   "english": "the tank's water was 17 feet deep on Monday"
+  },
+  {
+   "id": "mgsm-rev2/162#1",
+   "kind": "shard",
+   "english": "total fish Anakin and Locsin caught"
+  },
+  {
+   "id": "mgsm-rev2/162#2",
+   "kind": "shard",
+   "english": "Anakin caught 10 flounder"
+  },
+  {
+   "id": "mgsm-rev2/162#3",
+   "kind": "shard",
+   "english": "Locsin caught 5 fewer flounder than Anakin"
+  },
+  {
+   "id": "mgsm-rev2/162#4",
+   "kind": "shard",
+   "english": "Anakin caught 6 sea horses"
+  },
+  {
+   "id": "mgsm-rev2/162#5",
+   "kind": "shard",
+   "english": "Locsin caught 3 fewer sea horses than Anakin"
+  },
+  {
+   "id": "mgsm-rev2/162#6",
+   "kind": "shard",
+   "english": "Anakin caught 3 clownfish"
+  },
+  {
+   "id": "mgsm-rev2/162#7",
+   "kind": "shard",
+   "english": "Locsin caught 2 more clownfish than Anakin"
+  },
+  {
+   "id": "mgsm-rev2/162#8",
+   "kind": "shard",
+   "english": "Anakin and Locsin went to the beach today"
+  },
+  {
+   "id": "mgsm-rev2/163#1",
+   "kind": "shard",
+   "english": "price of a bag of marbles after 36 months"
+  },
+  {
+   "id": "mgsm-rev2/163#2",
+   "kind": "shard",
+   "english": "the price of a bag of marbles goes up by 20% of its original price every two months"
+  },
+  {
+   "id": "mgsm-rev2/163#3",
+   "kind": "shard",
+   "english": "a bag of marbles originally costs $20"
+  },
+  {
+   "id": "mgsm-rev2/165#1",
+   "kind": "shard",
+   "english": "how much more money Jackie has hiring an accountant versus doing her own taxes"
+  },
+  {
+   "id": "mgsm-rev2/165#2",
+   "kind": "shard",
+   "english": "the accountant charges Jackie $90 to do her taxes"
+  },
+  {
+   "id": "mgsm-rev2/165#3",
+   "kind": "shard",
+   "english": "doing her own taxes leaves Jackie with 3 fewer hours of freelance work"
+  },
+  {
+   "id": "mgsm-rev2/165#4",
+   "kind": "shard",
+   "english": "Jackie loses $35 in income per missed hour of freelance work"
+  },
+  {
+   "id": "mgsm-rev2/166#1",
+   "kind": "shard",
+   "english": "money Elvira has left for clothing"
+  },
+  {
+   "id": "mgsm-rev2/166#2",
+   "kind": "shard",
+   "english": "Elvira's budget is €1500"
+  },
+  {
+   "id": "mgsm-rev2/166#3",
+   "kind": "shard",
+   "english": "Elvira picks a €1090 computer at a computer store"
+  },
+  {
+   "id": "mgsm-rev2/166#4",
+   "kind": "shard",
+   "english": "Elvira also gets a scanner for €157"
+  },
+  {
+   "id": "mgsm-rev2/166#5",
+   "kind": "shard",
+   "english": "Elvira also gets a CD burner for €74"
+  },
+  {
+   "id": "mgsm-rev2/166#6",
+   "kind": "shard",
+   "english": "Elvira also gets a printer for €102"
+  },
+  {
+   "id": "mgsm-rev2/166#7",
+   "kind": "shard",
+   "english": "Elvira's computer comes with a screen, keyboard and mouse"
+  },
+  {
+   "id": "mgsm-rev2/166#8",
+   "kind": "shard",
+   "english": "Elvira's whole family chipped in for the budget"
+  },
+  {
+   "id": "mgsm-rev2/166#9",
+   "kind": "shard",
+   "english": "Elvira chose a new computer with lots of accessories as a 30th birthday gift"
+  },
+  {
+   "id": "mgsm-rev2/166#10",
+   "kind": "shard",
+   "english": "Elvira thinks there'll be enough left to buy a garment"
+  },
+  {
+   "id": "mgsm-rev2/169#1",
+   "kind": "shard",
+   "english": "how much money Jimmy has"
+  },
+  {
+   "id": "mgsm-rev2/169#2",
+   "kind": "shard",
+   "english": "Jimmy has $2 more than twice what Ethel has"
+  },
+  {
+   "id": "mgsm-rev2/169#3",
+   "kind": "shard",
+   "english": "Ethel has $8"
+  },
+  {
+   "id": "mgsm-rev2/170#1",
+   "kind": "shard",
+   "english": "how many miles Pancho walks in a week"
+  },
+  {
+   "id": "mgsm-rev2/170#2",
+   "kind": "shard",
+   "english": "Pancho usually walks 20 miles a day"
+  },
+  {
+   "id": "mgsm-rev2/170#3",
+   "kind": "shard",
+   "english": "weekends are the exception, when Pancho walks 10 miles"
+  }
+ ]
+}

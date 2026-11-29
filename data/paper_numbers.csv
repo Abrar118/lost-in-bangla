@@ -1,0 +1,7 @@
+model,setting,metric,value,table,page
+Llama-3.1-8B-Instruct,FULL,average_performance_P_percent,63.9,Table 1 (Math column),ICLR PDF p.7 (docs/original-paper); arXiv latest PDF p.8
+Llama-3.1-8B-Instruct,CONCAT,average_performance_P_percent,62.6,Table 1 (Math column),ICLR PDF p.7 (docs/original-paper); arXiv latest PDF p.8
+Llama-3.1-8B-Instruct,SHARDED,average_performance_P_percent,37.4,Table 1 (Math column),ICLR PDF p.7 (docs/original-paper); arXiv latest PDF p.8
+Phi-4,FULL,average_performance_P_percent,89.2,Table 1 (Math column),ICLR PDF p.7 (docs/original-paper); arXiv latest PDF p.8
+Phi-4,CONCAT,average_performance_P_percent,90.4,Table 1 (Math column),ICLR PDF p.7 (docs/original-paper); arXiv latest PDF p.8
+Phi-4,SHARDED,average_performance_P_percent,52.5,Table 1 (Math column),ICLR PDF p.7 (docs/original-paper); arXiv latest PDF p.8

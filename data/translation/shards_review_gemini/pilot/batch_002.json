@@ -1,0 +1,118 @@
+{
+ "reviewer": {
+  "model": "Gemini 4 Neon",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/112",
+   "verdict": "fix",
+   "issues": [
+    "Shard 4 introduces the undefined term \"segment\" (\"2 liters per segment\"), which could be confused with the 20-foot interval in shard 3 and is redundant with shard 5."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/115",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/117",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/130",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/140",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/143",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/153",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/155",
+   "verdict": "fix",
+   "issues": [
+    "Shard 4 omits \"each day\", making it ambiguous whether Kimo has three 1-hour classes per day or three in total across Monday, Wednesday, and Friday.",
+    "Shard 6 omits \"each day\", making it ambiguous whether Kimo has two 2-hour classes per day or two in total across Tuesday and Thursday."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/156",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/164",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/180",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/194",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/195",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/196",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/199",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/206",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/208",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/217",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/218",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/219",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/222",
+   "verdict": "fix",
+   "issues": [
+    "Shard 5 (\"the water was used for the garden\") appears after shard 4 with an ambiguous referent (\"the water\"), which could mislead a model into thinking the collected rainwater was used rather than the 90 liters from shard 3."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/233",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/241",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/242",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/243",
+   "verdict": "ok"
+  }
+ ]
+}

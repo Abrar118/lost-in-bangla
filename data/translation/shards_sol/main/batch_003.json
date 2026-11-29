@@ -1,0 +1,126 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/51",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Lloyd's egg earnings per week"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Lloyd sells the eggs for $2 per dozen"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Lloyd's chickens lay 252 eggs per day"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Lloyd has an egg farm"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/52",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Tom's return sailing time"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Tom travels back at 6 mph"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Tom sails out from 1 to 4 PM"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Tom's ship can travel at 10 miles per hour"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/53",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many toys Uriah needs to remove from his book bag"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Uriah needs to take 15 pounds out of his book bag"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Uriah is taking out 30 comic books"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Uriah's toys weigh 1/2 pound each"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Uriah's comic books weigh 1/4 pound each"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Uriah's book bag is getting too heavy for him"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/56",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many bags Jean can fill with lollipops"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Jean wants to pack the remaining lollipops 2 per bag"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Jean eats 2 of the lollipops"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Jean starts with 30 lollipops"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/57",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many times Peter can go to the movies this week"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Peter has $42 for the week"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Peter always gets a $7 movie ticket"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Peter always gets $7 popcorn when he goes to the movies"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Peter plans to go to the movies this week"
+        }
+      ]
+    }
+  ]
+}

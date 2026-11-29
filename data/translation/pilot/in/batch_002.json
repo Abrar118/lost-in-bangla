@@ -1,0 +1,495 @@
+{
+ "set": "pilot",
+ "items": [
+  {
+   "id": "mgsm-rev2/110#1",
+   "kind": "shard",
+   "english": "total gas cost after cashback"
+  },
+  {
+   "id": "mgsm-rev2/110#2",
+   "kind": "shard",
+   "english": "the customer buys 10 gallons of gas"
+  },
+  {
+   "id": "mgsm-rev2/110#3",
+   "kind": "shard",
+   "english": "the local gas station sells gas for $3.00 a gallon"
+  },
+  {
+   "id": "mgsm-rev2/110#4",
+   "kind": "shard",
+   "english": "an app company offers $0.20 cashback per gallon if you fill up at that local gas station"
+  },
+  {
+   "id": "mgsm-rev2/111#1",
+   "kind": "shard",
+   "english": "average number of fruit roll-ups Marcell and Beatrice ate"
+  },
+  {
+   "id": "mgsm-rev2/111#2",
+   "kind": "shard",
+   "english": "Marcell and Beatrice each ate all their fruit roll-ups"
+  },
+  {
+   "id": "mgsm-rev2/111#3",
+   "kind": "shard",
+   "english": "Beatrice's unrolled fruit roll-ups were 2 roll-ups wide"
+  },
+  {
+   "id": "mgsm-rev2/111#4",
+   "kind": "shard",
+   "english": "Beatrice's unrolled fruit roll-ups were 24 roll-ups long"
+  },
+  {
+   "id": "mgsm-rev2/111#5",
+   "kind": "shard",
+   "english": "Marcell's unrolled fruit roll-ups were 3 roll-ups wide"
+  },
+  {
+   "id": "mgsm-rev2/111#6",
+   "kind": "shard",
+   "english": "Marcell's unrolled fruit roll-ups were 14 roll-ups long"
+  },
+  {
+   "id": "mgsm-rev2/111#7",
+   "kind": "shard",
+   "english": "Marcell and Beatrice were competing to see who could eat the most fruit roll-ups"
+  },
+  {
+   "id": "mgsm-rev2/111#8",
+   "kind": "shard",
+   "english": "Marcell and Beatrice unrolled as many fruit roll-ups as they could find"
+  },
+  {
+   "id": "mgsm-rev2/111#9",
+   "kind": "shard",
+   "english": "someone made a mistake with the unrolled fruit roll-ups"
+  },
+  {
+   "id": "mgsm-rev2/112#1",
+   "kind": "shard",
+   "english": "how much water Julia's boat took on by the time Julia reached shore"
+  },
+  {
+   "id": "mgsm-rev2/112#2",
+   "kind": "shard",
+   "english": "Julia's boat took on 2 liters of water for every 10 feet Julia rowed back toward shore"
+  },
+  {
+   "id": "mgsm-rev2/112#3",
+   "kind": "shard",
+   "english": "it took Julia 16 seconds to row 20 feet"
+  },
+  {
+   "id": "mgsm-rev2/112#4",
+   "kind": "shard",
+   "english": "the shore was 64 seconds away for Julia"
+  },
+  {
+   "id": "mgsm-rev2/112#5",
+   "kind": "shard",
+   "english": "Julia's boat sprang a leak while she was out on the lake"
+  },
+  {
+   "id": "mgsm-rev2/115#1",
+   "kind": "shard",
+   "english": "how many ducks are visible in Jamal's photo of the ducks at the zoo"
+  },
+  {
+   "id": "mgsm-rev2/115#2",
+   "kind": "shard",
+   "english": "the max number of photos Brittany's phone can hold is 50 times more than the number of birds in Jamal's photo of the ducks at the zoo"
+  },
+  {
+   "id": "mgsm-rev2/115#3",
+   "kind": "shard",
+   "english": "Jamal's phone can hold 6 times more photos than Brittany's phone can"
+  },
+  {
+   "id": "mgsm-rev2/115#4",
+   "kind": "shard",
+   "english": "Jamal's phone can hold 1800 photos"
+  },
+  {
+   "id": "mgsm-rev2/117#1",
+   "kind": "shard",
+   "english": "calculate teaspoons of sugar used"
+  },
+  {
+   "id": "mgsm-rev2/117#2",
+   "kind": "shard",
+   "english": "The total amount of sugar and water used is 120"
+  },
+  {
+   "id": "mgsm-rev2/117#3",
+   "kind": "shard",
+   "english": "The ratio of sugar to water is 7:13"
+  },
+  {
+   "id": "mgsm-rev2/130#1",
+   "kind": "shard",
+   "english": "hospital profit from patient visits"
+  },
+  {
+   "id": "mgsm-rev2/130#2",
+   "kind": "shard",
+   "english": "the hospital charges patients $200 an hour"
+  },
+  {
+   "id": "mgsm-rev2/130#3",
+   "kind": "shard",
+   "english": "the doctors charge the hospital $150 an hour"
+  },
+  {
+   "id": "mgsm-rev2/130#4",
+   "kind": "shard",
+   "english": "each patient is seen for an average of 24 minutes"
+  },
+  {
+   "id": "mgsm-rev2/130#5",
+   "kind": "shard",
+   "english": "the hospital sees 500 people a day"
+  },
+  {
+   "id": "mgsm-rev2/140#1",
+   "kind": "shard",
+   "english": "calculate number of pink gumballs"
+  },
+  {
+   "id": "mgsm-rev2/140#2",
+   "kind": "shard",
+   "english": "The number of pink gumballs is 22 more than four times the number of blue gumballs"
+  },
+  {
+   "id": "mgsm-rev2/140#3",
+   "kind": "shard",
+   "english": "There are 12 blue gumballs"
+  },
+  {
+   "id": "mgsm-rev2/143#1",
+   "kind": "shard",
+   "english": "Jordan's earnings in one week if he worked during his video game time instead"
+  },
+  {
+   "id": "mgsm-rev2/143#2",
+   "kind": "shard",
+   "english": "Jordan earns $10 an hour at his part-time job"
+  },
+  {
+   "id": "mgsm-rev2/143#3",
+   "kind": "shard",
+   "english": "Jordan plays video games for 2 hours every day"
+  },
+  {
+   "id": "mgsm-rev2/153#1",
+   "kind": "shard",
+   "english": "calculate change for cookie purchase"
+  },
+  {
+   "id": "mgsm-rev2/153#2",
+   "kind": "shard",
+   "english": "payment amount is $10"
+  },
+  {
+   "id": "mgsm-rev2/153#3",
+   "kind": "shard",
+   "english": "quantity is 10 packs"
+  },
+  {
+   "id": "mgsm-rev2/153#4",
+   "kind": "shard",
+   "english": "each pack contains 6 cookies"
+  },
+  {
+   "id": "mgsm-rev2/153#5",
+   "kind": "shard",
+   "english": "unit price is $0.10 per cookie"
+  },
+  {
+   "id": "mgsm-rev2/155#1",
+   "kind": "shard",
+   "english": "hours Kimo spends in class in one semester"
+  },
+  {
+   "id": "mgsm-rev2/155#2",
+   "kind": "shard",
+   "english": "a semester has 16 weeks of school"
+  },
+  {
+   "id": "mgsm-rev2/155#3",
+   "kind": "shard",
+   "english": "Kimo has 3 classes each Monday, Wednesday, and Friday"
+  },
+  {
+   "id": "mgsm-rev2/155#4",
+   "kind": "shard",
+   "english": "Kimo's Monday, Wednesday, and Friday classes are 1 hour each"
+  },
+  {
+   "id": "mgsm-rev2/155#5",
+   "kind": "shard",
+   "english": "Kimo has 2 classes each Tuesday and Thursday"
+  },
+  {
+   "id": "mgsm-rev2/155#6",
+   "kind": "shard",
+   "english": "Kimo's Tuesday and Thursday classes are 2 hours each"
+  },
+  {
+   "id": "mgsm-rev2/155#7",
+   "kind": "shard",
+   "english": "Kimo is a college student"
+  },
+  {
+   "id": "mgsm-rev2/156#1",
+   "kind": "shard",
+   "english": "total length of baked goods in feet"
+  },
+  {
+   "id": "mgsm-rev2/156#2",
+   "kind": "shard",
+   "english": "The baked goods are placed end to end to calculate total length"
+  },
+  {
+   "id": "mgsm-rev2/156#3",
+   "kind": "shard",
+   "english": "There are 300 rolls"
+  },
+  {
+   "id": "mgsm-rev2/156#4",
+   "kind": "shard",
+   "english": "There are 120 chocolate croissants"
+  },
+  {
+   "id": "mgsm-rev2/156#5",
+   "kind": "shard",
+   "english": "There are 60 baguettes"
+  },
+  {
+   "id": "mgsm-rev2/156#6",
+   "kind": "shard",
+   "english": "Each roll is 4 inches long"
+  },
+  {
+   "id": "mgsm-rev2/156#7",
+   "kind": "shard",
+   "english": "Each croissant is 6 inches long"
+  },
+  {
+   "id": "mgsm-rev2/156#8",
+   "kind": "shard",
+   "english": "Each baguette is 2 feet long"
+  },
+  {
+   "id": "mgsm-rev2/164#1",
+   "kind": "shard",
+   "english": "total value of all toys"
+  },
+  {
+   "id": "mgsm-rev2/164#2",
+   "kind": "shard",
+   "english": "an action figure costs $5"
+  },
+  {
+   "id": "mgsm-rev2/164#3",
+   "kind": "shard",
+   "english": "one red car costs $4"
+  },
+  {
+   "id": "mgsm-rev2/164#4",
+   "kind": "shard",
+   "english": "the doll costs the same as 3 action figures"
+  },
+  {
+   "id": "mgsm-rev2/164#5",
+   "kind": "shard",
+   "english": "there are 5 red cars"
+  },
+  {
+   "id": "mgsm-rev2/164#6",
+   "kind": "shard",
+   "english": "there are 3 action figures"
+  },
+  {
+   "id": "mgsm-rev2/164#7",
+   "kind": "shard",
+   "english": "there is 1 doll"
+  },
+  {
+   "id": "mgsm-rev2/180#1",
+   "kind": "shard",
+   "english": "calculate total earnings for first two weeks"
+  },
+  {
+   "id": "mgsm-rev2/180#2",
+   "kind": "shard",
+   "english": "The hourly rate is $10"
+  },
+  {
+   "id": "mgsm-rev2/180#3",
+   "kind": "shard",
+   "english": "He worked 5 hours in the first week"
+  },
+  {
+   "id": "mgsm-rev2/180#4",
+   "kind": "shard",
+   "english": "He worked 8 hours in the second week"
+  },
+  {
+   "id": "mgsm-rev2/194#1",
+   "kind": "shard",
+   "english": "how many more pink than white plastic flamingos in Sue's front yard at noon Sunday"
+  },
+  {
+   "id": "mgsm-rev2/194#2",
+   "kind": "shard",
+   "english": "Friday morning the neighbors put 18 pink plastic flamingos in Sue's front yard"
+  },
+  {
+   "id": "mgsm-rev2/194#3",
+   "kind": "shard",
+   "english": "Saturday morning the neighbors took back one third of the flamingos from Sue's front yard"
+  },
+  {
+   "id": "mgsm-rev2/194#4",
+   "kind": "shard",
+   "english": "Saturday morning the neighbors painted the flamingos they took back white"
+  },
+  {
+   "id": "mgsm-rev2/194#5",
+   "kind": "shard",
+   "english": "Saturday morning the neighbors put the newly painted white flamingos back in Sue's front yard"
+  },
+  {
+   "id": "mgsm-rev2/194#6",
+   "kind": "shard",
+   "english": "Sunday morning the neighbors added another 18 pink plastic flamingos to Sue's front yard"
+  },
+  {
+   "id": "mgsm-rev2/194#7",
+   "kind": "shard",
+   "english": "the neighbors decided to prank Sue one weekend"
+  },
+  {
+   "id": "mgsm-rev2/194#8",
+   "kind": "shard",
+   "english": "Sue lives in a fun neighborhood"
+  },
+  {
+   "id": "mgsm-rev2/195#1",
+   "kind": "shard",
+   "english": "calculate change for crayon purchase"
+  },
+  {
+   "id": "mgsm-rev2/195#2",
+   "kind": "shard",
+   "english": "She is buying 5 crayons"
+  },
+  {
+   "id": "mgsm-rev2/195#3",
+   "kind": "shard",
+   "english": "Each crayon costs $2"
+  },
+  {
+   "id": "mgsm-rev2/195#4",
+   "kind": "shard",
+   "english": "She has $20 to pay with"
+  },
+  {
+   "id": "mgsm-rev2/196#1",
+   "kind": "shard",
+   "english": "cost of 8 pens"
+  },
+  {
+   "id": "mgsm-rev2/196#2",
+   "kind": "shard",
+   "english": "The price of one pen is equal to the sum of a pencil and an eraser"
+  },
+  {
+   "id": "mgsm-rev2/196#3",
+   "kind": "shard",
+   "english": "A pencil is priced at $1.20"
+  },
+  {
+   "id": "mgsm-rev2/196#4",
+   "kind": "shard",
+   "english": "An eraser is priced at $0.30"
+  },
+  {
+   "id": "mgsm-rev2/199#1",
+   "kind": "shard",
+   "english": "total pokemon cards Elaine has now"
+  },
+  {
+   "id": "mgsm-rev2/199#2",
+   "kind": "shard",
+   "english": "Elaine started with 20 Pokemon cards"
+  },
+  {
+   "id": "mgsm-rev2/199#3",
+   "kind": "shard",
+   "english": "In the first month, she collected three times her initial amount"
+  },
+  {
+   "id": "mgsm-rev2/199#4",
+   "kind": "shard",
+   "english": "In the second month, she collected 20 fewer cards than in the first month"
+  },
+  {
+   "id": "mgsm-rev2/199#5",
+   "kind": "shard",
+   "english": "In the third month, she collected twice the sum of cards collected in the first and second months"
+  },
+  {
+   "id": "mgsm-rev2/206#1",
+   "kind": "shard",
+   "english": "sixth test score Brinley needs for an average of 93"
+  },
+  {
+   "id": "mgsm-rev2/206#2",
+   "kind": "shard",
+   "english": "Mr. Bert lets students leave their lowest test score out of the average each semester"
+  },
+  {
+   "id": "mgsm-rev2/206#3",
+   "kind": "shard",
+   "english": "Mr. Bert gives 6 tests each semester"
+  },
+  {
+   "id": "mgsm-rev2/206#4",
+   "kind": "shard",
+   "english": "Brinley's first five test scores were 89, 71, 92, 100, and 86"
+  },
+  {
+   "id": "mgsm-rev2/206#5",
+   "kind": "shard",
+   "english": "Brinley is in Mr. Bert's math class"
+  },
+  {
+   "id": "mgsm-rev2/208#1",
+   "kind": "shard",
+   "english": "total weight of Joe's candy bag in grams"
+  },
+  {
+   "id": "mgsm-rev2/208#2",
+   "kind": "shard",
+   "english": "each chocolate bar weighs 40g"
+  },
+  {
+   "id": "mgsm-rev2/208#3",
+   "kind": "shard",
+   "english": "chocolate bars are twice as heavy as candied apples"
+  },
+  {
+   "id": "mgsm-rev2/208#4",
+   "kind": "shard",
+   "english": "there are 25 chocolate bars"
+  },
+  {
+   "id": "mgsm-rev2/208#5",
+   "kind": "shard",
+   "english": "there are 80 candied apples"
+  }
+ ]
+}

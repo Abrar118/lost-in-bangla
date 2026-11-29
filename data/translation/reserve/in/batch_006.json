@@ -1,0 +1,350 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/227#1",
+   "kind": "shard",
+   "english": "percent chance of a random water-type draw from James's Pokémon cards"
+  },
+  {
+   "id": "mgsm-rev2/227#2",
+   "kind": "shard",
+   "english": "round the percentage to the nearest integer"
+  },
+  {
+   "id": "mgsm-rev2/227#3",
+   "kind": "shard",
+   "english": "James starts with 40 water-type Pokémon cards"
+  },
+  {
+   "id": "mgsm-rev2/227#4",
+   "kind": "shard",
+   "english": "James loses 8 water-type Pokémon cards"
+  },
+  {
+   "id": "mgsm-rev2/227#5",
+   "kind": "shard",
+   "english": "James starts with 30 fire-type Pokémon cards"
+  },
+  {
+   "id": "mgsm-rev2/227#6",
+   "kind": "shard",
+   "english": "James starts with 20 grass-type Pokémon cards"
+  },
+  {
+   "id": "mgsm-rev2/227#7",
+   "kind": "shard",
+   "english": "James buys 14 grass-type Pokémon cards"
+  },
+  {
+   "id": "mgsm-rev2/227#8",
+   "kind": "shard",
+   "english": "James is counting his Pokémon cards"
+  },
+  {
+   "id": "mgsm-rev2/228#1",
+   "kind": "shard",
+   "english": "how much Chad still owes for his build-your-own burrito lunch"
+  },
+  {
+   "id": "mgsm-rev2/228#2",
+   "kind": "shard",
+   "english": "Chad uses a $5.00 gift card at checkout"
+  },
+  {
+   "id": "mgsm-rev2/228#3",
+   "kind": "shard",
+   "english": "the base burrito costs $6.50"
+  },
+  {
+   "id": "mgsm-rev2/228#4",
+   "kind": "shard",
+   "english": "Chad upgrades his meal for an extra $3.00"
+  },
+  {
+   "id": "mgsm-rev2/228#5",
+   "kind": "shard",
+   "english": "Chad adds extra meat for $2.00"
+  },
+  {
+   "id": "mgsm-rev2/228#6",
+   "kind": "shard",
+   "english": "Chad adds extra cheese for $1.00"
+  },
+  {
+   "id": "mgsm-rev2/228#7",
+   "kind": "shard",
+   "english": "Chad adds avocado for $1.00"
+  },
+  {
+   "id": "mgsm-rev2/228#8",
+   "kind": "shard",
+   "english": "Chad adds 2 sauces"
+  },
+  {
+   "id": "mgsm-rev2/228#9",
+   "kind": "shard",
+   "english": "the sauces cost $0.25 each"
+  },
+  {
+   "id": "mgsm-rev2/228#10",
+   "kind": "shard",
+   "english": "the meal upgrade adds chips and a drink"
+  },
+  {
+   "id": "mgsm-rev2/229#1",
+   "kind": "shard",
+   "english": "hours for Kalinda and her mom to finish the puzzle"
+  },
+  {
+   "id": "mgsm-rev2/229#2",
+   "kind": "shard",
+   "english": "the puzzle has 360 pieces"
+  },
+  {
+   "id": "mgsm-rev2/229#3",
+   "kind": "shard",
+   "english": "Kalinda normally adds 4 pieces per minute"
+  },
+  {
+   "id": "mgsm-rev2/229#4",
+   "kind": "shard",
+   "english": "Kalinda’s mom typically places half as many pieces per minute as Kalinda"
+  },
+  {
+   "id": "mgsm-rev2/231#1",
+   "kind": "shard",
+   "english": "total Mark pays for the fleet of cars"
+  },
+  {
+   "id": "mgsm-rev2/231#2",
+   "kind": "shard",
+   "english": "Mark buys 12 cars for his company"
+  },
+  {
+   "id": "mgsm-rev2/231#3",
+   "kind": "shard",
+   "english": "each car costs $20,000"
+  },
+  {
+   "id": "mgsm-rev2/231#4",
+   "kind": "shard",
+   "english": "Mark pays 10% tax on the cars"
+  },
+  {
+   "id": "mgsm-rev2/231#5",
+   "kind": "shard",
+   "english": "Mark then pays another $1000 per car for registration"
+  },
+  {
+   "id": "mgsm-rev2/232#1",
+   "kind": "shard",
+   "english": "how many shells Kylie collects on Tuesday"
+  },
+  {
+   "id": "mgsm-rev2/232#2",
+   "kind": "shard",
+   "english": "on Tuesday, Kylie collects twice as many shells as she did on Monday"
+  },
+  {
+   "id": "mgsm-rev2/232#3",
+   "kind": "shard",
+   "english": "on Monday, Kylie collects 5 more shells than Robert"
+  },
+  {
+   "id": "mgsm-rev2/232#4",
+   "kind": "shard",
+   "english": "Robert collects 20 shells on Monday"
+  },
+  {
+   "id": "mgsm-rev2/232#5",
+   "kind": "shard",
+   "english": "Kylie and Robert enjoy going to the beach to collect shells"
+  },
+  {
+   "id": "mgsm-rev2/236#1",
+   "kind": "shard",
+   "english": "how many pizzas John needs to order"
+  },
+  {
+   "id": "mgsm-rev2/236#2",
+   "kind": "shard",
+   "english": "John is ordering pizzas to share with his friends"
+  },
+  {
+   "id": "mgsm-rev2/236#3",
+   "kind": "shard",
+   "english": "John wants everyone in the group to get 4 slices each"
+  },
+  {
+   "id": "mgsm-rev2/236#4",
+   "kind": "shard",
+   "english": "there are 20 friends in the group, including John"
+  },
+  {
+   "id": "mgsm-rev2/236#5",
+   "kind": "shard",
+   "english": "pizzas are only sold sliced into 8 portions each"
+  },
+  {
+   "id": "mgsm-rev2/237#1",
+   "kind": "shard",
+   "english": "total pens Ram gets to have"
+  },
+  {
+   "id": "mgsm-rev2/237#2",
+   "kind": "shard",
+   "english": "Ram buys 25 pens"
+  },
+  {
+   "id": "mgsm-rev2/237#3",
+   "kind": "shard",
+   "english": "Ram can mix the ink from five empty pens to make one full pen"
+  },
+  {
+   "id": "mgsm-rev2/237#4",
+   "kind": "shard",
+   "english": "Ram uses the pens to make new ones when the ink runs low"
+  },
+  {
+   "id": "mgsm-rev2/237#5",
+   "kind": "shard",
+   "english": "Ram found that making pens this way saves him money"
+  },
+  {
+   "id": "mgsm-rev2/237#6",
+   "kind": "shard",
+   "english": "Ram uses a lot of pens"
+  },
+  {
+   "id": "mgsm-rev2/240#1",
+   "kind": "shard",
+   "english": "number of students who left through exit C"
+  },
+  {
+   "id": "mgsm-rev2/240#2",
+   "kind": "shard",
+   "english": "the rest of the students went out through exit C"
+  },
+  {
+   "id": "mgsm-rev2/240#3",
+   "kind": "shard",
+   "english": "3/5 of the students remaining after exit A went out through exit B"
+  },
+  {
+   "id": "mgsm-rev2/240#4",
+   "kind": "shard",
+   "english": "after a meeting, 30% of the students went out of the building through exit A"
+  },
+  {
+   "id": "mgsm-rev2/240#5",
+   "kind": "shard",
+   "english": "there were 1000 students in the school hall"
+  },
+  {
+   "id": "mgsm-rev2/240#6",
+   "kind": "shard",
+   "english": "the school hall's entrances also served as exits"
+  },
+  {
+   "id": "mgsm-rev2/240#7",
+   "kind": "shard",
+   "english": "the school hall had 3 entrances, A, B, and C"
+  },
+  {
+   "id": "mgsm-rev2/244#1",
+   "kind": "shard",
+   "english": "minutes Jason has left this month"
+  },
+  {
+   "id": "mgsm-rev2/244#2",
+   "kind": "shard",
+   "english": "Jason's phone plan gives him 1000 minutes per month"
+  },
+  {
+   "id": "mgsm-rev2/244#3",
+   "kind": "shard",
+   "english": "Jason has a 15-minute call with his boss every day"
+  },
+  {
+   "id": "mgsm-rev2/244#4",
+   "kind": "shard",
+   "english": "Jason spent an extra 300 minutes on calls to other people this month"
+  },
+  {
+   "id": "mgsm-rev2/244#5",
+   "kind": "shard",
+   "english": "this month has 30 days"
+  },
+  {
+   "id": "mgsm-rev2/246#1",
+   "kind": "shard",
+   "english": "fish count in each aquarium"
+  },
+  {
+   "id": "mgsm-rev2/246#2",
+   "kind": "shard",
+   "english": "the difference between the two aquariums' snail counts is twice the number of fish in both aquariums"
+  },
+  {
+   "id": "mgsm-rev2/246#3",
+   "kind": "shard",
+   "english": "both aquariums have the same number of fish"
+  },
+  {
+   "id": "mgsm-rev2/246#4",
+   "kind": "shard",
+   "english": "one aquarium has 4 snails"
+  },
+  {
+   "id": "mgsm-rev2/246#5",
+   "kind": "shard",
+   "english": "the other aquarium has 32 snails"
+  },
+  {
+   "id": "mgsm-rev2/247#1",
+   "kind": "shard",
+   "english": "total Jean paid for makeup"
+  },
+  {
+   "id": "mgsm-rev2/247#2",
+   "kind": "shard",
+   "english": "Jean's makeup artist charges her $250 an hour"
+  },
+  {
+   "id": "mgsm-rev2/247#3",
+   "kind": "shard",
+   "english": "Jean's makeup takes 6 hours to do each day she gets it done"
+  },
+  {
+   "id": "mgsm-rev2/247#4",
+   "kind": "shard",
+   "english": "Jean needs her makeup done 4 times a week"
+  },
+  {
+   "id": "mgsm-rev2/247#5",
+   "kind": "shard",
+   "english": "the movie takes 5 weeks to finish"
+  },
+  {
+   "id": "mgsm-rev2/247#6",
+   "kind": "shard",
+   "english": "after the movie is done, the makeup artist gives Jean a 10% discount because of how much work was done"
+  },
+  {
+   "id": "mgsm-rev2/247#7",
+   "kind": "shard",
+   "english": "Jean needs very expensive makeup for a movie she's in"
+  },
+  {
+   "id": "instruction#system",
+   "kind": "instruction",
+   "english": "As an expert problem solver solve step by step the following mathematical questions."
+  },
+  {
+   "id": "instruction#qa_template",
+   "kind": "instruction",
+   "english": "Q: [[QUESTION]]\nA:"
+  }
+ ]
+}

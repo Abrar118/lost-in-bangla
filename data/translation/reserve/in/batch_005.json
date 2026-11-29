@@ -1,0 +1,485 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/172#1",
+   "kind": "shard",
+   "english": "total legs Jake sees"
+  },
+  {
+   "id": "mgsm-rev2/172#2",
+   "kind": "shard",
+   "english": "Jake sees 80 spiders"
+  },
+  {
+   "id": "mgsm-rev2/172#3",
+   "kind": "shard",
+   "english": "each spider has 8 legs"
+  },
+  {
+   "id": "mgsm-rev2/172#4",
+   "kind": "shard",
+   "english": "Jake sees 90 insects"
+  },
+  {
+   "id": "mgsm-rev2/172#5",
+   "kind": "shard",
+   "english": "each insect has 6 legs"
+  },
+  {
+   "id": "mgsm-rev2/172#6",
+   "kind": "shard",
+   "english": "Jake sees 3 rare mutant invertebrates"
+  },
+  {
+   "id": "mgsm-rev2/172#7",
+   "kind": "shard",
+   "english": "each rare mutant invertebrate has 10 legs"
+  },
+  {
+   "id": "mgsm-rev2/172#8",
+   "kind": "shard",
+   "english": "Jake's walking through the Museum of Entomology"
+  },
+  {
+   "id": "mgsm-rev2/174#1",
+   "kind": "shard",
+   "english": "how much Jessica pays on all her debts in a year"
+  },
+  {
+   "id": "mgsm-rev2/174#2",
+   "kind": "shard",
+   "english": "Jessica wants to pay 50% more than the minimum"
+  },
+  {
+   "id": "mgsm-rev2/174#3",
+   "kind": "shard",
+   "english": "the minimum on Jessica's student loans is $300 a month"
+  },
+  {
+   "id": "mgsm-rev2/174#4",
+   "kind": "shard",
+   "english": "Jessica's credit card minimum is $200 a month"
+  },
+  {
+   "id": "mgsm-rev2/174#5",
+   "kind": "shard",
+   "english": "Jessica's mortgage minimum is $500 a month"
+  },
+  {
+   "id": "mgsm-rev2/174#6",
+   "kind": "shard",
+   "english": "Jessica is figuring out what to pay on all her debts each month"
+  },
+  {
+   "id": "mgsm-rev2/175#1",
+   "kind": "shard",
+   "english": "minutes for Billy to finish prepping the potatoes"
+  },
+  {
+   "id": "mgsm-rev2/175#2",
+   "kind": "shard",
+   "english": "Billy has 60 potatoes to prep because it's a big barbecue"
+  },
+  {
+   "id": "mgsm-rev2/175#3",
+   "kind": "shard",
+   "english": "Billy takes about a minute and a half to peel a potato"
+  },
+  {
+   "id": "mgsm-rev2/175#4",
+   "kind": "shard",
+   "english": "Billy takes only about 5 seconds to cut up a potato"
+  },
+  {
+   "id": "mgsm-rev2/175#5",
+   "kind": "shard",
+   "english": "peeling and cutting takes Billy about the same amount of time for each potato"
+  },
+  {
+   "id": "mgsm-rev2/175#6",
+   "kind": "shard",
+   "english": "Billy's prep time per potato is consistent because the potatoes are roughly the same size"
+  },
+  {
+   "id": "mgsm-rev2/175#7",
+   "kind": "shard",
+   "english": "Billy's peeling and cutting the potatoes to make potato salad"
+  },
+  {
+   "id": "mgsm-rev2/175#8",
+   "kind": "shard",
+   "english": "the potato salad is for Billy's big family reunion barbecue"
+  },
+  {
+   "id": "mgsm-rev2/178#1",
+   "kind": "shard",
+   "english": "Zaid’s money left after expenses and donations"
+  },
+  {
+   "id": "mgsm-rev2/178#2",
+   "kind": "shard",
+   "english": "Zaid earns $6000 per month"
+  },
+  {
+   "id": "mgsm-rev2/178#3",
+   "kind": "shard",
+   "english": "Zaid spends 1/4 of his salary on rent"
+  },
+  {
+   "id": "mgsm-rev2/178#4",
+   "kind": "shard",
+   "english": "Zaid spends 1/3 of his salary on car fuel"
+  },
+  {
+   "id": "mgsm-rev2/178#5",
+   "kind": "shard",
+   "english": "Zaid gives half of what’s left after rent and car fuel to his favorite charity"
+  },
+  {
+   "id": "mgsm-rev2/178#6",
+   "kind": "shard",
+   "english": "Zaid gives his daughter $200 for her regular expenses"
+  },
+  {
+   "id": "mgsm-rev2/178#7",
+   "kind": "shard",
+   "english": "Zaid gives his wife $700 to budget for groceries and other household goods"
+  },
+  {
+   "id": "mgsm-rev2/185#1",
+   "kind": "shard",
+   "english": "Jerry’s die-roll probability difference as a percentage"
+  },
+  {
+   "id": "mgsm-rev2/185#2",
+   "kind": "shard",
+   "english": "Jerry wants the probability of rolling a number greater than 3"
+  },
+  {
+   "id": "mgsm-rev2/185#3",
+   "kind": "shard",
+   "english": "Jerry is comparing against the probability of rolling two even numbers in a row"
+  },
+  {
+   "id": "mgsm-rev2/185#4",
+   "kind": "shard",
+   "english": "Jerry is rolling a six-sided die"
+  },
+  {
+   "id": "mgsm-rev2/186#1",
+   "kind": "shard",
+   "english": "total apples Jenna and her mom picked"
+  },
+  {
+   "id": "mgsm-rev2/186#2",
+   "kind": "shard",
+   "english": "Jenna picked half as many apples as her mom"
+  },
+  {
+   "id": "mgsm-rev2/186#3",
+   "kind": "shard",
+   "english": "Jenna’s mom picked 20 apples"
+  },
+  {
+   "id": "mgsm-rev2/186#4",
+   "kind": "shard",
+   "english": "Jenna and her mom picked the apples from their apple farm"
+  },
+  {
+   "id": "mgsm-rev2/191#1",
+   "kind": "shard",
+   "english": "how many peaches John collects"
+  },
+  {
+   "id": "mgsm-rev2/191#2",
+   "kind": "shard",
+   "english": "John can collect 2 peaches a minute"
+  },
+  {
+   "id": "mgsm-rev2/191#3",
+   "kind": "shard",
+   "english": "John collects peaches for 3 hours"
+  },
+  {
+   "id": "mgsm-rev2/192#1",
+   "kind": "shard",
+   "english": "pounds of insects the duck flock needs per day"
+  },
+  {
+   "id": "mgsm-rev2/192#2",
+   "kind": "shard",
+   "english": "Ducks need to eat 3.5 pounds of insects each week to survive"
+  },
+  {
+   "id": "mgsm-rev2/192#3",
+   "kind": "shard",
+   "english": "there are ten ducks in the flock"
+  },
+  {
+   "id": "mgsm-rev2/193#1",
+   "kind": "shard",
+   "english": "how many trees Tom has left"
+  },
+  {
+   "id": "mgsm-rev2/193#2",
+   "kind": "shard",
+   "english": "after 10 years, 30% of Tom's trees die"
+  },
+  {
+   "id": "mgsm-rev2/193#3",
+   "kind": "shard",
+   "english": "Tom starts with 50 trees"
+  },
+  {
+   "id": "mgsm-rev2/193#4",
+   "kind": "shard",
+   "english": "Tom plants 10 trees a year"
+  },
+  {
+   "id": "mgsm-rev2/193#5",
+   "kind": "shard",
+   "english": "Tom chops down 2 trees every year"
+  },
+  {
+   "id": "mgsm-rev2/197#1",
+   "kind": "shard",
+   "english": "how many pounds of carrots go unused"
+  },
+  {
+   "id": "mgsm-rev2/197#2",
+   "kind": "shard",
+   "english": "there are 200 pounds of carrots to hand out"
+  },
+  {
+   "id": "mgsm-rev2/197#3",
+   "kind": "shard",
+   "english": "the carrots are going to 40 restaurants in one city"
+  },
+  {
+   "id": "mgsm-rev2/197#4",
+   "kind": "shard",
+   "english": "each restaurant gets 2 pounds of carrots"
+  },
+  {
+   "id": "mgsm-rev2/203#1",
+   "kind": "shard",
+   "english": "barrels of wine Josie's farm produces per year"
+  },
+  {
+   "id": "mgsm-rev2/203#2",
+   "kind": "shard",
+   "english": "each ton of grapes makes 2 barrels of wine"
+  },
+  {
+   "id": "mgsm-rev2/203#3",
+   "kind": "shard",
+   "english": "each acre of Josie's farm produces 5 tons of grapes per year"
+  },
+  {
+   "id": "mgsm-rev2/203#4",
+   "kind": "shard",
+   "english": "Josie's farm is 10 acres"
+  },
+  {
+   "id": "mgsm-rev2/203#5",
+   "kind": "shard",
+   "english": "Josie grows grapes on her farm"
+  },
+  {
+   "id": "mgsm-rev2/204#1",
+   "kind": "shard",
+   "english": "how many slices of cheese Carl used this week"
+  },
+  {
+   "id": "mgsm-rev2/204#2",
+   "kind": "shard",
+   "english": "Carl used 2 slices of cheese per sandwich"
+  },
+  {
+   "id": "mgsm-rev2/204#3",
+   "kind": "shard",
+   "english": "Carl had a sandwich for lunch every day this week"
+  },
+  {
+   "id": "mgsm-rev2/204#4",
+   "kind": "shard",
+   "english": "Carl used one more slice of cheese per omelet than per sandwich"
+  },
+  {
+   "id": "mgsm-rev2/204#5",
+   "kind": "shard",
+   "english": "Carl had cheese and egg omelets for breakfast on 3 days this week"
+  },
+  {
+   "id": "mgsm-rev2/204#6",
+   "kind": "shard",
+   "english": "Carl used 8 slices of cheese in the macaroni and cheese"
+  },
+  {
+   "id": "mgsm-rev2/204#7",
+   "kind": "shard",
+   "english": "Carl made a big dish of macaroni and cheese to last several dinners this week"
+  },
+  {
+   "id": "mgsm-rev2/204#8",
+   "kind": "shard",
+   "english": "cheese is Carl's favorite food"
+  },
+  {
+   "id": "mgsm-rev2/209#1",
+   "kind": "shard",
+   "english": "total cakes Rose bought over all three days"
+  },
+  {
+   "id": "mgsm-rev2/209#2",
+   "kind": "shard",
+   "english": "Rose bought 4 cakes on Monday"
+  },
+  {
+   "id": "mgsm-rev2/209#3",
+   "kind": "shard",
+   "english": "Rose bought three times as many cakes on Tuesday as on Monday"
+  },
+  {
+   "id": "mgsm-rev2/209#4",
+   "kind": "shard",
+   "english": "Rose bought 5 times as many cakes on Wednesday as on Tuesday"
+  },
+  {
+   "id": "mgsm-rev2/209#5",
+   "kind": "shard",
+   "english": "Rose went to a store on Monday"
+  },
+  {
+   "id": "mgsm-rev2/209#6",
+   "kind": "shard",
+   "english": "Rose went to a different store on Tuesday"
+  },
+  {
+   "id": "mgsm-rev2/209#7",
+   "kind": "shard",
+   "english": "Rose went to another store on Wednesday"
+  },
+  {
+   "id": "mgsm-rev2/211#1",
+   "kind": "shard",
+   "english": "lawn mowings Sara needs to afford the jacket and shoes"
+  },
+  {
+   "id": "mgsm-rev2/211#2",
+   "kind": "shard",
+   "english": "Sara's parents pay her $4 each time she mows the lawn"
+  },
+  {
+   "id": "mgsm-rev2/211#3",
+   "kind": "shard",
+   "english": "the new jacket Sara wants costs $30"
+  },
+  {
+   "id": "mgsm-rev2/211#4",
+   "kind": "shard",
+   "english": "each pair of shoes costs $20"
+  },
+  {
+   "id": "mgsm-rev2/211#5",
+   "kind": "shard",
+   "english": "Sara wants to buy herself 2 pairs of shoes"
+  },
+  {
+   "id": "mgsm-rev2/211#6",
+   "kind": "shard",
+   "english": "Sara earns $5 each time she babysits the neighbor's kids"
+  },
+  {
+   "id": "mgsm-rev2/211#7",
+   "kind": "shard",
+   "english": "Sara babysits the neighbor's kids 4 times"
+  },
+  {
+   "id": "mgsm-rev2/211#8",
+   "kind": "shard",
+   "english": "Sara had $10 saved before she started babysitting"
+  },
+  {
+   "id": "mgsm-rev2/211#9",
+   "kind": "shard",
+   "english": "Sara wants to buy herself a new jacket"
+  },
+  {
+   "id": "mgsm-rev2/214#1",
+   "kind": "shard",
+   "english": "customers Sloane counted at the dollar store on the third day"
+  },
+  {
+   "id": "mgsm-rev2/214#2",
+   "kind": "shard",
+   "english": "the total number of dollar store customers by the third day was 500"
+  },
+  {
+   "id": "mgsm-rev2/214#3",
+   "kind": "shard",
+   "english": "on the second day, Sloane counted 50 more dollar store customers than on the first day"
+  },
+  {
+   "id": "mgsm-rev2/214#4",
+   "kind": "shard",
+   "english": "on the first day, Sloane counted 100 customers entering the dollar store"
+  },
+  {
+   "id": "mgsm-rev2/221#1",
+   "kind": "shard",
+   "english": "total minutes Carmen spent playing crossword and sudoku over the weekend"
+  },
+  {
+   "id": "mgsm-rev2/221#2",
+   "kind": "shard",
+   "english": "Carmen solved 3 crossword puzzles over the weekend"
+  },
+  {
+   "id": "mgsm-rev2/221#3",
+   "kind": "shard",
+   "english": "Carmen takes 10 minutes per crossword puzzle"
+  },
+  {
+   "id": "mgsm-rev2/221#4",
+   "kind": "shard",
+   "english": "Carmen solved 8 sudoku puzzles over the weekend"
+  },
+  {
+   "id": "mgsm-rev2/221#5",
+   "kind": "shard",
+   "english": "Carmen takes 5 minutes per sudoku puzzle"
+  },
+  {
+   "id": "mgsm-rev2/225#1",
+   "kind": "shard",
+   "english": "total cost of Carlos's and Benji's rentals"
+  },
+  {
+   "id": "mgsm-rev2/225#2",
+   "kind": "shard",
+   "english": "Carlos rents a canoe for $30 an hour"
+  },
+  {
+   "id": "mgsm-rev2/225#3",
+   "kind": "shard",
+   "english": "Carlos uses the canoe for 3 hours"
+  },
+  {
+   "id": "mgsm-rev2/225#4",
+   "kind": "shard",
+   "english": "Benji rents a banana boat raft for $18 an hour"
+  },
+  {
+   "id": "mgsm-rev2/225#5",
+   "kind": "shard",
+   "english": "Benji uses the banana boat raft for 5 hours"
+  },
+  {
+   "id": "mgsm-rev2/225#6",
+   "kind": "shard",
+   "english": "Carlos and Benji are at the beach"
+  }
+ ]
+}

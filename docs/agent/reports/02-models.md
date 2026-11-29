@@ -136,7 +136,7 @@ One at a time (no parallel) takes about 1.8 to 2 times as long. For 200 problems
 
 ## 7. Decisions
 
-**Frozen by the user on 2026-11-29: items 1 and 2 below, plus Gemma 4 12B with thinking off.** Item 3 follows from them. Item 4 is still open.
+**Frozen by the user on 2026-11-29: items 1 and 2 below, plus Gemma 4 12B with thinking off.** Item 3 follows from them. Item 4: the user confirmed on 2026-11-29 that it fits (about 2 months available).
 
 1. **5 SHARDED runs** (decided by the user, 2026-11-29). If time allows later, `--runs 10` adds runs 6 to 10 and wastes nothing. About +29 to +66 hours with parallel, so the team should decide before looking at results.
 2. **gpt-oss reasoning level: medium** (user's rule: stay at medium unless high clearly helps). A check on the first 60 upstream math problems (English, one run at high, two at medium; the answer is the last number in the reply, a rough check): medium got 50 and 47 right, high got 52. High used 2.6 times as many tokens (1,238 against 473 on average). The two medium runs differ from each other by 3 problems, which is as large as the gap to high (2 to 5), so the gap is within chance. 60 problems can only show a large difference, so "no clear gain" is the finding, not "no difference". Bangla was not compared. `configs/config.yaml` now says medium.

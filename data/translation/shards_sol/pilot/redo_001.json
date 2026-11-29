@@ -1,0 +1,54 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/33",
+      "shards": [
+        {"shard_id": 1, "shard": "John's dog care hours per week"},
+        {"shard_id": 2, "shard": "John takes care of 10 dogs"},
+        {"shard_id": 3, "shard": "each dog takes 0.5 hours a day to walk and do its business"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/49",
+      "shards": [
+        {"shard_id": 1, "shard": "how many wire pieces Tracy got"},
+        {"shard_id": 2, "shard": "Tracy's wire was 4 feet long"},
+        {"shard_id": 3, "shard": "Tracy's wire was cut into pieces 6 inches long"},
+        {"shard_id": 4, "shard": "Tracy used the wire to support tomato plants in the garden"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/94",
+      "shards": [
+        {"shard_id": 1, "shard": "Gerald's 400-meter hurdles time in seconds after changing his diet"},
+        {"shard_id": 2, "shard": "Lee runs the 400-meter hurdles in 38 seconds"},
+        {"shard_id": 3, "shard": "Lee used to run the 400-meter hurdles two seconds faster than Gerald"},
+        {"shard_id": 4, "shard": "Gerald's diet change improved his speed by 10%"}
+      ],
+      "note": "The question gives Lee's time in the present tense and the two-second gap in the past. It doesn't say whether the 38 seconds was also Lee's time when that gap applied."
+    },
+    {
+      "id": "mgsm-rev2/104",
+      "shards": [
+        {"shard_id": 1, "shard": "minutes for the fog bank to cover the whole city"},
+        {"shard_id": 2, "shard": "the fog bank takes 10 minutes to cover every 3 miles of the city"},
+        {"shard_id": 3, "shard": "the city is 42 miles across from the oceanfront to the opposite inland edge"},
+        {"shard_id": 4, "shard": "the fog bank rolls in from the ocean"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/110",
+      "shards": [
+        {"shard_id": 1, "shard": "total gas cost after cashback"},
+        {"shard_id": 2, "shard": "the customer buys 10 gallons of gas"},
+        {"shard_id": 3, "shard": "the local gas station sells gas for $3.00 a gallon"},
+        {"shard_id": 4, "shard": "an app company offers $0.20 cashback per gallon if you fill up at that local gas station"}
+      ]
+    }
+  ]
+}

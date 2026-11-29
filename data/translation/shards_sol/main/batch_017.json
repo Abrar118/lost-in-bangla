@@ -1,0 +1,38 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/250",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many more calories Sue ate than her sister"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Sue ate 4 times as many cookies as her sister on Monday"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Sue ate twice as many cookies as her sister on Tuesday"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Sue's sister ate 5 cookies on Monday"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Sue's sister ate 13 cookies on Tuesday"
+        },
+        {
+          "shard_id": 6,
+          "shard": "1 cookie has 200 calories"
+        }
+      ]
+    }
+  ]
+}

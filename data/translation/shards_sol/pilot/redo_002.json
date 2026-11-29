@@ -1,0 +1,61 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/111",
+      "shards": [
+        {"shard_id": 1, "shard": "average number of fruit roll-ups Marcell and Beatrice ate"},
+        {"shard_id": 2, "shard": "Marcell and Beatrice each ate all their fruit roll-ups"},
+        {"shard_id": 3, "shard": "Beatrice's unrolled fruit roll-ups were 2 roll-ups wide"},
+        {"shard_id": 4, "shard": "Beatrice's unrolled fruit roll-ups were 24 roll-ups long"},
+        {"shard_id": 5, "shard": "Marcell's unrolled fruit roll-ups were 3 roll-ups wide"},
+        {"shard_id": 6, "shard": "Marcell's unrolled fruit roll-ups were 14 roll-ups long"},
+        {"shard_id": 7, "shard": "Marcell and Beatrice were competing to see who could eat the most fruit roll-ups"},
+        {"shard_id": 8, "shard": "Marcell and Beatrice unrolled as many fruit roll-ups as they could find"},
+        {"shard_id": 9, "shard": "someone made a mistake with the unrolled fruit roll-ups"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/112",
+      "shards": [
+        {"shard_id": 1, "shard": "how much water Julia's boat took on by the time Julia reached shore"},
+        {"shard_id": 2, "shard": "Julia's boat took on 2 liters of water for every 10 feet Julia rowed back toward shore"},
+        {"shard_id": 3, "shard": "it took Julia 16 seconds to row 20 feet"},
+        {"shard_id": 4, "shard": "the shore was 64 seconds away for Julia"},
+        {"shard_id": 5, "shard": "Julia's boat sprang a leak while she was out on the lake"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/115",
+      "shards": [
+        {"shard_id": 1, "shard": "how many ducks are visible in Jamal's photo of the ducks at the zoo"},
+        {"shard_id": 2, "shard": "the max number of photos Brittany's phone can hold is 50 times more than the number of birds in Jamal's photo of the ducks at the zoo"},
+        {"shard_id": 3, "shard": "Jamal's phone can hold 6 times more photos than Brittany's phone can"},
+        {"shard_id": 4, "shard": "Jamal's phone can hold 1800 photos"}
+      ],
+      "note": "The comparison counts birds, while the question asks for ducks. The question leaves open whether every bird shown is a duck and how to interpret 'times more'."
+    },
+    {
+      "id": "mgsm-rev2/130",
+      "shards": [
+        {"shard_id": 1, "shard": "hospital profit from patient visits"},
+        {"shard_id": 2, "shard": "the hospital charges patients $200 an hour"},
+        {"shard_id": 3, "shard": "the doctors charge the hospital $150 an hour"},
+        {"shard_id": 4, "shard": "each patient is seen for an average of 24 minutes"},
+        {"shard_id": 5, "shard": "the hospital sees 500 people a day"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/143",
+      "shards": [
+        {"shard_id": 1, "shard": "Jordan's earnings in one week if he worked during his video game time instead"},
+        {"shard_id": 2, "shard": "Jordan earns $10 an hour at his part-time job"},
+        {"shard_id": 3, "shard": "Jordan plays video games for 2 hours every day"}
+      ]
+    }
+  ]
+}

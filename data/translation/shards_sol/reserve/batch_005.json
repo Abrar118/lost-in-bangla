@@ -1,0 +1,71 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/46",
+      "shards": [
+        {"shard_id": 1, "shard": "Meredith's total article-writing hours over the three days"},
+        {"shard_id": 2, "shard": "Meredith averages 4 hours to research and write a blog article"},
+        {"shard_id": 3, "shard": "Meredith wrote 5 articles on Monday last week"},
+        {"shard_id": 4, "shard": "last week Meredith wrote 2/5 times more articles on Tuesday than on Monday"},
+        {"shard_id": 5, "shard": "last week Meredith wrote twice as many articles on Wednesday as on Tuesday"},
+        {"shard_id": 6, "shard": "Meredith is a freelance blogger"},
+        {"shard_id": 7, "shard": "freelance blogging is Meredith's permanent job"},
+        {"shard_id": 8, "shard": "Meredith writes about health topics"},
+        {"shard_id": 9, "shard": "Meredith submits her articles to clients each day"}
+      ],
+      "note": "The phrase '2/5 times more' could mean 2/5 more than Monday's count or 2/5 of Monday's count. The goal says 'writing,' while the average includes both research and writing."
+    },
+    {
+      "id": "mgsm-rev2/48",
+      "shards": [
+        {"shard_id": 1, "shard": "John's total spending on ties"},
+        {"shard_id": 2, "shard": "John spent $200 on blue ties"},
+        {"shard_id": 3, "shard": "John buys twice as many red ties as blue ties"},
+        {"shard_id": 4, "shard": "red ties cost 50% more than blue ties"},
+        {"shard_id": 5, "shard": "John's blue ties cost $40 each"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/54",
+      "shards": [
+        {"shard_id": 1, "shard": "how much more the mechanic earned on the higher-revenue day"},
+        {"shard_id": 2, "shard": "the mechanic charges $60 per truck tire repaired"},
+        {"shard_id": 3, "shard": "the mechanic charges $40 per car tire repaired"},
+        {"shard_id": 4, "shard": "the mechanic repairs 6 truck tires on Thursday"},
+        {"shard_id": 5, "shard": "the mechanic repairs 4 car tires on Thursday"},
+        {"shard_id": 6, "shard": "the mechanic repairs 12 car tires on Friday"},
+        {"shard_id": 7, "shard": "the mechanic repairs no truck tires on Friday"},
+        {"shard_id": 8, "shard": "the mechanic charges different repair rates for truck tires and car tires"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/55",
+      "shards": [
+        {"shard_id": 1, "shard": "how many kittens the Doubtfire family has now"},
+        {"shard_id": 2, "shard": "the Doubtfire sisters have 7 adopted kittens with them"},
+        {"shard_id": 3, "shard": "Patchy, the first Doubtfire house cat, had 3 times as many kittens as were adopted"},
+        {"shard_id": 4, "shard": "Trixie, the other Doubtfire house cat, had 12 kittens"},
+        {"shard_id": 5, "shard": "both of the Doubtfires' two house cats just had kittens"},
+        {"shard_id": 6, "shard": "the adopted kittens came from the local animal shelter"},
+        {"shard_id": 7, "shard": "the Doubtfire sisters are driving home with the adopted kittens"},
+        {"shard_id": 8, "shard": "the Doubtfire sisters' mom calls during the drive home to tell them the house cats just had kittens"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/58",
+      "shards": [
+        {"shard_id": 1, "shard": "max boxes on the delivery truck within the bridge's weight limit"},
+        {"shard_id": 2, "shard": "the wooden bridge can carry at most 5000 pounds"},
+        {"shard_id": 3, "shard": "the driver and empty delivery truck weigh 3755 pounds combined"},
+        {"shard_id": 4, "shard": "each box weighs 15 pounds"},
+        {"shard_id": 5, "shard": "the delivery truck will cross the wooden bridge filled with boxes"},
+        {"shard_id": 6, "shard": "the boxes in the delivery truck are identical"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/102",
+      "shards": [
+        {"shard_id": 1, "shard": "average pages Solo needs to read per remaining day"},
+        {"shard_id": 2, "shard": "Solo has 4 more days to finish all the reading"},
+        {"shard_id": 3, "shard": "Solo read 15 pages on Monday"},
+        {"shard_id": 4, "shard": "Solo has to read 4 pages from his Science textbook"},
+        {"shard_id": 5, "shard": "Solo has to read 20 pages from his Social Studies textbook"},
+        {"shard_id": 6, "shard": "Solo has to read 7 pages from his History textbook"},
+        {"shard_id": 7, "shard": "Solo has to read 8 pages from his Geography textbook"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/107",
+      "shards": [
+        {"shard_id": 1, "shard": "total inner volume of John's boxes"},
+        {"shard_id": 2, "shard": "each of John's boxes is 5 inches by 6 inches by 4 inches"},
+        {"shard_id": 3, "shard": "the walls of John's boxes are 1 inch thick"},
+        {"shard_id": 4, "shard": "John has 3 boxes"}
+      ],
+      "note": "The question does not specify whether the boxes are open or closed or which faces count as walls."
+    },
+    {
+      "id": "mgsm-rev2/113",
+      "shards": [
+        {"shard_id": 1, "shard": "how many times the classroom whiteboard is cleaned per day"},
+        {"shard_id": 2, "shard": "the classroom whiteboard is cleaned 3 times per lesson"},
+        {"shard_id": 3, "shard": "each teacher has 2 lessons per day"},
+        {"shard_id": 4, "shard": "4 teachers share the classroom whiteboard"},
+        {"shard_id": 5, "shard": "each teacher uses the classroom whiteboard in every lesson"},
+        {"shard_id": 6, "shard": "the teachers take turns using the classroom"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/114",
+      "shards": [
+        {"shard_id": 1, "shard": "how many flowers Ryan has after 15 days"},
+        {"shard_id": 2, "shard": "Ryan plants 2 flowers a day in his garden"},
+        {"shard_id": 3, "shard": "5 of the flowers Ryan planted didn't grow"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/121",
+      "shards": [
+        {"shard_id": 1, "shard": "sheets of paper Miguel uses every month"},
+        {"shard_id": 2, "shard": "Miguel uses 2 pads of paper a week for drawing"},
+        {"shard_id": 3, "shard": "each pad of paper has 30 sheets"}
+      ],
+      "note": "The question gives weekly usage and asks for monthly usage without specifying the length of a month."
+    }
+  ]
+}

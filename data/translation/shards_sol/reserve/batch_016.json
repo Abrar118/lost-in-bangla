@@ -1,0 +1,56 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/178",
+      "shards": [
+        {"shard_id": 1, "shard": "Zaid’s money left after expenses and donations"},
+        {"shard_id": 2, "shard": "Zaid earns $6000 per month"},
+        {"shard_id": 3, "shard": "Zaid spends 1/4 of his salary on rent"},
+        {"shard_id": 4, "shard": "Zaid spends 1/3 of his salary on car fuel"},
+        {"shard_id": 5, "shard": "Zaid gives half of what’s left after rent and car fuel to his favorite charity"},
+        {"shard_id": 6, "shard": "Zaid gives his daughter $200 for her regular expenses"},
+        {"shard_id": 7, "shard": "Zaid gives his wife $700 to budget for groceries and other household goods"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/185",
+      "shards": [
+        {"shard_id": 1, "shard": "Jerry’s die-roll probability difference as a percentage"},
+        {"shard_id": 2, "shard": "Jerry wants the probability of rolling a number greater than 3"},
+        {"shard_id": 3, "shard": "Jerry is comparing against the probability of rolling two even numbers in a row"},
+        {"shard_id": 4, "shard": "Jerry is rolling a six-sided die"}
+      ],
+      "note": "The question specifies six sides but leaves the die’s fairness and independence between rolls implicit."
+    },
+    {
+      "id": "mgsm-rev2/186",
+      "shards": [
+        {"shard_id": 1, "shard": "total apples Jenna and her mom picked"},
+        {"shard_id": 2, "shard": "Jenna picked half as many apples as her mom"},
+        {"shard_id": 3, "shard": "Jenna’s mom picked 20 apples"},
+        {"shard_id": 4, "shard": "Jenna and her mom picked the apples from their apple farm"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/191",
+      "shards": [
+        {"shard_id": 1, "shard": "how many peaches John collects"},
+        {"shard_id": 2, "shard": "John can collect 2 peaches a minute"},
+        {"shard_id": 3, "shard": "John collects peaches for 3 hours"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/192",
+      "shards": [
+        {"shard_id": 1, "shard": "pounds of insects the duck flock needs per day"},
+        {"shard_id": 2, "shard": "Ducks need to eat 3.5 pounds of insects each week to survive"},
+        {"shard_id": 3, "shard": "there are ten ducks in the flock"}
+      ]
+    }
+  ]
+}

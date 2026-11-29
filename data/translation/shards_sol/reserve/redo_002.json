@@ -1,0 +1,20 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/147",
+      "shards": [
+        {"shard_id": 1, "shard": "how many blocks Johnny picks up if he picks up all the Legos"},
+        {"shard_id": 2, "shard": "Johnny dumped a boxed Lego set with 500 pieces on his room floor"},
+        {"shard_id": 3, "shard": "Johnny dumped another boxed Lego set with 3 times more pieces than the 500-piece set"},
+        {"shard_id": 4, "shard": "Johnny dumped another boxed Lego set with 1/4 the number of pieces"},
+        {"shard_id": 5, "shard": "Johnny's picking up toys on his room floor"}
+      ],
+      "note": "The question does not say which set the 1/4 refers to. The wording '3 times more' can mean either three times as many or three times as many in addition to the original amount."
+    }
+  ]
+}

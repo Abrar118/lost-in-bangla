@@ -1,0 +1,143 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/59",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Stephen's final grocery price after fees"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Stephen's grocery bill came to $40.00 before the extras"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the delivery vendor added a 25% fee to Stephen's $40.00 grocery total"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the delivery vendor charged Stephen $3.00 for delivery"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Stephen added a $4.00 tip"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Stephen ordered his groceries online"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/60",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total raspberries on the bush"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the raspberry bush has 6 fruit clusters"
+        },
+        {
+          "shard_id": 3,
+          "shard": "each cluster has 20 raspberries"
+        },
+        {
+          "shard_id": 4,
+          "shard": "there are also 67 individual raspberries scattered across the bush"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/61",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many oranges in the basket are good"
+        },
+        {
+          "shard_id": 2,
+          "shard": "there are 25 oranges in the basket"
+        },
+        {
+          "shard_id": 3,
+          "shard": "20% of the oranges in the basket are unripe"
+        },
+        {
+          "shard_id": 4,
+          "shard": "2 of the oranges in the basket are sour"
+        },
+        {
+          "shard_id": 5,
+          "shard": "1 of the oranges in the basket is bad"
+        },
+        {
+          "shard_id": 6,
+          "shard": "the rest of the oranges in the basket are good"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/62",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total amount Janet paid for the brooch"
+        },
+        {
+          "shard_id": 2,
+          "shard": "afterward Janet pays 10% of the prior cost to insure the brooch"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Janet pays another $800 for the jeweler to make the brooch"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Janet pays $500 for the material to make the brooch"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Janet buys the brooch for her daughter"
+        }
+      ],
+      "note": "It is unclear whether '10% of that' refers to the jeweler's $800 charge or to the combined material and construction costs."
+    },
+    {
+      "id": "mgsm-rev2/63",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Marcy's annual pension when she leaves"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Marcy leaves after exactly 30 years of work"
+        },
+        {
+          "shard_id": 3,
+          "shard": "at Marcy's company each full year worked after the 20-year mark earns 5% of the full pension"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the full annual pension at Marcy's company is $50,000"
+        },
+        {
+          "shard_id": 5,
+          "shard": "pension benefits at Marcy's company start vesting after 20 years of service"
+        },
+        {
+          "shard_id": 6,
+          "shard": "employees at Marcy's company get the full pension after 40 years of service"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/75",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how much money Artie makes from flower sales"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Artie rounds all his prices to the nearest dollar today"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Artie usually charges $2.74 per pot of marigolds"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Artie usually charges $1.87 per pot of petunias"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Artie usually charges $2.12 per pot of begonias"
+        },
+        {
+          "shard_id": 6,
+          "shard": "say Artie sells 12 pots of marigolds"
+        },
+        {
+          "shard_id": 7,
+          "shard": "say Artie sells 9 pots of petunias"
+        },
+        {
+          "shard_id": 8,
+          "shard": "say Artie sells 17 pots of begonias"
+        },
+        {
+          "shard_id": 9,
+          "shard": "Artie is rounding his prices because he has no change today"
+        },
+        {
+          "shard_id": 10,
+          "shard": "Artie's Farmers Market flower stand sells three kinds of flowers: marigolds, petunias and begonias"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/76",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "average square footage per level of Luke's sandcastle"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the top level of Luke's sandcastle is 16 square feet"
+        },
+        {
+          "shard_id": 3,
+          "shard": "each level of Luke's sandcastle above another has half the square footage of the level right below it"
+        },
+        {
+          "shard_id": 4,
+          "shard": "say Luke builds a 4-level sandcastle"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Luke is building sandcastles at the beach"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/79",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Vincent's savings buying 18 flowers at the better price"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Vincent can get a package of 3 flowers for $2.50"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Vincent can also get a package of 2 flowers for $1"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/80",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "cost to groom John's dog"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the groomer charges $100 before the discount"
+        },
+        {
+          "shard_id": 3,
+          "shard": "John gets a 30% discount for being a new customer"
+        },
+        {
+          "shard_id": 4,
+          "shard": "John adopted the dog he takes to the groomer"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/85",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "number of games the football team won"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the football team won 8 more games than it lost"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the football team played 22 games"
+        }
+      ],
+      "note": "The question does not say whether any games ended in ties. If ties are possible, the total games and the difference between wins and losses do not determine the wins."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+ "reviewer": {
+  "model": "claude-opus-5-5 (medium)",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/217#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/217#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/217#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/217#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/217#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/218#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/218#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/218#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/219#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/219#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/219#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/219#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/222#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/222#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/222#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/222#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/222#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/233#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/233#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/233#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/241#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/241#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/241#3",
+   "verdict": "fix",
+   "fixed_bangla": "জনের ক্যান্ডির সংখ্যা রবার্টের ক্যান্ডির সংখ্যার দ্বিগুণ",
+   "reason": "'জনের সংখ্যা' reads as 'number of people' (জন = person); naming the candies removes the ambiguity."
+  },
+  {
+   "id": "mgsm-rev2/241#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/242#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/242#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/242#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/242#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/243#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/243#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/243#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/243#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/243#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/243#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/243#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "instruction#system",
+   "verdict": "ok"
+  },
+  {
+   "id": "instruction#qa_template",
+   "verdict": "ok"
+  }
+ ]
+}

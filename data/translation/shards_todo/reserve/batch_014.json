@@ -1,0 +1,25 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/161",
+   "question": "A tank of water has a depth of 17 feet on Monday. On Tuesday, the tank had 7 feet more water. On Wednesday, the depth of the water is two thirds of what it was on Tuesday. What is the tank’s water depth on Wednesday?"
+  },
+  {
+   "id": "mgsm-rev2/162",
+   "question": "Anakin and Locsin went to the beach today. Anakin caught 10 flounder, 6 sea horses, and 3 clownfish. While Locsin caught 5 fewer flounder than Anakin, 3 fewer sea horses than Anakin, and 2 more clownfish than Anakin. How many fish were they able to catch?"
+  },
+  {
+   "id": "mgsm-rev2/163",
+   "question": "If a bag of marbles costs $20 and the price increases by 20% of the original price every two months, how much would a bag of marbles cost after 36 months?"
+  },
+  {
+   "id": "mgsm-rev2/165",
+   "question": "Jackie is trying to decide whether to do her taxes herself or hire an accountant. If she does the taxes herself, she'll be able to do 3 fewer hours of freelance work, losing $35/hour in missed income. The accountant charges $90. How much more money will she have if she hires the accountant?"
+  },
+  {
+   "id": "mgsm-rev2/166",
+   "question": "For his 30th birthday, Elvira chose a new computer with many accessories as a gift. She has a budget of €1500 donated by her whole family and thinks that she will be able to keep a little money to afford a garment. She goes to a computer store and chooses a machine that costs €1090 with a screen, keyboard and mouse. She also takes a scanner for €157, a CD burner worth €74 and a printer for €102. How much money will she have left for her clothing?"
+  }
+ ]
+}

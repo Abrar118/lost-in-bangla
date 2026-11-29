@@ -1,0 +1,382 @@
+{
+ "reviewer": {
+  "model": "claude-opus-5-5 (medium)",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/149#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/160#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/160#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/160#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/160#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/167#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/167#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/167#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/167#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/167#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/168#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/168#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/168#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/171#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/171#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/171#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/171#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/171#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/177#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/177#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/177#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/177#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/177#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/179#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/179#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/179#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/179#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/181#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/181#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/181#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/181#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/183#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/183#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/183#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/183#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#9",
+   "verdict": "fix",
+   "fixed_bangla": "রিলের প্রতিটা অংশ হলো নিয়মমাফিক মাপের ট্র্যাকে এক চক্কর",
+   "reason": "The translation lacks a linking verb and reads as an incomplete, unnatural phrase; added 'হলো'."
+  }
+ ]
+}

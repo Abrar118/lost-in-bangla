@@ -1,0 +1,25 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/228",
+   "question": "Chad ordered a build-your-own burrito for lunch.  The base burrito is $6.50.  He adds extra meat for $2.00, extra cheese for $1.00, avocado for $1.00 and 2 sauces for $0.25 each.  He decides to upgrade his meal for an extra $3.00 which will add chips and a drink.  He has a gift card for $5.00 that he uses at check out.  How much does he still owe?"
+  },
+  {
+   "id": "mgsm-rev2/229",
+   "question": "Kalinda is working on a 360 piece puzzle with her mom. Kalinda can normally add 4 pieces per minute. Her mom can typically place half as many pieces per minute as Kalinda.  How many hours will it take them to complete this puzzle?"
+  },
+  {
+   "id": "mgsm-rev2/231",
+   "question": "Mark buys a fleet of 12 cars for his company.  Each car sells for $20,000.  He pays 10% tax on the cars and then another $1000 for registration on each of them.  How much does he pay for everything?"
+  },
+  {
+   "id": "mgsm-rev2/232",
+   "question": "Kylie and Robert enjoy going to the beach to collect shells. On Monday, Kylie collects 5 more shells than Robert, who collects 20 shells. On Tuesday, Kylie collects twice as many shells than she did on Monday. How many shells does Kylie collect on Tuesday?"
+  },
+  {
+   "id": "mgsm-rev2/236",
+   "question": "John orders some pizzas to share with his friends. They are 20 friends, including him, and John wants to make sure each can have 4 slices. Pizzas are only sold sliced into 8 portions. How many Pizzas does John need to order?"
+  }
+ ]
+}

@@ -8,7 +8,7 @@ Read `00-context.md` and `STATE.md` first.
 
 1. **Data:** the math items in upstream `data/sharded_instructions_600.json`. Report the count; the paper says 103. Upstream rules apply here: upstream checker, and shard rewording by the simulated user.
 
-2. **Paper numbers:** one person copies the paper's math results for Llama-3.1-8B and Phi-4 into `data/paper_numbers.csv` (columns: model, setting, metric, value, table, page). A second person checks them. Also note how many runs per setting the paper used.
+2. **Paper numbers:** **done 2026-11-29** (user decision: Claude extracts them, a second model reviews). `data/paper_numbers.csv` (columns: model, setting, metric, value, table, page) holds the Math P values for Llama-3.1-8B and Phi-4 from Table 1; notes, sources and the run count (10 per setting) are in `data/paper_numbers_notes.md`. Opus 5.5 (medium) confirmed all six values against the paper. A person may still check them against the PDF.
 
 3. **Runs:** Llama-3.1-8B-Instruct and Phi-4 × FULL, CONCAT, SHARDED × the number of runs chosen at Checkpoint 2. Temperature 1.0; check this matches upstream's default (`--assistant_temperature 1.0`).
 

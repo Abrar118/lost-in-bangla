@@ -1,0 +1,500 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/75#1",
+   "kind": "shard",
+   "english": "how much money Artie makes from flower sales"
+  },
+  {
+   "id": "mgsm-rev2/75#2",
+   "kind": "shard",
+   "english": "Artie rounds all his prices to the nearest dollar today"
+  },
+  {
+   "id": "mgsm-rev2/75#3",
+   "kind": "shard",
+   "english": "Artie usually charges $2.74 per pot of marigolds"
+  },
+  {
+   "id": "mgsm-rev2/75#4",
+   "kind": "shard",
+   "english": "Artie usually charges $1.87 per pot of petunias"
+  },
+  {
+   "id": "mgsm-rev2/75#5",
+   "kind": "shard",
+   "english": "Artie usually charges $2.12 per pot of begonias"
+  },
+  {
+   "id": "mgsm-rev2/75#6",
+   "kind": "shard",
+   "english": "say Artie sells 12 pots of marigolds"
+  },
+  {
+   "id": "mgsm-rev2/75#7",
+   "kind": "shard",
+   "english": "say Artie sells 9 pots of petunias"
+  },
+  {
+   "id": "mgsm-rev2/75#8",
+   "kind": "shard",
+   "english": "say Artie sells 17 pots of begonias"
+  },
+  {
+   "id": "mgsm-rev2/75#9",
+   "kind": "shard",
+   "english": "Artie is rounding his prices because he has no change today"
+  },
+  {
+   "id": "mgsm-rev2/75#10",
+   "kind": "shard",
+   "english": "Artie's Farmers Market flower stand sells three kinds of flowers: marigolds, petunias and begonias"
+  },
+  {
+   "id": "mgsm-rev2/76#1",
+   "kind": "shard",
+   "english": "average square footage per level of Luke's sandcastle"
+  },
+  {
+   "id": "mgsm-rev2/76#2",
+   "kind": "shard",
+   "english": "the top level of Luke's sandcastle is 16 square feet"
+  },
+  {
+   "id": "mgsm-rev2/76#3",
+   "kind": "shard",
+   "english": "each level of Luke's sandcastle above another has half the square footage of the level right below it"
+  },
+  {
+   "id": "mgsm-rev2/76#4",
+   "kind": "shard",
+   "english": "say Luke builds a 4-level sandcastle"
+  },
+  {
+   "id": "mgsm-rev2/76#5",
+   "kind": "shard",
+   "english": "Luke is building sandcastles at the beach"
+  },
+  {
+   "id": "mgsm-rev2/79#1",
+   "kind": "shard",
+   "english": "Vincent's savings buying 18 flowers at the better price"
+  },
+  {
+   "id": "mgsm-rev2/79#2",
+   "kind": "shard",
+   "english": "Vincent can get a package of 3 flowers for $2.50"
+  },
+  {
+   "id": "mgsm-rev2/79#3",
+   "kind": "shard",
+   "english": "Vincent can also get a package of 2 flowers for $1"
+  },
+  {
+   "id": "mgsm-rev2/80#1",
+   "kind": "shard",
+   "english": "cost to groom John's dog"
+  },
+  {
+   "id": "mgsm-rev2/80#2",
+   "kind": "shard",
+   "english": "the groomer charges $100 before the discount"
+  },
+  {
+   "id": "mgsm-rev2/80#3",
+   "kind": "shard",
+   "english": "John gets a 30% discount for being a new customer"
+  },
+  {
+   "id": "mgsm-rev2/80#4",
+   "kind": "shard",
+   "english": "John adopted the dog he takes to the groomer"
+  },
+  {
+   "id": "mgsm-rev2/85#1",
+   "kind": "shard",
+   "english": "number of games the football team won"
+  },
+  {
+   "id": "mgsm-rev2/85#2",
+   "kind": "shard",
+   "english": "the football team won 8 more games than it lost"
+  },
+  {
+   "id": "mgsm-rev2/85#3",
+   "kind": "shard",
+   "english": "the football team played 22 games"
+  },
+  {
+   "id": "mgsm-rev2/88#1",
+   "kind": "shard",
+   "english": "Sylvie’s annual salary after 3 more years at the company"
+  },
+  {
+   "id": "mgsm-rev2/88#2",
+   "kind": "shard",
+   "english": "Sylvie just finished her fifth year at the company"
+  },
+  {
+   "id": "mgsm-rev2/88#3",
+   "kind": "shard",
+   "english": "employees get a raise every year after completing 5 years of service"
+  },
+  {
+   "id": "mgsm-rev2/88#4",
+   "kind": "shard",
+   "english": "each annual raise is 10% of the employee’s starting annual salary"
+  },
+  {
+   "id": "mgsm-rev2/88#5",
+   "kind": "shard",
+   "english": "the company’s starting salary is $600 per month"
+  },
+  {
+   "id": "mgsm-rev2/88#6",
+   "kind": "shard",
+   "english": "the annual raise is always the same dollar amount for an employee"
+  },
+  {
+   "id": "mgsm-rev2/88#7",
+   "kind": "shard",
+   "english": "the company’s policy is to reward long-term employees"
+  },
+  {
+   "id": "mgsm-rev2/91#1",
+   "kind": "shard",
+   "english": "pounds of potato salad to bring for everyone at the dinosaur picnic"
+  },
+  {
+   "id": "mgsm-rev2/91#2",
+   "kind": "shard",
+   "english": "each adult dinosaur eats 10 pounds of potato salad"
+  },
+  {
+   "id": "mgsm-rev2/91#3",
+   "kind": "shard",
+   "english": "each dinosaur child eats half as much potato salad as an adult dinosaur"
+  },
+  {
+   "id": "mgsm-rev2/91#4",
+   "kind": "shard",
+   "english": "20 adult dinosaurs will be at the picnic"
+  },
+  {
+   "id": "mgsm-rev2/91#5",
+   "kind": "shard",
+   "english": "5 dinosaur children will be at the picnic"
+  },
+  {
+   "id": "mgsm-rev2/91#6",
+   "kind": "shard",
+   "english": "Ted the T-Rex plans to bring potato salad to the dinosaur picnic"
+  },
+  {
+   "id": "mgsm-rev2/92#1",
+   "kind": "shard",
+   "english": "total pets Jan, Marcia, and Cindy have"
+  },
+  {
+   "id": "mgsm-rev2/92#2",
+   "kind": "shard",
+   "english": "Jan has 3 times as many pets as Marcia"
+  },
+  {
+   "id": "mgsm-rev2/92#3",
+   "kind": "shard",
+   "english": "Marcia has 2 more pets than Cindy"
+  },
+  {
+   "id": "mgsm-rev2/92#4",
+   "kind": "shard",
+   "english": "Cindy has 4 pets"
+  },
+  {
+   "id": "mgsm-rev2/93#1",
+   "kind": "shard",
+   "english": "Jackson’s age in years"
+  },
+  {
+   "id": "mgsm-rev2/93#2",
+   "kind": "shard",
+   "english": "Amy is 5 years older than Jackson"
+  },
+  {
+   "id": "mgsm-rev2/93#3",
+   "kind": "shard",
+   "english": "Amy is 2 years younger than Corey"
+  },
+  {
+   "id": "mgsm-rev2/93#4",
+   "kind": "shard",
+   "english": "James is 1 year younger than Corey"
+  },
+  {
+   "id": "mgsm-rev2/93#5",
+   "kind": "shard",
+   "english": "James is 10 years old"
+  },
+  {
+   "id": "mgsm-rev2/93#6",
+   "kind": "shard",
+   "english": "Emily’s 4 kids are Amy, Jackson, Corey, and James"
+  },
+  {
+   "id": "mgsm-rev2/95#1",
+   "kind": "shard",
+   "english": "total pets in the neighborhood"
+  },
+  {
+   "id": "mgsm-rev2/95#2",
+   "kind": "shard",
+   "english": "the neighborhood has 12 fewer pet rabbits than pet dogs and cats combined"
+  },
+  {
+   "id": "mgsm-rev2/95#3",
+   "kind": "shard",
+   "english": "there are 2 pet cats for every pet dog in the neighborhood"
+  },
+  {
+   "id": "mgsm-rev2/95#4",
+   "kind": "shard",
+   "english": "there are 60 pet dogs in the neighborhood"
+  },
+  {
+   "id": "mgsm-rev2/96#1",
+   "kind": "shard",
+   "english": "number of Grade 5 girls not in the girl scout"
+  },
+  {
+   "id": "mgsm-rev2/96#2",
+   "kind": "shard",
+   "english": "2/3 of the Grade 5 girls are in the girl scout"
+  },
+  {
+   "id": "mgsm-rev2/96#3",
+   "kind": "shard",
+   "english": "2/5 of the Grade 5 students are boys"
+  },
+  {
+   "id": "mgsm-rev2/96#4",
+   "kind": "shard",
+   "english": "there are 200 Grade 5 students"
+  },
+  {
+   "id": "mgsm-rev2/97#1",
+   "kind": "shard",
+   "english": "how many more hours Harry slept than James"
+  },
+  {
+   "id": "mgsm-rev2/97#2",
+   "kind": "shard",
+   "english": "Harry's friend James slept only 2/3 as long as Harry"
+  },
+  {
+   "id": "mgsm-rev2/97#3",
+   "kind": "shard",
+   "english": "Harry slept 9 hours last night"
+  },
+  {
+   "id": "mgsm-rev2/98#1",
+   "kind": "shard",
+   "english": "number of tomatoes Freda used in her last batch of tomato sauce"
+  },
+  {
+   "id": "mgsm-rev2/98#2",
+   "kind": "shard",
+   "english": "Freda's last batch made 32 ounces of tomato sauce"
+  },
+  {
+   "id": "mgsm-rev2/98#3",
+   "kind": "shard",
+   "english": "the canned tomatoes lose half their volume when Freda cooks them into sauce"
+  },
+  {
+   "id": "mgsm-rev2/98#4",
+   "kind": "shard",
+   "english": "Freda uses 16-ounce cans of tomatoes"
+  },
+  {
+   "id": "mgsm-rev2/98#5",
+   "kind": "shard",
+   "english": "each can of tomatoes Freda uses has three tomatoes"
+  },
+  {
+   "id": "mgsm-rev2/99#1",
+   "kind": "shard",
+   "english": "number of cars that drove through the traffic jam in the first 15 minutes"
+  },
+  {
+   "id": "mgsm-rev2/99#2",
+   "kind": "shard",
+   "english": "there were originally 30 cars on the motorway"
+  },
+  {
+   "id": "mgsm-rev2/99#3",
+   "kind": "shard",
+   "english": "20 more cars drove through the traffic jam in its remaining 15 minutes"
+  },
+  {
+   "id": "mgsm-rev2/99#4",
+   "kind": "shard",
+   "english": "5 cars from the line took an exit to avoid driving through the traffic jam"
+  },
+  {
+   "id": "mgsm-rev2/99#5",
+   "kind": "shard",
+   "english": "some cars drove through the traffic jam in its first 15 minutes"
+  },
+  {
+   "id": "mgsm-rev2/99#6",
+   "kind": "shard",
+   "english": "cars had lined up on the motorway"
+  },
+  {
+   "id": "mgsm-rev2/101#1",
+   "kind": "shard",
+   "english": "total doorbell rings from Jerome's visiting friends"
+  },
+  {
+   "id": "mgsm-rev2/101#2",
+   "kind": "shard",
+   "english": "Jerome's first friend rang the doorbell 20 times before Jerome opened up"
+  },
+  {
+   "id": "mgsm-rev2/101#3",
+   "kind": "shard",
+   "english": "Jerome's second friend rang the doorbell 125% as many times as the first friend"
+  },
+  {
+   "id": "mgsm-rev2/101#4",
+   "kind": "shard",
+   "english": "Jerome's fourth friend rang the doorbell 60 times"
+  },
+  {
+   "id": "mgsm-rev2/101#5",
+   "kind": "shard",
+   "english": "Jerome's third friend rang the doorbell 10 times more than the fourth friend"
+  },
+  {
+   "id": "mgsm-rev2/101#6",
+   "kind": "shard",
+   "english": "4 friends came to visit Jerome on the same day"
+  },
+  {
+   "id": "mgsm-rev2/102#1",
+   "kind": "shard",
+   "english": "average pages Solo needs to read per remaining day"
+  },
+  {
+   "id": "mgsm-rev2/102#2",
+   "kind": "shard",
+   "english": "Solo has 4 more days to finish all the reading"
+  },
+  {
+   "id": "mgsm-rev2/102#3",
+   "kind": "shard",
+   "english": "Solo read 15 pages on Monday"
+  },
+  {
+   "id": "mgsm-rev2/102#4",
+   "kind": "shard",
+   "english": "Solo has to read 4 pages from his Science textbook"
+  },
+  {
+   "id": "mgsm-rev2/102#5",
+   "kind": "shard",
+   "english": "Solo has to read 20 pages from his Social Studies textbook"
+  },
+  {
+   "id": "mgsm-rev2/102#6",
+   "kind": "shard",
+   "english": "Solo has to read 7 pages from his History textbook"
+  },
+  {
+   "id": "mgsm-rev2/102#7",
+   "kind": "shard",
+   "english": "Solo has to read 8 pages from his Geography textbook"
+  },
+  {
+   "id": "mgsm-rev2/107#1",
+   "kind": "shard",
+   "english": "total inner volume of all 3 of John's boxes"
+  },
+  {
+   "id": "mgsm-rev2/107#2",
+   "kind": "shard",
+   "english": "each box is 5 inches by 6 inches by 4 inches"
+  },
+  {
+   "id": "mgsm-rev2/107#3",
+   "kind": "shard",
+   "english": "the box walls are 1 inch thick"
+  },
+  {
+   "id": "mgsm-rev2/107#4",
+   "kind": "shard",
+   "english": "John has 3 boxes"
+  },
+  {
+   "id": "mgsm-rev2/113#1",
+   "kind": "shard",
+   "english": "how many times the classroom whiteboard is cleaned per day"
+  },
+  {
+   "id": "mgsm-rev2/113#2",
+   "kind": "shard",
+   "english": "the classroom whiteboard is cleaned 3 times per lesson"
+  },
+  {
+   "id": "mgsm-rev2/113#3",
+   "kind": "shard",
+   "english": "each teacher has 2 lessons per day"
+  },
+  {
+   "id": "mgsm-rev2/113#4",
+   "kind": "shard",
+   "english": "4 teachers share the classroom whiteboard"
+  },
+  {
+   "id": "mgsm-rev2/113#5",
+   "kind": "shard",
+   "english": "each teacher uses the classroom whiteboard in every lesson"
+  },
+  {
+   "id": "mgsm-rev2/113#6",
+   "kind": "shard",
+   "english": "the teachers take turns using the classroom"
+  },
+  {
+   "id": "mgsm-rev2/114#1",
+   "kind": "shard",
+   "english": "how many flowers Ryan has after 15 days"
+  },
+  {
+   "id": "mgsm-rev2/114#2",
+   "kind": "shard",
+   "english": "Ryan plants 2 flowers a day in his garden"
+  },
+  {
+   "id": "mgsm-rev2/114#3",
+   "kind": "shard",
+   "english": "5 of the flowers Ryan planted didn't grow"
+  },
+  {
+   "id": "mgsm-rev2/121#1",
+   "kind": "shard",
+   "english": "sheets of paper Miguel uses every month"
+  },
+  {
+   "id": "mgsm-rev2/121#2",
+   "kind": "shard",
+   "english": "Miguel uses 2 pads of paper a week for drawing"
+  },
+  {
+   "id": "mgsm-rev2/121#3",
+   "kind": "shard",
+   "english": "each pad of paper has 30 sheets"
+  }
+ ]
+}

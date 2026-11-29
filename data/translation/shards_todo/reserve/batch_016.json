@@ -1,0 +1,25 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/178",
+   "question": "Zaid spends 1/4 of his salary on rent, 1/3 on car fuel and donates half of the remaining amount to his favorite charity. He gives his daughter 200$ to use for her regular expenses and 700$ to his wife to budget for groceries and other household goods. If Zaid earns 6000$ per month, how much money will he still have after all these expenses and donations?"
+  },
+  {
+   "id": "mgsm-rev2/185",
+   "question": "Jerry is rolling a six-sided die. How much greater is the probability (expressed as a percentage) of rolling a number greater than 3 than the probability of rolling two even numbers in a row?"
+  },
+  {
+   "id": "mgsm-rev2/186",
+   "question": "Jenna and her mother picked some apples from their apple farm. Jenna picked half as many apples as her mom. If her mom got 20 apples, how many apples did they both pick?"
+  },
+  {
+   "id": "mgsm-rev2/191",
+   "question": "John collects peaches for 3 hours.  He can collect 2 peaches a minute.  How many peaches does he collect?"
+  },
+  {
+   "id": "mgsm-rev2/192",
+   "question": "Ducks need to eat 3.5 pounds of insects each week to survive. If there is a flock of ten ducks, how many pounds of insects do they need per day?"
+  }
+ ]
+}

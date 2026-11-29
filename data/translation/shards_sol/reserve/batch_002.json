@@ -1,0 +1,134 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/17",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "distance each train covers over two days"
+        },
+        {
+          "shard_id": 2,
+          "shard": "both trains go west for 80 miles each"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the next day the two trains go north, covering 150 miles"
+        },
+        {
+          "shard_id": 4,
+          "shard": "the two trains leave San Rafael at the same time"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/19",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "dozens of eggs Claire eats in 4 weeks"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Claire's omelet uses 3 eggs"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Claire makes an omelet for breakfast every morning"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/20",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "speed Marissa needs for the rest of the trail in miles per hour"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Marissa wants to average 4 miles per hour on the hike"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Marissa's hiking trail is 12 miles long"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Marissa takes 1 hour to walk the first 4 miles"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Marissa takes another hour to walk the next 2 miles"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/21",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "liters of water in the remaining drink mixture"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the orange drink is two-thirds water"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the pineapple drink is three-fifths water"
+        },
+        {
+          "shard_id": 4,
+          "shard": "I spill 1 liter of orange drink while pouring it"
+        },
+        {
+          "shard_id": 5,
+          "shard": "I start with 10 liters of orange drink"
+        },
+        {
+          "shard_id": 6,
+          "shard": "I have 15 liters of pineapple drink"
+        },
+        {
+          "shard_id": 7,
+          "shard": "I want to add the orange drink to the pineapple drink"
+        },
+        {
+          "shard_id": 8,
+          "shard": "there are 24 liters of drink left"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/23",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "DVDs Billy sold on Tuesday"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Billy's first 3 customers on Tuesday buy 1 DVD each"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Billy's next 2 customers on Tuesday buy 2 DVDs each"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Billy's last 3 customers on Tuesday don't buy any DVDs"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Billy has 8 customers on Tuesday"
+        }
+      ]
+    }
+  ]
+}

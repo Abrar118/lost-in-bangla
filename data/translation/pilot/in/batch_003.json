@@ -1,0 +1,190 @@
+{
+ "set": "pilot",
+ "items": [
+  {
+   "id": "mgsm-rev2/217#1",
+   "kind": "shard",
+   "english": "calculate Janeth's remaining loan balance"
+  },
+  {
+   "id": "mgsm-rev2/217#2",
+   "kind": "shard",
+   "english": "The principal amount borrowed was $2000"
+  },
+  {
+   "id": "mgsm-rev2/217#3",
+   "kind": "shard",
+   "english": "The total repayment amount includes 10% interest on the principal"
+  },
+  {
+   "id": "mgsm-rev2/217#4",
+   "kind": "shard",
+   "english": "The monthly payment amount is $165"
+  },
+  {
+   "id": "mgsm-rev2/217#5",
+   "kind": "shard",
+   "english": "The payment period is 12 months"
+  },
+  {
+   "id": "mgsm-rev2/218#1",
+   "kind": "shard",
+   "english": "total flowers in vase"
+  },
+  {
+   "id": "mgsm-rev2/218#2",
+   "kind": "shard",
+   "english": "There are 4 roses in the vase"
+  },
+  {
+   "id": "mgsm-rev2/218#3",
+   "kind": "shard",
+   "english": "There are 7 more dahlias than roses in the vase"
+  },
+  {
+   "id": "mgsm-rev2/219#1",
+   "kind": "shard",
+   "english": "average age of Adrian, Harriet, and Zack in 3 years"
+  },
+  {
+   "id": "mgsm-rev2/219#2",
+   "kind": "shard",
+   "english": "Harriet is currently 21 years old"
+  },
+  {
+   "id": "mgsm-rev2/219#3",
+   "kind": "shard",
+   "english": "Adrian is three times as old as Harriet"
+  },
+  {
+   "id": "mgsm-rev2/219#4",
+   "kind": "shard",
+   "english": "Harriet is half the age of Zack"
+  },
+  {
+   "id": "mgsm-rev2/222#1",
+   "kind": "shard",
+   "english": "liters of water in the tank now"
+  },
+  {
+   "id": "mgsm-rev2/222#2",
+   "kind": "shard",
+   "english": "the tank started out filled with 120 liters of water"
+  },
+  {
+   "id": "mgsm-rev2/222#3",
+   "kind": "shard",
+   "english": "Celine used 90 liters of water from the tank"
+  },
+  {
+   "id": "mgsm-rev2/222#4",
+   "kind": "shard",
+   "english": "Celine then collected twice as much rainwater as the water left in the tank"
+  },
+  {
+   "id": "mgsm-rev2/222#5",
+   "kind": "shard",
+   "english": "Celine used the 90 liters from the tank to water her small garden"
+  },
+  {
+   "id": "mgsm-rev2/233#1",
+   "kind": "shard",
+   "english": "total number of insects in the garden"
+  },
+  {
+   "id": "mgsm-rev2/233#2",
+   "kind": "shard",
+   "english": "There are 50 ants in the garden"
+  },
+  {
+   "id": "mgsm-rev2/233#3",
+   "kind": "shard",
+   "english": "The number of bugs is half the number of ants"
+  },
+  {
+   "id": "mgsm-rev2/241#1",
+   "kind": "shard",
+   "english": "difference between John's and James's candies"
+  },
+  {
+   "id": "mgsm-rev2/241#2",
+   "kind": "shard",
+   "english": "John has 54 candies"
+  },
+  {
+   "id": "mgsm-rev2/241#3",
+   "kind": "shard",
+   "english": "John's count is double Robert's count"
+  },
+  {
+   "id": "mgsm-rev2/241#4",
+   "kind": "shard",
+   "english": "James has 6 more candies than Robert"
+  },
+  {
+   "id": "mgsm-rev2/242#1",
+   "kind": "shard",
+   "english": "total reading instances for Dolly and Pandora"
+  },
+  {
+   "id": "mgsm-rev2/242#2",
+   "kind": "shard",
+   "english": "Both Dolly and Pandora read all books (their own and each other's)"
+  },
+  {
+   "id": "mgsm-rev2/242#3",
+   "kind": "shard",
+   "english": "Dolly owns 2 books"
+  },
+  {
+   "id": "mgsm-rev2/242#4",
+   "kind": "shard",
+   "english": "Pandora owns 1 book"
+  },
+  {
+   "id": "mgsm-rev2/243#1",
+   "kind": "shard",
+   "english": "hours Mike spends writing letters per week"
+  },
+  {
+   "id": "mgsm-rev2/243#2",
+   "kind": "shard",
+   "english": "Mike can write a page every 6 minutes"
+  },
+  {
+   "id": "mgsm-rev2/243#3",
+   "kind": "shard",
+   "english": "Mike replies in kind to his pen pals' letters"
+  },
+  {
+   "id": "mgsm-rev2/243#4",
+   "kind": "shard",
+   "english": "each of Mike's remaining pen pals sends him 2 letters a week"
+  },
+  {
+   "id": "mgsm-rev2/243#5",
+   "kind": "shard",
+   "english": "each letter from Mike's remaining pen pals is 5 pages long"
+  },
+  {
+   "id": "mgsm-rev2/243#6",
+   "kind": "shard",
+   "english": "Mike started with 5 pen pals"
+  },
+  {
+   "id": "mgsm-rev2/243#7",
+   "kind": "shard",
+   "english": "Mike stopped being pen pals with 2 of those people"
+  },
+  {
+   "id": "instruction#system",
+   "kind": "instruction",
+   "english": "As an expert problem solver solve step by step the following mathematical questions."
+  },
+  {
+   "id": "instruction#qa_template",
+   "kind": "instruction",
+   "english": "Q: [[QUESTION]]\nA:"
+  }
+ ]
+}

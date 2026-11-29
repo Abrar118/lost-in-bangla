@@ -1,0 +1,142 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/167",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many times Sandra has to babysit"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Sandra's neighbor gives her a basket of 9 eggs every time she babysits the neighbor's daughter"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Sandra needs 3 eggs for each Spanish flan"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Sandra has to make 15 Spanish flans"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the Spanish flans are for Sandra's school fundraiser"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/168",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Seth's age now"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Seth is twice as old as Brooke"
+        },
+        {
+          "shard_id": 3,
+          "shard": "in 2 years, Seth and Brooke's ages will add up to 28"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/171",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total cost per marching band uniform"
+        },
+        {
+          "shard_id": 2,
+          "shard": "each uniform comes with a $25 hat"
+        },
+        {
+          "shard_id": 3,
+          "shard": "each uniform's jacket costs three times as much as its hat"
+        },
+        {
+          "shard_id": 4,
+          "shard": "each uniform's pants cost the average of its hat and jacket prices"
+        },
+        {
+          "shard_id": 5,
+          "shard": "the marching band is ordering new uniforms"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/173",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total age of the four birds in years"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Sally Thirtytwo is 8 years old"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Sally Four is the same age as Sally Thirtytwo"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Granny Red is twice as old as Sally Four"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Sally Two is three years older than Granny Red"
+        },
+        {
+          "shard_id": 6,
+          "shard": "the four birds are at the Caboose"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/176",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how much Juan and Carlos spent on lemons"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Juan and Carlos made $25 in profit"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Juan and Carlos spend $3 on lemons per gallon of lemonade they make"
+        },
+        {
+          "shard_id": 4,
+          "shard": "sugar costs Juan and Carlos $2 per gallon of lemonade they make"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Juan and Carlos sell each glass of lemonade for $0.50"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Juan and Carlos get 20 glasses per gallon of lemonade"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Juan and Carlos are selling lemonade"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Carlos is Juan's brother"
+        }
+      ]
+    }
+  ]
+}

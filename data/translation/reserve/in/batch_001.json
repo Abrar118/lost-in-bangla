@@ -1,0 +1,495 @@
+{
+ "set": "reserve",
+ "items": [
+  {
+   "id": "mgsm-rev2/2#1",
+   "kind": "shard",
+   "english": "total bolts of fiber needed for a robe"
+  },
+  {
+   "id": "mgsm-rev2/2#2",
+   "kind": "shard",
+   "english": "a robe takes 2 bolts of blue fiber"
+  },
+  {
+   "id": "mgsm-rev2/2#3",
+   "kind": "shard",
+   "english": "a robe takes half as much white fiber as blue fiber"
+  },
+  {
+   "id": "mgsm-rev2/8#1",
+   "kind": "shard",
+   "english": "total time for Carla to download the file"
+  },
+  {
+   "id": "mgsm-rev2/8#2",
+   "kind": "shard",
+   "english": "Carla has to start the download again from the beginning after the restart"
+  },
+  {
+   "id": "mgsm-rev2/8#3",
+   "kind": "shard",
+   "english": "Windows forces a restart to install updates when Carla's download is 40% complete"
+  },
+  {
+   "id": "mgsm-rev2/8#4",
+   "kind": "shard",
+   "english": "Carla's file is 200 GB"
+  },
+  {
+   "id": "mgsm-rev2/8#5",
+   "kind": "shard",
+   "english": "Carla normally downloads at 2 GB per minute"
+  },
+  {
+   "id": "mgsm-rev2/8#6",
+   "kind": "shard",
+   "english": "the Windows restart to install updates takes 20 minutes"
+  },
+  {
+   "id": "mgsm-rev2/9#1",
+   "kind": "shard",
+   "english": "John's distance from home after 4 hours heading back"
+  },
+  {
+   "id": "mgsm-rev2/9#2",
+   "kind": "shard",
+   "english": "John turns around after his initial drive"
+  },
+  {
+   "id": "mgsm-rev2/9#3",
+   "kind": "shard",
+   "english": "John drives for 3 hours before turning around"
+  },
+  {
+   "id": "mgsm-rev2/9#4",
+   "kind": "shard",
+   "english": "John drives at 60 mph before turning around"
+  },
+  {
+   "id": "mgsm-rev2/9#5",
+   "kind": "shard",
+   "english": "John spends the first 2 hours of the return trip in standstill traffic"
+  },
+  {
+   "id": "mgsm-rev2/9#6",
+   "kind": "shard",
+   "english": "John drives at 30 mph for the next half-hour after the standstill"
+  },
+  {
+   "id": "mgsm-rev2/9#7",
+   "kind": "shard",
+   "english": "John drives at 80 mph for the rest of the 4 hours after the half-hour at 30 mph"
+  },
+  {
+   "id": "mgsm-rev2/9#8",
+   "kind": "shard",
+   "english": "John is trying to get home in 4 hours"
+  },
+  {
+   "id": "mgsm-rev2/9#9",
+   "kind": "shard",
+   "english": "John turns around because he realizes he left something very important at home"
+  },
+  {
+   "id": "mgsm-rev2/10#1",
+   "kind": "shard",
+   "english": "Eliza's total earnings this week"
+  },
+  {
+   "id": "mgsm-rev2/10#2",
+   "kind": "shard",
+   "english": "Eliza worked 45 hours this week"
+  },
+  {
+   "id": "mgsm-rev2/10#3",
+   "kind": "shard",
+   "english": "Eliza earns $10 an hour for the first 40 hours she works each week"
+  },
+  {
+   "id": "mgsm-rev2/10#4",
+   "kind": "shard",
+   "english": "Eliza's overtime pays 1.2 times her regular hourly rate"
+  },
+  {
+   "id": "mgsm-rev2/13#1",
+   "kind": "shard",
+   "english": "first year Carlos makes an overall profit on the lemon tree"
+  },
+  {
+   "id": "mgsm-rev2/13#2",
+   "kind": "shard",
+   "english": "it'll cost Carlos $90 to plant the lemon tree"
+  },
+  {
+   "id": "mgsm-rev2/13#3",
+   "kind": "shard",
+   "english": "Carlos can sell the lemons for $1.5 each"
+  },
+  {
+   "id": "mgsm-rev2/13#4",
+   "kind": "shard",
+   "english": "the lemon tree will grow 7 lemons each year"
+  },
+  {
+   "id": "mgsm-rev2/13#5",
+   "kind": "shard",
+   "english": "watering and feeding the lemon tree costs $3 a year"
+  },
+  {
+   "id": "mgsm-rev2/13#6",
+   "kind": "shard",
+   "english": "Carlos is planting a lemon tree"
+  },
+  {
+   "id": "mgsm-rev2/17#1",
+   "kind": "shard",
+   "english": "distance each train covers over two days"
+  },
+  {
+   "id": "mgsm-rev2/17#2",
+   "kind": "shard",
+   "english": "both trains go west for 80 miles each"
+  },
+  {
+   "id": "mgsm-rev2/17#3",
+   "kind": "shard",
+   "english": "the next day the two trains go north, covering 150 miles"
+  },
+  {
+   "id": "mgsm-rev2/17#4",
+   "kind": "shard",
+   "english": "the two trains leave San Rafael at the same time"
+  },
+  {
+   "id": "mgsm-rev2/19#1",
+   "kind": "shard",
+   "english": "dozens of eggs Claire eats in 4 weeks"
+  },
+  {
+   "id": "mgsm-rev2/19#2",
+   "kind": "shard",
+   "english": "Claire's omelet uses 3 eggs"
+  },
+  {
+   "id": "mgsm-rev2/19#3",
+   "kind": "shard",
+   "english": "Claire makes an omelet for breakfast every morning"
+  },
+  {
+   "id": "mgsm-rev2/20#1",
+   "kind": "shard",
+   "english": "speed Marissa needs for the rest of the trail in miles per hour"
+  },
+  {
+   "id": "mgsm-rev2/20#2",
+   "kind": "shard",
+   "english": "Marissa wants to average 4 miles per hour on the hike"
+  },
+  {
+   "id": "mgsm-rev2/20#3",
+   "kind": "shard",
+   "english": "Marissa's hiking trail is 12 miles long"
+  },
+  {
+   "id": "mgsm-rev2/20#4",
+   "kind": "shard",
+   "english": "Marissa takes 1 hour to walk the first 4 miles"
+  },
+  {
+   "id": "mgsm-rev2/20#5",
+   "kind": "shard",
+   "english": "Marissa takes another hour to walk the next 2 miles"
+  },
+  {
+   "id": "mgsm-rev2/21#1",
+   "kind": "shard",
+   "english": "liters of water in the remaining drink mixture"
+  },
+  {
+   "id": "mgsm-rev2/21#2",
+   "kind": "shard",
+   "english": "the orange drink is two-thirds water"
+  },
+  {
+   "id": "mgsm-rev2/21#3",
+   "kind": "shard",
+   "english": "the pineapple drink is three-fifths water"
+  },
+  {
+   "id": "mgsm-rev2/21#4",
+   "kind": "shard",
+   "english": "I spill 1 liter of orange drink while pouring it"
+  },
+  {
+   "id": "mgsm-rev2/21#5",
+   "kind": "shard",
+   "english": "I start with 10 liters of orange drink"
+  },
+  {
+   "id": "mgsm-rev2/21#6",
+   "kind": "shard",
+   "english": "I have 15 liters of pineapple drink"
+  },
+  {
+   "id": "mgsm-rev2/21#7",
+   "kind": "shard",
+   "english": "I want to add the orange drink to the pineapple drink"
+  },
+  {
+   "id": "mgsm-rev2/21#8",
+   "kind": "shard",
+   "english": "there are 24 liters of drink left"
+  },
+  {
+   "id": "mgsm-rev2/23#1",
+   "kind": "shard",
+   "english": "DVDs Billy sold on Tuesday"
+  },
+  {
+   "id": "mgsm-rev2/23#2",
+   "kind": "shard",
+   "english": "Billy's first 3 customers on Tuesday buy 1 DVD each"
+  },
+  {
+   "id": "mgsm-rev2/23#3",
+   "kind": "shard",
+   "english": "Billy's next 2 customers on Tuesday buy 2 DVDs each"
+  },
+  {
+   "id": "mgsm-rev2/23#4",
+   "kind": "shard",
+   "english": "Billy's last 3 customers on Tuesday don't buy any DVDs"
+  },
+  {
+   "id": "mgsm-rev2/23#5",
+   "kind": "shard",
+   "english": "Billy has 8 customers on Tuesday"
+  },
+  {
+   "id": "mgsm-rev2/25#1",
+   "kind": "shard",
+   "english": "original price of Kyle's book"
+  },
+  {
+   "id": "mgsm-rev2/25#2",
+   "kind": "shard",
+   "english": "Kyle paid $19.50 for the book"
+  },
+  {
+   "id": "mgsm-rev2/25#3",
+   "kind": "shard",
+   "english": "Kyle got 25% off the book's original price"
+  },
+  {
+   "id": "mgsm-rev2/25#4",
+   "kind": "shard",
+   "english": "Kyle bought last year's best-selling book"
+  },
+  {
+   "id": "mgsm-rev2/26#1",
+   "kind": "shard",
+   "english": "how many boxes of pizza Marie ordered"
+  },
+  {
+   "id": "mgsm-rev2/26#2",
+   "kind": "shard",
+   "english": "Marie paid $50 total"
+  },
+  {
+   "id": "mgsm-rev2/26#3",
+   "kind": "shard",
+   "english": "each box of pizza costs $8.50"
+  },
+  {
+   "id": "mgsm-rev2/26#4",
+   "kind": "shard",
+   "english": "Marie ordered 1 chicken meal"
+  },
+  {
+   "id": "mgsm-rev2/26#5",
+   "kind": "shard",
+   "english": "the chicken meal costs $12"
+  },
+  {
+   "id": "mgsm-rev2/26#6",
+   "kind": "shard",
+   "english": "Marie ordered 5 packs of milk"
+  },
+  {
+   "id": "mgsm-rev2/26#7",
+   "kind": "shard",
+   "english": "each pack of milk costs $3"
+  },
+  {
+   "id": "mgsm-rev2/26#8",
+   "kind": "shard",
+   "english": "Marie ordered 4 apples"
+  },
+  {
+   "id": "mgsm-rev2/26#9",
+   "kind": "shard",
+   "english": "each apple costs $1.50"
+  },
+  {
+   "id": "mgsm-rev2/26#10",
+   "kind": "shard",
+   "english": "Marie ordered some boxes of pizza too"
+  },
+  {
+   "id": "mgsm-rev2/27#1",
+   "kind": "shard",
+   "english": "total dollars Mishka spent on all the clothing items"
+  },
+  {
+   "id": "mgsm-rev2/27#2",
+   "kind": "shard",
+   "english": "Mishka bought 3 pairs of shorts"
+  },
+  {
+   "id": "mgsm-rev2/27#3",
+   "kind": "shard",
+   "english": "each pair of shorts costs $16.50"
+  },
+  {
+   "id": "mgsm-rev2/27#4",
+   "kind": "shard",
+   "english": "Mishka bought 3 pairs of pants"
+  },
+  {
+   "id": "mgsm-rev2/27#5",
+   "kind": "shard",
+   "english": "each pair of pants costs $22.50"
+  },
+  {
+   "id": "mgsm-rev2/27#6",
+   "kind": "shard",
+   "english": "Mishka bought 3 pairs of shoes"
+  },
+  {
+   "id": "mgsm-rev2/27#7",
+   "kind": "shard",
+   "english": "each pair of shoes costs $42"
+  },
+  {
+   "id": "mgsm-rev2/28#1",
+   "kind": "shard",
+   "english": "Cynthia's total ice cream spending after 60 days"
+  },
+  {
+   "id": "mgsm-rev2/28#2",
+   "kind": "shard",
+   "english": "Cynthia eats 1 serving of ice cream every night"
+  },
+  {
+   "id": "mgsm-rev2/28#3",
+   "kind": "shard",
+   "english": "Cynthia buys ice cream in cartons"
+  },
+  {
+   "id": "mgsm-rev2/28#4",
+   "kind": "shard",
+   "english": "each carton of ice cream has 15 servings"
+  },
+  {
+   "id": "mgsm-rev2/28#5",
+   "kind": "shard",
+   "english": "each carton of ice cream costs $4.00"
+  },
+  {
+   "id": "mgsm-rev2/29#1",
+   "kind": "shard",
+   "english": "miles Henry biked between his first and second stops"
+  },
+  {
+   "id": "mgsm-rev2/29#2",
+   "kind": "shard",
+   "english": "Henry first stopped 20 miles into the bike trip"
+  },
+  {
+   "id": "mgsm-rev2/29#3",
+   "kind": "shard",
+   "english": "Henry's second stop was 15 miles before the end of the bike trip"
+  },
+  {
+   "id": "mgsm-rev2/29#4",
+   "kind": "shard",
+   "english": "Henry's bike trip was 60 miles long"
+  },
+  {
+   "id": "mgsm-rev2/29#5",
+   "kind": "shard",
+   "english": "Henry made 2 stops on the bike trip"
+  },
+  {
+   "id": "mgsm-rev2/31#1",
+   "kind": "shard",
+   "english": "Allen's age 10 years from now"
+  },
+  {
+   "id": "mgsm-rev2/31#2",
+   "kind": "shard",
+   "english": "Darrell's age to Allen's age is 7:11"
+  },
+  {
+   "id": "mgsm-rev2/31#3",
+   "kind": "shard",
+   "english": "Darrell and Allen's ages add up to 162 right now"
+  },
+  {
+   "id": "mgsm-rev2/34#1",
+   "kind": "shard",
+   "english": "number of gold coins Gretchen has"
+  },
+  {
+   "id": "mgsm-rev2/34#2",
+   "kind": "shard",
+   "english": "Gretchen has 30 more gold coins than silver coins"
+  },
+  {
+   "id": "mgsm-rev2/34#3",
+   "kind": "shard",
+   "english": "Gretchen has 110 coins total"
+  },
+  {
+   "id": "mgsm-rev2/38#1",
+   "kind": "shard",
+   "english": "how many lego sets John still has"
+  },
+  {
+   "id": "mgsm-rev2/38#2",
+   "kind": "shard",
+   "english": "John started with 13 lego sets"
+  },
+  {
+   "id": "mgsm-rev2/38#3",
+   "kind": "shard",
+   "english": "John got $15 for each lego set he sold"
+  },
+  {
+   "id": "mgsm-rev2/38#4",
+   "kind": "shard",
+   "english": "John had $5 left after buying the video games"
+  },
+  {
+   "id": "mgsm-rev2/38#5",
+   "kind": "shard",
+   "english": "John bought 8 video games"
+  },
+  {
+   "id": "mgsm-rev2/38#6",
+   "kind": "shard",
+   "english": "John paid $20 per video game"
+  },
+  {
+   "id": "mgsm-rev2/38#7",
+   "kind": "shard",
+   "english": "John planned to use the toy sale money to buy video games"
+  },
+  {
+   "id": "mgsm-rev2/38#8",
+   "kind": "shard",
+   "english": "John planned to sell all his toys"
+  }
+ ]
+}

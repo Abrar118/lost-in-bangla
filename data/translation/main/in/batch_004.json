@@ -1,0 +1,470 @@
+{
+ "set": "main",
+ "items": [
+  {
+   "id": "mgsm-rev2/149#1",
+   "kind": "shard",
+   "english": "how many dollars Brittany's mom gave the cashier"
+  },
+  {
+   "id": "mgsm-rev2/149#2",
+   "kind": "shard",
+   "english": "Brittany's mom got $8 in change"
+  },
+  {
+   "id": "mgsm-rev2/149#3",
+   "kind": "shard",
+   "english": "Brittany's mom gave the cashier money for 1 adult ticket"
+  },
+  {
+   "id": "mgsm-rev2/149#4",
+   "kind": "shard",
+   "english": "Brittany's mom gave the cashier money for 1 child ticket"
+  },
+  {
+   "id": "mgsm-rev2/149#5",
+   "kind": "shard",
+   "english": "museum admission is $12 for adults"
+  },
+  {
+   "id": "mgsm-rev2/149#6",
+   "kind": "shard",
+   "english": "museum admission is $10 for children"
+  },
+  {
+   "id": "mgsm-rev2/149#7",
+   "kind": "shard",
+   "english": "Brittany and her mom go to the museum"
+  },
+  {
+   "id": "mgsm-rev2/151#1",
+   "kind": "shard",
+   "english": "how long the race winner waits at home before the loser finishes"
+  },
+  {
+   "id": "mgsm-rev2/151#2",
+   "kind": "shard",
+   "english": "Steve lives 3 miles from school"
+  },
+  {
+   "id": "mgsm-rev2/151#3",
+   "kind": "shard",
+   "english": "Steve can bike at 440 feet per minute"
+  },
+  {
+   "id": "mgsm-rev2/151#4",
+   "kind": "shard",
+   "english": "Tim lives 2 miles from school"
+  },
+  {
+   "id": "mgsm-rev2/151#5",
+   "kind": "shard",
+   "english": "Tim can skateboard at 264 feet per minute"
+  },
+  {
+   "id": "mgsm-rev2/151#6",
+   "kind": "shard",
+   "english": "Steve and Tim race to see who gets home from school first"
+  },
+  {
+   "id": "mgsm-rev2/151#7",
+   "kind": "shard",
+   "english": "Steve is allowed to bike because he lives farther from school than Tim"
+  },
+  {
+   "id": "mgsm-rev2/157#1",
+   "kind": "shard",
+   "english": "how many bananas the zookeeper needs to order to last 2 months"
+  },
+  {
+   "id": "mgsm-rev2/157#2",
+   "kind": "shard",
+   "english": "the monkeys need 200 bananas every month"
+  },
+  {
+   "id": "mgsm-rev2/157#3",
+   "kind": "shard",
+   "english": "the gorillas need 400 bananas every month"
+  },
+  {
+   "id": "mgsm-rev2/157#4",
+   "kind": "shard",
+   "english": "the baboons need 100 bananas every month"
+  },
+  {
+   "id": "mgsm-rev2/157#5",
+   "kind": "shard",
+   "english": "the zookeeper orders all the bananas every 2 months"
+  },
+  {
+   "id": "mgsm-rev2/157#6",
+   "kind": "shard",
+   "english": "the zookeeper orders the bananas from a local farm"
+  },
+  {
+   "id": "mgsm-rev2/157#7",
+   "kind": "shard",
+   "english": "the zookeeper feeds all the apes in the zoo"
+  },
+  {
+   "id": "mgsm-rev2/159#1",
+   "kind": "shard",
+   "english": "help me calculate how much Raphael spent on school supplies"
+  },
+  {
+   "id": "mgsm-rev2/159#2",
+   "kind": "shard",
+   "english": "Raphael went shopping for school supplies"
+  },
+  {
+   "id": "mgsm-rev2/159#3",
+   "kind": "shard",
+   "english": "he bought 4 pens"
+  },
+  {
+   "id": "mgsm-rev2/159#4",
+   "kind": "shard",
+   "english": "each pen cost $1.5"
+  },
+  {
+   "id": "mgsm-rev2/159#5",
+   "kind": "shard",
+   "english": "he also got 2 notebooks"
+  },
+  {
+   "id": "mgsm-rev2/159#6",
+   "kind": "shard",
+   "english": "each notebook cost $4"
+  },
+  {
+   "id": "mgsm-rev2/159#7",
+   "kind": "shard",
+   "english": "he even bought a rim of bond paper"
+  },
+  {
+   "id": "mgsm-rev2/159#8",
+   "kind": "shard",
+   "english": "and the rim of bond paper cost $20"
+  },
+  {
+   "id": "mgsm-rev2/160#1",
+   "kind": "shard",
+   "english": "how many tadpoles Finn can see in the pond now"
+  },
+  {
+   "id": "mgsm-rev2/160#2",
+   "kind": "shard",
+   "english": "Finn starts out watching 11 tadpoles swimming in the pond"
+  },
+  {
+   "id": "mgsm-rev2/160#3",
+   "kind": "shard",
+   "english": "Finn suddenly sees 6 tadpoles come out of hiding from under a lily pad"
+  },
+  {
+   "id": "mgsm-rev2/160#4",
+   "kind": "shard",
+   "english": "then Finn sees 2 of the tadpoles hide under a rock"
+  },
+  {
+   "id": "mgsm-rev2/167#1",
+   "kind": "shard",
+   "english": "how many times Sandra has to babysit"
+  },
+  {
+   "id": "mgsm-rev2/167#2",
+   "kind": "shard",
+   "english": "Sandra's neighbor gives her a basket of 9 eggs every time she babysits the neighbor's daughter"
+  },
+  {
+   "id": "mgsm-rev2/167#3",
+   "kind": "shard",
+   "english": "Sandra needs 3 eggs for each Spanish flan"
+  },
+  {
+   "id": "mgsm-rev2/167#4",
+   "kind": "shard",
+   "english": "Sandra has to make 15 Spanish flans"
+  },
+  {
+   "id": "mgsm-rev2/167#5",
+   "kind": "shard",
+   "english": "the Spanish flans are for Sandra's school fundraiser"
+  },
+  {
+   "id": "mgsm-rev2/168#1",
+   "kind": "shard",
+   "english": "Seth's age now"
+  },
+  {
+   "id": "mgsm-rev2/168#2",
+   "kind": "shard",
+   "english": "Seth is twice as old as Brooke"
+  },
+  {
+   "id": "mgsm-rev2/168#3",
+   "kind": "shard",
+   "english": "in 2 years, Seth and Brooke's ages will add up to 28"
+  },
+  {
+   "id": "mgsm-rev2/171#1",
+   "kind": "shard",
+   "english": "total cost per marching band uniform"
+  },
+  {
+   "id": "mgsm-rev2/171#2",
+   "kind": "shard",
+   "english": "each uniform comes with a $25 hat"
+  },
+  {
+   "id": "mgsm-rev2/171#3",
+   "kind": "shard",
+   "english": "each uniform's jacket costs three times as much as its hat"
+  },
+  {
+   "id": "mgsm-rev2/171#4",
+   "kind": "shard",
+   "english": "each uniform's pants cost the average of its hat and jacket prices"
+  },
+  {
+   "id": "mgsm-rev2/171#5",
+   "kind": "shard",
+   "english": "the marching band is ordering new uniforms"
+  },
+  {
+   "id": "mgsm-rev2/173#1",
+   "kind": "shard",
+   "english": "total age of the four birds in years"
+  },
+  {
+   "id": "mgsm-rev2/173#2",
+   "kind": "shard",
+   "english": "Sally Thirtytwo is 8 years old"
+  },
+  {
+   "id": "mgsm-rev2/173#3",
+   "kind": "shard",
+   "english": "Sally Four is the same age as Sally Thirtytwo"
+  },
+  {
+   "id": "mgsm-rev2/173#4",
+   "kind": "shard",
+   "english": "Granny Red is twice as old as Sally Four"
+  },
+  {
+   "id": "mgsm-rev2/173#5",
+   "kind": "shard",
+   "english": "Sally Two is three years older than Granny Red"
+  },
+  {
+   "id": "mgsm-rev2/173#6",
+   "kind": "shard",
+   "english": "the four birds are at the Caboose"
+  },
+  {
+   "id": "mgsm-rev2/176#1",
+   "kind": "shard",
+   "english": "how much Juan and Carlos spent on lemons"
+  },
+  {
+   "id": "mgsm-rev2/176#2",
+   "kind": "shard",
+   "english": "Juan and Carlos made $25 in profit"
+  },
+  {
+   "id": "mgsm-rev2/176#3",
+   "kind": "shard",
+   "english": "Juan and Carlos spend $3 on lemons per gallon of lemonade they make"
+  },
+  {
+   "id": "mgsm-rev2/176#4",
+   "kind": "shard",
+   "english": "sugar costs Juan and Carlos $2 per gallon of lemonade they make"
+  },
+  {
+   "id": "mgsm-rev2/176#5",
+   "kind": "shard",
+   "english": "Juan and Carlos sell each glass of lemonade for $0.50"
+  },
+  {
+   "id": "mgsm-rev2/176#6",
+   "kind": "shard",
+   "english": "Juan and Carlos get 20 glasses per gallon of lemonade"
+  },
+  {
+   "id": "mgsm-rev2/176#7",
+   "kind": "shard",
+   "english": "Juan and Carlos are selling lemonade"
+  },
+  {
+   "id": "mgsm-rev2/176#8",
+   "kind": "shard",
+   "english": "Carlos is Juan's brother"
+  },
+  {
+   "id": "mgsm-rev2/177#1",
+   "kind": "shard",
+   "english": "number of girls on the Chinese team"
+  },
+  {
+   "id": "mgsm-rev2/177#2",
+   "kind": "shard",
+   "english": "the Chinese team had 60 boys"
+  },
+  {
+   "id": "mgsm-rev2/177#3",
+   "kind": "shard",
+   "english": "the race had 240 Asian participants"
+  },
+  {
+   "id": "mgsm-rev2/177#4",
+   "kind": "shard",
+   "english": "80 of the Asian participants were Japanese"
+  },
+  {
+   "id": "mgsm-rev2/177#5",
+   "kind": "shard",
+   "english": "the Asian participants who weren't Japanese were Chinese"
+  },
+  {
+   "id": "mgsm-rev2/179#1",
+   "kind": "shard",
+   "english": "how many crabs do Rani, Monic, and Bo have in total?"
+  },
+  {
+   "id": "mgsm-rev2/179#2",
+   "kind": "shard",
+   "english": "Rani has 10 more crabs compared to Monic."
+  },
+  {
+   "id": "mgsm-rev2/179#3",
+   "kind": "shard",
+   "english": "Monic has 4 fewer crabs than Bo."
+  },
+  {
+   "id": "mgsm-rev2/179#4",
+   "kind": "shard",
+   "english": "Bo has 40 crabs to start with."
+  },
+  {
+   "id": "mgsm-rev2/181#1",
+   "kind": "shard",
+   "english": "votes the losing candidate got"
+  },
+  {
+   "id": "mgsm-rev2/181#2",
+   "kind": "shard",
+   "english": "the winner got 3/4 of the votes"
+  },
+  {
+   "id": "mgsm-rev2/181#3",
+   "kind": "shard",
+   "english": "80 students in the class voted"
+  },
+  {
+   "id": "mgsm-rev2/181#4",
+   "kind": "shard",
+   "english": "two candidates are running for class representative at Sarai's school"
+  },
+  {
+   "id": "mgsm-rev2/182#1",
+   "kind": "shard",
+   "english": "red roses Fred must deliver by 5 pm to keep Sandra's business"
+  },
+  {
+   "id": "mgsm-rev2/182#2",
+   "kind": "shard",
+   "english": "Sandra ordered four times as many red roses as white carnations"
+  },
+  {
+   "id": "mgsm-rev2/182#3",
+   "kind": "shard",
+   "english": "the pink calla lilies Sandra ordered were five times the number of white carnations"
+  },
+  {
+   "id": "mgsm-rev2/182#4",
+   "kind": "shard",
+   "english": "Sandra ordered 200 pink calla lilies"
+  },
+  {
+   "id": "mgsm-rev2/182#5",
+   "kind": "shard",
+   "english": "Sandra threatened to switch suppliers if the missing red roses aren't delivered by 5 pm"
+  },
+  {
+   "id": "mgsm-rev2/182#6",
+   "kind": "shard",
+   "english": "Sandra's really upset that Fred's order delivery was incomplete"
+  },
+  {
+   "id": "mgsm-rev2/182#7",
+   "kind": "shard",
+   "english": "Sandra is the florist around the corner"
+  },
+  {
+   "id": "mgsm-rev2/183#1",
+   "kind": "shard",
+   "english": "Jean's age"
+  },
+  {
+   "id": "mgsm-rev2/183#2",
+   "kind": "shard",
+   "english": "Jean is two years older than Mark"
+  },
+  {
+   "id": "mgsm-rev2/183#3",
+   "kind": "shard",
+   "english": "two years ago Mark was 5 years older than half Jan's age"
+  },
+  {
+   "id": "mgsm-rev2/183#4",
+   "kind": "shard",
+   "english": "Jan is 30"
+  },
+  {
+   "id": "mgsm-rev2/184#1",
+   "kind": "shard",
+   "english": "how many seconds the faster relay team wins by"
+  },
+  {
+   "id": "mgsm-rev2/184#2",
+   "kind": "shard",
+   "english": "each runner on the very well-rounded team runs their 400 meter leg in exactly 55 seconds"
+  },
+  {
+   "id": "mgsm-rev2/184#3",
+   "kind": "shard",
+   "english": "the first runner on the less well-rounded team runs their 400 meter leg in 60 seconds"
+  },
+  {
+   "id": "mgsm-rev2/184#4",
+   "kind": "shard",
+   "english": "each later runner on the less well-rounded team is 3 seconds faster than the previous runner"
+  },
+  {
+   "id": "mgsm-rev2/184#5",
+   "kind": "shard",
+   "english": "each relay team has four runners"
+  },
+  {
+   "id": "mgsm-rev2/184#6",
+   "kind": "shard",
+   "english": "each runner on a relay team runs 400 meters"
+  },
+  {
+   "id": "mgsm-rev2/184#7",
+   "kind": "shard",
+   "english": "it's a 4 by 400 meter relay"
+  },
+  {
+   "id": "mgsm-rev2/184#8",
+   "kind": "shard",
+   "english": "two track teams are racing each other in the relay"
+  },
+  {
+   "id": "mgsm-rev2/184#9",
+   "kind": "shard",
+   "english": "each relay leg is one lap around a standard track"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Handoff part 3: Mac Claude to Windows Claude
 
-Written 2026-11-29 on the Mac. This replaces part 2. Read `docs/agent/00-context.md`, `docs/agent/STATE.md` and `docs/agent/reports/02-models.md` too. The hard rules in `00-context.md` still apply (no paid APIs, ask a person before anything outside the repo, never invent numbers, plain English in anything people read).
+Written 2026-11-29 on the Mac (updated after the shards and translations were made). This replaces part 2. Read `docs/agent/00-context.md`, `docs/agent/STATE.md` and `docs/agent/reports/02-models.md` too. The hard rules in `00-context.md` still apply (no paid APIs, ask a person before anything outside the repo, never invent numbers, plain English in anything people read).
 
 ## Where things stand
 
@@ -13,10 +13,9 @@ Written 2026-11-29 on the Mac. This replaces part 2. Read `docs/agent/00-context
 ## What you do next
 
 1. `git pull` on `main`. Check the desktop's address still matches `endpoints.simulator` in `configs/config.yaml` (`192.168.0.229`; DHCP, so it can change).
-2. **Wait for the person's instruction.** The next phase that can start is **04a** (English-Bangla dataset: `docs/agent/04a-dataset.md`). It only needs the simulator, so it is the natural job for this desktop. Phase 3 (reproduce the paper) needs the Mac and the simulator together and has not been started either. Do not start either one without the person's go-ahead.
-3. **If 04a runs on this desktop:** the simulator is local here (`http://127.0.0.1:8081/v1`), but `configs/config.yaml` points to the LAN address, and there must stay **one** config file (rule 5). Ask the person how to handle this (for example, use the LAN address from here too, or add one clearly named setting). Do not copy the config.
-4. 04a's first step is to find MGSM-Rev2 and **show the person the source, licence and version before using it**. Nothing is downloaded or translated before that.
-5. Do not touch sleep or power settings. Long overnight runs will need both machines awake. That is outside the repo, so ask the person first (rule 4).
+2. **04a is done on the Mac, with outside models (the 2026-11-29 exception in `00-context.md`), not on this desktop.** Codex GPT-6.2-Sol made the English shards (pilot, main, reserve; 19 overlap problems keep upstream's shards; Qwen's pilot shards were kept only where they passed review) and translated them to Bangla. Claude and Gemini 4 Neon reviewed both. The review sheets for the native speakers are `data/translation/<set>/review_sheet.csv`. **Nothing was run on the simulator for this**, so you have nothing to do for 04a.
+3. **Wait for the person's instruction.** What needs the simulator next: Phase 3 (reproduce the paper, Llama and Phi-4, runs on the Mac and calls this simulator) and the pilot (04b) once the native speakers have reviewed the pilot sheet and the pilot set is frozen. Start the simulator here only when the person asks (`serve.py simulator`, check `/health`, leave it running, stop it when told).
+4. Do not touch sleep or power settings. Long overnight runs will need both machines awake. That is outside the repo, so ask the person first (rule 4).
 
 ## What the Mac does (for your information)
 

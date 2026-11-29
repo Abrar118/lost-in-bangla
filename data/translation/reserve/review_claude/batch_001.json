@@ -1,0 +1,412 @@
+{
+ "reviewer": {
+  "model": "claude-opus-5-5 (medium)",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/2#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/2#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/2#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/8#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/8#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/8#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/8#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/8#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/8#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/9#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/9#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/9#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/9#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/9#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/9#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/9#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/9#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/9#9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/10#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/10#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/10#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/10#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/13#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/13#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/13#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/13#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/13#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/13#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/17#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/17#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/17#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/17#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/19#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/19#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/19#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/20#1",
+   "verdict": "fix",
+   "fixed_bangla": "বাকি পথ হাঁটতে মারিসার ঘণ্টায় যত মাইল গতি দরকার",
+   "reason": "'মাইল প্রতি ঘণ্টায়' is a literal calque; Bangla says speed as 'ঘণ্টায় ... মাইল'."
+  },
+  {
+   "id": "mgsm-rev2/20#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/20#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/20#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/20#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/21#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/21#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/21#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/21#4",
+   "verdict": "fix",
+   "fixed_bangla": "ঢালতে গিয়ে আমার 1 লিটার কমলার পানীয় পড়ে যায়",
+   "reason": "'ফেলে দিই' reads as throwing it away on purpose, not an accidental spill."
+  },
+  {
+   "id": "mgsm-rev2/21#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/21#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/21#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/21#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/23#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/23#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/23#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/23#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/23#5",
+   "verdict": "fix",
+   "fixed_bangla": "মঙ্গলবার বিলির 8 জন ক্রেতা আসে",
+   "reason": "'ক্রেতা থাকে' is stiff; customers 'come' (আসে) in natural Bangla."
+  },
+  {
+   "id": "mgsm-rev2/25#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/25#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/25#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/25#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/26#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/26#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/26#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/26#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/26#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/26#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/26#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/26#8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/26#9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/26#10",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/27#1",
+   "verdict": "fix",
+   "fixed_bangla": "সব পোশাক-আশাক কিনতে মিশকা মোট যত ডলার খরচ করেছে",
+   "reason": "'পোশাকের জিনিসে' is an unnatural word-for-word rendering of 'clothing items'."
+  },
+  {
+   "id": "mgsm-rev2/27#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/27#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/27#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/27#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/27#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/27#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/28#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/28#2",
+   "verdict": "fix",
+   "fixed_bangla": "সিনথিয়া প্রতি রাতে 1 সার্ভিং আইসক্রিম খায়",
+   "reason": "'পরিবেশন' is not used as a unit of food; 'সার্ভিং' is the everyday word."
+  },
+  {
+   "id": "mgsm-rev2/28#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/28#4",
+   "verdict": "fix",
+   "fixed_bangla": "আইসক্রিমের প্রতি কার্টনে 15 সার্ভিং থাকে",
+   "reason": "'পরিবেশন' is not used as a unit of food; 'সার্ভিং' is the everyday word."
+  },
+  {
+   "id": "mgsm-rev2/28#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/29#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/29#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/29#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/29#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/29#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/31#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/31#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/31#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/34#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/34#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/34#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/38#1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/38#2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/38#3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/38#4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/38#5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/38#6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/38#7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/38#8",
+   "verdict": "ok"
+  }
+ ]
+}

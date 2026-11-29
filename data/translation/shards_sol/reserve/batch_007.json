@@ -1,0 +1,132 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/64",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total Aleena paid for streaming by year-end"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Aleena's streaming subscription starts at $140 per month"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Aleena gets charged 10% less for streaming in the second half of the year"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Aleena gets charged the original monthly rate for streaming in the first half of the year"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/67",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total people all schools sent to the basketball tournament"
+        },
+        {
+          "shard_id": 2,
+          "shard": "each basketball team has 5 players"
+        },
+        {
+          "shard_id": 3,
+          "shard": "each school sent a coach for each team"
+        },
+        {
+          "shard_id": 4,
+          "shard": "each school sent a girls’ basketball team"
+        },
+        {
+          "shard_id": 5,
+          "shard": "each school sent a boys’ basketball team"
+        },
+        {
+          "shard_id": 6,
+          "shard": "four schools are competing in the basketball tournament"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/72",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many instructions Kelian needs to read to prepare both dishes"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Kelian's first recipe has 20 instructions"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Kelian's second recipe has twice as many instructions as the first"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Kelian has two recipes for preparing the dishes"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/73",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how much money Tommy raises for his charity"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Tommy sells brownies for $3 a slice"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Tommy sells 43 brownies"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Tommy sells cheesecake for $4 a slice"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Tommy sells 23 slices of cheesecake"
+        }
+      ],
+      "note": "The question prices brownies by the slice but counts 43 brownies without specifying whether each brownie is one slice."
+    },
+    {
+      "id": "mgsm-rev2/74",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "Shiela's monthly cell phone payment"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Shiela bought the cell phones on a 3-month installment plan"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Shiela's cell phones cost $150 each"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Shiela gets charged 2% interest on each cell phone"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Shiela bought five cell phones"
+        }
+      ],
+      "note": "The question gives 2% interest per phone without specifying the interest period."
+    }
+  ]
+}

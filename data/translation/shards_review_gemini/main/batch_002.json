@@ -1,0 +1,111 @@
+{
+  "reviewer": {
+    "model": "Gemini 4 Neon",
+    "date": "2026-11-29"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/82",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/87",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/89",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/90",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/100",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/103",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/105",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/106",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/108",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/116",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/118",
+      "verdict": "fix",
+      "issues": [
+        "Shard 2 misleadingly states John purchased 2 pairs of shoes total, and Shard 3 ('he bought those shoes for each of his 3 kids') is ambiguously worded in a way that can confuse whether he bought 2 pairs total or 2 pairs per child."
+      ]
+    },
+    {
+      "id": "mgsm-rev2/119",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/120",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/122",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/123",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/127",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/128",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/129",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/131",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/132",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/133",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/134",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/135",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/136",
+      "verdict": "ok"
+    },
+    {
+      "id": "mgsm-rev2/138",
+      "verdict": "ok"
+    }
+  ]
+}

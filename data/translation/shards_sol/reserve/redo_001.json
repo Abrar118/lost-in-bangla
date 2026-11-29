@@ -1,0 +1,61 @@
+{
+  "model": {
+    "name": "gpt-6.2-sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/13",
+      "shards": [
+        {"shard_id": 1, "shard": "first year Carlos makes an overall profit on the lemon tree"},
+        {"shard_id": 2, "shard": "it'll cost Carlos $90 to plant the lemon tree"},
+        {"shard_id": 3, "shard": "Carlos can sell the lemons for $1.5 each"},
+        {"shard_id": 4, "shard": "the lemon tree will grow 7 lemons each year"},
+        {"shard_id": 5, "shard": "watering and feeding the lemon tree costs $3 a year"},
+        {"shard_id": 6, "shard": "Carlos is planting a lemon tree"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/74",
+      "shards": [
+        {"shard_id": 1, "shard": "Shiela's payment each month for 3 months"},
+        {"shard_id": 2, "shard": "each cell phone cost $150"},
+        {"shard_id": 3, "shard": "Shiela bought five cell phones"},
+        {"shard_id": 4, "shard": "there's a 2% interest charge on each cell phone"},
+        {"shard_id": 5, "shard": "Shiela bought the cell phones on a 3-month installment plan"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/107",
+      "shards": [
+        {"shard_id": 1, "shard": "total inner volume of all 3 of John's boxes"},
+        {"shard_id": 2, "shard": "each box is 5 inches by 6 inches by 4 inches"},
+        {"shard_id": 3, "shard": "the box walls are 1 inch thick"},
+        {"shard_id": 4, "shard": "John has 3 boxes"}
+      ]
+    },
+    {
+      "id": "mgsm-rev2/147",
+      "shards": [
+        {"shard_id": 1, "shard": "how many LEGO blocks Johnny picks up if he picks up all the LEGO"},
+        {"shard_id": 2, "shard": "Johnny dumped a boxed LEGO set with 500 pieces on his room floor"},
+        {"shard_id": 3, "shard": "Johnny dumped another LEGO set on his room floor with 3 times more pieces than the 500-piece set"},
+        {"shard_id": 4, "shard": "Johnny dumped a third LEGO set on his room floor with 1/4 as many pieces, and it's unclear which set that's compared with"},
+        {"shard_id": 5, "shard": "Johnny's picking up toys off his room floor"}
+      ],
+      "note": "The question does not explicitly name the comparison set for the 1/4 fraction. The phrase '3 times more' can also mean either three times as many or three times as many extra."
+    },
+    {
+      "id": "mgsm-rev2/148",
+      "shards": [
+        {"shard_id": 1, "shard": "how many bees Debra saw return to the hive in the last 6 hours of the day"},
+        {"shard_id": 2, "shard": "Debra saw 30 bees leave the hive in the first 6 hours"},
+        {"shard_id": 3, "shard": "in the last 6 hours, every bee that had left the hive and hadn't already returned came back"},
+        {"shard_id": 4, "shard": "in the 6 hours after the first group left, Debra saw 1/2 as many bees return to the hive as had left in the first 6 hours"},
+        {"shard_id": 5, "shard": "in the 6 hours after that return, Debra saw twice as many bees leave the hive as she'd seen leave in the first 6 hours"},
+        {"shard_id": 6, "shard": "Debra's watching a beehive to see how many bees come and go in a day"}
+      ]
+    }
+  ]
+}

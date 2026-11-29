@@ -1,0 +1,31 @@
+{
+ "reviewer": {
+  "model": "claude-opus-5-5 (medium)",
+  "date": "2026-11-29"
+ },
+ "items": [
+  {
+   "id": "mgsm-rev2/13",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/74",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/107",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/147",
+   "verdict": "fix",
+   "issues": [
+    "Shard 4 adds meta commentary not in the question (\"it's unclear which set that's compared with\"), which is unnatural for a user and pushes the model to treat the problem as ambiguous rather than reading 1/4 as relative to the 500-piece set."
+   ]
+  },
+  {
+   "id": "mgsm-rev2/148",
+   "verdict": "ok"
+  }
+ ]
+}

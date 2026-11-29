@@ -1,0 +1,150 @@
+{
+  "model": {
+    "name": "GPT-6.2-Sol",
+    "date": "2026-11-29",
+    "instructions": "docs/translation/shard_instructions.md"
+  },
+  "items": [
+    {
+      "id": "mgsm-rev2/228",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how much Chad still owes for his build-your-own burrito lunch"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Chad uses a $5.00 gift card at checkout"
+        },
+        {
+          "shard_id": 3,
+          "shard": "the base burrito costs $6.50"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Chad upgrades his meal for an extra $3.00"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Chad adds extra meat for $2.00"
+        },
+        {
+          "shard_id": 6,
+          "shard": "Chad adds extra cheese for $1.00"
+        },
+        {
+          "shard_id": 7,
+          "shard": "Chad adds avocado for $1.00"
+        },
+        {
+          "shard_id": 8,
+          "shard": "Chad adds 2 sauces"
+        },
+        {
+          "shard_id": 9,
+          "shard": "the sauces cost $0.25 each"
+        },
+        {
+          "shard_id": 10,
+          "shard": "the meal upgrade adds chips and a drink"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/229",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "hours for Kalinda and her mom to finish the puzzle"
+        },
+        {
+          "shard_id": 2,
+          "shard": "the puzzle has 360 pieces"
+        },
+        {
+          "shard_id": 3,
+          "shard": "Kalinda normally adds 4 pieces per minute"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Kalinda’s mom typically places half as many pieces per minute as Kalinda"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/231",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "total Mark pays for the fleet of cars"
+        },
+        {
+          "shard_id": 2,
+          "shard": "Mark buys 12 cars for his company"
+        },
+        {
+          "shard_id": 3,
+          "shard": "each car costs $20,000"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Mark pays 10% tax on the cars"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Mark then pays another $1000 per car for registration"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/232",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many shells Kylie collects on Tuesday"
+        },
+        {
+          "shard_id": 2,
+          "shard": "on Tuesday, Kylie collects twice as many shells as she did on Monday"
+        },
+        {
+          "shard_id": 3,
+          "shard": "on Monday, Kylie collects 5 more shells than Robert"
+        },
+        {
+          "shard_id": 4,
+          "shard": "Robert collects 20 shells on Monday"
+        },
+        {
+          "shard_id": 5,
+          "shard": "Kylie and Robert enjoy going to the beach to collect shells"
+        }
+      ]
+    },
+    {
+      "id": "mgsm-rev2/236",
+      "shards": [
+        {
+          "shard_id": 1,
+          "shard": "how many pizzas John needs to order"
+        },
+        {
+          "shard_id": 2,
+          "shard": "John is ordering pizzas to share with his friends"
+        },
+        {
+          "shard_id": 3,
+          "shard": "John wants everyone in the group to get 4 slices each"
+        },
+        {
+          "shard_id": 4,
+          "shard": "there are 20 friends in the group, including John"
+        },
+        {
+          "shard_id": 5,
+          "shard": "pizzas are only sold sliced into 8 portions each"
+        }
+      ]
+    }
+  ]
+}
