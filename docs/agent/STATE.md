@@ -41,6 +41,14 @@ Each agent reads this first and updates it before stopping. Only facts and file 
 ## Measured on the Mac (machine check, 2026-11-29)
 - Apple M5 Pro, 24 GB unified memory (`sysctl hw.memsize` = 25,769,803,776 bytes), macOS 27.2.1, Python 3.12.10, llama.cpp build 12359 (`b1b770d90`) at `/opt/homebrew/bin/llama-server`. Wi-Fi/LAN address `192.168.0.197` (`ipconfig getifaddr en0`; may change, check again before using). macOS firewall is on.
 
+## Measured on the Mac (Phase 2, 2026-11-29)
+- Details and method: `docs/agent/reports/02-models.md`; raw files in `results/phase2/` (not in git).
+- Memory added by the server (wired, `vm_stat`, context 16,384): Llama 7.0 GB, Phi-4 12.3 GB, Gemma 8.6 GB, gpt-oss 12.1 GB.
+- Reply speed (tokens/s, English / Bangla): Llama 49.8 / 42.3; Phi-4 26.6 / 24.4; Gemma 28.1 / 28.8; gpt-oss 78.3 / 80.8.
+- At once (4 slots): speed-up about 1.5 to 1.8x (Llama 1.76, Gemma 1.84, gpt-oss 1.48). Phi-4 at 2 slots adds 16 GB; 4 not tested.
+- 4,096-token limit: 0 of 32 replies cut off per model on a small check (8 problems × 2 languages × 2 samples; Bangla text was my own translation, not MGSM-Rev2).
+- Simulator timing: **not measured yet** (needs the desktop).
+
 ## Dataset freeze
 - File: _(path)_
 - SHA256: _(hash)_
@@ -56,9 +64,13 @@ _(date, decision, who approved)_
 - 2026-11-28: main set is 100 problems, growing to 200 if the 04b noise check puts the expected 95% range for Δ at 100 problems wider than ±5 points (the team may change ±5 at Checkpoint 4b). All 250 MGSM-Rev2 problems are split up front into pilot 50 / main 100 / reserve 100. Approved by the user; the ±5 threshold, the 50/100/100 split and the noise run (one kept model, closest to 50% Bangla pilot accuracy, CONCAT + SHARDED both languages, 3 runs) were reviewed by the user: right. Any cuts needed to fit 200 still need approval.
 - 2026-11-28: placement: simulator on the Windows desktop (port 8081), tested models on the Mac (port 8080), each port allowed only from the other machine's address on the private network (relayed by the user from another session; the firewall rules themselves still need approval).
 - 2026-11-29: Gemma 4 12B runs with thinking OFF (`request_extra: chat_template_kwargs.enable_thinking=false` in `config.yaml`). Reason given: thinking costs many more tokens and helped little in the user's own thesis work on short technical tasks. Not measured on this project's problems; the 50-problem comparison was not run. Decided by the user; team sign-off still to be recorded. Llama and Phi-4 write no thinking text; gpt-oss-20b always reasons (its level is still to be set in Phase 2).
+- 2026-11-29 (later, supersedes the line below): gpt-oss-20b is back at **medium**. On the first 60 upstream math problems, medium got 50 and 47 right, high got 52, at 2.6 times the tokens (1,238 vs 473); the gap is within the medium-to-medium difference. User rule: stay at medium unless high clearly helps. 5 SHARDED runs decided (user). `tested_max_tokens` stays 8,192.
+- 2026-11-29 (earlier): gpt-oss-20b reasoning level set to **high** (`request_extra: chat_template_kwargs.reasoning_effort=high`). Decided by the user (reason: avoids doubts that medium held it back). At high, 3 of 32 replies were cut off at 4,096 tokens, so `tested_max_tokens` is now 8,192 (0 of 32 cut off; longest 2,801). Team sign-off still to be recorded.
+- 2026-11-29: run schedule: sessions of about 6 to 7 hours in the day and 7 to 8 hours at night (user), about 14 hours a day. All 4 models, 100 problems.
 - 2026-11-28: `turn_checks` (per-turn answer checks) added to the log format; must be in the runner before Phase 4 runs.
 
 ## Phase status
 | Phase | Status | Report |
 | --- | --- | --- |
 | 01 setup | **Real smoke test passed 2026-11-29** (Llama-3.1-8B on the Mac, Qwen3.8-27B on the desktop over the network, 6 of 6 conversations, no errors, simulator thinking empty). **Checkpoint 1 approved by the user 2026-11-29.** | `docs/agent/reports/01-setup.md` (section 6) |
+| 02 models | **Mac part done 2026-11-29** (speed, memory, parallel, Bangla token check, time estimate). Not done: simulator timing and its parallel slots (need the desktop). Waiting on the team (5 or 10 runs, gpt-oss reasoning level). | `docs/agent/reports/02-models.md` |
