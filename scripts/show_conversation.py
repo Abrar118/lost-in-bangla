@@ -39,8 +39,10 @@ for i, t in enumerate(r["turns"]):
         print(f"(thinking, hidden from the user) {t['reasoning_text']}\n")
     print(t["text"])
 print("=" * 70)
+for c in r.get("turn_checks", []):
+    print(f"turn {c['turn']}: shards revealed {c['shards_revealed']}, type {c['strategy']}" + (f", answer {c['extracted_answer']!r}, upstream {c['correct_upstream']}, ours {c['correct_ours']}" if c["is_answer_attempt"] else ""))
 print(f"extracted answer: {r['extracted_answer']!r}")
-print(f"correct (upstream checker): {r['correct_upstream']}")
+print(f"correct (upstream checker): {r['correct_upstream']}   (our checker): {r.get('correct_ours')}")
 if r["error"]:
     print("ERROR:\n" + r["error"])
 if args.calls:

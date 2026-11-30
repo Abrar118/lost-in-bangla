@@ -9,6 +9,7 @@ We copied everything except the `.git` folder. Any file not listed here is uncha
 | `user_agent.py` | Added `purpose="user_turn"` to its one `generate_json` call. | Our logger records what each simulator call was for. No change in behaviour. |
 | `system_agent.py` | Added `purpose="turn_check"` and `purpose="answer_extraction"` to its two `generate_json` calls. | Same as above. |
 | `simulator_full.py` | Added `self.trace = trace` after the trace is built. | The sharded simulator already keeps its trace; the full one did not. Our runner needs it to log the conversation. |
+| `simulator_snowball.py` | (1) The shard log type "hint_revealed" is now "shard_revealed". (2) Added the line `if score == 1.0 and not is_correct: is_correct = True` after the answer is scored. | (1) The simulated user (`user_agent.py`) only looks for "shard_revealed", so with "hint_revealed" it never saw which shards were already revealed. (2) Math's checker returns only a score; without this line a correct answer never ended the SNOWBALL conversation, and it was counted as wrong. `simulator_sharded.py` already has this line. |
 
 ## What `src/model_local.py` does differently from the old `model_openai.py`
 
@@ -22,7 +23,7 @@ We copied everything except the `.git` folder. Any file not listed here is uncha
 
 ## Files we did not touch but do not use
 
-`run_simulations.py`, `simulator_recap.py`, `simulator_snowball.py` and `utils_log.py` are unchanged. We run conversations with `src/run_conversations.py` instead, which logs in our own format.
+`run_simulations.py`, `simulator_recap.py` and `utils_log.py` are unchanged. We run conversations with `src/run_conversations.py` instead, which logs in our own format.
 `run_simulations.py` and the two simulators' `__main__` blocks still default to `gpt-4o-mini` for the tested model; with our client that now raises an error, so they cannot be run by accident.
 
 ## Paid-API search

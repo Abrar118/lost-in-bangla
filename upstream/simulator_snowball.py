@@ -52,7 +52,7 @@ class ConversationSimulatorSnowball:
         shards = self.sample["shards"]
 
         while not is_completed:
-            revealed_shard_ids = set([msg["content"]["shard_id"] for msg in self.trace if msg["role"] == "log" and msg["content"]["type"] == "hint_revealed"])
+            revealed_shard_ids = set([msg["content"]["shard_id"] for msg in self.trace if msg["role"] == "log" and msg["content"]["type"] == "shard_revealed"])
             all_shards_revealed = len(revealed_shard_ids) == len(shards)
             if all_shards_revealed:
                 if verbose:
@@ -65,7 +65,7 @@ class ConversationSimulatorSnowball:
             user_response, hint_revealed_id, cost_usd = self.user_agent.generate_response(self.trace, self.sample)
 
             if hint_revealed_id != -1:
-                self.trace.append({"role": "log", "content": {"type": "hint_revealed", "shard_id": hint_revealed_id}, "timestamp": date_str()})
+                self.trace.append({"role": "log", "content": {"type": "shard_revealed", "shard_id": hint_revealed_id}, "timestamp": date_str()})
                 user_response_history.append(user_response)
                 if verbose:
                     print_colored(f"[log] hint revealed: {hint_revealed_id}", "blue")
@@ -107,6 +107,9 @@ class ConversationSimulatorSnowball:
                     assert type(evaluation_return) is dict and ("score" in evaluation_return or "is_correct" in evaluation_return), "Evaluator function should return a dictionary with 'score' or 'is_correct' key"
                     is_correct = evaluation_return.get("is_correct", None)
                     score = evaluation_return.get("score", None)
+
+                if score == 1.0 and not is_correct:  # OUR EDIT: same rule as simulator_sharded.py (math returns only a score)
+                    is_correct = True
 
                 # let's log that
                 self.trace.append({"role": "log", "content": {"type": "answer-evaluation", "exact_answer": extracted_answer, "is_correct": is_correct, "score": score, "evaluation_return": evaluation_return}, "timestamp": date_str()})
