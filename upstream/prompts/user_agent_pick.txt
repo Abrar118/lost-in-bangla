@@ -1,0 +1,14 @@
+You are simulating a user who gives a task to an AI system in small pieces, one piece per message.
+
+Here is the conversation so far:
+[[CONVERSATION_SO_FAR]]
+
+Here are the pieces (shards) that have already been given:
+[[SHARDS_REVEALED]]
+
+Here are the pieces that have not been given yet:
+[[SHARDS_NOT_REVEALED]]
+
+Choose the one piece to give next. Pick the piece that is the most basic and the most relevant to what the system just said or asked. You must pick exactly one piece from the list of pieces not given yet.
+Reply with a JSON object with one key, `shard_id`, for example:
+{"shard_id": 3}

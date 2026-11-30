@@ -2,13 +2,23 @@
 
 Read `00-context.md` and `STATE.md` first. Use the frozen pilot file `data/final/pilot.json` (check its hash). None of these runs count towards the main results.
 
+## How to run it (nothing here is started until the user says so)
+
+- **Step 1** (600 conversations, 4 models, Bangla FULL, 3 runs; Phase 2 estimate about 2.1 hours with parallel): `python scripts/run_plan.py --phase pilot --set pilot --languages bn --settings full --runs 3`
+- **Noise run** (600 conversations, one model; Phase 2 estimate 2.3 hours for the fastest model up to 11 hours for the slowest): `python scripts/run_plan.py --phase noise --set pilot --models <key> --languages en bn --settings concat sharded --runs 3`
+- **Numbers and the 100-or-200 rule:** `python scripts/pilot_report.py --noise-model <key>` writes `results/pilot_report.md`.
+- `--dry-run` on `run_plan.py` only prints the plan. Status file: `results/progress.md` (refreshed every 10 minutes). Dashboard: `python scripts/dashboard.py --phase pilot --languages bn --problems 50 --settings FULL --runs 3`.
+- Before the first run: the token-limit check on real Bangla and a short Bangla smoke test (both need the servers).
+
 ## Tasks
 
-1. Run every tested model on the **50 Bangla pilot problems**, FULL, 3 runs. Our checker; log both checkers.
+1. Run every tested model on the **50 pilot problems in Bangla** (the Bangla text of the problems; the same 50 problems also exist in English), FULL, 3 runs. Command: `python src/run_conversations.py --phase pilot --set pilot --language bn --model <key> --settings full --runs 3`. Our checker; both checkers are logged.
 
-2. **Keep a model only if its accuracy is at least 30%.** Below that, there is too little score left to lose. Excluded models are reported, never hidden.
+2. **A model needs at least 30% accuracy** on the Bangla pilot (below that there is too little score left to lose). **Rule changed by the user 2026-12-01: we always keep 4 tested models.** If a model is below 30%, it is not dropped: it is **replaced by another model** and the replacement goes through this same check. A model that fails is reported, never hidden. Do not pick or download a replacement alone: propose candidates (licence, size, whether it fits the Mac) and ask. A download over 20 GB or a licence to accept needs the user's approval.
 
 3. **Cut-off check:** report the share of replies cut off by the token limit, per model. If it is above 1%, raise the limit and rerun before deciding.
+
+3a. **Flagged runs:** the runner redoes a flagged conversation once; a second flag is logged and left out of the results (see `00-context.md`). Report the number flagged per model and language.
 
 4. **Noise run.** Step 1 alone can't tell how noisy Δ is, because Δ needs CONCAT and SHARDED in both languages.
    - Pick **one** kept model: the one whose Bangla pilot accuracy is closest to 50%. Scores near 50% vary the most, so this errs on the safe side.
@@ -34,7 +44,8 @@ Read `00-context.md` and `STATE.md` first. Use the frozen pilot file `data/final
    - Record the decision, the half-widths and the threshold in `STATE.md`, then 04a does the main freeze.
 
 ## Checkpoint 4b report
-- the pilot table: model, accuracy, cut-off rate, kept or not
+- the pilot table: model, accuracy, cut-off rate, passes 30% or not (and the replacement, if one was needed)
+- the number of flagged runs per model and language
 - the noise run: which model, and its CONCAT and SHARDED accuracy per language
 - the expected half-width at 100 and at 200 problems, and the decision, in plain words (for example: "with 100 problems we would likely know Bangla's extra loss only to within about ±7 points")
 - the new time estimate if the set grows

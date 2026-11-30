@@ -30,7 +30,7 @@ import conv_log  # noqa: E402
 import model_local  # noqa: E402
 from simulator_full import ConversationSimulatorFull  # noqa: E402
 from simulator_sharded import ConversationSimulatorSharded  # noqa: E402
-from simulator_snowball import ConversationSimulatorSnowball  # noqa: E402
+from simulator_snowball import ConversationSimulatorSnowball, snowball_message  # noqa: E402
 from our_checker import check_ours  # noqa: E402
 
 SETTINGS = {"full": "FULL", "concat": "CONCAT", "sharded": "SHARDED", "snowball": "SNOWBALL"}
@@ -46,6 +46,53 @@ def shard_order(setting, sample, trace):
     if setting == "concat":
         return [s["shard_id"] for s in sample["shards"]]
     return [m["content"]["shard_id"] for m in trace if m["role"] == "log" and m["content"]["type"] == "shard_revealed"]
+
+
+def load_set(set_name, language):
+    """Phase 4: samples from data/final/<set>.json (made by scripts/build_dataset.py) in one language, in upstream's sample format.
+    The translated instruction strings ride along in each sample; the shards are pasted word for word."""
+    path = ROOT / "data" / "final" / f"{set_name}.json"
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    ins = data["instructions"][language]
+    samples = [{"task": "math", "task_id": p["task_id"], "answer": p["answer"], "question": p[language]["question"],
+                "shards": p[language]["shards"], "system_prompt": ins["system_prompt"], "qa_template": ins["qa_template"],
+                "verbatim_shards": True} for p in data["problems"]]
+    return samples, path
+
+
+def snowball_template(language):
+    with open(ROOT / "data" / "final" / "snowball_message.json", encoding="utf-8") as f:
+        return json.load(f)[language]
+
+
+def check_flags(setting, sample, task, trace):
+    """Word-for-word runs only: reasons why the conversation broke the rules (empty list = fine).
+    The tested model must see exactly one shard per turn, pasted word for word, shard 1 first, no shard twice
+    (SNOWBALL: the fixed template around the shards). Then nothing else, so nothing can leak."""
+    users = [m["content"] for m in trace if m["role"] == "user"]
+    ids = [m["content"]["shard_id"] for m in trace if m["role"] == "log" and m["content"]["type"] == "shard_revealed"]
+    text = {s["shard_id"]: s["shard"] for s in sample["shards"]}
+    if setting == "full":
+        return [] if users == [task.populate_fully_specific_prompt(sample)] else ["the FULL message is not the full question"]
+    if setting == "concat":
+        return [] if users == [task.populate_concat_prompt(sample)] else ["the CONCAT message is not the joined shards"]
+    flags = []
+    if len(set(ids)) != len(ids):
+        flags.append("a shard was revealed twice")
+    if ids and ids[0] != sample["shards"][0]["shard_id"]:
+        flags.append("shard 1 was not first")
+    if len(users) != len(ids) or any(i not in text for i in ids):
+        return flags + [f"{len(users)} user turns but {len(ids)} shards revealed"]
+    template = sample.get("snowball_message") or snowball_message
+    for n, sid in enumerate(ids):
+        if setting == "snowball" and n > 0:
+            want = template.format(HINTS_SO_FAR="\n".join(f"- {text[s]}" for s in ids[:n]), LAST_HINT=text[sid])
+        else:
+            want = text[sid]
+        if users[n] != want:
+            flags.append(f"user turn {n + 1} is not word for word shard {sid}")
+    return flags
 
 
 class TaskWithChecker:
@@ -108,11 +155,19 @@ def build_turns(trace, tested_calls):
 
 
 def run_one(job):
+    """Run a conversation. A flagged one (see check_flags) is redone once with new seeds; if the redo is flagged too,
+    it is still logged, but kept out of the results (counts_in_results false) and only reported."""
+    first = run_attempt(job, 1)
+    if first["flags"] and not first["error"]:
+        run_attempt(job, 2)
+
+
+def run_attempt(job, attempt):
     sample, setting, run_id, args, sim_key = job["sample"], job["setting"], job["run"], job["args"], CFG["simulator"]["key"]
     model_cfg = CFG["tested_models"][args.model]
     problem_id = sample["task_id"]
     started = now()
-    model_local.start_conversation(f"{problem_id}|{setting}|{args.language}|{run_id}")
+    model_local.start_conversation(f"{problem_id}|{setting}|{args.language}|{run_id}" + (f"|attempt{attempt}" if attempt > 1 else ""))
     sim, error, is_correct, side = None, None, None, []
     try:
         if setting == "snowball":
@@ -129,11 +184,12 @@ def run_one(job):
         error = traceback.format_exc()
     calls = model_local.end_conversation()
     trace = getattr(sim, "trace", [])
+    flags = check_flags(setting, sample, sim.task, trace) if sample.get("verbatim_shards") and not error else []
     evals = [m["content"] for m in trace if m["role"] == "log" and m["content"]["type"] == "answer-evaluation"]
     tested = [c for c in calls if c["role"] == "tested"]
     sim_name = next((c["model"] for c in calls if c["role"] == "simulator"), sim_key)  # name the server itself reports
     rec = {
-        "conversation_id": hashlib.sha1(f"{args.phase}|{problem_id}|{setting}|{args.language}|{run_id}|{args.model}".encode()).hexdigest()[:12],
+        "conversation_id": hashlib.sha1(f"{args.phase}|{problem_id}|{setting}|{args.language}|{run_id}|{args.model}|{attempt}".encode()).hexdigest()[:12],
         "phase": args.phase, "task": "math", "setting": SETTINGS[setting], "language": args.language,
         "problem_id": problem_id, "run_id": run_id,
         "tested_model": args.model, "tested_quant": model_cfg["quant"], "tested_file_sha256": model_cfg["sha256"],
@@ -143,6 +199,8 @@ def run_one(job):
         "max_tokens": CFG["tested_max_tokens"],
         "shard_order": shard_order(setting, sample, trace),
         "turns": build_turns(trace, tested),
+        "attempt": attempt, "flags": flags, "counts_in_results": not flags,  # flagged twice: logged and reported, not counted
+        "dataset_file": args.dataset,
         "checker": args.checker,  # which checker ended the conversation
         "turn_checks": build_turn_checks(trace, side),
         "extracted_answer": evals[-1]["exact_answer"] if evals else None,
@@ -154,29 +212,50 @@ def run_one(job):
     }
     conv_log.append(job["log_path"], rec)
     status = "ERROR" if error else ("correct" if rec["correct_" + args.checker] else "wrong")
-    print(f"[{rec['conversation_id']}] {problem_id} {rec['setting']} run{run_id}: {status}", flush=True)
+    if flags:
+        status += f", FLAGGED ({'; '.join(flags)})" + (", redoing once" if attempt == 1 else ", left out of the results")
+    print(f"[{rec['conversation_id']}] {problem_id} {rec['setting']} {args.language} run{run_id}: {status}", flush=True)
     if error:
         print(error, file=sys.stderr)
+    return rec
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--phase", required=True, help="label written to the log, e.g. smoke, repro")
     ap.add_argument("--model", required=True, help="tested-model key from config.yaml")
-    ap.add_argument("--language", default="en")
-    ap.add_argument("--dataset", default=CFG["paths"]["dataset"], help="relative to the upstream folder")
+    ap.add_argument("--language", default="en", choices=["en", "bn"])
+    ap.add_argument("--set", choices=["pilot", "main", "reserve"],
+                    help="Phase 4: use data/final/<set>.json (both languages, translated prompts, shards word for word, our checker)")
+    ap.add_argument("--ids", help="only these problems: a JSON list of problem ids, e.g. data/final/snowball_30.json")
+    ap.add_argument("--dataset", default=CFG["paths"]["dataset"], help="Phase 3 only; relative to the upstream folder")
     ap.add_argument("--problems", type=int, default=None, help="use a seeded random sample of this many math problems")
     ap.add_argument("--settings", nargs="+", default=["full", "sharded"], choices=SETTINGS)
-    ap.add_argument("--checker", default="upstream", choices=["upstream", "ours"],
-                    help="which checker ends a conversation: upstream for Phase 3, ours for Phase 4 (both are always logged)")
+    ap.add_argument("--checker", default=None, choices=["upstream", "ours"],
+                    help="which checker ends a conversation (both are always logged). Default: upstream for Phase 3, ours with --set")
     ap.add_argument("--runs", type=int, default=1)
     ap.add_argument("--workers", type=int, default=1)
     args = ap.parse_args()
     if args.model not in CFG["tested_models"]:
         raise SystemExit(f"Unknown model {args.model!r}; see tested_models in configs/config.yaml")
 
-    with open(args.dataset, encoding="utf-8") as f:
-        samples = sorted((s for s in json.load(f) if s["task"] == "math"), key=lambda s: s["task_id"])
+    if args.set:
+        samples, path = load_set(args.set, args.language)
+        args.dataset = str(path.relative_to(ROOT))
+    else:
+        if args.language != "en":
+            raise SystemExit("Bangla runs need --set pilot|main|reserve (Phase 3 uses upstream's English file)")
+        with open(args.dataset, encoding="utf-8") as f:
+            samples = sorted((s for s in json.load(f) if s["task"] == "math"), key=lambda s: s["task_id"])
+    args.checker = args.checker or ("ours" if args.set else "upstream")
+    if args.ids:
+        with open(ROOT / args.ids if not Path(args.ids).is_absolute() else args.ids, encoding="utf-8") as f:
+            wanted = json.load(f)
+        samples = [s for s in samples if s["task_id"] in wanted]
+        if len(samples) != len(wanted):
+            raise SystemExit(f"{len(wanted) - len(samples)} of the ids in {args.ids} are not in the {args.set or 'dataset'} set")
+    if "snowball" in args.settings and args.set:
+        samples = [dict(s, snowball_message=snowball_template(args.language)) for s in samples]
     if args.problems:
         samples = random.Random(CFG["seed_salt"]).sample(samples, args.problems)
 

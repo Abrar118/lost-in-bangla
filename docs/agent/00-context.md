@@ -103,7 +103,11 @@ Code comments and agent-to-agent notes may be technical.
 **Phase 4 conversations**
 - **Language:** everything the tested model reads is in the conversation's language. That includes upstream's short instruction (system) message, translated and checked by native speakers.
 - **Simulator prompts:** its private instructions stay in English.
-- **Shard wording:** in Phase 4 the simulated user still **picks** the next shard, but pastes its text **word for word** in both languages; it does not reword it. Phase 3 keeps upstream's rewording, to match the paper.
+- **Shard wording:** in Phase 4 the simulated user still **picks** the next shard, but pastes its text **word for word** in both languages; it does not reword it. Phase 3 keeps upstream's rewording, to match the paper. In this mode the simulator only picks a shard id (`upstream/prompts/user_agent_pick.txt`), always reveals exactly one shard per turn (no "I don't know" turns), and an invalid pick falls back to the lowest unrevealed shard.
+- **SNOWBALL message (user 2026-11-30):** upstream's "Just to reiterate, ... Also, ..." template; in Bangla the same two phrases translated (`data/final/snowball_message.json`; the Bangla wording is a draft until a native speaker confirms it).
+- **Flag check and redo (user 2026-11-30):** after every Phase 4 conversation the runner checks that each user turn is exactly one shard (SNOWBALL: the fixed template around the shards), shard 1 first, no shard twice. If not, the conversation is **flagged**, and it is **redone once** with new seeds. If the redo is flagged too, it is kept in the log with the reasons (`flags`), left out of the results (`counts_in_results` false) and only reported. Use `conv_log.counts(rec)` when reading logs.
+- **Sampling:** unchanged in all phases (user 2026-11-30): temperature 1, no cut-offs.
+- **Number of tested models:** always 4. A model that fails the 30% pilot rule is replaced, not dropped (user 2026-12-01; `04b-pilot.md`).
 - **FULL text:** Bangla FULL uses the human-translated MGSM-Rev2 Bangla text; English FULL uses the MGSM-Rev2 English text. CONCAT and SHARDED use our shards. A big Bangla FULL − CONCAT gap is a warning that the shard translations may be poor.
 
 **Runs and checks**
@@ -115,7 +119,7 @@ Code comments and agent-to-agent notes may be technical.
 
 ## Log format (one JSONL line per conversation)
 
-`conversation_id, phase, task, setting, language, problem_id, run_id, tested_model, tested_quant, tested_file_sha256, simulator_model, simulator_quant, seed, sampling (dict), max_tokens, shard_order (list), turns (list of {role, text, reasoning_text?, finish_reason?, tokens}), turn_checks (list, one per assistant turn: {turn, shards_revealed, strategy, is_answer_attempt, extracted_answer, correct_upstream, correct_ours}), extracted_answer, correct_upstream, correct_ours, simulator_calls (list of {purpose, prompt, output}), started_at, ended_at, error`
+`conversation_id, phase, task, setting, language, problem_id, run_id, tested_model, tested_quant, tested_file_sha256, simulator_model, simulator_quant, seed, sampling (dict), max_tokens, shard_order (list), turns (list of {role, text, reasoning_text?, finish_reason?, tokens}), turn_checks (list, one per assistant turn: {turn, shards_revealed, strategy, is_answer_attempt, extracted_answer, correct_upstream, correct_ours}), extracted_answer, correct_upstream, correct_ours, attempt (1 or 2), flags (list of reasons, empty if fine), counts_in_results, checker, dataset_file, simulator_calls (list of {purpose, prompt, output}), started_at, ended_at, error`
 
 - `turn_checks` comes from upstream's per-turn `system-verification` and `answer-evaluation` trace entries. It is needed for analysis 1 (`04d-analysis.md`). Phase 1 logs only the last answer; add this field before Phase 4 runs (`04c-main-runs.md`).
 

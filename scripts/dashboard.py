@@ -20,6 +20,7 @@ ap.add_argument("--phase", default="repro")
 ap.add_argument("--runs", type=int, default=5)
 ap.add_argument("--problems", type=int, default=103, help="problems per language (Phase 3: 103)")
 ap.add_argument("--settings", nargs="+", default=["FULL", "CONCAT", "SHARDED"])
+ap.add_argument("--languages", nargs="+", default=["en"], help="Phase 4: e.g. en bn")
 ap.add_argument("--logs", default=str(ROOT / "results" / "logs"))
 ap.add_argument("--every", type=float, default=5.0, help="seconds between refreshes")
 ap.add_argument("--once", action="store_true")
@@ -47,7 +48,7 @@ def read_new(path):
         r = json.loads(line)
         turns = [t for t in r.get("turns", []) if t["role"] == "assistant"]
         s["recs"].append({
-            "model": r["tested_model"], "setting": r["setting"], "problem": r["problem_id"], "run": r["run_id"],
+            "model": r["tested_model"], "setting": r["setting"], "lang": r.get("language", "en"), "flagged": bool(r.get("flags")), "counts": r.get("counts_in_results", True), "problem": r["problem_id"], "run": r["run_id"],
             "ok": bool(r.get("correct_upstream")), "ours": bool(r.get("correct_ours")), "error": bool(r.get("error")),
             "cut": sum(1 for t in turns if t.get("finish_reason") == "length"), "turns": len(turns),
             "start": datetime.fromisoformat(r["started_at"]), "end": datetime.fromisoformat(r["ended_at"])})
@@ -91,13 +92,13 @@ def render():
         good = [r for r in recs if not r["error"]]
         latest = {}                                   # a conversation retried after an error counts once
         for r in good:
-            latest[(r["problem"], r["setting"], r["run"])] = r
-        total = args.problems * len(args.settings) * args.runs
+            latest[(r["problem"], r["setting"], r["lang"], r["run"])] = r
+        total = args.problems * len(args.languages) * len(args.settings) * args.runs
         done = len(latest)
         out.append(f"{model}   {done}/{total} done  {bar(done / total)} {100 * done / total:.1f}%")
-        out.append(f"  {'setting':<9}{'done':>12}{'correct (upstream)':>20}{'correct (ours)':>16}{'cut off':>9}{'avg turns':>11}")
-        for st in args.settings:
-            rs = [r for r in latest.values() if r["setting"] == st]
+        out.append(f"  {'setting':<13}{'done':>12}{'correct (upstream)':>20}{'correct (ours)':>16}{'cut off':>9}{'avg turns':>11}")
+        for lang, st in [(l, s) for l in args.languages for s in args.settings]:
+            rs = [r for r in latest.values() if r["setting"] == st and r["lang"] == lang]
             want = args.problems * args.runs
             if rs:
                 acc = f"{100 * sum(r['ok'] for r in rs) / len(rs):.1f}%"
@@ -107,8 +108,12 @@ def render():
             else:
                 acc = ours = turns = "-"
                 cut = 0
-            out.append(f"  {st:<9}{len(rs):>5}/{want:<6}{acc:>20}{ours:>16}{cut:>9}{turns:>11}")
+            out.append(f"  {lang + ' ' + st:<13}{len(rs):>5}/{want:<6}{acc:>20}{ours:>16}{cut:>9}{turns:>11}")
         errors = sum(1 for r in recs if r["error"])
+        flagged = sum(1 for r in recs if r["flagged"] and not r["error"])
+        left_out = sum(1 for r in latest.values() if not r["counts"])
+        if flagged:
+            out.append(f"  flagged attempts: {flagged} (each is redone once); left out of the results after a second flag: {left_out}")
         recent = [r for r in good if (now - r["end"]).total_seconds() <= 600]
         if len(recent) >= 5:
             span = (now - min(r["end"] for r in recent)).total_seconds()

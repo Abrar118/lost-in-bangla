@@ -52,6 +52,7 @@ tested_models:
       mac: /Users/orion-abrar/Code/masters/Thesis/models/gemma4/gemma-4-12B-it-Q4_K_M.gguf
       windows: G:/Code/MSc/abrar-thesis/models/gemma4/gemma-4-12B-it-Q4_K_M.gguf
     server: {host: 127.0.0.1, port: 8080, ctx_size: 16384, gpu_layers: 99, parallel: 1, extra_args: [--cache-ram, 0]}  # cache-ram 0: no RAM prompt cache (default 8 GiB)
+    run_slots: 4   # conversations at once in a long run (scripts/run_plan.py): server -np and runner --workers. Phase 2: 1.84x at 4, +11.2 GB
     request_extra: {chat_template_kwargs: {enable_thinking: false}}   # thinking off for Gemma (user decision 2026-11-29)
   llama3.1-8b:
     quant: Q4_K_M
@@ -61,6 +62,7 @@ tested_models:
     files:
       mac: /Users/orion-abrar/models/lost-in-bangla/llama3.1-8b/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf
     server: {host: 127.0.0.1, port: 8080, ctx_size: 16384, gpu_layers: 99, parallel: 1, extra_args: [--cache-ram, 0]}
+    run_slots: 4   # Phase 2: 1.76x at 4, +14.1 GB
     request_extra: {}
   phi4:
     quant: Q4_K_M
@@ -70,6 +72,7 @@ tested_models:
     files:
       mac: /Users/orion-abrar/models/lost-in-bangla/phi4/phi-4-Q4_K_M.gguf
     server: {host: 127.0.0.1, port: 8080, ctx_size: 16384, gpu_layers: 99, parallel: 1, extra_args: [--cache-ram, 0]}
+    run_slots: 2   # Phase 2: 1.31x at 2, +15.9 GB (peak 16.5); 4 does not fit
     request_extra: {}
   gpt-oss-20b:
     quant: MXFP4 (native)
@@ -79,4 +82,5 @@ tested_models:
     files:
       mac: /Users/orion-abrar/models/lost-in-bangla/gpt-oss-20b/gpt-oss-20b-MXFP4.gguf
     server: {host: 127.0.0.1, port: 8080, ctx_size: 16384, gpu_layers: 99, parallel: 1, extra_args: [--cache-ram, 0]}
+    run_slots: 4   # Phase 2: 1.48x at 4, peak 14.0 GB
     request_extra: {chat_template_kwargs: {reasoning_effort: medium}}   # medium: high gave no clear gain in a 60-problem check (2026-11-29), at 2.6x the tokens

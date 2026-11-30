@@ -35,7 +35,7 @@ class ConversationSimulatorSnowball:
 
         self.system_message = self.task.generate_system_prompt(self.sample)
         self.answer_description = self.task.get_answer_description()
-        self.user_response_template = snowball_message
+        self.user_response_template = sample.get("snowball_message") or snowball_message  # OUR EDIT: Phase 4 samples carry the translated template
 
         self.trace = [{"role": "system", "content": self.system_message, "timestamp": date_str()}]
 

@@ -28,7 +28,7 @@ class TaskMath(Task):
         return "The answer should be a single number (it could be decimal, or negative, or a fraction, etc.)."
     
     def generate_system_prompt(self, sample: Dict[str, Any]) -> str:
-        return self.system_prompt
+        return sample.get("system_prompt") or self.system_prompt  # OUR EDIT: Phase 4 samples carry the translated message
 
     def evaluator_function(self, extracted_answer: str, sample: Dict[str, Any]) -> bool:
 
@@ -62,13 +62,13 @@ class TaskMath(Task):
         return {"score": score}
 
     def populate_fully_specific_prompt(self, sample: Dict[str, Any]) -> str:
-        return self.fully_specified_prompt.replace("[[QUESTION]]", sample["question"])
+        return (sample.get("qa_template") or self.fully_specified_prompt).replace("[[QUESTION]]", sample["question"])  # OUR EDIT: translated labels
 
     def populate_concat_prompt(self, sample: Dict[str, Any]) -> str:
         query = ""
         for shard in sample["shards"]:
             query += f"- {shard['shard']}\n"
-        return self.fully_specified_prompt.replace("[[QUESTION]]", query)
+        return (sample.get("qa_template") or self.fully_specified_prompt).replace("[[QUESTION]]", query)  # OUR EDIT: translated labels
 
     def extract_fully_specific_response(self, response: str, sample: Dict[str, Any]) -> str:
         # FIXME(hiro): "completion" is not the best name for the field because we ask for a full function

@@ -25,6 +25,9 @@ class UserAgent:
 
             return initial_query, shard_id, 0.0
 
+        elif sample.get("verbatim_shards"):  # OUR EDIT (Phase 4): the simulator only PICKS the next shard; its text is pasted word for word
+            return self.pick_verbatim(conversation, sample, temperature)
+
         else: # Turn 2 ... n
             shard_revealed_ids = [msg["content"]["shard_id"] for msg in conversation if msg["role"] == "log" and msg["content"]["type"] == "shard_revealed"]
 
@@ -44,3 +47,16 @@ class UserAgent:
             response = response_obj["message"]
 
             return response["response"], response["shard_id"], response_obj["total_usd"]
+
+    def pick_verbatim(self, conversation, sample, temperature):
+        revealed = [msg["content"]["shard_id"] for msg in conversation if msg["role"] == "log" and msg["content"]["type"] == "shard_revealed"]
+        shards = sample["shards"][1:]  # shard 1 is always the first message
+        left = [s for s in shards if s["shard_id"] not in revealed]
+        done = [s for s in shards if s["shard_id"] in revealed]
+        with open("prompts/user_agent_pick.txt", "r", encoding="utf-8") as f:
+            prompt = f.read()
+        prompt = prompt.replace("[[CONVERSATION_SO_FAR]]", extract_conversation(conversation, to_str=True, skip_system=True)).replace("[[SHARDS_REVEALED]]", json.dumps(done, ensure_ascii=False)).replace("[[SHARDS_NOT_REVEALED]]", json.dumps(left, ensure_ascii=False))
+        response_obj = generate_json([{"role": "user", "content": prompt}], model=self.model, timeout=100, return_metadata=True, temperature=temperature, purpose="user_turn")
+        wanted = response_obj["message"].get("shard_id")
+        pick = next((s for s in left if s["shard_id"] == wanted), left[0])  # an invalid pick falls back to the lowest unrevealed shard
+        return pick["shard"], pick["shard_id"], response_obj["total_usd"]

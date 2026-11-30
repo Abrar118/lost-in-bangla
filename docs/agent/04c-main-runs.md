@@ -21,7 +21,7 @@ Read `00-context.md` and `STATE.md` first. Check the dataset hash before startin
 
 5. **Resumable:** a crash must not lose finished conversations. Check this by killing a run halfway and restarting it.
 
-6. **Progress:** every few hours, write a short status file (done / total, per model) to `results/progress.md`.
+6. **Progress:** `scripts/run_plan.py` writes `results/progress.md` (done / total per model, language and setting) every 10 minutes. Main runs: `python scripts/run_plan.py --phase main --set main --languages en bn --settings full concat sharded --runs 5` (add `--set reserve` runs if the set grows); SNOWBALL: `python scripts/run_plan.py --phase snowball --set main --ids data/final/snowball_30.json --languages en bn --settings snowball --runs 5`.
 
 ## Checkpoint 4c report
 - the counts of finished conversations per model × language × setting, with any missing or failed ones

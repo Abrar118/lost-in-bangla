@@ -1,0 +1,6 @@
+{
+ "en": "Just to reiterate,\n{HINTS_SO_FAR}\n\nAlso,\n\n{LAST_HINT}\n",
+ "bn": "শুধু পুনরাবৃত্তি করার জন্য,\n{HINTS_SO_FAR}\n\nএছাড়াও,\n\n{LAST_HINT}\n",
+ "bn_status": "Confirmed by the user on 2026-12-01: 'শুধু পুনরাবৃত্তি করার জন্য,' (given by the user) and 'এছাড়াও,' (Claude's wording, approved by the user). Keep {HINTS_SO_FAR} and {LAST_HINT} exactly.",
+ "note": "Placeholders are filled by upstream/simulator_snowball.py: HINTS_SO_FAR = earlier shards as '- shard' lines, LAST_HINT = the new shard."
+}
