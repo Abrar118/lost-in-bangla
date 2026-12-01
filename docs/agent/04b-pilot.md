@@ -2,6 +2,10 @@
 
 Read `00-context.md` and `STATE.md` first. Use the frozen pilot file `data/final/pilot.json` (check its hash). None of these runs count towards the main results.
 
+## Changed by the user, 2026-12-01: no noise run
+
+The noise run (tasks 4 to 6 below) is **not done**: it is too costly (up to 11 hours for Phi-4). Instead the main runs start with the **100-problem main set and all 4 models**. If the 95% range for Δ from those runs is wider than the limit, the **reserve set (100 more problems) is run for every model, language and setting and added**; runs only add, nothing is repeated. To keep this honest, the rule is fixed now, before any main result: the decision depends **only on the width of the 95% range (half-width wider than ±5 points, the starting value in task 6)**, never on the size or sign of Δ. The reserve sheet must be native-reviewed before it is needed. Tasks 1 to 3 (Bangla FULL pilot, 30% rule, cut-off check) stay. Task 5's resampling code is reused on the main-run logs.
+
 ## How to run it (nothing here is started until the user says so)
 
 - **Step 1** (600 conversations, 4 models, Bangla FULL, 3 runs; Phase 2 estimate about 2.1 hours with parallel): `python scripts/run_plan.py --phase pilot --set pilot --languages bn --settings full --runs 3`
