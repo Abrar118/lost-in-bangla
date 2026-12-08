@@ -1,0 +1,621 @@
+{
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "mgsm-rev2/200#question",
+   "bt": "Mark is a copy-editor. Every week he edits an equal number of sentences for two different publishers, who pay him a separate price per sentence. Publisher A pays a certain price; Publisher B pays Mark twice more than that. Every week Mark edits a total of 1000 sentences, and Publisher A pays him 5 cents per sentence. How many cents does Mark earn in a week?",
+   "note": "\"twice more\" (দ্বিগুণ বেশি) is literally ambiguous (2x vs 3x)"
+  },
+  {
+   "id": "mgsm-rev2/200#shard1",
+   "bt": "Mark's weekly earnings in cents"
+  },
+  {
+   "id": "mgsm-rev2/200#shard2",
+   "bt": "Mark edits a total of 1000 sentences every week"
+  },
+  {
+   "id": "mgsm-rev2/200#shard3",
+   "bt": "Every week Mark edits an equal number of sentences for each publisher"
+  },
+  {
+   "id": "mgsm-rev2/200#shard4",
+   "bt": "Publisher A gives Mark 5 cents per sentence"
+  },
+  {
+   "id": "mgsm-rev2/200#shard5",
+   "bt": "Publisher B gives Mark, per sentence, double Publisher A's"
+  },
+  {
+   "id": "mgsm-rev2/200#shard6",
+   "bt": "Mark edits writing for two different publishers"
+  },
+  {
+   "id": "mgsm-rev2/200#shard7",
+   "bt": "The publishers give Mark money at different rates per sentence"
+  },
+  {
+   "id": "mgsm-rev2/201#question",
+   "bt": "Baldur draws water from a well. Every day he draws 5 buckets of water in the morning and 6 buckets of water in the afternoon. If each bucket holds 5 liters of water, how many liters of water does he draw each day?"
+  },
+  {
+   "id": "mgsm-rev2/201#shard1",
+   "bt": "How many liters of water does Baldur get in a day"
+  },
+  {
+   "id": "mgsm-rev2/201#shard2",
+   "bt": "Each bucket holds 5 liters of water"
+  },
+  {
+   "id": "mgsm-rev2/201#shard3",
+   "bt": "Baldur gets 5 buckets of water every morning"
+  },
+  {
+   "id": "mgsm-rev2/201#shard4",
+   "bt": "Baldur gets 6 buckets of water every afternoon"
+  },
+  {
+   "id": "mgsm-rev2/201#shard5",
+   "bt": "Baldur gets water from the well"
+  },
+  {
+   "id": "mgsm-rev2/202#question",
+   "bt": "John won a prize at the workplace. In it there is a 1-time monetary prize of $5000 and a salary increase at the rate of 5%. If he gets 2000 in one week, every week of the year, and he gets the prize on the first day of the year, how much money did he get in that year?",
+   "note": "\"1 কালীন\" looks garbled (probably \"one-time\"); sentence is awkward: \"every week of the year\" and \"if he gets the prize on the first day\" are as written; unclear whether the 5% applies to the 2000"
+  },
+  {
+   "id": "mgsm-rev2/202#shard1",
+   "bt": "How much did John earn that year"
+  },
+  {
+   "id": "mgsm-rev2/202#shard2",
+   "bt": "John earns 2000 every week of the year"
+  },
+  {
+   "id": "mgsm-rev2/202#shard3",
+   "bt": "With the work prize, John's salary had increased by 5%"
+  },
+  {
+   "id": "mgsm-rev2/202#shard4",
+   "bt": "John got the work prize on the very first day of the year"
+  },
+  {
+   "id": "mgsm-rev2/202#shard5",
+   "bt": "Along with the work prize, John got a one-time $5000 prize"
+  },
+  {
+   "id": "mgsm-rev2/205#question",
+   "bt": "Janet has 22 green pens and 10 yellow pens. Then she bought 6 bags of blue pens and 2 bags of red pens. Each bag of blue pens had 9 pens and each bag of red pens had 6 pens. How many pens does Janet have now?"
+  },
+  {
+   "id": "mgsm-rev2/205#shard1",
+   "bt": "How many pens does Janet have now"
+  },
+  {
+   "id": "mgsm-rev2/205#shard2",
+   "bt": "After this Janet bought 6 bags of blue pens"
+  },
+  {
+   "id": "mgsm-rev2/205#shard3",
+   "bt": "Each bag of blue pens had 9 pens"
+  },
+  {
+   "id": "mgsm-rev2/205#shard4",
+   "bt": "Janet also bought 2 bags of red pens"
+  },
+  {
+   "id": "mgsm-rev2/205#shard5",
+   "bt": "Each bag of red pens had 6 pens"
+  },
+  {
+   "id": "mgsm-rev2/205#shard6",
+   "bt": "In the beginning Janet had 22 green pens"
+  },
+  {
+   "id": "mgsm-rev2/205#shard7",
+   "bt": "In the beginning Janet had 10 yellow pens"
+  },
+  {
+   "id": "mgsm-rev2/207#question",
+   "bt": "Michael loves to ride a bike. He rode it at least 5 times in a week and each time rides 25 kilometers. He did this for four weeks, and then he decided that in a week he will ride the bike only 2 times, but each time will ride 60 kilometers, and he did this for 3 weeks. How many kilometers in total did Michael ride?",
+   "note": "\"at least 5 times\" (অন্তত) is as written"
+  },
+  {
+   "id": "mgsm-rev2/207#shard1",
+   "bt": "How many kilometers in total did Michael ride a bicycle"
+  },
+  {
+   "id": "mgsm-rev2/207#shard2",
+   "bt": "In the beginning Michael would ride a bicycle at least 5 times a week"
+  },
+  {
+   "id": "mgsm-rev2/207#shard3",
+   "bt": "In the beginning he would ride 25 kilometers each time"
+  },
+  {
+   "id": "mgsm-rev2/207#shard4",
+   "bt": "Michael followed that early-days bicycle-riding routine for 4 weeks"
+  },
+  {
+   "id": "mgsm-rev2/207#shard5",
+   "bt": "Then Michael decided he would ride a bicycle only 2 times a week"
+  },
+  {
+   "id": "mgsm-rev2/207#shard6",
+   "bt": "In Michael's new routine the distance of each bicycle ride was 60 kilometers"
+  },
+  {
+   "id": "mgsm-rev2/207#shard7",
+   "bt": "Michael followed the new bicycle-riding routine for 3 weeks"
+  },
+  {
+   "id": "mgsm-rev2/207#shard8",
+   "bt": "Michael loves riding a bicycle very much"
+  },
+  {
+   "id": "mgsm-rev2/210#question",
+   "bt": "The price of twenty dozen cups is $1200 less than the total price of half a dozen plates at a price rate of $6000 per plate. Find the price of each cup."
+  },
+  {
+   "id": "mgsm-rev2/210#shard1",
+   "bt": "The total cost of buying each cup",
+   "note": "Literal; \"total cost of each cup\" is odd as written"
+  },
+  {
+   "id": "mgsm-rev2/210#shard2",
+   "bt": "The price of 20 dozen cups is $1200 less than the total price of half a dozen plates"
+  },
+  {
+   "id": "mgsm-rev2/210#shard3",
+   "bt": "The plates were sold at $6000 each"
+  },
+  {
+   "id": "mgsm-rev2/212#question",
+   "bt": "Jerry has a flock of hens. The red hens lay 3 eggs a day each and the white hens lay 5 eggs a day each. Jerry collects 42 every day. If he has two more white hens than red hens, then how many red hens does he have?",
+   "note": "\"collects 42\" with no noun (eggs implied)"
+  },
+  {
+   "id": "mgsm-rev2/212#shard1",
+   "bt": "How many red hens does Jerry have"
+  },
+  {
+   "id": "mgsm-rev2/212#shard2",
+   "bt": "Jerry has two more white hens than red hens"
+  },
+  {
+   "id": "mgsm-rev2/212#shard3",
+   "bt": "Jerry collects 42 eggs every day"
+  },
+  {
+   "id": "mgsm-rev2/212#shard4",
+   "bt": "The red hens lay 3 eggs a day"
+  },
+  {
+   "id": "mgsm-rev2/212#shard5",
+   "bt": "The white hens lay 5 eggs a day"
+  },
+  {
+   "id": "mgsm-rev2/212#shard6",
+   "bt": "Jerry has a flock of hens"
+  },
+  {
+   "id": "mgsm-rev2/213#question",
+   "bt": "Gary likes to walk along the boundary of the local park, which is a rectangular field whose width is 1.5 miles and length 6 miles. If he walks 3 miles per hour, then how many hours does he walk?"
+  },
+  {
+   "id": "mgsm-rev2/213#shard1",
+   "bt": "How many hours does Gary walk"
+  },
+  {
+   "id": "mgsm-rev2/213#shard2",
+   "bt": "Gary likes to walk around, along the edge of the local park"
+  },
+  {
+   "id": "mgsm-rev2/213#shard3",
+   "bt": "Gary walks at a speed of 3 miles per hour"
+  },
+  {
+   "id": "mgsm-rev2/213#shard4",
+   "bt": "The local park is rectangular"
+  },
+  {
+   "id": "mgsm-rev2/213#shard5",
+   "bt": "The measure of one side of the local park is 1.5 miles"
+  },
+  {
+   "id": "mgsm-rev2/213#shard6",
+   "bt": "The measure of the other side of the local park is 6 miles"
+  },
+  {
+   "id": "mgsm-rev2/215#question",
+   "bt": "Jerry has two reservoirs, both of which have holes through which 4 gallons of water leak out per minute. 4 minutes ago, the big reservoir had two times more water than the small reservoir. Now, the big reservoir has four times more water than the small reservoir. So how much water is there in the small reservoir at present?",
+   "note": "Question says \"reservoir\" (জলাধার); \"two/four times more\" is literally ambiguous"
+  },
+  {
+   "id": "mgsm-rev2/215#shard1",
+   "bt": "How much water is left in the small pool now?"
+  },
+  {
+   "id": "mgsm-rev2/215#shard2",
+   "bt": "The matter is about Jerry and his two pools."
+  },
+  {
+   "id": "mgsm-rev2/215#shard3",
+   "bt": "Through the leak, water goes out of both pools at the rate of 4 gallons per minute."
+  },
+  {
+   "id": "mgsm-rev2/215#shard4",
+   "bt": "4 minutes ago the big pool had double the water of the small pool."
+  },
+  {
+   "id": "mgsm-rev2/215#shard5",
+   "bt": "At this moment the big pool has four times the water of the small pool."
+  },
+  {
+   "id": "mgsm-rev2/216#question",
+   "bt": "Lori wants to buy a pair of shoes worth $320.00 and a matching belt whose price is $32.00. She earns $8.00 per hour from her part-time job. So how many hours does she have to work to buy those items?"
+  },
+  {
+   "id": "mgsm-rev2/216#shard1",
+   "bt": "How many hours must Lori work to gather the money to buy what she wants to buy?"
+  },
+  {
+   "id": "mgsm-rev2/216#shard2",
+   "bt": "Lori is planning to buy a pair of shoes priced at $320.00."
+  },
+  {
+   "id": "mgsm-rev2/216#shard3",
+   "bt": "She also wants to buy a matching belt priced at $32.00."
+  },
+  {
+   "id": "mgsm-rev2/216#shard4",
+   "bt": "Lori works a part-time job and earns $8.00 per hour."
+  },
+  {
+   "id": "mgsm-rev2/220#question",
+   "bt": "In a board game four students got a total of 251 points. Naomi got 68 points. Yuri got 10 points more than half of Naomi's points, and Brianna got 17 points more than Naomi. How many points did Jojo get?"
+  },
+  {
+   "id": "mgsm-rev2/220#shard1",
+   "bt": "The points Jojo got in the board game"
+  },
+  {
+   "id": "mgsm-rev2/220#shard2",
+   "bt": "The students got a total of 251 points in the board game"
+  },
+  {
+   "id": "mgsm-rev2/220#shard3",
+   "bt": "Naomi got 68 points"
+  },
+  {
+   "id": "mgsm-rev2/220#shard4",
+   "bt": "Yuri got 10 points more than half of Naomi's points"
+  },
+  {
+   "id": "mgsm-rev2/220#shard5",
+   "bt": "Brianna got 17 points more than Naomi"
+  },
+  {
+   "id": "mgsm-rev2/220#shard6",
+   "bt": "Four students got points in the board game"
+  },
+  {
+   "id": "mgsm-rev2/223#question",
+   "bt": "Andy planted 90 geraniums and a number of petunias 40 fewer than the geraniums. How many flower plants did he plant in total?"
+  },
+  {
+   "id": "mgsm-rev2/223#shard1",
+   "bt": "How many flowers does Andy plant in total"
+  },
+  {
+   "id": "mgsm-rev2/223#shard2",
+   "bt": "Andy plants 90 geraniums"
+  },
+  {
+   "id": "mgsm-rev2/223#shard3",
+   "bt": "Andy plants 40 fewer petunias than geraniums"
+  },
+  {
+   "id": "mgsm-rev2/224#question",
+   "bt": "A company spends $15000 on advertising in a year, and then in another year spends one-third of that money on advertising. How much money in total did the company spend on advertising over the two years?",
+   "note": "\"another year\" is not specified as the next year"
+  },
+  {
+   "id": "mgsm-rev2/224#shard1",
+   "bt": "The company's total expenditure on advertising in two years"
+  },
+  {
+   "id": "mgsm-rev2/224#shard2",
+   "bt": "In the first year the company spends $15000 on advertising"
+  },
+  {
+   "id": "mgsm-rev2/224#shard3",
+   "bt": "In the next year the company spends one-third of that on advertising"
+  },
+  {
+   "id": "mgsm-rev2/226#question",
+   "bt": "Andrew has planned a road trip from New Jersey to Rochester. It takes 6 days to go from New Jersey to Rochester by bus and half of that time by car. So if he plans to go to Rochester by bus and return from Rochester by car, how many days does he have to travel?"
+  },
+  {
+   "id": "mgsm-rev2/226#shard1",
+   "bt": "Andrew's total days of going and coming"
+  },
+  {
+   "id": "mgsm-rev2/226#shard2",
+   "bt": "Andrew is planning to go to Rochester by bus"
+  },
+  {
+   "id": "mgsm-rev2/226#shard3",
+   "bt": "Andrew is planning to return from Rochester by car"
+  },
+  {
+   "id": "mgsm-rev2/226#shard4",
+   "bt": "It takes 6 days by bus to go from New Jersey to Rochester"
+  },
+  {
+   "id": "mgsm-rev2/226#shard5",
+   "bt": "To go from New Jersey to Rochester, by car it takes half of as many days as it takes by bus"
+  },
+  {
+   "id": "mgsm-rev2/226#shard6",
+   "bt": "Andrew's road journey starts from New Jersey and goes to Rochester"
+  },
+  {
+   "id": "mgsm-rev2/230#question",
+   "bt": "A watermelon farm produced 120 small watermelons. Ashlyn went to the farm after two months and saw that 30% of the watermelons had become fit to pick, so she brought them home. When she goes to the farm two weeks later, she sees that 3/4 of the remaining watermelons had become fit to pick, so she picked them. So how many watermelons were not fit to pick after two weeks?"
+  },
+  {
+   "id": "mgsm-rev2/230#shard1",
+   "bt": "The watermelons that had still not become fit to pick when Ashlyn came back"
+  },
+  {
+   "id": "mgsm-rev2/230#shard2",
+   "bt": "When Ashlyn came back, 3/4 of the remaining watermelons had become fit to pick"
+  },
+  {
+   "id": "mgsm-rev2/230#shard3",
+   "bt": "When Ashlyn went the first time, 30% of the watermelons had become fit to pick"
+  },
+  {
+   "id": "mgsm-rev2/230#shard4",
+   "bt": "120 small watermelons had grown on the farm"
+  },
+  {
+   "id": "mgsm-rev2/230#shard5",
+   "bt": "Ashlyn, going the first time, took home the watermelons that were fit to pick"
+  },
+  {
+   "id": "mgsm-rev2/230#shard6",
+   "bt": "Two weeks after the first visit, Ashlyn came back to the farm"
+  },
+  {
+   "id": "mgsm-rev2/230#shard7",
+   "bt": "After two months, Ashlyn went to the watermelon farm for the first time"
+  },
+  {
+   "id": "mgsm-rev2/230#shard8",
+   "bt": "Ashlyn, coming back, picked the watermelons that were fit to pick"
+  },
+  {
+   "id": "mgsm-rev2/234#question",
+   "bt": "36 penguins are sunbathing on the ice. One-third of them jumped and began swimming in the sea. Another one-third entered inside a cave to eat dinner. How many penguins were still sunbathing?"
+  },
+  {
+   "id": "mgsm-rev2/234#shard1",
+   "bt": "The penguins that are still basking in the sun"
+  },
+  {
+   "id": "mgsm-rev2/234#shard2",
+   "bt": "In the beginning 36 penguins were basking in the sun on the ice"
+  },
+  {
+   "id": "mgsm-rev2/234#shard3",
+   "bt": "One-third of the sun-basking penguins jump into the sea and swim"
+  },
+  {
+   "id": "mgsm-rev2/234#shard4",
+   "bt": "Another one-third of the sun-basking penguins go inside a cave to eat dinner"
+  },
+  {
+   "id": "mgsm-rev2/235#question",
+   "bt": "Steve decides to eat more tomatoes and he decides to grow cherry tomatoes for his girlfriend and himself. He eats twice as much as his girlfriend. He eats 6 tomatoes every day. If one vine can produce 3 tomatoes every week, then how many vines will he need?",
+   "note": "\"বান্ধবী\" = female friend / girlfriend"
+  },
+  {
+   "id": "mgsm-rev2/235#shard1",
+   "bt": "How many cherry tomato vines will Steve need"
+  },
+  {
+   "id": "mgsm-rev2/235#shard2",
+   "bt": "One vine can bear 3 tomatoes every week"
+  },
+  {
+   "id": "mgsm-rev2/235#shard3",
+   "bt": "Steve eats 6 cherry tomatoes a day"
+  },
+  {
+   "id": "mgsm-rev2/235#shard4",
+   "bt": "Steve eats double the amount of cherry tomatoes that Steve's girlfriend eats"
+  },
+  {
+   "id": "mgsm-rev2/235#shard5",
+   "bt": "Steve is himself growing cherry tomatoes for himself and his girlfriend"
+  },
+  {
+   "id": "mgsm-rev2/235#shard6",
+   "bt": "Steve decided that from now on he will eat more tomatoes"
+  },
+  {
+   "id": "mgsm-rev2/238#question",
+   "bt": "Johnny added an extra $10 to his $20 allowance. Then he invested this money, which became three-fold in one year. How much money did he have after one year?"
+  },
+  {
+   "id": "mgsm-rev2/238#shard1",
+   "bt": "How much money did Johnny have after one year?"
+  },
+  {
+   "id": "mgsm-rev2/238#shard2",
+   "bt": "Johnny had started with $20 pocket money."
+  },
+  {
+   "id": "mgsm-rev2/238#shard3",
+   "bt": "He had added another $10 to it."
+  },
+  {
+   "id": "mgsm-rev2/238#shard4",
+   "bt": "He took the whole money and invested it."
+  },
+  {
+   "id": "mgsm-rev2/238#shard5",
+   "bt": "After one year the value of this investment had become three times."
+  },
+  {
+   "id": "mgsm-rev2/239#question",
+   "bt": "Mary is two years younger than Joan, who is five years older than Jessa. If Jessa's age is 20 years, then what is the sum of the ages of the three girls?"
+  },
+  {
+   "id": "mgsm-rev2/239#shard1",
+   "bt": "The sum of the ages of Mary, Joan and Jessa"
+  },
+  {
+   "id": "mgsm-rev2/239#shard2",
+   "bt": "Mary is two years younger than Joan"
+  },
+  {
+   "id": "mgsm-rev2/239#shard3",
+   "bt": "Joan is five years older than Jessa"
+  },
+  {
+   "id": "mgsm-rev2/239#shard4",
+   "bt": "Jessa's age is 20 years"
+  },
+  {
+   "id": "mgsm-rev2/245#question",
+   "bt": "Griffin had 24 french fries, but Kyle took 5 from there. Billy took two-fold more than the number of fries Kyle took. Ginger gave a handful of her fries to Griffin, and then Colby took from Griffin 3 fewer fries than the number of fries Kyle took. If in the end Griffin has 27 fries, then how many fries did Ginger give Griffin?",
+   "note": "\"two-fold more\" (দুইগুণ বেশি) is literally ambiguous (2x vs 3x)"
+  },
+  {
+   "id": "mgsm-rev2/245#shard1",
+   "bt": "How many fries did Ginger give Griffin"
+  },
+  {
+   "id": "mgsm-rev2/245#shard2",
+   "bt": "In the end Griffin had 27 fries"
+  },
+  {
+   "id": "mgsm-rev2/245#shard3",
+   "bt": "In the beginning Griffin had 24 french fries"
+  },
+  {
+   "id": "mgsm-rev2/245#shard4",
+   "bt": "Kyle took 5 from Griffin's fries"
+  },
+  {
+   "id": "mgsm-rev2/245#shard5",
+   "bt": "Of the number of fries Kyle took from Griffin, Billy took double that"
+  },
+  {
+   "id": "mgsm-rev2/245#shard6",
+   "bt": "After Ginger gave Griffin fries, Colby took from Griffin 3 fewer fries than Kyle"
+  },
+  {
+   "id": "mgsm-rev2/245#shard7",
+   "bt": "Ginger gave Griffin a handful from her own fries"
+  },
+  {
+   "id": "mgsm-rev2/248#question",
+   "bt": "Isabel bought party supplies for her younger sister's birthday party. She spent $12 on cake-making ingredients, $43 on a birthday gift, $15 on interior decoration, $4 on invitations and $22 on giving goody bags to the party guests. She shared the cost with her mother and father in three equal parts. How many dollars did each one spend?"
+  },
+  {
+   "id": "mgsm-rev2/248#shard1",
+   "bt": "How many dollars did each person give for the party things"
+  },
+  {
+   "id": "mgsm-rev2/248#shard2",
+   "bt": "Isabel divided the cost into three equal parts with her mother and father"
+  },
+  {
+   "id": "mgsm-rev2/248#shard3",
+   "bt": "Isabel spent $43 on the birthday gift"
+  },
+  {
+   "id": "mgsm-rev2/248#shard4",
+   "bt": "Isabel spent $22 on gift bags for the party guests"
+  },
+  {
+   "id": "mgsm-rev2/248#shard5",
+   "bt": "Isabel spent $15 on decoration"
+  },
+  {
+   "id": "mgsm-rev2/248#shard6",
+   "bt": "Isabel spent $12 on cake ingredients"
+  },
+  {
+   "id": "mgsm-rev2/248#shard7",
+   "bt": "Isabel spent $4 on invitation cards"
+  },
+  {
+   "id": "mgsm-rev2/248#shard8",
+   "bt": "Isabel bought things for her younger sister's birthday party"
+  },
+  {
+   "id": "mgsm-rev2/249#question",
+   "bt": "A cook bought 4 bags of onions. The weight of each bag is 50 pounds. The price of one pound of onions is $1.50. How much money (taka) did the cook spend?",
+   "note": "\"টাকা\" (taka/money) used though prices are in $"
+  },
+  {
+   "id": "mgsm-rev2/249#shard1",
+   "bt": "Calculate how much the cook spent on onions"
+  },
+  {
+   "id": "mgsm-rev2/249#shard2",
+   "bt": "The cook bought 4 bags of onions"
+  },
+  {
+   "id": "mgsm-rev2/249#shard3",
+   "bt": "The weight of each of those bags is 50 pounds"
+  },
+  {
+   "id": "mgsm-rev2/249#shard4",
+   "bt": "And the price of onions per pound is $1.50"
+  },
+  {
+   "id": "mgsm-rev2/250#question",
+   "bt": "On Monday, Sue ate 4 times more cookies compared to her sister. On Tuesday, she ate twice more cookies compared to her sister. Her sister ate 5 cookies on Monday and 13 cookies the next day. If 1 cookie has 200 calories, then how many more calories did Sue consume compared to her sister?",
+   "note": "\"4 times more\" / \"twice more\" literally ambiguous (N x vs N+1 x)"
+  },
+  {
+   "id": "mgsm-rev2/250#shard1",
+   "bt": "How many more calories did Sue eat than her sister"
+  },
+  {
+   "id": "mgsm-rev2/250#shard2",
+   "bt": "On Monday Sue ate 4 times her sister's cookies"
+  },
+  {
+   "id": "mgsm-rev2/250#shard3",
+   "bt": "On Tuesday Sue ate double her sister's cookies"
+  },
+  {
+   "id": "mgsm-rev2/250#shard4",
+   "bt": "On Monday Sue's sister ate 5 cookies"
+  },
+  {
+   "id": "mgsm-rev2/250#shard5",
+   "bt": "On Tuesday Sue's sister ate 13 cookies"
+  },
+  {
+   "id": "mgsm-rev2/250#shard6",
+   "bt": "1 cookie has 200 calories"
+  },
+  {
+   "id": "instruction#system_prompt",
+   "bt": "As a skilled problem solver, solve the following math questions step by step."
+  },
+  {
+   "id": "instruction#qa_template",
+   "bt": "Question: [[QUESTION]]\nAnswer:"
+  }
+ ]
+}

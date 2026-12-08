@@ -1,0 +1,686 @@
+{
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "mgsm-rev2/89#question",
+   "bt": "Marilyn's first record sold 10 times more than Harold's copies. If they sold 88,000 copies together, how many copies did Harold sell?",
+   "note": "\"10 গুণ বেশি\" literally \"10 times more\": ambiguous between 10x and 11x."
+  },
+  {
+   "id": "mgsm-rev2/89#shard1",
+   "bt": "As many copies as Harald sold"
+  },
+  {
+   "id": "mgsm-rev2/89#shard2",
+   "bt": "Compared to Harald's record, 10 times the copies of Marilyn's first record had been sold"
+  },
+  {
+   "id": "mgsm-rev2/89#shard3",
+   "bt": "Marilyn and Harald together had sold a total of 88,000 copies"
+  },
+  {
+   "id": "mgsm-rev2/90#question",
+   "bt": "Christina has invited 16 friends to her birthday party. She hopes that only 75% of them will come, so she is preparing one gift bag for each expected guest. If the price of each gift bag is 2 dollars, then what will be the total cost of the gift bags in dollars?"
+  },
+  {
+   "id": "mgsm-rev2/90#shard1",
+   "bt": "The total cost of the gift bags of Christina's birthday event"
+  },
+  {
+   "id": "mgsm-rev2/90#shard2",
+   "bt": "The price of each of the gift bags of Christina's birthday event is $2"
+  },
+  {
+   "id": "mgsm-rev2/90#shard3",
+   "bt": "For each of the guests whom Christina thinks will come, she is making one gift bag"
+  },
+  {
+   "id": "mgsm-rev2/90#shard4",
+   "bt": "Christina thinks that only 75% of her invited friends will come to her birthday event"
+  },
+  {
+   "id": "mgsm-rev2/90#shard5",
+   "bt": "Christina had invited 16 friends to her birthday event"
+  },
+  {
+   "id": "mgsm-rev2/100#question",
+   "bt": "Mary is an avid gardener. Yesterday, she received 18 new pots of saplings from her favorite sapling nursery. Already, on each of the 40 windowsills of her very large house there are 2 pots of saplings. Feeling generous, she has decided that tomorrow she will give 1 pot of saplings from each windowsill to friends and family members. How many pots of saplings will remain with Mary?"
+  },
+  {
+   "id": "mgsm-rev2/100#shard1",
+   "bt": "How many pots of plants will remain with Mary"
+  },
+  {
+   "id": "mgsm-rev2/100#shard2",
+   "bt": "Mary already has 2 pots of plants on each window shelf"
+  },
+  {
+   "id": "mgsm-rev2/100#shard3",
+   "bt": "Mary's big house in the village has 40 window shelves"
+  },
+  {
+   "id": "mgsm-rev2/100#shard4",
+   "bt": "Mary is thinking that tomorrow she will give 1 pot of plants from each window shelf to friends and family people"
+  },
+  {
+   "id": "mgsm-rev2/100#shard5",
+   "bt": "Yesterday Mary got 18 new pots of plants from her favorite plant nursery"
+  },
+  {
+   "id": "mgsm-rev2/100#shard6",
+   "bt": "Because Mary felt like being generous, she decided to give away the plants",
+   "note": "Unclear whether all the plants or only one per shelf are given away."
+  },
+  {
+   "id": "mgsm-rev2/100#shard7",
+   "bt": "Mary loves gardening very much"
+  },
+  {
+   "id": "mgsm-rev2/103#question",
+   "bt": "John likes to drink a glass of water with breakfast, lunch and dinner. Finally, he also drinks a glass of water before going to sleep. John does this on every working day of the week, but on the weekend he likes to relax and instead has a soda with dinner. How many glasses of water does John drink in a week?"
+  },
+  {
+   "id": "mgsm-rev2/103#shard1",
+   "bt": "The glasses of water John drinks in one week"
+  },
+  {
+   "id": "mgsm-rev2/103#shard2",
+   "bt": "John follows a water-drinking routine on every working day"
+  },
+  {
+   "id": "mgsm-rev2/103#shard3",
+   "bt": "On the weekend John likes to have a soda instead of water with dinner"
+  },
+  {
+   "id": "mgsm-rev2/103#shard4",
+   "bt": "John likes to drink a glass of water with breakfast"
+  },
+  {
+   "id": "mgsm-rev2/103#shard5",
+   "bt": "John likes to drink a glass of water with lunch"
+  },
+  {
+   "id": "mgsm-rev2/103#shard6",
+   "bt": "John likes to drink a glass of water with dinner"
+  },
+  {
+   "id": "mgsm-rev2/103#shard7",
+   "bt": "John also drinks a glass of water before going to sleep"
+  },
+  {
+   "id": "mgsm-rev2/103#shard8",
+   "bt": "John likes to relax on the weekend"
+  },
+  {
+   "id": "mgsm-rev2/105#question",
+   "bt": "Poppy is solving a 1000-piece jigsaw puzzle. She has put a quarter of the pieces on the board, then her mother puts one third of the remaining pieces. How many pieces of the jigsaw puzzle are left to be put?"
+  },
+  {
+   "id": "mgsm-rev2/105#shard1",
+   "bt": "The pieces of the jigsaw puzzle of Poppy and her mother that remain to be placed"
+  },
+  {
+   "id": "mgsm-rev2/105#shard2",
+   "bt": "Poppy is assembling a jigsaw puzzle of 1000 pieces"
+  },
+  {
+   "id": "mgsm-rev2/105#shard3",
+   "bt": "Poppy places one fourth of the jigsaw puzzle's pieces on the board"
+  },
+  {
+   "id": "mgsm-rev2/105#shard4",
+   "bt": "Then Poppy's mother places one third of the pieces that Poppy did not place"
+  },
+  {
+   "id": "mgsm-rev2/106#question",
+   "bt": "Compared to the number of cookies Amir eats, Cody eats three times more. If Amir ate 5 cookies, then how many cookies did the two of them eat together?",
+   "note": "\"তিনগুণ বেশি\" literally \"three times more\": ambiguous between 3x and 4x."
+  },
+  {
+   "id": "mgsm-rev2/106#shard1",
+   "bt": "The total number of cookies Cody and Amir eat together"
+  },
+  {
+   "id": "mgsm-rev2/106#shard2",
+   "bt": "Cody eats three times the cookies Amir eats"
+  },
+  {
+   "id": "mgsm-rev2/106#shard3",
+   "bt": "Amir eats 5 cookies"
+  },
+  {
+   "id": "mgsm-rev2/108#question",
+   "bt": "Frankie watches TV every night after finishing homework. Every Monday and Tuesday night, he watched one 1-hour episode of his favorite show. On Wednesday, he watched a few episodes of a 30-minute show. On Thursday, he had finished homework early and watched one 1-hour episode and a 30-minute show. On Friday, a weekend day, because he could wake up late, he watched two 1-hour episodes. If he watches 7 hours of TV in total, then how many 30-minute episodes did he watch on Wednesday?"
+  },
+  {
+   "id": "mgsm-rev2/108#shard1",
+   "bt": "On Wednesday, how many 30-minute episodes did Frankie watch"
+  },
+  {
+   "id": "mgsm-rev2/108#shard2",
+   "bt": "Frankie watched 7 hours of TV in total"
+  },
+  {
+   "id": "mgsm-rev2/108#shard3",
+   "bt": "On Wednesday Frankie watched a few episodes of a 30-minute show"
+  },
+  {
+   "id": "mgsm-rev2/108#shard4",
+   "bt": "On Monday and Tuesday nights Frankie watched one 1-hour episode each of his favorite show"
+  },
+  {
+   "id": "mgsm-rev2/108#shard5",
+   "bt": "On Friday Frankie watched two 1-hour episodes"
+  },
+  {
+   "id": "mgsm-rev2/108#shard6",
+   "bt": "On Thursday Frankie watched one 1-hour episode"
+  },
+  {
+   "id": "mgsm-rev2/108#shard7",
+   "bt": "On Thursday Frankie also watched a 30-minute show"
+  },
+  {
+   "id": "mgsm-rev2/108#shard8",
+   "bt": "Frankie watches TV every night after finishing house work"
+  },
+  {
+   "id": "mgsm-rev2/108#shard9",
+   "bt": "On Thursday Frankie had finished his house work early"
+  },
+  {
+   "id": "mgsm-rev2/108#shard10",
+   "bt": "On the occasion of the weekend, because he could stay awake at night, Frankie watched the Friday episodes"
+  },
+  {
+   "id": "mgsm-rev2/116#question",
+   "bt": "After buying some wooden planks, Sasha noticed that in the last few months the price of wooden planks has increased by 50%. Since some remained left with them, they decided to sell those. They have ten remaining boards of size 2 x 4 x 10, each of which cost them $10 to buy. They also have five boards of size 4 x 4 x 10, each of which they had purchased at a price of $16. If they sell all of them, how much profit will they make?",
+   "note": "Sasha's gender unspecified; \"they\" used. What remains is not specified."
+  },
+  {
+   "id": "mgsm-rev2/116#shard1",
+   "bt": "Sasha's profit if all the remaining wood is sold"
+  },
+  {
+   "id": "mgsm-rev2/116#shard2",
+   "bt": "Sasha noticed that, after buying some wood, the price of wood has increased by 50% in the last few months"
+  },
+  {
+   "id": "mgsm-rev2/116#shard3",
+   "bt": "For each of the 2 x 4 x 10 size planks that remain with Sasha, they had paid $10"
+  },
+  {
+   "id": "mgsm-rev2/116#shard4",
+   "bt": "For each of the 4 x 4 x 10 size planks that remain with Sasha, they had paid $16"
+  },
+  {
+   "id": "mgsm-rev2/116#shard5",
+   "bt": "Sasha has ten planks of size 2 x 4 x 10 remaining"
+  },
+  {
+   "id": "mgsm-rev2/116#shard6",
+   "bt": "Sasha has five planks of size 4 x 4 x 10 remaining"
+  },
+  {
+   "id": "mgsm-rev2/116#shard7",
+   "bt": "Because some wood was left, Sasha decided to sell it"
+  },
+  {
+   "id": "mgsm-rev2/118#question",
+   "bt": "John bought 2 pairs of shoes for each of his 3 children. Each one's price is $60 each. How much price did he pay in total?",
+   "note": "\"প্রত্যেকটির\" each one: unclear whether each pair or each shoe."
+  },
+  {
+   "id": "mgsm-rev2/118#shard1",
+   "bt": "John's total cost for the shoes"
+  },
+  {
+   "id": "mgsm-rev2/118#shard2",
+   "bt": "John buys 2 pairs of shoes for each child"
+  },
+  {
+   "id": "mgsm-rev2/118#shard3",
+   "bt": "John is buying shoes for all of his 3 children"
+  },
+  {
+   "id": "mgsm-rev2/118#shard4",
+   "bt": "The price of each pair of shoes is $60"
+  },
+  {
+   "id": "mgsm-rev2/119#question",
+   "bt": "At the main port of SeaSide Clearance, a customs officer had counted 2 imported containers, inside each of which there were 5 cars. The next day, more containers were brought, and the total number of cars at the port became 30. Assuming that all containers can have 5 cars each, calculate the number of containers imported on the second day."
+  },
+  {
+   "id": "mgsm-rev2/119#shard1",
+   "bt": "The number of containers imported on the second day"
+  },
+  {
+   "id": "mgsm-rev2/119#shard2",
+   "bt": "On the second day there were a total of 30 vehicles at the port"
+  },
+  {
+   "id": "mgsm-rev2/119#shard3",
+   "bt": "On the first day, at the main port of Seaside Clearances, a customs officer counted 2 containers of imported vehicles",
+   "note": "Shards use \"vehicles\" (যানবাহন) where the question says \"cars\" (গাড়ি)."
+  },
+  {
+   "id": "mgsm-rev2/119#shard4",
+   "bt": "In each of the containers the customs officer counted there were 5 vehicles"
+  },
+  {
+   "id": "mgsm-rev2/119#shard5",
+   "bt": "Suppose all containers have 5 vehicles each"
+  },
+  {
+   "id": "mgsm-rev2/119#shard6",
+   "bt": "On the next day more containers were brought to the port"
+  },
+  {
+   "id": "mgsm-rev2/120#question",
+   "bt": "Layla's total salary was 30 percent less than Adrien's. After four years, Adrien's salary had increased, and he was earning 40% more than four years before. If Adrien's and Layla's salaries increase at the same time, and Adrien had earned $40000 four years ago, then calculate in dollars the total salary the two of them were getting after four years?",
+   "note": "Does not state that Layla's raise is also 40%; only \"at the same time\"."
+  },
+  {
+   "id": "mgsm-rev2/120#shard1",
+   "bt": "The total salary of Adrien and Layla after four years"
+  },
+  {
+   "id": "mgsm-rev2/120#shard2",
+   "bt": "After four years Adrien was earning 40% more than four years before"
+  },
+  {
+   "id": "mgsm-rev2/120#shard3",
+   "bt": "Adrien had earned $40000 four years ago"
+  },
+  {
+   "id": "mgsm-rev2/120#shard4",
+   "bt": "Four years ago Layla's total salary was 30 percent less than Adrien's"
+  },
+  {
+   "id": "mgsm-rev2/120#shard5",
+   "bt": "Adrien's and Layla's salaries had increased at the same time",
+   "note": "Does not say Layla's salary rose by the same percentage."
+  },
+  {
+   "id": "mgsm-rev2/122#question",
+   "bt": "Morissette and Kayle were asked to bring fruit. Morissette brought 5 apples and 8 oranges, whereas Kayle brought double the number of apples and half the oranges compared to Morissette. How many fruits do the two of them have in total?"
+  },
+  {
+   "id": "mgsm-rev2/122#shard1",
+   "bt": "The total number of fruits Morissette and Kayle have altogether"
+  },
+  {
+   "id": "mgsm-rev2/122#shard2",
+   "bt": "Morissette has brought 5 apples"
+  },
+  {
+   "id": "mgsm-rev2/122#shard3",
+   "bt": "Kayle has brought double Morissette's apples"
+  },
+  {
+   "id": "mgsm-rev2/122#shard4",
+   "bt": "Morissette has brought 8 oranges"
+  },
+  {
+   "id": "mgsm-rev2/122#shard5",
+   "bt": "Kayle has brought half of Morissette's oranges"
+  },
+  {
+   "id": "mgsm-rev2/122#shard6",
+   "bt": "Morissette and Kayle had been asked to bring fruit"
+  },
+  {
+   "id": "mgsm-rev2/123#question",
+   "bt": "Sadie slept 8 hours on Monday. For the next two days, because she had to finish some assignments, she slept 2 hours less each day. If on the remaining days of the week she sleeps 1 hour more than those two days, then how many hours in total did she sleep during the whole week?",
+   "note": "\"1 hour more than those two days\": unclear whether compared to the 6-hour per-day amount."
+  },
+  {
+   "id": "mgsm-rev2/123#shard1",
+   "bt": "Calculate how many hours Sadie slept in total in the week"
+  },
+  {
+   "id": "mgsm-rev2/123#shard2",
+   "bt": "First, Sadie slept 8 hours on Monday"
+  },
+  {
+   "id": "mgsm-rev2/123#shard3",
+   "bt": "Then for the next two days she slept 2 hours less each day"
+  },
+  {
+   "id": "mgsm-rev2/123#shard4",
+   "bt": "This happened because she had to finish her assignments"
+  },
+  {
+   "id": "mgsm-rev2/123#shard5",
+   "bt": "And on the remaining days of the week she slept 1 hour more per day than those two days"
+  },
+  {
+   "id": "mgsm-rev2/127#question",
+   "bt": "For making sausage buns at an event, Dylan needed chicken sausages and fish sausages. He bought 38 chicken sausages and 6 more fish sausages than chicken sausages. In total, how many sausages did Dylan purchase?"
+  },
+  {
+   "id": "mgsm-rev2/127#shard1",
+   "bt": "The total number of sausages bought by Dylan"
+  },
+  {
+   "id": "mgsm-rev2/127#shard2",
+   "bt": "Dylan bought 38 chicken sausages"
+  },
+  {
+   "id": "mgsm-rev2/127#shard3",
+   "bt": "Dylan bought 6 more fish sausages than chicken sausages"
+  },
+  {
+   "id": "mgsm-rev2/127#shard4",
+   "bt": "To make sausage buns at a party, Dylan needed chicken sausages and fish sausages"
+  },
+  {
+   "id": "mgsm-rev2/128#question",
+   "bt": "After moving to a new school, Amy has had 20 more friends compared to Lily. If Lily has had 50 friends, how many friends have Lily and Amy had together?"
+  },
+  {
+   "id": "mgsm-rev2/128#shard1",
+   "bt": "The total number of friends of Lily and Amy altogether"
+  },
+  {
+   "id": "mgsm-rev2/128#shard2",
+   "bt": "Amy made 20 more friends than Lily"
+  },
+  {
+   "id": "mgsm-rev2/128#shard3",
+   "bt": "Lily made 50 friends"
+  },
+  {
+   "id": "mgsm-rev2/128#shard4",
+   "bt": "This is the number of friends of Amy after she changed school and went to the new school"
+  },
+  {
+   "id": "mgsm-rev2/129#question",
+   "bt": "Wel's mother sells watermelons, chilies, and oranges at a local shop. The price of a watermelon is three times more than the price of each chili. The price of an orange is $5 less than the price of a watermelon. Dillon was sent to the shop to buy 4 watermelons, 20 chilies, and 10 oranges. If the price of each chili is $15, then how much money will he spend in total?",
+   "note": "\"তিনগুণ বেশি\" literally \"three times more\": ambiguous between 3x and 4x. Name ওয়েল transliterated as \"Wel\"."
+  },
+  {
+   "id": "mgsm-rev2/129#shard1",
+   "bt": "Dillon's total expense at the shop"
+  },
+  {
+   "id": "mgsm-rev2/129#shard2",
+   "bt": "The price of each chili is $15"
+  },
+  {
+   "id": "mgsm-rev2/129#shard3",
+   "bt": "The price of a watermelon is three times the price of a chili"
+  },
+  {
+   "id": "mgsm-rev2/129#shard4",
+   "bt": "The price of an orange is 5 less than a watermelon",
+   "note": "No currency unit given for the 5."
+  },
+  {
+   "id": "mgsm-rev2/129#shard5",
+   "bt": "Dillon is sent to the shop to buy 4 watermelons"
+  },
+  {
+   "id": "mgsm-rev2/129#shard6",
+   "bt": "Dillon is also sent to buy 20 chilies"
+  },
+  {
+   "id": "mgsm-rev2/129#shard7",
+   "bt": "Dillon is also sent to buy 10 oranges"
+  },
+  {
+   "id": "mgsm-rev2/129#shard8",
+   "bt": "Wel's mother sells watermelons, chilies and oranges at the local shop"
+  },
+  {
+   "id": "mgsm-rev2/131#question",
+   "bt": "Nisha hires 60 temporary workers to play the role of elves in the Santa Village of her department store. After the children vomited on them, one third of the elves leave, then after the children hit them on the legs, the remaining 10 elves leave. How many elves remain?",
+   "note": "\"অবশিষ্ট 10 জন এলভ\" could read as \"10 of the remaining elves\" or \"the remaining 10 elves\"."
+  },
+  {
+   "id": "mgsm-rev2/131#shard1",
+   "bt": "How many of Nisa's elves are left"
+  },
+  {
+   "id": "mgsm-rev2/131#shard2",
+   "bt": "Nisa hires 60 seasonal workers to dress up as elves in the Santa's village of her department store"
+  },
+  {
+   "id": "mgsm-rev2/131#shard3",
+   "bt": "After the children vomited on them, one-third of Nisa's elves quit the work"
+  },
+  {
+   "id": "mgsm-rev2/131#shard4",
+   "bt": "Then after the children kicked them on the front of the leg below the knee, 10 of Nisa's remaining elves quit the work",
+   "note": "Question says children \"hit\" their legs; this shard says \"kicked ... front of the leg below the knee\"."
+  },
+  {
+   "id": "mgsm-rev2/132#question",
+   "bt": "Joseph's expenses in the month of May were $500. In June, his expenses were $60 less. What were his total expenses in those two months?"
+  },
+  {
+   "id": "mgsm-rev2/132#shard1",
+   "bt": "Joseph's total expense in the months of May and June"
+  },
+  {
+   "id": "mgsm-rev2/132#shard2",
+   "bt": "Joseph spent $500 in the month of May"
+  },
+  {
+   "id": "mgsm-rev2/132#shard3",
+   "bt": "Joseph spent $60 less in June than in the month of May"
+  },
+  {
+   "id": "mgsm-rev2/133#question",
+   "bt": "Pam and Fred went to a carnival. Pam rode the roller coaster 2 times whereas Fred rode it 4 times. Then, they decided that each would ride the Liuj 2 times. If it costs 6 tickets to ride each ride, then how many tickets did they use that day?",
+   "note": "Ride name লিউজ transliterated as \"Liuj\"; unclear what it is."
+  },
+  {
+   "id": "mgsm-rev2/133#shard1",
+   "bt": "How many tickets did Pam and Fred use that day"
+  },
+  {
+   "id": "mgsm-rev2/133#shard2",
+   "bt": "6 tickets were needed for each ride"
+  },
+  {
+   "id": "mgsm-rev2/133#shard3",
+   "bt": "Pam rode the roller coaster 2 times"
+  },
+  {
+   "id": "mgsm-rev2/133#shard4",
+   "bt": "Fred rode the roller coaster 4 times"
+  },
+  {
+   "id": "mgsm-rev2/133#shard5",
+   "bt": "After the roller coaster, Pam and Fred decided that both would ride the Luj 2 times each",
+   "note": "Ride name লুজ (\"Luj\") differs in spelling from the question's লিউজ."
+  },
+  {
+   "id": "mgsm-rev2/133#shard6",
+   "bt": "Pam and Fred had gone to a fair"
+  },
+  {
+   "id": "mgsm-rev2/134#question",
+   "bt": "On Monday, Walt walked 4 miles. On Tuesday, he walked 6 times more than Monday. The total distance he walked from Monday to Wednesday was 41 miles. How many miles did he walk on Wednesday?",
+   "note": "\"6 গুণ বেশি\" literally \"6 times more\": ambiguous between 6x and 7x."
+  },
+  {
+   "id": "mgsm-rev2/134#shard1",
+   "bt": "How many miles Walt walked on Wednesday"
+  },
+  {
+   "id": "mgsm-rev2/134#shard2",
+   "bt": "Walt walked a total of 41 miles from Monday to Wednesday"
+  },
+  {
+   "id": "mgsm-rev2/134#shard3",
+   "bt": "Walt walked 4 miles on Monday"
+  },
+  {
+   "id": "mgsm-rev2/134#shard4",
+   "bt": "Walt walked 6 times Monday's distance on Tuesday"
+  },
+  {
+   "id": "mgsm-rev2/135#question",
+   "bt": "In a month Tom washes the car 4 times. If each car wash costs $15, how much money does he pay in a year?",
+   "note": "\"ধুয়ে থাকেন\" washes (himself); shard 2 says \"ধোয়ায়\" (gets it washed)."
+  },
+  {
+   "id": "mgsm-rev2/135#shard1",
+   "bt": "Tom's cost of car washing in a year"
+  },
+  {
+   "id": "mgsm-rev2/135#shard2",
+   "bt": "Tom gets the car washed 4 times a month"
+  },
+  {
+   "id": "mgsm-rev2/135#shard3",
+   "bt": "Each time, washing the car costs $15"
+  },
+  {
+   "id": "mgsm-rev2/136#question",
+   "bt": "Brian's friend Bobby has 5 fewer than 3 times video games compared to Brian. If Brian has 20 video games but loses 5 just before the comparison, how many video games does Bobby have?"
+  },
+  {
+   "id": "mgsm-rev2/136#shard1",
+   "bt": "Bobby's number of video games"
+  },
+  {
+   "id": "mgsm-rev2/136#shard2",
+   "bt": "Bobby has 5 fewer video games than 3 times the number of Brian's video games"
+  },
+  {
+   "id": "mgsm-rev2/136#shard3",
+   "bt": "Just before comparing, Brian lost 5 video games"
+  },
+  {
+   "id": "mgsm-rev2/136#shard4",
+   "bt": "Brian has 20 video games"
+  },
+  {
+   "id": "mgsm-rev2/136#shard5",
+   "bt": "Bobby is Brian's friend"
+  },
+  {
+   "id": "mgsm-rev2/138#question",
+   "bt": "Rory places an order for delivery of 2 subs at $7.50 rate, 2 bags of chips at $1.50 rate, and 2 cookies at $1.00 rate. At checkout a 20% delivery fee was added and they want to give a $5.00 tip. What will be the value of their delivery order?",
+   "note": "Rory's gender unspecified; \"they\" used. Unclear whether \"value of the order\" includes fee and tip."
+  },
+  {
+   "id": "mgsm-rev2/138#shard1",
+   "bt": "The total cost of Rory's delivery order"
+  },
+  {
+   "id": "mgsm-rev2/138#shard2",
+   "bt": "At the time of paying the bill, 20% delivery cost is added"
+  },
+  {
+   "id": "mgsm-rev2/138#shard3",
+   "bt": "Rory wants to add a $5.00 tip"
+  },
+  {
+   "id": "mgsm-rev2/138#shard4",
+   "bt": "Rory orders 2 sub sandwiches"
+  },
+  {
+   "id": "mgsm-rev2/138#shard5",
+   "bt": "The price of each sub sandwich is $7.50"
+  },
+  {
+   "id": "mgsm-rev2/138#shard6",
+   "bt": "Rory orders 2 packets of chips"
+  },
+  {
+   "id": "mgsm-rev2/138#shard7",
+   "bt": "The price of each packet of chips is $1.50"
+  },
+  {
+   "id": "mgsm-rev2/138#shard8",
+   "bt": "Rory orders 2 cookies"
+  },
+  {
+   "id": "mgsm-rev2/138#shard9",
+   "bt": "The price of each cookie is $1.00"
+  },
+  {
+   "id": "mgsm-rev2/139#question",
+   "bt": "Mark took a test yesterday which had 75 questions. He finished the test at the rate of 5 questions per hour. Today, at the same rate, he took another test of 100 questions. If Mark finished the first test in 8 hours and finished the second test in 6 hours, then how many questions did he leave incomplete?"
+  },
+  {
+   "id": "mgsm-rev2/139#shard1",
+   "bt": "The questions Mark left incomplete across the two tests"
+  },
+  {
+   "id": "mgsm-rev2/139#shard2",
+   "bt": "Mark finished yesterday's test at the rate of 5 questions per hour"
+  },
+  {
+   "id": "mgsm-rev2/139#shard3",
+   "bt": "Mark took today's test at the same speed as yesterday's test"
+  },
+  {
+   "id": "mgsm-rev2/139#shard4",
+   "bt": "Mark got 8 hours of time to finish yesterday's test",
+   "note": "Question says he finished in 8 hours; shard says he was given/got 8 hours."
+  },
+  {
+   "id": "mgsm-rev2/139#shard5",
+   "bt": "Mark got 6 hours of time to finish today's test",
+   "note": "Question says he finished in 6 hours; shard says he was given/got 6 hours."
+  },
+  {
+   "id": "mgsm-rev2/139#shard6",
+   "bt": "Yesterday's test had 75 questions"
+  },
+  {
+   "id": "mgsm-rev2/139#shard7",
+   "bt": "Today's test had 100 questions"
+  },
+  {
+   "id": "mgsm-rev2/141#question",
+   "bt": "Of the 20 cars available for rent, 12 are automatic cars, 4 are manual cars, and the rest are semi-automatic cars. What percent of the cars are semi-automatic?"
+  },
+  {
+   "id": "mgsm-rev2/141#shard1",
+   "bt": "What percent of the cars are semi-automatic?"
+  },
+  {
+   "id": "mgsm-rev2/141#shard2",
+   "bt": "There are 20 cars to give for rent"
+  },
+  {
+   "id": "mgsm-rev2/141#shard3",
+   "bt": "Of these, 12 are automatic"
+  },
+  {
+   "id": "mgsm-rev2/141#shard4",
+   "bt": "Of these, 4 are manual cars"
+  },
+  {
+   "id": "mgsm-rev2/141#shard5",
+   "bt": "The remaining cars are semi-automatic"
+  },
+  {
+   "id": "mgsm-rev2/142#question",
+   "bt": "In a beehive there are 700 bees. The number of worker bees is double compared to baby bees, and there are double the baby bees compared to queen bees. How many worker bees are there?"
+  },
+  {
+   "id": "mgsm-rev2/142#shard1",
+   "bt": "The number of worker bees in the beehive"
+  },
+  {
+   "id": "mgsm-rev2/142#shard2",
+   "bt": "There are worker bees double the baby bees"
+  },
+  {
+   "id": "mgsm-rev2/142#shard3",
+   "bt": "There are baby bees double the queen bees"
+  },
+  {
+   "id": "mgsm-rev2/142#shard4",
+   "bt": "There are 700 bees in the beehive"
+  }
+ ]
+}

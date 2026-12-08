@@ -1,0 +1,684 @@
+{
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "mgsm-rev2/1#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/1#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/1#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/1#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/1#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/1#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/1#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/3#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/3#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/3#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/3#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/3#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/3#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#shard8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#shard9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/5#shard10",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/15#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/15#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/15#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/15#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/15#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/15#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/16#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/16#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/16#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/16#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/16#shard4",
+   "verdict": "meaning",
+   "issue": "Electronic gadgets is rendered as যন্ত্রপাতি (tools/equipment), unlike the question wording ইলেকট্রনিক গ্যাজেট.",
+   "fixed_bangla": "ব্যবসায়ী $8,000 দামের ইলেকট্রনিক গ্যাজেট কিনতে পারে"
+  },
+  {
+   "id": "mgsm-rev2/16#shard5",
+   "verdict": "meaning",
+   "issue": "Electronic gadgets is rendered as যন্ত্রপাতি (tools/equipment), unlike the question wording ইলেকট্রনিক গ্যাজেট.",
+   "fixed_bangla": "ব্যবসায়ীর আর্থিক পরামর্শদাতা মনে করেন একই মাসের মধ্যে ইলেকট্রনিক গ্যাজেটের বাজার 1.2% বাড়বে"
+  },
+  {
+   "id": "mgsm-rev2/16#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/18#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/22#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/22#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/22#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/22#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/22#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/22#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/35#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/35#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/35#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/35#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/35#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/36#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/36#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/36#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/36#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/36#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/37#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/37#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/37#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/37#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/40#shard5",
+   "verdict": "meaning",
+   "issue": "Skipping is rendered as hopping (লাফিয়ে লাফিয়ে চলে), a different word from the question's স্কিপ.",
+   "fixed_bangla": "ডানা দৌড়ানোর অর্ধেক গতিতে স্কিপ করে"
+  },
+  {
+   "id": "mgsm-rev2/40#shard6",
+   "verdict": "meaning",
+   "issue": "Skipping is rendered as hopping (লাফিয়ে লাফিয়ে চলে), a different word from the question's স্কিপ.",
+   "fixed_bangla": "ডানা ঘণ্টায় 3 মাইল গতিতে স্কিপ করতে পারে"
+  },
+  {
+   "id": "mgsm-rev2/41#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/41#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/41#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/41#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/41#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#shard4",
+   "verdict": "meaning",
+   "issue": "\"না নিয়েও\" (even without) can be read as 400 feet also holding for the gem case.",
+   "fixed_bangla": "নীলকান্তমণি হাতে না থাকলে পলি সোনার বর্শাটা 400 ফুট দূরে ছুড়তে পারে"
+  },
+  {
+   "id": "mgsm-rev2/42#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/42#shard8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/45#question",
+   "verdict": "meaning",
+   "issue": "\"মোট লাভ\" reads as gross profit, but the English asks for net profit.",
+   "fixed_bangla": "চার্লি মোমবাতি বিক্রয় করতে চান। প্রতি পাউন্ড মোম দিয়ে, তিনি 10টি টেপারড মোমবাতি তৈরি করতে পারেন। এক পাউন্ড মোম এবং পলতে কিনতে $10.00 খরচ হয়। যদি তিনি প্রতিটি মোমবাতি $2.00 দরে বিক্রয় করেন, তাহলে 20টি মোমবাতি তৈরি করে ও বিক্রয় করলে তাঁর নিট কত লাভ হবে?"
+  },
+  {
+   "id": "mgsm-rev2/45#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/45#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/45#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/45#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/45#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/51#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/51#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/51#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/51#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/51#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/52#question",
+   "verdict": "meaning",
+   "issue": "The return speed has no time unit (6 miles speed instead of 6 miles per hour).",
+   "fixed_bangla": "টমের জাহাজ প্রতি ঘণ্টায় 10 মাইল করে যাত্রা করতে পারে। তিনি দুপুর 1টা থেকে 4টে পর্যন্ত জলযাত্রা করেন। তারপর তিনি ঘণ্টায় 6 মাইল বেগে ফিরে আসেন। তাঁর ফিরে আসতে কতক্ষণ লাগে?"
+  },
+  {
+   "id": "mgsm-rev2/52#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/52#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/52#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/52#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/53#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/56#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/56#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/56#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/56#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/56#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/57#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/57#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/57#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/57#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/57#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/57#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/68#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/68#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/68#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/68#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/68#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/68#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/69#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/69#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/69#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/69#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/69#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/70#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/70#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/70#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/70#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/70#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/71#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/71#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/71#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/71#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/71#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/71#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/78#question",
+   "verdict": "meaning",
+   "issue": "\"4 গুণ বেশি\" can be read as 5 times; the English says 4 times as much.",
+   "fixed_bangla": "যদি রেমন্ড সারার তুলনায় অর্ধেক লন্ড্রি করে, এবং সারা ডেভিডের 4 গুণ লন্ড্রি করে, তবে যদি সারা 400 পাউন্ড লন্ড্রি করে সেক্ষেত্রে রেমন্ড ও ডেভিডের করা লন্ড্রির পরিমাণের পার্থক্যের হিসাব করুন।"
+  },
+  {
+   "id": "mgsm-rev2/78#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/78#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/78#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/78#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/81#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/81#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/81#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/81#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/81#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/82#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/82#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/82#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/82#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/82#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/82#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/82#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/87#question",
+   "verdict": "meaning",
+   "issue": "Second ring is \"three times more\" rang (count) instead of three times as long (duration).",
+   "fixed_bangla": "গ্রেগের একটি অ্যালার্ম দিনে তিনবার বাজার জন্য সেট করা আছে। যখন অ্যালার্মটি বাজে, গ্রেগ তা বন্ধ না করা পর্যন্ত বাজতে থাকে। আজ প্রথমবার যখন অ্যালার্মটি বেজেছিল, তখন এটি চারবার বেজেছিল। দ্বিতীয়বার যখন এটি বেজেছিল, তখন এটি প্রথমবারের তিনগুণ সময় ধরে বেজেছিল। তৃতীয়বার, এটি দ্বিতীয়বারের অর্ধেক সময় বেজেছিল। মোট কতবার অ্যালার্মটি বেজেছিল?"
+  },
+  {
+   "id": "mgsm-rev2/87#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/87#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/87#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/87#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/87#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/87#shard6",
+   "verdict": "ok"
+  }
+ ]
+}

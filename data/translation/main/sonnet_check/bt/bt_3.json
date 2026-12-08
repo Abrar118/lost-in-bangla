@@ -1,0 +1,680 @@
+{
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "mgsm-rev2/144#question",
+   "bt": "John bought milk for 2 dollars, eggs for 3 dollars, light bulbs for 3 dollars, cups for 3 dollars, and a cockroach trap for 4 dollars. If there is 10% tax on those that are not food items, then what was the combined price of all the items?"
+  },
+  {
+   "id": "mgsm-rev2/144#shard1",
+   "bt": "How much did John spend in total?"
+  },
+  {
+   "id": "mgsm-rev2/144#shard2",
+   "bt": "John bought milk for $2."
+  },
+  {
+   "id": "mgsm-rev2/144#shard3",
+   "bt": "He also bought eggs for $3."
+  },
+  {
+   "id": "mgsm-rev2/144#shard4",
+   "bt": "He spent $3 for the bulbs."
+  },
+  {
+   "id": "mgsm-rev2/144#shard5",
+   "bt": "He bought cups, whose price was $3."
+  },
+  {
+   "id": "mgsm-rev2/144#shard6",
+   "bt": "For the cockroach trap he spent $4."
+  },
+  {
+   "id": "mgsm-rev2/144#shard7",
+   "bt": "Don't forget, there is 10% tax on all items except food."
+  },
+  {
+   "id": "mgsm-rev2/145#question",
+   "bt": "Kim has started her own housekeeping business and is calculating how much profit she will make from her clients. She already has 3 clients, but she is talking to 5 more potential clients and is confident enough to include them in her calculation. For cleaning each client's house she will need 2 bottles of bleach and one pack of cloths. Each bottle of bleach costs 2 dollars and each pack of cloths costs 5 dollars. These are her only expenses. She calculates that her total income per week will be 92 dollars. Profit is the difference between total income and total expenses, so how many dollars of profit will Kim make per week?",
+   "note": "'গণনা করছে' = calculating; ambiguity: 'total income' (মোট আয়) stated as 92 per week."
+  },
+  {
+   "id": "mgsm-rev2/145#shard1",
+   "bt": "Kim's weekly profit in dollars (the income that remains after expenses)"
+  },
+  {
+   "id": "mgsm-rev2/145#shard2",
+   "bt": "Kim hopes to have a total income of $92 per week"
+  },
+  {
+   "id": "mgsm-rev2/145#shard3",
+   "bt": "Kim's expenses are only on bleach and cloths"
+  },
+  {
+   "id": "mgsm-rev2/145#shard4",
+   "bt": "Kim already has 3 customers"
+  },
+  {
+   "id": "mgsm-rev2/145#shard5",
+   "bt": "Kim is talking to 5 more potential customers and feels confident enough to count them in the calculation too"
+  },
+  {
+   "id": "mgsm-rev2/145#shard6",
+   "bt": "To clean each customer's house, Kim needs 2 bottles of bleach"
+  },
+  {
+   "id": "mgsm-rev2/145#shard7",
+   "bt": "To clean each customer's house, Kim needs one packet of cloths"
+  },
+  {
+   "id": "mgsm-rev2/145#shard8",
+   "bt": "The price of each bottle of bleach is $2"
+  },
+  {
+   "id": "mgsm-rev2/145#shard9",
+   "bt": "The price of each packet of cloths is $5"
+  },
+  {
+   "id": "mgsm-rev2/145#shard10",
+   "bt": "Kim has just started her own business of cleaning houses"
+  },
+  {
+   "id": "mgsm-rev2/146#question",
+   "bt": "John has a pineapple field of 10 hectares. 100 pineapples have grown per hectare. John harvests pineapples every 3 months. How many pineapples does John harvest within one year?"
+  },
+  {
+   "id": "mgsm-rev2/146#shard1",
+   "bt": "Within one year, how many pineapples can John pick"
+  },
+  {
+   "id": "mgsm-rev2/146#shard2",
+   "bt": "John can pick his pineapples every 3 months"
+  },
+  {
+   "id": "mgsm-rev2/146#shard3",
+   "bt": "There are 100 pineapples per hectare"
+  },
+  {
+   "id": "mgsm-rev2/146#shard4",
+   "bt": "John has a pineapple field of 10 hectares"
+  },
+  {
+   "id": "mgsm-rev2/149#question",
+   "bt": "Brittany and her mother went to the museum. The admission price is $12 for adults and $10 for children. Brittany's mother pays the cashier for the tickets of 1 child and 1 adult. If she got $8 back, how many dollars had she given the cashier?"
+  },
+  {
+   "id": "mgsm-rev2/149#shard1",
+   "bt": "How many dollars had Brittany's mother given the cashier"
+  },
+  {
+   "id": "mgsm-rev2/149#shard2",
+   "bt": "Brittany's mother got $8 back"
+  },
+  {
+   "id": "mgsm-rev2/149#shard3",
+   "bt": "Brittany's mother gave the cashier the price of 1 adult ticket"
+  },
+  {
+   "id": "mgsm-rev2/149#shard4",
+   "bt": "Brittany's mother gave the cashier the price of 1 children's ticket"
+  },
+  {
+   "id": "mgsm-rev2/149#shard5",
+   "bt": "To enter the museum, adults need $12"
+  },
+  {
+   "id": "mgsm-rev2/149#shard6",
+   "bt": "To enter the museum, children need $10"
+  },
+  {
+   "id": "mgsm-rev2/149#shard7",
+   "bt": "Brittany and her mother go to the museum"
+  },
+  {
+   "id": "mgsm-rev2/151#question",
+   "bt": "Steve and Tim decided to see who can get home from school fastest. Steve lives farther away than Tim, so he is allowed to ride a bike. Steve lives 3 miles from school and can ride the bike at a speed of 440 feet per minute. Tim lives 2 miles from school. If Tim can ride his skateboard at a speed of 264 feet per minute, how long does the winner have to wait at his home before the loser finishes the competition?"
+  },
+  {
+   "id": "mgsm-rev2/151#shard1",
+   "bt": "How long does the one who won wait at home before the one who lost finishes the race"
+  },
+  {
+   "id": "mgsm-rev2/151#shard2",
+   "bt": "Steve lives 3 miles away from school"
+  },
+  {
+   "id": "mgsm-rev2/151#shard3",
+   "bt": "Steve can ride a bicycle 440 feet per minute"
+  },
+  {
+   "id": "mgsm-rev2/151#shard4",
+   "bt": "Tim lives 2 miles away from school"
+  },
+  {
+   "id": "mgsm-rev2/151#shard5",
+   "bt": "Tim can ride a skateboard 264 feet per minute"
+  },
+  {
+   "id": "mgsm-rev2/151#shard6",
+   "bt": "Steve and Tim race to see who reaches home first from school"
+  },
+  {
+   "id": "mgsm-rev2/151#shard7",
+   "bt": "Because Steve lives farther from school than Tim, Steve is allowed to ride a bicycle"
+  },
+  {
+   "id": "mgsm-rev2/157#question",
+   "bt": "The zoo keeper feeds all the monkey-species animals of the zoo. Every 2 months he orders bananas from a local farm. If monkeys need 200 bananas, gorillas 400 bananas and baboons 100 bananas per month, how many bananas does he have to order to last for 2 months?"
+  },
+  {
+   "id": "mgsm-rev2/157#shard1",
+   "bt": "How many bananas does the zoo caretaker have to order to last for 2 months"
+  },
+  {
+   "id": "mgsm-rev2/157#shard2",
+   "bt": "The monkeys need 200 bananas per month"
+  },
+  {
+   "id": "mgsm-rev2/157#shard3",
+   "bt": "The gorillas need 400 bananas per month"
+  },
+  {
+   "id": "mgsm-rev2/157#shard4",
+   "bt": "The baboons need 100 bananas per month"
+  },
+  {
+   "id": "mgsm-rev2/157#shard5",
+   "bt": "The zoo caretaker orders all the bananas every 2 months"
+  },
+  {
+   "id": "mgsm-rev2/157#shard6",
+   "bt": "The zoo caretaker orders the bananas from a farm in the area"
+  },
+  {
+   "id": "mgsm-rev2/157#shard7",
+   "bt": "The zoo caretaker feeds all the apes of the zoo"
+  },
+  {
+   "id": "mgsm-rev2/159#question",
+   "bt": "Raphael went to buy some school things? He bought 4 pens, each costing $1.5, 2 notebooks, each costing $4, and bought a ream of bond paper that cost $20. How much did everything cost Raphael?"
+  },
+  {
+   "id": "mgsm-rev2/159#shard1",
+   "bt": "Help me calculate how much Raphael spent on school supplies"
+  },
+  {
+   "id": "mgsm-rev2/159#shard2",
+   "bt": "Raphael went to buy school supplies"
+  },
+  {
+   "id": "mgsm-rev2/159#shard3",
+   "bt": "He bought 4 pens"
+  },
+  {
+   "id": "mgsm-rev2/159#shard4",
+   "bt": "Each pen cost $1.5"
+  },
+  {
+   "id": "mgsm-rev2/159#shard5",
+   "bt": "He also took 2 exercise books"
+  },
+  {
+   "id": "mgsm-rev2/159#shard6",
+   "bt": "Each exercise book cost $4"
+  },
+  {
+   "id": "mgsm-rev2/159#shard7",
+   "bt": "He even bought a ream of bond paper"
+  },
+  {
+   "id": "mgsm-rev2/159#shard8",
+   "bt": "And that ream of bond paper cost $20"
+  },
+  {
+   "id": "mgsm-rev2/160#question",
+   "bt": "Finn was watching 11 tadpoles swimming in the pond. Suddenly he saw 6 tadpoles come out from under a water lily leaf from a hiding state, then he saw 2 of them hide under a rock. How many tadpoles can Finn see in the pond now?"
+  },
+  {
+   "id": "mgsm-rev2/160#shard1",
+   "bt": "How many tadpoles can Finn see in the pond now"
+  },
+  {
+   "id": "mgsm-rev2/160#shard2",
+   "bt": "At the start Finn is watching 11 tadpoles swimming in the pond"
+  },
+  {
+   "id": "mgsm-rev2/160#shard3",
+   "bt": "Finn suddenly sees 6 tadpoles come out from the cover under the water lily's leaf"
+  },
+  {
+   "id": "mgsm-rev2/160#shard4",
+   "bt": "Then Finn sees that 2 of the tadpoles hide under a rock"
+  },
+  {
+   "id": "mgsm-rev2/167#question",
+   "bt": "Sandra's neighbor gives her a basket of 9 eggs each time for looking after their daughter. To make one Spanish flan, she needs 3 eggs. If Sandra is given the responsibility of making 15 Spanish flans to collect donations for her school, how many times does Sandra have to do babysitting work?"
+  },
+  {
+   "id": "mgsm-rev2/167#shard1",
+   "bt": "How many times does Sandra have to babysit"
+  },
+  {
+   "id": "mgsm-rev2/167#shard2",
+   "bt": "Each time Sandra looks after the neighbor's daughter, the neighbor gives her 9 eggs in a basket"
+  },
+  {
+   "id": "mgsm-rev2/167#shard3",
+   "bt": "For each Spanish flan Sandra needs 3 eggs"
+  },
+  {
+   "id": "mgsm-rev2/167#shard4",
+   "bt": "Sandra has to make 15 Spanish flans"
+  },
+  {
+   "id": "mgsm-rev2/167#shard5",
+   "bt": "The Spanish flans are for Sandra's school's money-raising event"
+  },
+  {
+   "id": "mgsm-rev2/168#question",
+   "bt": "Seth is twice as old as Brooke. In 2 years, the sum of their ages will be 28. How old is Seth?"
+  },
+  {
+   "id": "mgsm-rev2/168#shard1",
+   "bt": "Seth's present age"
+  },
+  {
+   "id": "mgsm-rev2/168#shard2",
+   "bt": "Seth's age is double Brooke's age"
+  },
+  {
+   "id": "mgsm-rev2/168#shard3",
+   "bt": "After 2 years, adding Seth's and Brooke's ages gives 28"
+  },
+  {
+   "id": "mgsm-rev2/171#question",
+   "bt": "The marching band has ordered new uniforms. With each uniform there is one hat whose price is $25, one jacket whose price is three times the hat, and the average price of the hat and jacket is equal to the price of the pants. What is the total price per uniform?"
+  },
+  {
+   "id": "mgsm-rev2/171#shard1",
+   "bt": "The total price of each uniform of the marching band"
+  },
+  {
+   "id": "mgsm-rev2/171#shard2",
+   "bt": "With each uniform there is a hat priced at $25"
+  },
+  {
+   "id": "mgsm-rev2/171#shard3",
+   "bt": "The jacket price of each uniform is three times the price of its hat"
+  },
+  {
+   "id": "mgsm-rev2/171#shard4",
+   "bt": "The pants price of each uniform is the average of the prices of its hat and jacket"
+  },
+  {
+   "id": "mgsm-rev2/171#shard5",
+   "bt": "The marching band is ordering new uniforms"
+  },
+  {
+   "id": "mgsm-rev2/173#question",
+   "bt": "There are four birds in the Cabus (sic). Sally Two is three years older than Granny Red. Granny Red's age is double Sally Four's. If Sally Four's age is equal to Sally Thirty-two's, and Sally Thirty-two's age is 8 years, then what is the total age of the four birds?",
+   "note": "Names transliterated: 'ক্যাবুস' (Cabus), 'স্যালি থার্টিটু' (Sally Thirty-two/Thirtytwo)."
+  },
+  {
+   "id": "mgsm-rev2/173#shard1",
+   "bt": "The total age of the four birds, in years"
+  },
+  {
+   "id": "mgsm-rev2/173#shard2",
+   "bt": "Sally Thirty-two's age is 8 years"
+  },
+  {
+   "id": "mgsm-rev2/173#shard3",
+   "bt": "Sally Four's and Sally Thirty-two's ages are equal"
+  },
+  {
+   "id": "mgsm-rev2/173#shard4",
+   "bt": "Granny Red's age is double Sally Four's age"
+  },
+  {
+   "id": "mgsm-rev2/173#shard5",
+   "bt": "Sally Two is three years older than Granny Red"
+  },
+  {
+   "id": "mgsm-rev2/173#shard6",
+   "bt": "The four birds are in the Cabus (sic)"
+  },
+  {
+   "id": "mgsm-rev2/176#question",
+   "bt": "Juan and his brother Carlos are selling lemonade. To make each gallon it costs them $3 for lemons and $2 for sugar. They sell at $0.50 per glass and get 20 glasses per gallon. If they make a $25 profit, how much did they spend on lemons?"
+  },
+  {
+   "id": "mgsm-rev2/176#shard1",
+   "bt": "How much did Huan and Carlos spend to buy lemons"
+  },
+  {
+   "id": "mgsm-rev2/176#shard2",
+   "bt": "Huan and Carlos had a profit of $25"
+  },
+  {
+   "id": "mgsm-rev2/176#shard3",
+   "bt": "To make each gallon of lemon sherbet, Huan and Carlos spend $3 on lemons"
+  },
+  {
+   "id": "mgsm-rev2/176#shard4",
+   "bt": "The sugar cost for Huan and Carlos to make each gallon of lemon sherbet is $2"
+  },
+  {
+   "id": "mgsm-rev2/176#shard5",
+   "bt": "Huan and Carlos sell lemon sherbet at $0.50 per glass"
+  },
+  {
+   "id": "mgsm-rev2/176#shard6",
+   "bt": "Huan and Carlos get 20 glasses from each gallon of lemon sherbet"
+  },
+  {
+   "id": "mgsm-rev2/176#shard7",
+   "bt": "Huan and Carlos are selling lemon sherbet"
+  },
+  {
+   "id": "mgsm-rev2/176#shard8",
+   "bt": "Carlos is Huan's brother"
+  },
+  {
+   "id": "mgsm-rev2/177#question",
+   "bt": "In a running competition, among 240 Asians, 80 were Japanese, and the rest were Chinese. If the number of boys in the Chinese group is 60, how many girls were in the Chinese group?"
+  },
+  {
+   "id": "mgsm-rev2/177#shard1",
+   "bt": "The number of girls in the China team"
+  },
+  {
+   "id": "mgsm-rev2/177#shard2",
+   "bt": "There were 60 boys in the China team"
+  },
+  {
+   "id": "mgsm-rev2/177#shard3",
+   "bt": "240 people from Asia took part in the race"
+  },
+  {
+   "id": "mgsm-rev2/177#shard4",
+   "bt": "Among the participants from Asia, 80 were Japanese"
+  },
+  {
+   "id": "mgsm-rev2/177#shard5",
+   "bt": "Among the participants from Asia, those who were not Japanese were Chinese"
+  },
+  {
+   "id": "mgsm-rev2/179#question",
+   "bt": "Rani has ten more crabs than Monique, Monique has 4 fewer crabs than Bo. If Bo has 40 crabs, calculate the total number of crabs the three have together."
+  },
+  {
+   "id": "mgsm-rev2/179#shard1",
+   "bt": "How many crabs do Rani, Monique and Bo have in total?"
+  },
+  {
+   "id": "mgsm-rev2/179#shard2",
+   "bt": "Rani has 10 more crabs than Monique."
+  },
+  {
+   "id": "mgsm-rev2/179#shard3",
+   "bt": "Monique has 4 fewer crabs than Bo."
+  },
+  {
+   "id": "mgsm-rev2/179#shard4",
+   "bt": "At the start Bo has 40 crabs."
+  },
+  {
+   "id": "mgsm-rev2/181#question",
+   "bt": "Two candidates are contesting for the post of class representative in Sarai's school. If the winner gets 3/4 part of the votes and the total number of students who voted in the class is 80, calculate how many votes the loser got."
+  },
+  {
+   "id": "mgsm-rev2/181#shard1",
+   "bt": "The number of votes the losing candidate got"
+  },
+  {
+   "id": "mgsm-rev2/181#shard2",
+   "bt": "The one who won got 3/4 of the total votes"
+  },
+  {
+   "id": "mgsm-rev2/181#shard3",
+   "bt": "80 students of the class voted"
+  },
+  {
+   "id": "mgsm-rev2/181#shard4",
+   "bt": "In Sarai's school, two candidates stood to become class representative"
+  },
+  {
+   "id": "mgsm-rev2/182#question",
+   "bt": "Sandra, the flower seller at the corner, is very displeased with Fred for not completing a delivery order. Sandra had ordered four times as many red roses as white carnations. She also placed an order for 200 pink calla lilies, whose number was five times the white carnations. Sandra has threatened to change supplier if he cannot deliver the lost red roses by 5 pm. To keep Sandra's business, how many red roses must Fred deliver by 5 pm?"
+  },
+  {
+   "id": "mgsm-rev2/182#shard1",
+   "bt": "The number of red roses Fred must deliver by 5 pm to keep Sandra as a customer"
+  },
+  {
+   "id": "mgsm-rev2/182#shard2",
+   "bt": "Sandra had ordered red roses four times the white carnations"
+  },
+  {
+   "id": "mgsm-rev2/182#shard3",
+   "bt": "The number of pink calla lilies Sandra ordered was five times the white carnations"
+  },
+  {
+   "id": "mgsm-rev2/182#shard4",
+   "bt": "Sandra had ordered 200 pink calla lilies"
+  },
+  {
+   "id": "mgsm-rev2/182#shard5",
+   "bt": "Sandra had threatened that if the red roses that remain are not delivered by 5 pm, she will change the supplier"
+  },
+  {
+   "id": "mgsm-rev2/182#shard6",
+   "bt": "Sandra is very annoyed because Fred did not deliver the whole order"
+  },
+  {
+   "id": "mgsm-rev2/182#shard7",
+   "bt": "Sandra is the flower seller across the corner"
+  },
+  {
+   "id": "mgsm-rev2/183#question",
+   "bt": "Jean is two years older than Mark. Two years ago, Mark's age was 5 years more than half of Jane's age. If Jane's age is 30 years, what is Jean's age?"
+  },
+  {
+   "id": "mgsm-rev2/183#shard1",
+   "bt": "Jean's age"
+  },
+  {
+   "id": "mgsm-rev2/183#shard2",
+   "bt": "Jean is two years older than Mark"
+  },
+  {
+   "id": "mgsm-rev2/183#shard3",
+   "bt": "Two years ago Mark's age was 5 years more than half of Jane's age"
+  },
+  {
+   "id": "mgsm-rev2/183#shard4",
+   "bt": "Jane's age is 30"
+  },
+  {
+   "id": "mgsm-rev2/184#question",
+   "bt": "Two track teams are competing against each other in a 4 by 400 metre relay; in which, in a competition, each competing team has four members who each run 400 metres, or one lap, around a standard track. Of the two teams, one is very good in all respects and each of their members will run 400 metres in exactly 55 seconds. The other team is less good in all respects; their first runner will run their 400 metres in 60 seconds, then each subsequent runner will run 3 seconds faster than the previous runner. According to this information, by how many seconds will the fastest team win?"
+  },
+  {
+   "id": "mgsm-rev2/184#shard1",
+   "bt": "By a margin of how many seconds does the faster relay team win"
+  },
+  {
+   "id": "mgsm-rev2/184#shard2",
+   "bt": "Each runner of the fairly balanced team runs their 400-metre part in exactly 55 seconds"
+  },
+  {
+   "id": "mgsm-rev2/184#shard3",
+   "bt": "The first runner of the less balanced team runs their 400-metre part in 60 seconds"
+  },
+  {
+   "id": "mgsm-rev2/184#shard4",
+   "bt": "Each next runner of the less balanced team takes 3 seconds less time than the runner before"
+  },
+  {
+   "id": "mgsm-rev2/184#shard5",
+   "bt": "There are four runners in each relay team"
+  },
+  {
+   "id": "mgsm-rev2/184#shard6",
+   "bt": "Each runner of a relay team runs 400 metres"
+  },
+  {
+   "id": "mgsm-rev2/184#shard7",
+   "bt": "This is a 4 by 400 metre relay"
+  },
+  {
+   "id": "mgsm-rev2/184#shard8",
+   "bt": "Two teams on the track are racing each other in the relay"
+  },
+  {
+   "id": "mgsm-rev2/184#shard9",
+   "bt": "In each leg of the relay, one lap on a track of regulation size"
+  },
+  {
+   "id": "mgsm-rev2/187#question",
+   "bt": "Russell works at a pet shop and distributes hay among the rodents. The mice are kept in 3 cages, divided into equal groups, and each mouse is given 6 pieces of hay. The hamsters are kept individually in 10 cages and each hamster is given 5 pieces of hay. There is also a rabbit enclosure where 20 pieces of hay are distributed among the rabbits. Hay is not used anywhere else in the shop. If 160 pieces of hay are distributed among the rodents, how many mice are there in each cage?"
+  },
+  {
+   "id": "mgsm-rev2/187#shard1",
+   "bt": "The number of mice per cage"
+  },
+  {
+   "id": "mgsm-rev2/187#shard2",
+   "bt": "At the pet shop where Russell works, he distributes 160 pieces of hay among the small rodent-type animals"
+  },
+  {
+   "id": "mgsm-rev2/187#shard3",
+   "bt": "Each mouse gets 6 pieces of hay"
+  },
+  {
+   "id": "mgsm-rev2/187#shard4",
+   "bt": "The mice are kept in 3 cages"
+  },
+  {
+   "id": "mgsm-rev2/187#shard5",
+   "bt": "All the cages of mice have an equal number of mice"
+  },
+  {
+   "id": "mgsm-rev2/187#shard6",
+   "bt": "Each hamster gets 5 pieces of hay"
+  },
+  {
+   "id": "mgsm-rev2/187#shard7",
+   "bt": "There are 10 cages of hamsters"
+  },
+  {
+   "id": "mgsm-rev2/187#shard8",
+   "bt": "The hamsters are kept separately"
+  },
+  {
+   "id": "mgsm-rev2/187#shard9",
+   "bt": "The rabbits in the enclosed area get 20 pieces of hay"
+  },
+  {
+   "id": "mgsm-rev2/187#shard10",
+   "bt": "Hay is not used anywhere else in the shop"
+  },
+  {
+   "id": "mgsm-rev2/188#question",
+   "bt": "Mandy owes Benedict $100. They agreed that there will be 2% monthly interest on the initial amount. If Mandy is able to repay it after 3 months, how many dollars does she have to pay Benedict?"
+  },
+  {
+   "id": "mgsm-rev2/188#shard1",
+   "bt": "How much should Mandy give Benedict"
+  },
+  {
+   "id": "mgsm-rev2/188#shard2",
+   "bt": "Benedict will get $100 from Mandy"
+  },
+  {
+   "id": "mgsm-rev2/188#shard3",
+   "bt": "Mandy and Benedict had agreed on 2% interest per month on the starting money"
+  },
+  {
+   "id": "mgsm-rev2/188#shard4",
+   "bt": "Mandy was able to pay off the debt after 3 months"
+  },
+  {
+   "id": "mgsm-rev2/189#question",
+   "bt": "A merchant bought some sacks of wheat from a farmer at $20 per sack. If it costs $2 in transport per sack to bring each sack from the field to the warehouse, and the merchant sells each sack at $30 and makes a total profit of $400, how many sacks did he sell?"
+  },
+  {
+   "id": "mgsm-rev2/189#shard1",
+   "bt": "How many sacks of wheat did the merchant sell"
+  },
+  {
+   "id": "mgsm-rev2/189#shard2",
+   "bt": "By selling all the sacks of wheat, the merchant had a total profit of $400"
+  },
+  {
+   "id": "mgsm-rev2/189#shard3",
+   "bt": "The merchant sold wheat at $30 per sack"
+  },
+  {
+   "id": "mgsm-rev2/189#shard4",
+   "bt": "The merchant had bought wheat from a farmer at $20 per sack"
+  },
+  {
+   "id": "mgsm-rev2/189#shard5",
+   "bt": "It costs $2 per sack to carry the wheat from the farm to the warehouse"
+  },
+  {
+   "id": "mgsm-rev2/190#question",
+   "bt": "To go to the fair, three friends spent $20.25 for 3 tickets. They spent $4.50 less on food than on the tickets. They also rode 2 different rides, each of which cost $33. If they each agree to share all the costs equally, how much money did each of them have to pay?"
+  },
+  {
+   "id": "mgsm-rev2/190#shard1",
+   "bt": "How much did each friend pay for the fair?"
+  },
+  {
+   "id": "mgsm-rev2/190#shard2",
+   "bt": "The three friends together spent $20.25 for 3 tickets of the fair"
+  },
+  {
+   "id": "mgsm-rev2/190#shard3",
+   "bt": "On food they spent $4.50 less than the price of the tickets"
+  },
+  {
+   "id": "mgsm-rev2/190#shard4",
+   "bt": "At the fair they rode two rides"
+  },
+  {
+   "id": "mgsm-rev2/190#shard5",
+   "bt": "The price of each ride was $33"
+  },
+  {
+   "id": "mgsm-rev2/190#shard6",
+   "bt": "The three friends divided all the costs in equal shares"
+  },
+  {
+   "id": "mgsm-rev2/198#question",
+   "bt": "In Soda town, there are exactly 23786 residents. Among them are included 8417 men and 9092 women. The remaining population consists of children. How many children are there in Soda?"
+  },
+  {
+   "id": "mgsm-rev2/198#shard1",
+   "bt": "The number of children in Soda"
+  },
+  {
+   "id": "mgsm-rev2/198#shard2",
+   "bt": "There are exactly 23786 residents in Soda town"
+  },
+  {
+   "id": "mgsm-rev2/198#shard3",
+   "bt": "Among Soda's residents, 8417 are men"
+  },
+  {
+   "id": "mgsm-rev2/198#shard4",
+   "bt": "Among Soda's residents, 9092 are women"
+  },
+  {
+   "id": "mgsm-rev2/198#shard5",
+   "bt": "The remaining residents of Soda are children"
+  }
+ ]
+}

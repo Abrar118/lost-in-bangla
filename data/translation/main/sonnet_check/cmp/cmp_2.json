@@ -1,0 +1,700 @@
+{
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "mgsm-rev2/89#question",
+   "verdict": "meaning",
+   "issue": "\"10 গুণ বেশি\" can be read as 11 times, whereas the English means 10 times as many.",
+   "fixed_bangla": "ম্যারিলিনের প্রথম রেকর্ড হ্যারল্ডের রেকর্ডের 10 গুণ কপি বিক্রি হয়েছিল। তাঁরা যদি একত্রে 88,000 টি কপি বিক্রয় করে থাকেন, তবে হ্যারল্ড কতগুলি কপি বিক্রয় করেছিলেন?"
+  },
+  {
+   "id": "mgsm-rev2/89#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/89#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/89#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/90#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/90#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/90#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/90#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/90#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/90#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/100#question",
+   "verdict": "meaning",
+   "issue": "Plants are called seedlings (চারাগাছ) and ledges জানালার ধার, unlike the shards which use টবের গাছ and জানালার তাক.",
+   "fixed_bangla": "মেরি একজন উৎসুক বাগানী। গতকাল, তিনি তাঁর প্রিয় গাছের নার্সারি থেকে 18টি নতুন টবের গাছ পেয়েছেন। ইতিমধ্যেই তাঁর সুবিশাল বাড়ির 40টি জানালার তাকের প্রতিটিতে 2টি করে টবের গাছ রয়েছে। উদারতা অনুভব করে, তিনি ঠিক করেছেন প্রতিটি জানালার তাক থেকে 1টি করে টবের গাছ আগামীকাল বন্ধুদের ও পরিবারের সদস্যদের দেবেন। মেরির কাছে কতগুলি টবের গাছ অবশিষ্ট থাকবে?"
+  },
+  {
+   "id": "mgsm-rev2/100#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/100#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/100#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/100#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/100#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/100#shard6",
+   "verdict": "meaning",
+   "issue": "\"গাছগুলো\" reads as all the plants being given away, not just some.",
+   "fixed_bangla": "মেরির উদার হতে ইচ্ছে করছিল বলে সে কিছু গাছ দিয়ে দেওয়ার সিদ্ধান্ত নিল"
+  },
+  {
+   "id": "mgsm-rev2/100#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/103#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/103#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/103#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/103#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/103#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/103#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/103#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/103#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/103#shard8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/105#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/105#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/105#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/105#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/105#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/106#question",
+   "verdict": "meaning",
+   "issue": "\"তিনগুণ বেশি\" can be read as 4 times, whereas the English means 3 times as many.",
+   "fixed_bangla": "আমির যতগুলি কুকিজ খান, কোডি তাঁর তিনগুণ খান। যদি আমির 5 টি কুকিজ খেয়ে থাকেন, তাহলে তাঁরা উভয়ে একসাথে কতগুলি কুকিজ খেয়েছেন?"
+  },
+  {
+   "id": "mgsm-rev2/106#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/106#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/106#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/108#question",
+   "verdict": "meaning",
+   "issue": "\"Stay up late\" was translated as waking up late, and \"every Monday and Tuesday\" adds a recurring-week meaning.",
+   "fixed_bangla": "ফ্র্যাঙ্কি প্রতি রাতে হোমওয়ার্ক শেষ করার পর TV দেখে। সোমবার ও মঙ্গলবার প্রতি রাতে, সে তার প্রিয় শো-এর একটি 1-ঘণ্টার পর্ব দেখেছিল। বুধবারে, সে 30 মিনিটের শো-এর কয়েকটা পর্ব দেখেছিল। বৃহস্পতিবারে, সে তাড়াতাড়ি হোমওয়ার্ক শেষ করেছিল এবং একটি 1-ঘণ্টার পর্ব ও 30 মিনিটের একটি শো দেখেছিল। শুক্রবার, সপ্তাহান্তের দিনে সে দেরি করে জেগে থাকতে পারবে বলে 1 ঘণ্টার দুটো পর্ব দেখেছিল। সব মিলিয়ে সে যদি 7 ঘণ্টা TV দেখে, তাহলে সে বুধবারে 30 মিনিটের কতগুলি পর্ব দেখেছিল?"
+  },
+  {
+   "id": "mgsm-rev2/108#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/108#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/108#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/108#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/108#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/108#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/108#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/108#shard8",
+   "verdict": "meaning",
+   "issue": "\"বাড়ির কাজ\" can mean housework and differs from the question's হোমওয়ার্ক.",
+   "fixed_bangla": "ফ্র্যাঙ্কি প্রতি রাতে হোমওয়ার্ক শেষ করে টিভি দেখে"
+  },
+  {
+   "id": "mgsm-rev2/108#shard9",
+   "verdict": "meaning",
+   "issue": "\"বাড়ির কাজ\" can mean housework and differs from the question's হোমওয়ার্ক.",
+   "fixed_bangla": "বৃহস্পতিবার ফ্র্যাঙ্কি হোমওয়ার্ক আগেভাগেই শেষ করেছিল"
+  },
+  {
+   "id": "mgsm-rev2/108#shard10",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/116#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/116#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/116#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/116#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/116#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/116#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/116#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/116#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/118#question",
+   "verdict": "meaning",
+   "issue": "\"প্রত্যেকটির\" can be read as each single shoe rather than each pair.",
+   "fixed_bangla": "জন তাঁর 3 সন্তানের প্রত্যেকের জন্য 2 জোড়া করে জুতো কিনেছেন। প্রতি জোড়ার দাম $60 করে। তিনি মোট কত দাম দিয়েছেন?"
+  },
+  {
+   "id": "mgsm-rev2/118#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/118#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/118#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/118#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/119#question",
+   "verdict": "meaning",
+   "issue": "The English says vehicles but the question says cars (গাড়ি) while the shards say যানবাহন.",
+   "fixed_bangla": "SeaSide ক্লিয়ারেন্সের প্রধান বন্দরে একজন কাস্টম অফিসার 2টি আমদানিকৃত কন্টেনারের গণনা করেছিলেন, যেগুলির প্রত্যেকটির ভিতরে 5টি করে যানবাহন ছিল। পরের দিন, আরও কন্টেনার আনা হয়েছিল, এবং বন্দরে মোট যানবাহনের সংখ্যা হয়েছিল 30টি। সব কন্টেনারে 5টি করে যানবাহন থাকতে পারে ধরে নিয়ে, দ্বিতীয় দিনে আমদানি করা কন্টেনারের সংখ্যা হিসাব করুন।"
+  },
+  {
+   "id": "mgsm-rev2/119#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/119#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/119#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/119#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/119#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/119#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/120#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/120#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/120#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/120#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/120#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/120#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/122#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/122#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/122#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/122#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/122#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/122#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/122#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/123#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/123#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/123#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/123#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/123#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/123#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/127#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/127#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/127#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/127#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/127#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/128#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/128#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/128#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/128#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/128#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/129#question",
+   "verdict": "meaning",
+   "issue": "\"তিনগুণ বেশি\" can be read as 4 times, whereas the English means 3 times as much.",
+   "fixed_bangla": "ওয়েলের মা স্থানীয় একটি দোকানে তরমুজ, মরিচ, ও কমলালেবু বিক্রয় করেন। একটি তরমুজের দাম প্রতিটি মরিচের দামের তিনগুণ। একটি কমলালেবুর দাম একটি তরমুজের দামের থেকে 5$ কম। ডিলনকে 4টি তরমুজ, 20টি মরিচ, ও 10টি কমলালেবু কিনতে দোকানে পাঠান হল। যদি প্রতিটি মরিচের দাম 15$ হয়, তাহলে সে মোট কত পরিমাণ অর্থ ব্যয় করবে?"
+  },
+  {
+   "id": "mgsm-rev2/129#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/129#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/129#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/129#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/129#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/129#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/129#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/129#shard8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/131#question",
+   "verdict": "meaning",
+   "issue": "\"অবশিষ্ট 10 জন\" reads as the remaining 10 elves leaving, not 10 of the remaining elves.",
+   "fixed_bangla": "নিশা তাঁর ডিপার্টমেন্টাল স্টোরের সান্টা ভিলেজে এলফের ভূমিকা পালন করার জন্য 60 জন অস্থায়ী কর্মীকে ভাড়া করেন। বাচ্চারা তাদের ওপর বমি করার পরে এক তৃতীয়াংশ এলফ ছেড়ে চলে যায়, তারপর বাচ্চারা তাদের পায়ে লাথি মারার জন্য অবশিষ্টদের মধ্যে 10 জন এলফ চলে যায়। কতজন এলফ অবশিষ্ট আছে?"
+  },
+  {
+   "id": "mgsm-rev2/131#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/131#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/131#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/131#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/132#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/132#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/132#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/132#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/133#question",
+   "verdict": "meaning",
+   "issue": "The ride is spelled লিউজ in the question but লুজ in the shard, which could look like different rides.",
+   "fixed_bangla": "প্যাম ও ফ্রেড একটি কার্নিভ্যালে গিয়েছিল। প্যাম 2 বার রোলার কোস্টার চড়েছিল যেখানে ফ্রেড এটি 4 বার চড়েছিল। তারপর, তারা প্রত্যেকে 2 বার করে লুজ চড়বে বলে ঠিক করে। যদি প্রতিটিতে রাইডে চড়ার জন্য 6টি টিকিট খরচ হয়, তাহলে ওই দিন তারা কতগুলি টিকিট ব্যবহার করেছিল?"
+  },
+  {
+   "id": "mgsm-rev2/133#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/133#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/133#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/133#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/133#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/133#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/134#question",
+   "verdict": "meaning",
+   "issue": "\"6 গুণ বেশি\" can be read as 7 times, whereas the English means 6 times as many.",
+   "fixed_bangla": "সোমবার, ওয়াল্ট 4 মাইল হেঁটেছিলেন। মঙ্গলবারে, তিনি সোমবার যত মাইল হেঁটেছিলেন তার 6 গুণ হেঁটেছিলেন। সোমবার থেকে বুধবার পর্যন্ত তাঁর হাঁটা মোট দূরত্ব ছিল 41 মাইল। বুধবারে তিনি কত মাইল হেঁটেছিলেন?"
+  },
+  {
+   "id": "mgsm-rev2/134#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/134#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/134#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/134#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/135#question",
+   "verdict": "meaning",
+   "issue": "\"ধুয়ে থাকেন\" says Tom washes the car himself, while the English means he gets it washed.",
+   "fixed_bangla": "একমাসে টম 4 বার গাড়ি ধোয়ান। যদি প্রতিবার গাড়ি ধোয়ানোর জন্য $15 খরচ হয়, তবে তিনি এক বছরে কত অর্থ প্রদান করেন?"
+  },
+  {
+   "id": "mgsm-rev2/135#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/135#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/135#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/136#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/136#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/136#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/136#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/136#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/136#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/138#question",
+   "verdict": "meaning",
+   "issue": "\"অর্ডারের মূল্য\" can be read as the items' price only, excluding the fee and tip.",
+   "fixed_bangla": "রোরি $7.50 দরে 2টি সাব, $1.50 দরে 2টি চিপ্সের ব্যাগ এবং $1.00 দরে 2টি কুকিজ ডেলিভারি করার জন্য অর্ডার দেন। চেক আউটের সময় 20% ডেলিভারি ফি যোগ করা হয়েছে এবং তিনি $5.00 বকশিস দিতে চান। তাঁর ডেলিভারি অর্ডারে মোট কত খরচ হবে?"
+  },
+  {
+   "id": "mgsm-rev2/138#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/138#shard2",
+   "verdict": "meaning",
+   "issue": "\"ডেলিভারি খরচ\" can be confused with the total cost asked for; the question uses ফি.",
+   "fixed_bangla": "বিল দেওয়ার সময় 20% ডেলিভারি ফি যোগ হয়"
+  },
+  {
+   "id": "mgsm-rev2/138#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/138#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/138#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/138#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/138#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/138#shard8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/138#shard9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/139#question",
+   "verdict": "meaning",
+   "issue": "The Bangla says he finished the tests in 8 and 6 hours, but the English says he was given 8 and 6 hours to finish them.",
+   "fixed_bangla": "মার্ক গতকাল একটি পরীক্ষা দিয়েছিল যাতে 75টি প্রশ্ন ছিল। সে ঘণ্টায় 5টি প্রশ্নের হারে পরীক্ষাটি শেষ করেছিল। আজ, সে একই হারে 100টি প্রশ্নের অন্য একটি পরীক্ষা দিয়েছে। মার্ক যদি প্রথম পরীক্ষাটি শেষ করার জন্য 8 ঘণ্টা সময় এবং দ্বিতীয় পরীক্ষাটি শেষ করার জন্য 6 ঘণ্টা সময় পেয়ে থাকে, তবে সে কতগুলি প্রশ্ন অসম্পূর্ণ রেখে দিয়েছিল?"
+  },
+  {
+   "id": "mgsm-rev2/139#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/139#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/139#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/139#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/139#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/139#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/139#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/141#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/141#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/141#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/141#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/141#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/141#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/142#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/142#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/142#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/142#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/142#shard4",
+   "verdict": "ok"
+  }
+ ]
+}

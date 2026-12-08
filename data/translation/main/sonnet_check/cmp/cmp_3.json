@@ -1,0 +1,684 @@
+{
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "mgsm-rev2/144#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/144#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/144#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/144#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/144#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/144#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/144#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/144#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/145#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/145#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/145#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/145#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/145#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/145#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/145#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/145#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/145#shard8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/145#shard9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/145#shard10",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/146#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/146#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/146#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/146#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/146#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/149#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/151#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/157#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/159#shard8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/160#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/160#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/160#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/160#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/160#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/167#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/167#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/167#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/167#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/167#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/167#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/168#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/168#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/168#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/168#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/171#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/171#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/171#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/171#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/171#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/171#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/173#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#question",
+   "verdict": "meaning",
+   "issue": "Juan name differs from shards (Huan), so the same person is named two ways.",
+   "fixed_bangla": "হুয়ান ও তাঁর ভাই কার্লোস লেমোনেড বিক্রয় করছেন। প্রতি গ্যালন তৈরি করতে তাঁদের লেবুর জন্য $3 ও চিনির জন্য $2 খরচ হয়। তাঁরা প্রতি গ্লাস $0.50 দরে বিক্রয় করেন এবং প্রতি গ্যালনে 20 গ্লাস করে পান। যদি তাঁরা $25 লাভ করেন, তাহলে লেবুর জন্য তাঁদের কত খরচ হয়েছিল?"
+  },
+  {
+   "id": "mgsm-rev2/176#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/176#shard8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/177#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/177#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/177#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/177#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/177#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/177#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/179#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/179#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/179#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/179#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/179#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/181#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/181#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/181#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/181#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/181#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#question",
+   "verdict": "meaning",
+   "issue": "\"Missing\" roses became \"lost\" roses and the actor of the failed delivery is dropped, so it can read as roses getting lost rather than not yet delivered by Fred.",
+   "fixed_bangla": "মোড়ের ফুল বিক্রেতা স্যান্ড্রা, ডেলিভারি অর্ডার সম্পূর্ণ না করার জন্য ফ্রেডের ওপর খুবই অসন্তুষ্ট। স্যান্ড্রার সাদা কারনেশনের থেকে লাল গোলাপের চারগুণ অর্ডার করেছিলেন। তিনি 200টি গোলাপি ক্যালা লিলির অর্ডারও দিয়েছিলেন, যার সংখ্যা সাদা কারনেশনের পাঁচগুণ ছিল। ফ্রেড যদি বিকেল 5টার মধ্যে বাকি থাকা লাল গোলাপগুলি ডেলিভারি করতে না পারেন তাহলে স্যান্ড্রা সরবরাহকারী বদলানোর হুমকি দিয়েছেন। স্যান্ড্রার ব্যবসা বজায় রাখার জন্য, ফ্রেডকে বিকেল 5টার মধ্যে কতগুলি লাল গোলাপ অবশ্যই ডেলিভারি করতে হবে?"
+  },
+  {
+   "id": "mgsm-rev2/182#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/182#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/183#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/183#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/183#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/183#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/183#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#question",
+   "verdict": "meaning",
+   "issue": "Asks \"in how many seconds will it win\" instead of \"by how many seconds\" (winning margin).",
+   "fixed_bangla": "দুটি ট্র্যাক টিম একে অপরের বিরুদ্ধে একটি 4 বাই 400 মিটার রিলেতে প্রতিদ্বন্দ্বিতা করছেন; যেখানে একটি প্রতিযোগীতায় প্রত্যেক প্রতিযোগী দলের চার জন করে সদস্য আছে যারা প্রত্যেকে 400 মিটার, অথবা একটি পাকে, একটি স্ট্যান্ডার্ড ট্র্যাকের চারপাশে দৌড়ন। দুটি দলের মধ্যে একটি সবদিকে খুব ভালো এবং তাঁদের প্রত্যেক সদস্য যথাযথভাবে 55 সেকেন্ডে 400 মিটার দৌড়বেন। অন্য দলটি সবদিকে কম ভালো; তাঁদের প্রথম রানার 60 সেকেন্ডে তাঁদের 400 মিটার দৌড়বেন তারপর পরবর্তী রানার পূর্ববর্তী রানারের থেকে 3 সেকেন্ড দ্রুত দৌড়বেন। এই তথ্য অনুসারে, দ্রুততর দলটি কত সেকেন্ডের ব্যবধানে জিতবেন?"
+  },
+  {
+   "id": "mgsm-rev2/184#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#shard8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/184#shard9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/187#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/187#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/187#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/187#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/187#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/187#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/187#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/187#shard7",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/187#shard8",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/187#shard9",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/187#shard10",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/188#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/188#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/188#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/188#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/188#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/189#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/189#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/189#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/189#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/189#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/189#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/190#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/190#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/190#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/190#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/190#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/190#shard5",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/190#shard6",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/198#question",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/198#shard1",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/198#shard2",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/198#shard3",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/198#shard4",
+   "verdict": "ok"
+  },
+  {
+   "id": "mgsm-rev2/198#shard5",
+   "verdict": "ok"
+  }
+ ]
+}

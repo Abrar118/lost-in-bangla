@@ -1,0 +1,694 @@
+{
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "mgsm-rev2/1#question",
+   "bt": "Janet's ducks lay 16 eggs each day. She eats three eggs every day for breakfast and makes muffins for friends every day with four eggs. The remaining duck eggs she sells every day at the farmers' market at $2 per egg. How many dollars does she earn every day at the farmers' market?"
+  },
+  {
+   "id": "mgsm-rev2/1#shard1",
+   "bt": "Janet's daily income at the farmers' market, in dollars"
+  },
+  {
+   "id": "mgsm-rev2/1#shard2",
+   "bt": "Janet sells at the farmers' market, every day, the duck eggs that are left over"
+  },
+  {
+   "id": "mgsm-rev2/1#shard3",
+   "bt": "At the farmers' market Janet gets $2 for each fresh duck egg"
+  },
+  {
+   "id": "mgsm-rev2/1#shard4",
+   "bt": "Janet's ducks lay 16 eggs a day"
+  },
+  {
+   "id": "mgsm-rev2/1#shard5",
+   "bt": "Janet eats 3 duck eggs for breakfast every day"
+  },
+  {
+   "id": "mgsm-rev2/1#shard6",
+   "bt": "Janet uses 4 duck eggs every day to make muffins for friends"
+  },
+  {
+   "id": "mgsm-rev2/3#question",
+   "bt": "Josh decides to buy a house, renovate it and sell it. He buys a house for $80,000 and then spends $50,000 on repairs. This increased the house's original value by 150%. How many dollars profit did he make?"
+  },
+  {
+   "id": "mgsm-rev2/3#shard1",
+   "bt": "Josh's profit from buying a house, repairing it and selling it"
+  },
+  {
+   "id": "mgsm-rev2/3#shard2",
+   "bt": "Due to the repairs the house's earlier price increased by 150%"
+  },
+  {
+   "id": "mgsm-rev2/3#shard3",
+   "bt": "Josh had bought the house for $80,000"
+  },
+  {
+   "id": "mgsm-rev2/3#shard4",
+   "bt": "Then Josh spent $50,000 on repairs"
+  },
+  {
+   "id": "mgsm-rev2/3#shard5",
+   "bt": "Josh decided he would try to buy a house, repair it and sell it"
+  },
+  {
+   "id": "mgsm-rev2/5#question",
+   "bt": "To keep each of her chickens healthy, Wendi feeds three cups of chicken feed mixture every day, which contains grains, mealworms and vegetables. She gives the chickens food in three separate times. In the morning, she gives the flock of chickens 15 cups of food. In the afternoon, she gives the chickens another 25 cups of food. If Wendi's flock has 20 chickens, how many cups of food does she have to give for the chickens' last meal of the day?"
+  },
+  {
+   "id": "mgsm-rev2/5#shard1",
+   "bt": "How many cups of food does Wendi need for the chickens' last time of the day"
+  },
+  {
+   "id": "mgsm-rev2/5#shard2",
+   "bt": "Wendi's group of chickens has 20 chickens"
+  },
+  {
+   "id": "mgsm-rev2/5#shard3",
+   "bt": "Wendi gives each chicken 3 cups of mixed food every day"
+  },
+  {
+   "id": "mgsm-rev2/5#shard4",
+   "bt": "Wendi gives the chickens another 25 cups of food in the afternoon"
+  },
+  {
+   "id": "mgsm-rev2/5#shard5",
+   "bt": "Wendi gives the chickens 15 cups of food in the morning"
+  },
+  {
+   "id": "mgsm-rev2/5#shard6",
+   "bt": "Wendi gives the chickens food separately in 3 times every day"
+  },
+  {
+   "id": "mgsm-rev2/5#shard7",
+   "bt": "Wendi's chicken mixed food has seeds",
+   "note": "'বীজ' means seeds (not grains)"
+  },
+  {
+   "id": "mgsm-rev2/5#shard8",
+   "bt": "Wendi's chicken mixed food has mealworms"
+  },
+  {
+   "id": "mgsm-rev2/5#shard9",
+   "bt": "Wendi's chicken mixed food has vegetables"
+  },
+  {
+   "id": "mgsm-rev2/5#shard10",
+   "bt": "Wendi's chicken mixed food helps keep the chickens healthy"
+  },
+  {
+   "id": "mgsm-rev2/15#question",
+   "bt": "Among 20 students in a dance class, 20% are enrolled in contemporary dance, 25% of the remaining in jazz dance, and the rest are enrolled in hip-hop dance. What percent of the total students are enrolled in hip-hop dance?"
+  },
+  {
+   "id": "mgsm-rev2/15#shard1",
+   "bt": "What percent of students have enrolled their name in hip-hop dance?"
+  },
+  {
+   "id": "mgsm-rev2/15#shard2",
+   "bt": "There are 20 students in the dance class"
+  },
+  {
+   "id": "mgsm-rev2/15#shard3",
+   "bt": "20% of the students chose contemporary dance"
+  },
+  {
+   "id": "mgsm-rev2/15#shard4",
+   "bt": "Among the remaining students, 25% chose jazz dance"
+  },
+  {
+   "id": "mgsm-rev2/15#shard5",
+   "bt": "And the remaining students are in the hip-hop dance group"
+  },
+  {
+   "id": "mgsm-rev2/16#question",
+   "bt": "A certain businessman wants to choose one of 2 purchase plans: jewelry worth $5,000 or an electronic gadget worth $8,000. His financial advisor estimates that within this month the jewelry market will increase by 2.5% and the electronic gadget market will increase by 1.2%. If the businessman, by choosing one plan, wants to make the maximum profit at the end of this month, what could the amount of that profit be?"
+  },
+  {
+   "id": "mgsm-rev2/16#shard1",
+   "bt": "The businessman's possible maximum profit from one plan of buying by the end of this month"
+  },
+  {
+   "id": "mgsm-rev2/16#shard2",
+   "bt": "The businessman can buy jewelry priced at $5,000"
+  },
+  {
+   "id": "mgsm-rev2/16#shard3",
+   "bt": "The businessman's financial advisor thinks the jewelry market will rise 2.5% within this month"
+  },
+  {
+   "id": "mgsm-rev2/16#shard4",
+   "bt": "The businessman can buy electronic equipment priced at $8,000",
+   "note": "'যন্ত্রপাতি' means equipment/devices, not 'gadget'"
+  },
+  {
+   "id": "mgsm-rev2/16#shard5",
+   "bt": "The businessman's financial advisor thinks the electronic equipment market will rise 1.2% within the same month"
+  },
+  {
+   "id": "mgsm-rev2/16#shard6",
+   "bt": "The businessman is choosing one among 2 plans of buying"
+  },
+  {
+   "id": "mgsm-rev2/18#question",
+   "bt": "Jill gets paid $20 per hour for teaching and $30 for being a cheerleading coach. If she works 50 weeks a year, working 35 hours a week as a teacher and 15 hours a week as a coach, what is her annual salary?"
+  },
+  {
+   "id": "mgsm-rev2/18#shard1",
+   "bt": "Jill's annual salary"
+  },
+  {
+   "id": "mgsm-rev2/18#shard2",
+   "bt": "Jill gets $20 per hour for teaching"
+  },
+  {
+   "id": "mgsm-rev2/18#shard3",
+   "bt": "Jill gets $30 per hour for teaching cheerleading"
+  },
+  {
+   "id": "mgsm-rev2/18#shard4",
+   "bt": "Jill teaches 35 hours a week"
+  },
+  {
+   "id": "mgsm-rev2/18#shard5",
+   "bt": "Jill teaches cheerleading 15 hours a week"
+  },
+  {
+   "id": "mgsm-rev2/18#shard6",
+   "bt": "Jill works 50 weeks a year"
+  },
+  {
+   "id": "mgsm-rev2/22#question",
+   "bt": "Raymond and Samantha are cousins of each other. Raymond was born 6 years before Samantha. At age 23, Raymond had a son. If Samantha's age at present is 31 years, how many years ago was Raymond's son born?"
+  },
+  {
+   "id": "mgsm-rev2/22#shard1",
+   "bt": "How many years ago was Raymond's son's birth"
+  },
+  {
+   "id": "mgsm-rev2/22#shard2",
+   "bt": "At Raymond's age of 23, his son's birth happens"
+  },
+  {
+   "id": "mgsm-rev2/22#shard3",
+   "bt": "Samantha's age is 31 now"
+  },
+  {
+   "id": "mgsm-rev2/22#shard4",
+   "bt": "Raymond was born 6 years before Samantha's birth"
+  },
+  {
+   "id": "mgsm-rev2/22#shard5",
+   "bt": "Raymond and Samantha are cousins"
+  },
+  {
+   "id": "mgsm-rev2/35#question",
+   "bt": "Siobhan has 2 fewer gems than Aaron. Aaron has 5 more gems than half of Raymond's gems. If Raymond has 40 gems, how many gems does Siobhan have?"
+  },
+  {
+   "id": "mgsm-rev2/35#shard1",
+   "bt": "How many gems does Shivon have",
+   "note": "Name spelled differently (শিভন) from the question (সিওভান)"
+  },
+  {
+   "id": "mgsm-rev2/35#shard2",
+   "bt": "Shivon has 2 fewer gems than Aaron",
+   "note": "Name spelled শিভন"
+  },
+  {
+   "id": "mgsm-rev2/35#shard3",
+   "bt": "Aaron has 5 more gems than half of Raymond's gems"
+  },
+  {
+   "id": "mgsm-rev2/35#shard4",
+   "bt": "Raymond has 40 gems"
+  },
+  {
+   "id": "mgsm-rev2/36#question",
+   "bt": "Mike plays ping-pong for 40 minutes. In the first 20 minutes he scored 4 points. In the second 20 minutes he scored 25% more points. How many points did he score in total?",
+   "note": "The second-20-minutes comparison base is not stated (25% more points, no 'than')"
+  },
+  {
+   "id": "mgsm-rev2/36#shard1",
+   "bt": "Mike's total points in ping-pong"
+  },
+  {
+   "id": "mgsm-rev2/36#shard2",
+   "bt": "Mike gets 4 points in the first 20 minutes"
+  },
+  {
+   "id": "mgsm-rev2/36#shard3",
+   "bt": "Mike gets 25% more points in the second 20 minutes than the first 20 minutes"
+  },
+  {
+   "id": "mgsm-rev2/36#shard4",
+   "bt": "Mike plays ping-pong for 40 minutes"
+  },
+  {
+   "id": "mgsm-rev2/37#question",
+   "bt": "Terry eats 2 yogurts a day. Recently, 4 yogurts are being sold at the discounted price of $5.00. How many dollars does he spend on yogurt in 30 days?"
+  },
+  {
+   "id": "mgsm-rev2/37#shard1",
+   "bt": "Terry's cost for yogurt in 30 days",
+   "note": "'দই' is curd/yogurt"
+  },
+  {
+   "id": "mgsm-rev2/37#shard2",
+   "bt": "Terry eats 2 yogurts a day"
+  },
+  {
+   "id": "mgsm-rev2/37#shard3",
+   "bt": "Yogurt is now being sold at a discount, 4 for $5.00"
+  },
+  {
+   "id": "mgsm-rev2/40#question",
+   "bt": "Dana can run at a speed four times more fast than walking, but she can skip at half her running speed. If she can skip 3 miles per hour, how many miles can she go in six hours if she gives one-third of the time to running and two-thirds to walking?",
+   "note": "'চারগুণ বেশি দ্রুত' literally 'four-fold more fast' (ambiguous between 4x and 5x, read as 4x)"
+  },
+  {
+   "id": "mgsm-rev2/40#shard1",
+   "bt": "How many miles can Dana go in six hours"
+  },
+  {
+   "id": "mgsm-rev2/40#shard2",
+   "bt": "Dana spends one-third of the travel time running"
+  },
+  {
+   "id": "mgsm-rev2/40#shard3",
+   "bt": "Dana spends two-thirds of the travel time walking"
+  },
+  {
+   "id": "mgsm-rev2/40#shard4",
+   "bt": "Dana runs at four times more speed than walking"
+  },
+  {
+   "id": "mgsm-rev2/40#shard5",
+   "bt": "Dana moves by hopping at half of running",
+   "note": "'লাফিয়ে লাফিয়ে চলে' is hopping/jumping along, not skipping"
+  },
+  {
+   "id": "mgsm-rev2/40#shard6",
+   "bt": "Dana can move by hopping at 3 miles per hour",
+   "note": "'লাফিয়ে লাফিয়ে চলা' is hopping/jumping along, not skipping"
+  },
+  {
+   "id": "mgsm-rev2/41#question",
+   "bt": "Brandon's iPhone is four times older than Ben's iPhone. Ben's iPhone is twice as old as Suzy's iPhone. If Suzy's iPhone is 1 year old, how old is Brandon's iPhone?"
+  },
+  {
+   "id": "mgsm-rev2/41#shard1",
+   "bt": "The age of Brandon's iPhone"
+  },
+  {
+   "id": "mgsm-rev2/41#shard2",
+   "bt": "The age of Brandon's iPhone is four times the age of Ben's iPhone"
+  },
+  {
+   "id": "mgsm-rev2/41#shard3",
+   "bt": "The age of Ben's iPhone is twice the age of Suzy's iPhone"
+  },
+  {
+   "id": "mgsm-rev2/41#shard4",
+   "bt": "The age of Suzy's iPhone is 1 year"
+  },
+  {
+   "id": "mgsm-rev2/42#question",
+   "bt": "Sitting on top of Mount Farbo, the giant dragon Purg is raining flames from its mouth upon anything within a distance of 1000 feet. The only known weapon that can kill the dragon is the golden javelin, which Polly can throw up to a distance of 400 feet, but that distance is within the reach of the dragon's flames. But when Polly holds the sapphire gem, she can throw the javelin up to three times the distance compared to when she is not holding the gem. If she holds the gem, how far beyond the reach of the dragon's flames can Polly stand and hit the dragon with the golden javelin?"
+  },
+  {
+   "id": "mgsm-rev2/42#shard1",
+   "bt": "Holding the sapphire in hand, how far outside the reach of Purg's fire can Polly stand and still hit Purg with the golden spear",
+   "note": "'বর্শা' is spear, not javelin"
+  },
+  {
+   "id": "mgsm-rev2/42#shard2",
+   "bt": "Purg shoots fire from its mouth toward whatever is within 1000 feet"
+  },
+  {
+   "id": "mgsm-rev2/42#shard3",
+   "bt": "With the sapphire in hand Polly can throw the golden spear three times farther than without having it in hand",
+   "note": "'বর্শা' is spear"
+  },
+  {
+   "id": "mgsm-rev2/42#shard4",
+   "bt": "Even without taking the sapphire in hand, Polly can throw the golden spear 400 feet away",
+   "note": "'বর্শা' is spear"
+  },
+  {
+   "id": "mgsm-rev2/42#shard5",
+   "bt": "Without the sapphire, the distance Polly's golden spear goes is well inside the reach of Purg's fire",
+   "note": "'বর্শা' is spear"
+  },
+  {
+   "id": "mgsm-rev2/42#shard6",
+   "bt": "Among the known weapons, Purg can be killed only with the golden spear",
+   "note": "'বর্শা' is spear"
+  },
+  {
+   "id": "mgsm-rev2/42#shard7",
+   "bt": "Purg is a huge dragon"
+  },
+  {
+   "id": "mgsm-rev2/42#shard8",
+   "bt": "Purg is sitting on the high peak of Farbo mountain"
+  },
+  {
+   "id": "mgsm-rev2/45#question",
+   "bt": "Charlie wants to sell candles. With each pound of wax, he can make 10 tapered candles. It costs $10.00 to buy one pound of wax and wicks. If he sells each candle at $2.00, how much total profit will he have by making and selling 20 candles?"
+  },
+  {
+   "id": "mgsm-rev2/45#shard1",
+   "bt": "Calculate Charlie's net profit by selling 20 candles"
+  },
+  {
+   "id": "mgsm-rev2/45#shard2",
+   "bt": "Charlie is starting to sell candles made with beeswax.",
+   "note": "'মৌমাছির মোম' is beeswax (question says only wax)"
+  },
+  {
+   "id": "mgsm-rev2/45#shard3",
+   "bt": "10 candles can be made with each pound of beeswax.",
+   "note": "'মৌমাছির মোম' is beeswax"
+  },
+  {
+   "id": "mgsm-rev2/45#shard4",
+   "bt": "The cost of materials for 1 pound of beeswax and wicks is $10.",
+   "note": "'মৌমাছির মোম' is beeswax; 'উপকরণ' materials"
+  },
+  {
+   "id": "mgsm-rev2/45#shard5",
+   "bt": "Each candle sells for $2."
+  },
+  {
+   "id": "mgsm-rev2/51#question",
+   "bt": "Lloyd has an egg farm. Every day his hens lay 252 eggs and he sells them at $2 per dozen. How much does he earn from eggs every week?"
+  },
+  {
+   "id": "mgsm-rev2/51#shard1",
+   "bt": "Lloyd's weekly income from eggs"
+  },
+  {
+   "id": "mgsm-rev2/51#shard2",
+   "bt": "Lloyd sells the eggs at a price of $2 per dozen"
+  },
+  {
+   "id": "mgsm-rev2/51#shard3",
+   "bt": "Lloyd's hens lay 252 eggs a day"
+  },
+  {
+   "id": "mgsm-rev2/51#shard4",
+   "bt": "Lloyd has an egg farm"
+  },
+  {
+   "id": "mgsm-rev2/52#question",
+   "bt": "Tom's ship can travel 10 miles per hour. He sails from 1 pm to 4 pm. Then he comes back at 6 miles speed. How long does it take him to come back?",
+   "note": "'6 মাইল বেগে' has no 'per hour'"
+  },
+  {
+   "id": "mgsm-rev2/52#shard1",
+   "bt": "The time it takes Tom to return by ship"
+  },
+  {
+   "id": "mgsm-rev2/52#shard2",
+   "bt": "Tom returns at a speed of 6 miles per hour"
+  },
+  {
+   "id": "mgsm-rev2/52#shard3",
+   "bt": "Tom goes by ship from 1 pm until 4 pm in the afternoon"
+  },
+  {
+   "id": "mgsm-rev2/52#shard4",
+   "bt": "Tom's ship can move at a speed of 10 miles per hour"
+  },
+  {
+   "id": "mgsm-rev2/53#question",
+   "bt": "Uraiah's book bag is becoming too heavy for them. They have to remove 15 pounds from it. Each of their comic books weighs 1/4 pound and each of their toys weighs 1/2 pound. If they take out 30 comic books, how many more toys do they have to take out?",
+   "note": "Bangla pronouns are gender-neutral; 'they' used"
+  },
+  {
+   "id": "mgsm-rev2/53#shard1",
+   "bt": "How many toys does Uraiah have to take out of their book bag",
+   "note": "Name spelled উরাইয়া vs ইউরায়া in question"
+  },
+  {
+   "id": "mgsm-rev2/53#shard2",
+   "bt": "Uraiah has to take 15 pounds out of their book bag"
+  },
+  {
+   "id": "mgsm-rev2/53#shard3",
+   "bt": "Uraiah is taking out 30 comic books"
+  },
+  {
+   "id": "mgsm-rev2/53#shard4",
+   "bt": "Each of Uraiah's toys weighs 1/2 pound"
+  },
+  {
+   "id": "mgsm-rev2/53#shard5",
+   "bt": "Each of Uraiah's comic books weighs 1/4 pound"
+  },
+  {
+   "id": "mgsm-rev2/53#shard6",
+   "bt": "Uraiah's book bag is becoming too heavy for them"
+  },
+  {
+   "id": "mgsm-rev2/56#question",
+   "bt": "Jean has 30 lollipops. Jean ate 2 lollipops. With the remaining lollipops, Jean wants to fill 2 lollipops each in a bag. So how many bags will Jean be able to fill?"
+  },
+  {
+   "id": "mgsm-rev2/56#shard1",
+   "bt": "How many bags can Jean fill with lollipops"
+  },
+  {
+   "id": "mgsm-rev2/56#shard2",
+   "bt": "Jean wants to fill the remaining lollipops 2 per bag"
+  },
+  {
+   "id": "mgsm-rev2/56#shard3",
+   "bt": "Jean eats 2 of the lollipops"
+  },
+  {
+   "id": "mgsm-rev2/56#shard4",
+   "bt": "Jean has 30 lollipops at the start"
+  },
+  {
+   "id": "mgsm-rev2/57#question",
+   "bt": "Peter has planned to go to the movies this week. He always buys a $7 ticket and buys $7 popcorn. If he has $42 this week, how many times can he go to the movies?"
+  },
+  {
+   "id": "mgsm-rev2/57#shard1",
+   "bt": "How many times can Peter go to the movies this week"
+  },
+  {
+   "id": "mgsm-rev2/57#shard2",
+   "bt": "Peter has $42 for this week"
+  },
+  {
+   "id": "mgsm-rev2/57#shard3",
+   "bt": "Peter always buys a movie ticket priced at $7"
+  },
+  {
+   "id": "mgsm-rev2/57#shard4",
+   "bt": "When Peter goes to the movies he always buys $7 popcorn"
+  },
+  {
+   "id": "mgsm-rev2/57#shard5",
+   "bt": "Peter is planning to go to the movies this week"
+  },
+  {
+   "id": "mgsm-rev2/68#question",
+   "bt": "A treasure hunter found a treasure chest full of gems. In it there were 175 diamonds, 35 fewer rubies than diamonds, and twice as many emeralds as rubies. How many gems were there in the chest in total?"
+  },
+  {
+   "id": "mgsm-rev2/68#shard1",
+   "bt": "Total number of gems in the chest"
+  },
+  {
+   "id": "mgsm-rev2/68#shard2",
+   "bt": "There were 175 diamonds in the chest"
+  },
+  {
+   "id": "mgsm-rev2/68#shard3",
+   "bt": "There were 35 fewer rubies than diamonds in the chest"
+  },
+  {
+   "id": "mgsm-rev2/68#shard4",
+   "bt": "There were twice as many emeralds as rubies in the chest"
+  },
+  {
+   "id": "mgsm-rev2/68#shard5",
+   "bt": "A treasure-seeking person found the chest full of gems buried in the ground",
+   "note": "'buried in the ground' (মাটিতে পুঁতে রাখা) is not in the question"
+  },
+  {
+   "id": "mgsm-rev2/69#question",
+   "bt": "In Doctor Wurtz's school there are twice as many boys as girls. If there are 60 girls and 5 students per teacher, how many teachers are there?"
+  },
+  {
+   "id": "mgsm-rev2/69#shard1",
+   "bt": "The number of teachers in Dr. Wurtz's school"
+  },
+  {
+   "id": "mgsm-rev2/69#shard2",
+   "bt": "In Dr. Wurtz's school there are 5 students for each teacher"
+  },
+  {
+   "id": "mgsm-rev2/69#shard3",
+   "bt": "In Dr. Wurtz's school there are 60 girls"
+  },
+  {
+   "id": "mgsm-rev2/69#shard4",
+   "bt": "In the school there are twice as many boys as girls"
+  },
+  {
+   "id": "mgsm-rev2/70#question",
+   "bt": "Bailey starts with a certain amount of money. Then for 8 weeks he/she gets a weekly allowance of $5 each. At the end of 8 weeks, if he/she has $100 in total, how much money did Bailey start with?"
+  },
+  {
+   "id": "mgsm-rev2/70#shard1",
+   "bt": "The amount of money Bailey had at the start"
+  },
+  {
+   "id": "mgsm-rev2/70#shard2",
+   "bt": "At the end of 8 weeks Bailey had $100 in total"
+  },
+  {
+   "id": "mgsm-rev2/70#shard3",
+   "bt": "Bailey used to get $5 pocket money a week",
+   "note": "'হাতখরচ' is pocket money; past habitual tense"
+  },
+  {
+   "id": "mgsm-rev2/70#shard4",
+   "bt": "Bailey had got weekly pocket money for 8 weeks",
+   "note": "'হাতখরচ' is pocket money"
+  },
+  {
+   "id": "mgsm-rev2/71#question",
+   "bt": "Judy teaches 5 dance classes every day on weekdays and 8 classes on Saturday. If there are 15 students in each class and she charges $15.00 for each student, how many dollars does she earn in 1 week?"
+  },
+  {
+   "id": "mgsm-rev2/71#shard1",
+   "bt": "Judy's income from dance classes in 1 week"
+  },
+  {
+   "id": "mgsm-rev2/71#shard2",
+   "bt": "Judy takes $15.00 from each student"
+  },
+  {
+   "id": "mgsm-rev2/71#shard3",
+   "bt": "Judy has 15 students in each dance class"
+  },
+  {
+   "id": "mgsm-rev2/71#shard4",
+   "bt": "Judy takes 5 dance classes each working day"
+  },
+  {
+   "id": "mgsm-rev2/71#shard5",
+   "bt": "Judy takes 8 dance classes on Saturday"
+  },
+  {
+   "id": "mgsm-rev2/78#question",
+   "bt": "If Raymond does half the laundry compared to Sarah, and Sarah does 4 times more laundry than David, then if Sarah does 400 pounds of laundry, calculate the difference between the amounts of laundry done by Raymond and David."
+  },
+  {
+   "id": "mgsm-rev2/78#shard1",
+   "bt": "The difference in weight of clothes washed by Raymond and David, in pounds"
+  },
+  {
+   "id": "mgsm-rev2/78#shard2",
+   "bt": "Sarah washes 400 pounds of clothes"
+  },
+  {
+   "id": "mgsm-rev2/78#shard3",
+   "bt": "Raymond washes half of however much clothes Sarah washes"
+  },
+  {
+   "id": "mgsm-rev2/78#shard4",
+   "bt": "Sarah washes 4 times however much clothes David washes"
+  },
+  {
+   "id": "mgsm-rev2/81#question",
+   "bt": "Each of two girls got 1/6 part of 24 liters of water. Then a boy got 6 liters of water. How much water will remain?"
+  },
+  {
+   "id": "mgsm-rev2/81#shard1",
+   "bt": "The liters of water that are left"
+  },
+  {
+   "id": "mgsm-rev2/81#shard2",
+   "bt": "There were 24 liters of water at the start"
+  },
+  {
+   "id": "mgsm-rev2/81#shard3",
+   "bt": "Each of the two girls got 1/6 share of the water"
+  },
+  {
+   "id": "mgsm-rev2/81#shard4",
+   "bt": "Then a boy got 6 liters of water"
+  },
+  {
+   "id": "mgsm-rev2/82#question",
+   "bt": "Charlie had 10 stickers. He/she bought 21 stickers from a shop in the mall and got 23 stickers on his/her birthday. Then Charlie gave 9 stickers to his/her sister and used 28 stickers to decorate greeting cards. How many stickers will Charlie have left?"
+  },
+  {
+   "id": "mgsm-rev2/82#shard1",
+   "bt": "The number of stickers Charlie has left"
+  },
+  {
+   "id": "mgsm-rev2/82#shard2",
+   "bt": "At the start Charlie had 10 stickers"
+  },
+  {
+   "id": "mgsm-rev2/82#shard3",
+   "bt": "Charlie had bought 21 stickers from a shop in the shopping mall"
+  },
+  {
+   "id": "mgsm-rev2/82#shard4",
+   "bt": "Charlie had got 23 stickers on his/her birthday"
+  },
+  {
+   "id": "mgsm-rev2/82#shard5",
+   "bt": "Then Charlie gave 9 stickers to his/her sister"
+  },
+  {
+   "id": "mgsm-rev2/82#shard6",
+   "bt": "Charlie had also used 28 stickers to decorate a greeting card",
+   "note": "'also' (ও) added; singular 'a greeting card'"
+  },
+  {
+   "id": "mgsm-rev2/87#question",
+   "bt": "Greg has an alarm set to ring three times a day. When the alarm rings, it keeps ringing until Greg turns it off. Today the first time the alarm rang, it rang four times. The second time it rang, it rang three times more than the first time. The third time, it rang half as many times as the second time. In total how many times did the alarm ring?",
+   "note": "'বাজা' used for both ringing event and count; 'তিনগুণ বেশি' ambiguous 3x vs 4x; third 'অর্ধেক সময়' literally 'half the time/occasions'"
+  },
+  {
+   "id": "mgsm-rev2/87#shard1",
+   "bt": "The total number of times Greg's alarm rang today"
+  },
+  {
+   "id": "mgsm-rev2/87#shard2",
+   "bt": "Today, going on the first time, Greg's alarm rang four times"
+  },
+  {
+   "id": "mgsm-rev2/87#shard3",
+   "bt": "Going on the second time, Greg's alarm rang three times as long as the first time",
+   "note": "'সময় ধরে' means for a duration of time ('as long'), not a count"
+  },
+  {
+   "id": "mgsm-rev2/87#shard4",
+   "bt": "Going on the third time, Greg's alarm rang half as long as the second time",
+   "note": "'সময় ধরে' means for a duration of time, not a count"
+  },
+  {
+   "id": "mgsm-rev2/87#shard5",
+   "bt": "Greg's alarm is set to ring three times a day, as a reminder",
+   "note": "'as a reminder' (মনে করিয়ে দেওয়ার জন্য) not in the question"
+  },
+  {
+   "id": "mgsm-rev2/87#shard6",
+   "bt": "When Greg's alarm starts ringing, it keeps ringing until Greg turns it off"
+  }
+ ]
+}
