@@ -1,0 +1,570 @@
+[
+  {
+    "id": "sharded-BFCL/parallel_66#question",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "তিনটি বৃত্তের মোট ক্ষেত্রফল কত, যেখানে প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার, দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার এবং তৃতীয় বৃত্তের ব্যাসার্ধ 15 মিটার, সবকিছু মিটারে মাপা?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_66#shard2",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_66#shard3",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_66#shard4",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "তৃতীয় বৃত্তের ব্যাসার্ধ 15 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_66#shard5",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "সব পরিমাপ মিটারে"
+  },
+  {
+    "id": "sharded-BFCL/parallel_67#question",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "তুমি কি দুটি বৃত্তের ক্ষেত্রফল হিসাব করে দিতে পারবে, যার একটির ব্যাসার্ধ 5 মিটার আর অন্যটির ব্যাসার্ধ 10 মিটার? তারপর দুটি ক্ষেত্রফল তুলনা করে বলো কোন বৃত্তটি বড় এবং কতটুকু বড়।"
+  },
+  {
+    "id": "sharded-BFCL/parallel_67#shard2",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_67#shard3",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_68#question",
+    "type": "term",
+    "english_kept": "square meters, meters",
+    "bangla_term": "বর্গমিটার, মিটার",
+    "problem": "unit spelled in English",
+    "fix": "John একটা প্রজেক্টে কাজ করছে, যেখানে তাকে দুটি সমকোণী ত্রিভুজের ক্ষেত্রফল হিসাব করতে হবে। প্রথম ত্রিভুজের ভূমি 12 মিটার আর উচ্চতা 15 মিটার। দ্বিতীয় ত্রিভুজের ভূমি 18 মিটার আর উচ্চতা 24 মিটার। সে এই দুটি ত্রিভুজের মোট ক্ষেত্রফল বর্গমিটারে জানতে চায়। তুমি কি তাকে এটা হিসাব করতে সাহায্য করতে পারবে?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_68#shard2",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "প্রথম ত্রিভুজের ভূমি 12 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_68#shard3",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "প্রথম ত্রিভুজের উচ্চতা 15 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_68#shard4",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "দ্বিতীয় ত্রিভুজের ভূমি 18 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_68#shard5",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "দ্বিতীয় ত্রিভুজের উচ্চতা 24 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_68#shard6",
+    "type": "term",
+    "english_kept": "square meters",
+    "bangla_term": "বর্গমিটার",
+    "problem": "unit spelled in English",
+    "fix": "দুটি ত্রিভুজের মোট ক্ষেত্রফল বর্গমিটারে হিসাব করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_70#question",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "চারটি বৃত্তের সম্মিলিত পরিধি কত, যেখানে প্রথম বৃত্তের ব্যাসার্ধ 5m, দ্বিতীয় বৃত্তের ব্যাসার্ধ 10m, তৃতীয় বৃত্তের ব্যাসার্ধ 15m এবং চতুর্থ বৃত্তের ব্যাসার্ধ 20m, আর আমি আউটপুট মিটারে চাই?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_70#shard2",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_70#shard3",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_70#shard4",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "তৃতীয় বৃত্তের ব্যাসার্ধ 15 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_70#shard5",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "চতুর্থ বৃত্তের ব্যাসার্ধ 20 মিটার"
+  },
+  {
+    "id": "sharded-BFCL/parallel_70#shard6",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "আউটপুট মিটারে দিন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_76#question",
+    "type": "term",
+    "english_kept": "GCD",
+    "bangla_term": "গসাগু",
+    "problem": "standard Bangla term for GCD",
+    "fix": "সংখ্যার দুটি জোড়া (45, 60) এবং (81, 27)-এর গসাগু কত?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_76#shard1",
+    "type": "term",
+    "english_kept": "GCD",
+    "bangla_term": "গসাগু",
+    "problem": "standard Bangla term for GCD",
+    "fix": "গসাগু কত?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_76#shard2",
+    "type": "term",
+    "english_kept": "GCD",
+    "bangla_term": "গসাগু",
+    "problem": "standard Bangla term for GCD",
+    "fix": "গসাগু হিসাব করার জন্য সংখ্যার দুটি জোড়া বিবেচনা করুন।"
+  },
+  {
+    "id": "sharded-BFCL/parallel_80#question",
+    "type": "term",
+    "english_kept": "GCD",
+    "bangla_term": "গসাগু",
+    "problem": "standard Bangla term for GCD",
+    "fix": "John আর Mary একটা খেলা খেলছে, যেখানে তারা প্রত্যেকে দুটি করে সংখ্যা বেছে নেয় এবং তারপর নিজেদের বেছে নেওয়া সংখ্যাগুলোর গসাগু হিসাব করে। John বেছে নিয়েছে 36 আর 48, আর Mary বেছে নিয়েছে 60 আর 96। তুমি কি তাদের বেছে নেওয়া সংখ্যাগুলোর গসাগু বের করতে সাহায্য করতে পারবে?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_80#shard1",
+    "type": "term",
+    "english_kept": "GCD",
+    "bangla_term": "গসাগু",
+    "problem": "standard Bangla term for GCD",
+    "fix": "গসাগু হিসাব করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_80#shard3",
+    "type": "term",
+    "english_kept": "GCD",
+    "bangla_term": "গসাগু",
+    "problem": "standard Bangla term for GCD",
+    "fix": "তারপর Mary যে সংখ্যাগুলো বেছেছে তার গসাগু হিসাব করুন: 60 এবং 96"
+  },
+  {
+    "id": "sharded-BFCL/parallel_80#shard4",
+    "type": "term",
+    "english_kept": "GCD",
+    "bangla_term": "গসাগু",
+    "problem": "standard Bangla term for GCD",
+    "fix": "John ও Mary-কে তাদের সংখ্যার গসাগু খুঁজে পেতে সাহায্য করতে ফলাফলগুলো একত্র করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_87#question",
+    "type": "term",
+    "english_kept": "car, Car",
+    "bangla_term": "গাড়ি, গাড়ি",
+    "problem": "common noun kept in English; \"Car A/B\" labels rendered as গাড়ি A/B",
+    "fix": "কল্পনা করো তুমি একটা সোজা ট্র্যাকে দুটি রেসিং গাড়ি দেখছ। প্রথম গাড়ি A স্থির অবস্থা থেকে শুরু করে 10 সেকেন্ড ধরে 6 m/s² হারে ত্বরণ পায়। দ্বিতীয় গাড়ি B 20 m/s প্রাথমিক বেগ নিয়ে শুরু করে 15 সেকেন্ড ধরে 4 m/s² হারে ত্বরণ পায়। 'calculate_final_velocity' ফাংশন ব্যবহার করে তুমি কি গাড়ি A এবং গাড়ি B দুটোরই শেষ বেগ বের করতে পারবে?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_87#shard1",
+    "type": "term",
+    "english_kept": "Car",
+    "bangla_term": "গাড়ি",
+    "problem": "common noun kept in English",
+    "fix": "গাড়ি A এবং গাড়ি B-এর শেষ বেগ নির্ণয় করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_87#shard2",
+    "type": "term",
+    "english_kept": "Car",
+    "bangla_term": "গাড়ি",
+    "problem": "common noun kept in English",
+    "fix": "গাড়ি A শুরুতে স্থির অবস্থায় থাকে"
+  },
+  {
+    "id": "sharded-BFCL/parallel_87#shard3",
+    "type": "term",
+    "english_kept": "Car",
+    "bangla_term": "গাড়ি",
+    "problem": "common noun kept in English",
+    "fix": "গাড়ি A 10 সেকেন্ড ধরে 6 m/s² ত্বরণে চলে"
+  },
+  {
+    "id": "sharded-BFCL/parallel_87#shard4",
+    "type": "term",
+    "english_kept": "Car",
+    "bangla_term": "গাড়ি",
+    "problem": "common noun kept in English",
+    "fix": "গাড়ি B-এর আদি বেগ 20 m/s"
+  },
+  {
+    "id": "sharded-BFCL/parallel_87#shard5",
+    "type": "term",
+    "english_kept": "Car",
+    "bangla_term": "গাড়ি",
+    "problem": "common noun kept in English",
+    "fix": "গাড়ি B 15 সেকেন্ড ধরে 4 m/s² ত্বরণে চলে"
+  },
+  {
+    "id": "sharded-BFCL/parallel_92#question",
+    "type": "term",
+    "english_kept": "miles",
+    "bangla_term": "মাইল",
+    "problem": "unit spelled in English",
+    "fix": "New York City থেকে Los Angeles এবং তারপর Los Angeles থেকে Miami পর্যন্ত মাইলে সবচেয়ে কম ড্রাইভিং দূরত্ব কত, মনে রাখবেন Miami থেকে New York City-তে ফিরে আসতে হবে?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_92#shard1",
+    "type": "term",
+    "english_kept": "miles",
+    "bangla_term": "মাইল",
+    "problem": "unit spelled in English",
+    "fix": "মাইলে সবচেয়ে কম ড্রাইভিং দূরত্ব কত?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_95#question",
+    "type": "term",
+    "english_kept": "meters, Amperes",
+    "bangla_term": "মিটার, অ্যাম্পিয়ার",
+    "problem": "unit spelled in English",
+    "fix": "একদল বিজ্ঞানী একটা পরীক্ষা করছেন, যেখানে একটা বৃত্তাকার লুপ দিয়ে বিদ্যুৎ প্রবাহিত হচ্ছে। এই পরীক্ষার জন্য তাঁদের দুটি আলাদা সেটআপ আছে। প্রথম সেটআপে লুপের ব্যাসার্ধ 0.5 মিটার এবং এতে 10 অ্যাম্পিয়ার কারেন্ট প্রবাহিত হচ্ছে। দ্বিতীয় সেটআপে লুপের ব্যাসার্ধ 1 মিটার এবং এতে 15 অ্যাম্পিয়ার কারেন্ট প্রবাহিত হচ্ছে। তাঁরা দুটি সেটআপেই লুপের কেন্দ্রে সৃষ্ট চৌম্বক ক্ষেত্র তুলনা করতে চান। তাঁরা দুই ক্ষেত্রেই চৌম্বক ভেদ্যতা মুক্ত স্থানের মতোই ধরে নিয়েছেন। তুমি কি 'calculate_magnetic_field' ফাংশন ব্যবহার করে দুটি সেটআপের চৌম্বক ক্ষেত্র হিসাব করে তাঁদের বলে দিতে পারবে কোন সেটআপে শক্তিশালী চৌম্বক ক্ষেত্র তৈরি হয়?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_95#shard2",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "প্রথম সেটআপের জন্য ব্যাসার্ধ 0.5 মিটার ধরুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_95#shard3",
+    "type": "term",
+    "english_kept": "Amperes",
+    "bangla_term": "অ্যাম্পিয়ার",
+    "problem": "unit spelled in English",
+    "fix": "প্রথম সেটআপে 10 অ্যাম্পিয়ার প্রবাহ ধরুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_95#shard4",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "দ্বিতীয় সেটআপের জন্য ব্যাসার্ধ 1 মিটার ধরুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_95#shard5",
+    "type": "term",
+    "english_kept": "Amperes",
+    "bangla_term": "অ্যাম্পিয়ার",
+    "problem": "unit spelled in English",
+    "fix": "দ্বিতীয় সেটআপে 15 অ্যাম্পিয়ার প্রবাহ ধরুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_98#question",
+    "type": "term",
+    "english_kept": "meters, Coulombs, vacuum, air",
+    "bangla_term": "মিটার, কুলম্ব, শূন্যস্থান, বাতাস",
+    "problem": "unit spelled in English; common noun kept in English",
+    "fix": "তুমি কি শূন্যস্থানে থাকা 2 কুলম্বের একটি বিন্দু আধান থেকে 0.5 মিটার দূরত্বে তড়িৎ ক্ষেত্রের প্রাবল্য হিসাব করে দিতে পারবে? তারপর একই বিন্দু আধান থেকে 1 মিটার এবং 2 মিটার দূরত্বে তড়িৎ ক্ষেত্রের প্রাবল্যও কি হিসাব করে দিতে পারবে? সবশেষে, একই বিন্দু আধান থেকে 1 মিটার দূরত্বে তড়িৎ ক্ষেত্রের প্রাবল্য হিসাব করো, তবে এবার আধানটি বাতাসে আছে।"
+  },
+  {
+    "id": "sharded-BFCL/parallel_98#shard2",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "0.5 মিটার দূরত্ব দিয়ে শুরু করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_98#shard3",
+    "type": "term",
+    "english_kept": "Coulombs, vacuum",
+    "bangla_term": "কুলম্ব, শূন্যস্থান",
+    "problem": "unit spelled in English; common noun kept in English",
+    "fix": "বিন্দু আধান 2 কুলম্ব এবং এটি শূন্যস্থানে অবস্থিত"
+  },
+  {
+    "id": "sharded-BFCL/parallel_98#shard4",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "এরপর 1 মিটার দূরত্বের জন্য হিসাব করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_98#shard5",
+    "type": "term",
+    "english_kept": "meters",
+    "bangla_term": "মিটার",
+    "problem": "unit spelled in English",
+    "fix": "তারপর 2 মিটার দূরত্বের জন্য হিসাব করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_98#shard6",
+    "type": "term",
+    "english_kept": "meters, air",
+    "bangla_term": "মিটার, বাতাস",
+    "problem": "unit spelled in English; common noun kept in English",
+    "fix": "সবশেষে আধানটি বাতাসে থাকলে 1 মিটার দূরত্বের জন্য হিসাব করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_99#question",
+    "type": "term",
+    "english_kept": "water, melting, freezing, degrees Celsius, grams",
+    "bangla_term": "পানি, গলন, হিমায়ন, ডিগ্রি সেলসিয়াস, গ্রাম",
+    "problem": "common noun kept in English; English process word kept",
+    "fix": "তুমি কি আমাকে দশা পরিবর্তনের জন্য প্রয়োজনীয় শক্তি হিসাব করতে সাহায্য করতে পারবে? আমার একটা বিজ্ঞান পরীক্ষা আছে, যেখানে আমি প্রথমে 0 ডিগ্রি সেলসিয়াস তাপমাত্রায় 500 গ্রাম বরফ গলাচ্ছি (গলন), তারপর সেটাকে আবার জমাচ্ছি (হিমায়ন)। এরপর 100 ডিগ্রি সেলসিয়াস তাপমাত্রায় একই ভরের পানি বাষ্পীভূত করছি এবং তারপর সেটাকে আবার ঘনীভূত করে তরল অবস্থায় ফিরিয়ে আনছি। এই পরীক্ষায় আমি যে পদার্থটি ব্যবহার করছি সেটা হলো পানি। তুমি কি বলতে পারবে এই প্রতিটি দশা পরিবর্তনে কত শক্তি লাগে বা নির্গত হয়?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_99#shard3",
+    "type": "term",
+    "english_kept": "freezing",
+    "bangla_term": "জমে যাওয়া",
+    "problem": "English process word kept",
+    "fix": "এরপর 500 গ্রাম বরফ আবার জমে কঠিন অবস্থায় ফিরলে কত শক্তি নির্গত হয় তা হিসাব করুন।"
+  },
+  {
+    "id": "sharded-BFCL/parallel_99#shard4",
+    "type": "term",
+    "english_kept": "water",
+    "bangla_term": "পানি",
+    "problem": "common noun kept in English",
+    "fix": "তারপর 100 ডিগ্রি সেলসিয়াসে 500 গ্রাম পানি বাষ্পীভূত করতে কত শক্তি লাগে তা হিসাব করুন।"
+  },
+  {
+    "id": "sharded-BFCL/parallel_99#shard5",
+    "type": "term",
+    "english_kept": "water, condensation",
+    "bangla_term": "পানি, ঘনীভূত হওয়া",
+    "problem": "common noun kept in English; English process word kept",
+    "fix": "সবশেষে 500 গ্রাম পানি আবার তরল অবস্থায় ঘনীভূত হলে কত শক্তি নির্গত হয় তা হিসাব করুন।"
+  },
+  {
+    "id": "sharded-BFCL/parallel_99#shard6",
+    "type": "term",
+    "english_kept": "water",
+    "bangla_term": "পানি",
+    "problem": "common noun kept in English",
+    "fix": "হিসাবগুলো এই তথ্যের ভিত্তিতে হবে যে এই পরীক্ষায় ব্যবহৃত পদার্থ হলো পানি।"
+  },
+  {
+    "id": "sharded-BFCL/parallel_105#question",
+    "type": "term",
+    "english_kept": "Kelvin, air",
+    "bangla_term": "কেলভিন, বাতাস",
+    "problem": "unit spelled in English; common noun kept in English",
+    "fix": "আমি একটা বিজ্ঞান পরীক্ষা করছি, তার জন্য তুমি কি বাতাসের স্থির চাপে তাপধারণ ক্ষমতা হিসাব করে দিতে পারবে? আমার একটা পাত্র আছে যার আয়তন 2.5 m^3 এবং আমি তাপমাত্রা 300 কেলভিনে ধরে রাখতে পারি। আমি পরীক্ষাটা আরও বেশি তাপমাত্রা 350 কেলভিনে এবং তারপর কম আয়তন 1.5 m^3-এ আবার করব। এই সব পরীক্ষায় আমি বাতাস ব্যবহার করছি। তুমি কি এই তিনটি আলাদা অবস্থার জন্য তাপধারণ ক্ষমতা জানাতে পারবে?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_105#shard1",
+    "type": "term",
+    "english_kept": "air",
+    "bangla_term": "বাতাস",
+    "problem": "common noun kept in English",
+    "fix": "বাতাসের ধ্রুব চাপে তাপ ধারণক্ষমতা হিসাব করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_105#shard3",
+    "type": "term",
+    "english_kept": "Kelvin",
+    "bangla_term": "কেলভিন",
+    "problem": "unit spelled in English",
+    "fix": "তাপমাত্রা 300 কেলভিনে বজায় রাখা হয়"
+  },
+  {
+    "id": "sharded-BFCL/parallel_105#shard4",
+    "type": "phrasing",
+    "english_kept": "Kelvin",
+    "bangla_term": "কেলভিন",
+    "problem": "\"350 কেলভিনের বেশি\" means above 350 K, not at 350 K; unit kept in English",
+    "fix": "এছাড়া 350 কেলভিন তাপমাত্রার জন্যও হিসাব করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_109#question",
+    "type": "term",
+    "english_kept": "nucleus, mitochondria, cytoplasm",
+    "bangla_term": "নিউক্লিয়াস, মাইটোকন্ড্রিয়া, সাইটোপ্লাজম",
+    "problem": "standard Bangla/transliterated term",
+    "fix": "নিউক্লিয়াস, মাইটোকন্ড্রিয়া এবং সাইটোপ্লাজম — এই কোষীয় অংশগুলোতে কোন কোন প্রোটিন পাওয়া যায়, এবং প্রতিটি প্রোটিনের একটি সংক্ষিপ্ত বর্ণনাও কি দিতে পারবেন?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_109#shard1",
+    "type": "term",
+    "english_kept": "nucleus",
+    "bangla_term": "নিউক্লিয়াস",
+    "problem": "standard Bangla/transliterated term",
+    "fix": "নিউক্লিয়াসে কোন কোন প্রোটিন পাওয়া যায়?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_109#shard2",
+    "type": "term",
+    "english_kept": "mitochondria",
+    "bangla_term": "মাইটোকন্ড্রিয়া",
+    "problem": "standard Bangla/transliterated term",
+    "fix": "মাইটোকন্ড্রিয়ায় পাওয়া প্রোটিনগুলো সম্পর্কে বলবেন?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_109#shard3",
+    "type": "phrasing",
+    "english_kept": "cytoplasm",
+    "bangla_term": "সাইটোপ্লাজম",
+    "problem": "\"কী খবর\" reads like asking how the cytoplasm is doing; also term kept in English",
+    "fix": "সাইটোপ্লাজমে পাওয়া প্রোটিনগুলো সম্পর্কে বলবেন?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_111#question",
+    "type": "term",
+    "english_kept": "Glucose, Sucrose",
+    "bangla_term": "গ্লুকোজ, সুক্রোজ",
+    "problem": "standard Bangla name",
+    "fix": "C6H12O6 (গ্লুকোজ) যৌগটির আণবিক ওজন 'grams/mole'-এ কত, এবং একই এককে C12H22O11 (সুক্রোজ) যৌগটির আণবিক ওজনের সাথে এটি কীভাবে তুলনীয়?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_111#shard1",
+    "type": "term",
+    "english_kept": "Glucose",
+    "bangla_term": "গ্লুকোজ",
+    "problem": "standard Bangla name",
+    "fix": "C6H12O6 (গ্লুকোজ)-এর আণবিক ওজন কত?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_111#shard3",
+    "type": "term",
+    "english_kept": "Sucrose",
+    "bangla_term": "সুক্রোজ",
+    "problem": "standard Bangla name",
+    "fix": "আমি C12H22O11 (সুক্রোজ)-এর আণবিক ওজনও যোগ করতে চাই।"
+  },
+  {
+    "id": "sharded-BFCL/parallel_111#shard4",
+    "type": "term",
+    "english_kept": "Sucrose",
+    "bangla_term": "সুক্রোজ",
+    "problem": "standard Bangla name",
+    "fix": "সুক্রোজের আণবিক ওজনও যেন 'grams/mole'-এ দেওয়া হয় তা নিশ্চিত করুন।"
+  },
+  {
+    "id": "sharded-BFCL/parallel_111#shard5",
+    "type": "term",
+    "english_kept": "Glucose, Sucrose",
+    "bangla_term": "গ্লুকোজ, সুক্রোজ",
+    "problem": "standard Bangla name",
+    "fix": "গ্লুকোজের আণবিক ওজন সুক্রোজের তুলনায় কেমন তা ব্যাখ্যা করুন।"
+  },
+  {
+    "id": "sharded-BFCL/parallel_113#question",
+    "type": "term",
+    "english_kept": "lbs, inches",
+    "bangla_term": "পাউন্ড, ইঞ্চি",
+    "problem": "unit abbreviated in English; unit spelled in English",
+    "fix": "তুমি কি নিচের বৈশিষ্ট্যগুলো দেখে চারজন ব্যক্তির টাইপ 2 ডায়াবেটিস হওয়ার সম্ভাবনা অনুমান করে দিতে পারবে: প্রথম ব্যক্তির ওজন 180 পাউন্ড, উচ্চতা 70 ইঞ্চি, এবং তার জীবনযাত্রা 'lightly active'। দ্বিতীয় ব্যক্তির ওজন 200 পাউন্ড, উচ্চতা 65 ইঞ্চি, এবং সে 'very active'। তৃতীয় ব্যক্তির ওজন 150 পাউন্ড, উচ্চতা 72 ইঞ্চি, এবং সে 'moderately active'। চতুর্থ ব্যক্তির ওজন 220 পাউন্ড, উচ্চতা 68 ইঞ্চি, এবং সে 'extra active'।"
+  },
+  {
+    "id": "sharded-BFCL/parallel_113#shard3",
+    "type": "term",
+    "english_kept": "lbs, inches",
+    "bangla_term": "পাউন্ড, ইঞ্চি",
+    "problem": "unit abbreviated in English; unit spelled in English",
+    "fix": "একজন ব্যক্তির তথ্য অন্তর্ভুক্ত করুন: 180 পাউন্ড, 70 ইঞ্চি লম্বা, এবং 'lightly active' জীবনযাত্রা"
+  },
+  {
+    "id": "sharded-BFCL/parallel_113#shard4",
+    "type": "term",
+    "english_kept": "lbs, inches",
+    "bangla_term": "পাউন্ড, ইঞ্চি",
+    "problem": "unit abbreviated in English; unit spelled in English",
+    "fix": "আরেকজন ব্যক্তি যোগ করুন: 200 পাউন্ড, 65 ইঞ্চি লম্বা, এবং 'very active'"
+  },
+  {
+    "id": "sharded-BFCL/parallel_113#shard5",
+    "type": "term",
+    "english_kept": "lbs, inches",
+    "bangla_term": "পাউন্ড, ইঞ্চি",
+    "problem": "unit abbreviated in English; unit spelled in English",
+    "fix": "150 পাউন্ড, 72 ইঞ্চি লম্বা এবং 'moderately active'-ও অন্তর্ভুক্ত করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_113#shard6",
+    "type": "term",
+    "english_kept": "lbs, inches",
+    "bangla_term": "পাউন্ড, ইঞ্চি",
+    "problem": "unit abbreviated in English; unit spelled in English",
+    "fix": "সবশেষে 220 পাউন্ড, 68 ইঞ্চি লম্বা এবং 'extra active' যোগ করুন"
+  },
+  {
+    "id": "sharded-BFCL/parallel_116#question",
+    "type": "term",
+    "english_kept": "Hardy Weinberg Principle",
+    "bangla_term": "হার্ডি-ওয়াইনবার্গ নীতি",
+    "problem": "\"Principle\" kept in English",
+    "fix": "একটা প্রজাপতির জনসংখ্যায় ডানার রঙের প্রকট অ্যালিলের ঘটমাত্রা 0.7। তুমি কি হার্ডি-ওয়াইনবার্গ নীতি ব্যবহার করে সমযুগ্ম প্রকট জিনোটাইপ (AA), অসমযুগ্ম জিনোটাইপ (Aa) এবং সমযুগ্ম প্রচ্ছন্ন জিনোটাইপ (aa)-এর ঘটমাত্রা হিসাব করে দিতে পারবে?"
+  },
+  {
+    "id": "sharded-BFCL/parallel_116#shard2",
+    "type": "term",
+    "english_kept": "Hardy-Weinberg",
+    "bangla_term": "হার্ডি-ওয়াইনবার্গ",
+    "problem": "standard Bangla spelling",
+    "fix": "ফ্রিকোয়েন্সি হিসাব করতে হার্ডি-ওয়াইনবার্গ নীতি ব্যবহার করুন"
+  }
+]

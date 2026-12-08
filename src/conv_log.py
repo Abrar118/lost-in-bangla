@@ -16,7 +16,8 @@ def counts(rec):
 
 
 def done_keys(path):
-    """Conversations already logged without an error. A rerun skips these and retries the rest.
+    """Conversations already logged without an error, or that ended because the reply no longer fit the context window
+    (HTTP 400; counted wrong, user decision 2026-12-06). A rerun skips these and retries the rest.
     A flagged first attempt is not done: the redo (attempt 2) is, whether or not it was flagged again."""
     done = set()
     try:
@@ -24,7 +25,9 @@ def done_keys(path):
             for line in f:
                 if line.strip():
                     rec = json.loads(line)
-                    if not rec.get("error") and (rec.get("attempt", 1) > 1 or not rec.get("flags")):
+                    if "HTTP Error 400" in (rec.get("error") or ""):
+                        done.add(key_of(rec))
+                    elif not rec.get("error") and (rec.get("attempt", 1) > 1 or not rec.get("flags")):
                         done.add(key_of(rec))
     except FileNotFoundError:
         pass

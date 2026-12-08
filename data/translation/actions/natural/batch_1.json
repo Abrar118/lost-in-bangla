@@ -1,0 +1,458 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_1#question",
+  "type": "term",
+  "english_kept": "Tesla; square meters",
+  "bangla_term": "টেসলা; বর্গমিটার",
+  "problem": "Standard Bangla unit names",
+  "fix": "5 টেসলা চৌম্বকক্ষেত্র, 2 বর্গমিটার ক্ষেত্রফল এবং 4 সেকেন্ড সময়ের পরিবর্তনের জন্য আবিষ্ট তড়িৎচালক বল হিসাব করুন, তারপর সময়ের পরিবর্তন 10 সেকেন্ড ধরে আবার হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard2",
+  "type": "term",
+  "english_kept": "Tesla",
+  "bangla_term": "টেসলা",
+  "problem": "Standard Bangla unit name",
+  "fix": "5 টেসলা চৌম্বকক্ষেত্র ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard3",
+  "type": "term",
+  "english_kept": "square meters",
+  "bangla_term": "বর্গমিটার",
+  "problem": "Standard Bangla area unit",
+  "fix": "ক্ষেত্রফল ধরুন 2 বর্গমিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#question",
+  "type": "term",
+  "english_kept": "copper; aluminum; 5m; 0.01m²",
+  "bangla_term": "তামা; অ্যালুমিনিয়াম; মিটার; বর্গমিটার",
+  "problem": "Common metal names and units have standard Bangla",
+  "fix": "তামা ও অ্যালুমিনিয়ামের আপেক্ষিক রোধ ব্যবহার করে 5 মিটার দৈর্ঘ্য ও 0.01 বর্গমিটার প্রস্থচ্ছেদের ক্ষেত্রফলবিশিষ্ট একটি তারের রোধ হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard2",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "Standard Bangla unit",
+  "fix": "তারটির দৈর্ঘ্য 5 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard3",
+  "type": "term",
+  "english_kept": "square meters",
+  "bangla_term": "বর্গমিটার",
+  "problem": "Standard Bangla area unit",
+  "fix": "এর প্রস্থচ্ছেদের ক্ষেত্রফল 0.01 বর্গমিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard4",
+  "type": "term",
+  "english_kept": "copper",
+  "bangla_term": "তামা",
+  "problem": "Common metal name",
+  "fix": "হিসাবের জন্য তামার আপেক্ষিক রোধ ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard5",
+  "type": "term",
+  "english_kept": "aluminum",
+  "bangla_term": "অ্যালুমিনিয়াম",
+  "problem": "Common metal name",
+  "fix": "এবং অ্যালুমিনিয়ামের আপেক্ষিক রোধ ব্যবহার করেও হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#question",
+  "type": "term",
+  "english_kept": "feet; kg",
+  "bangla_term": "ফুট; কেজি",
+  "problem": "Standard Bangla units",
+  "fix": "6 ফুট লম্বা এবং 80 কেজি ওজনের একজন ব্যক্তির বডি মাস ইনডেক্স হিসাব করুন, এবং 5.6 ফুট লম্বা ও 60 কেজি ওজনের আরেকজন ব্যক্তিরও।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard2",
+  "type": "term",
+  "english_kept": "feet",
+  "bangla_term": "ফুট",
+  "problem": "Standard Bangla unit",
+  "fix": "প্রথম ব্যক্তি 6 ফুট লম্বা"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard3",
+  "type": "term",
+  "english_kept": "kg",
+  "bangla_term": "কেজি",
+  "problem": "Standard Bangla unit",
+  "fix": "প্রথম ব্যক্তির ওজন 80 কেজি"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard4",
+  "type": "term",
+  "english_kept": "feet",
+  "bangla_term": "ফুট",
+  "problem": "Standard Bangla unit",
+  "fix": "দ্বিতীয় ব্যক্তি 5.6 ফুট লম্বা"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard5",
+  "type": "term",
+  "english_kept": "kg",
+  "bangla_term": "কেজি",
+  "problem": "Standard Bangla unit",
+  "fix": "দ্বিতীয় ব্যক্তির ওজন 60 কেজি"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#question",
+  "type": "term",
+  "english_kept": "state; USA",
+  "bangla_term": "রাজ্য; যুক্তরাষ্ট্র",
+  "problem": "Common nouns/country name with standard Bangla",
+  "fix": "US Census Database থেকে New York City, NY এবং Los Angeles, CA-এর জনসংখ্যা আনুন, এবং Alaska রাজ্য ও যুক্তরাষ্ট্রের জনসংখ্যার তথ্যও নিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard3",
+  "type": "term",
+  "english_kept": "state",
+  "bangla_term": "রাজ্য",
+  "problem": "Common noun with standard Bangla",
+  "fix": "Alaska রাজ্যের জনসংখ্যার তথ্য বের করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard4",
+  "type": "term",
+  "english_kept": "USA",
+  "bangla_term": "যুক্তরাষ্ট্র",
+  "problem": "Country name has standard Bangla",
+  "fix": "পুরো যুক্তরাষ্ট্রের জনসংখ্যার তথ্যও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#question",
+  "type": "term",
+  "english_kept": "price; volume",
+  "bangla_term": "দাম; লেনদেনের পরিমাণ",
+  "problem": "Everyday finance words have standard Bangla",
+  "fix": "New York Stock Exchange-এ Apple Inc., Google LLC. এবং Microsoft Corporation-এর সর্বশেষ ক্লোজিং দাম এবং লেনদেনের পরিমাণ আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard1",
+  "type": "term",
+  "english_kept": "price",
+  "bangla_term": "দাম",
+  "problem": "Everyday word",
+  "fix": "সর্বশেষ ক্লোজিং দাম আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard2",
+  "type": "term",
+  "english_kept": "volume",
+  "bangla_term": "লেনদেনের পরিমাণ",
+  "problem": "Standard Bangla for trading volume",
+  "fix": "সর্বশেষ লেনদেনের পরিমাণও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#question",
+  "type": "phrasing",
+  "english_kept": "",
+  "bangla_term": "",
+  "problem": "\"1,5\" with no space reads as the decimal 1.5; it is two values (1 and 5)",
+  "fix": "বছরে 5% সুদের হারে $1000 বিনিয়োগের ভবিষ্যৎ মূল্য 1, 5 এবং 10 বছরের জন্য হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#question",
+  "type": "phrasing",
+  "english_kept": "",
+  "bangla_term": "",
+  "problem": "\"প্রদানকারী স্বামী/স্ত্রীকে প্রাপক স্বামী/স্ত্রীকে\" repeats the object marker and can be misread; the payer pays the recipient",
+  "fix": "অনুগ্রহ করে California-তে প্রদানকারী স্বামী/স্ত্রীর মাসিক মোট আয় $10,000 এবং প্রাপক স্বামী/স্ত্রীর মাসিক মোট আয় $3,000 হলে, আগামী 10 বছর ও 20 বছরের জন্য প্রদানকারী স্বামী/স্ত্রীকে প্রাপক স্বামী/স্ত্রীর জন্য কত খোরপোশ দিতে হবে তা হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#question",
+  "type": "term",
+  "english_kept": "kilometers",
+  "bangla_term": "কিলোমিটার",
+  "problem": "Standard Bangla unit",
+  "fix": "Berkeley-র আশেপাশে 10 কিলোমিটারের মধ্যে পিকনিক টেবিল ও পাবলিক টয়লেট আছে এমন একটি প্রকৃতি সংরক্ষণ এলাকা খুঁজে দিন, এবং Tokyo-র আশেপাশে 5 কিলোমিটারের মধ্যে খেলার মাঠ ও বাইকিং ট্রেইল আছে এমন একটিও।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard2",
+  "type": "term",
+  "english_kept": "kilometers",
+  "bangla_term": "কিলোমিটার",
+  "problem": "Standard Bangla unit",
+  "fix": "নিশ্চিত করুন সংরক্ষণ এলাকাটি 10 কিলোমিটারের মধ্যে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard5",
+  "type": "term",
+  "english_kept": "kilometers",
+  "bangla_term": "কিলোমিটার",
+  "problem": "Standard Bangla unit",
+  "fix": "Tokyo-র আশেপাশে 5 কিলোমিটারের মধ্যেও একটি খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#question",
+  "type": "term",
+  "english_kept": "May 3rd; May 18th",
+  "bangla_term": "মে",
+  "problem": "English month names and ordinals; Bangla uses 3 মে",
+  "fix": "San Francisco থেকে Tokyo-তে 3 মে 2022 তারিখে একটি ফ্লাইট এবং Tokyo থেকে Sydney-তে 18 মে 2022 তারিখে আরেকটি ফ্লাইট বুক করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard2",
+  "type": "term",
+  "english_kept": "May 3rd",
+  "bangla_term": "মে",
+  "problem": "English month name and ordinal",
+  "fix": "এই ফ্লাইটের যাত্রার তারিখ 3 মে, 2022 করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard4",
+  "type": "term",
+  "english_kept": "May 18th",
+  "bangla_term": "মে",
+  "problem": "English month name and ordinal",
+  "fix": "দ্বিতীয় ফ্লাইটের যাত্রার তারিখ 18 মে, 2022 করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#question",
+  "type": "term",
+  "english_kept": "United States; president; vice president",
+  "bangla_term": "যুক্তরাষ্ট্র; প্রেসিডেন্ট; ভাইস প্রেসিডেন্ট",
+  "problem": "Country name and titles have standard Bangla",
+  "fix": "1980 এবং 2016 সালে যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন, আর 1975 এবং 2011 সালে ভাইস প্রেসিডেন্ট কে ছিলেন তা জানান।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard1",
+  "type": "term",
+  "english_kept": "United States; president",
+  "bangla_term": "যুক্তরাষ্ট্র; প্রেসিডেন্ট",
+  "problem": "Standard Bangla",
+  "fix": "1980 সালে যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard2",
+  "type": "term",
+  "english_kept": "United States; president",
+  "bangla_term": "যুক্তরাষ্ট্র; প্রেসিডেন্ট",
+  "problem": "Standard Bangla",
+  "fix": "আর 2016 সালে যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard3",
+  "type": "term",
+  "english_kept": "vice president",
+  "bangla_term": "ভাইস প্রেসিডেন্ট",
+  "problem": "Standard Bangla",
+  "fix": "1975 সালে ভাইস প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard4",
+  "type": "term",
+  "english_kept": "vice president",
+  "bangla_term": "ভাইস প্রেসিডেন্ট",
+  "problem": "Standard Bangla",
+  "fix": "আর 2011 সালে ভাইস প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#question",
+  "type": "term",
+  "english_kept": "Persian Empire; Mauryan Empire",
+  "bangla_term": "পারস্য সাম্রাজ্য; মৌর্য সাম্রাজ্য",
+  "problem": "Well-known empires have standard Bangla names",
+  "fix": "পারস্য সাম্রাজ্য এবং মৌর্য সাম্রাজ্য এই প্রাচীন সাম্রাজ্যগুলোর ধর্মীয় ইতিহাস ও প্রভাবসহ বিস্তারিত তথ্য আনুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard2",
+  "type": "term",
+  "english_kept": "Persian Empire",
+  "bangla_term": "পারস্য সাম্রাজ্য",
+  "problem": "Well-known empire",
+  "fix": "পারস্য সাম্রাজ্য সম্পর্কে তথ্য যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard3",
+  "type": "term",
+  "english_kept": "Mauryan Empire",
+  "bangla_term": "মৌর্য সাম্রাজ্য",
+  "problem": "Well-known empire",
+  "fix": "মৌর্য সাম্রাজ্য সম্পর্কে তথ্য যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#question",
+  "type": "term",
+  "english_kept": "National Museum; Louvre Museum",
+  "bangla_term": "জাতীয় জাদুঘর; লুভর জাদুঘর",
+  "problem": "Institution names have standard Bangla",
+  "fix": "Washington D.C.-র জাতীয় জাদুঘর এবং Paris-এর লুভর জাদুঘরের খোলার সময় এবং প্রাপ্তবয়স্ক ও শিশুদের টিকিটের দাম খুঁজে দিন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard2",
+  "type": "term",
+  "english_kept": "National Museum",
+  "bangla_term": "জাতীয় জাদুঘর",
+  "problem": "Institution name",
+  "fix": "বিশেষ করে Washington D.C.-র জাতীয় জাদুঘরের জন্য"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard3",
+  "type": "term",
+  "english_kept": "Louvre Museum",
+  "bangla_term": "লুভর জাদুঘর",
+  "problem": "Institution name",
+  "fix": "এছাড়া Paris-এর লুভর জাদুঘরের জন্যও দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#question",
+  "type": "term",
+  "english_kept": "piano",
+  "bangla_term": "পিয়ানো",
+  "problem": "Common noun, shards already use পিয়ানো",
+  "fix": "Berlin এবং Madrid-এর মিউজিক স্টোরগুলোতে Yamaha P125 পিয়ানোর দাম ও স্টকে আছে কিনা জানান।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#question",
+  "type": "term",
+  "english_kept": "rock; jazz",
+  "bangla_term": "রক; জ্যাজ",
+  "problem": "Music genres have standard Bangla spellings",
+  "fix": "San Francisco, California এবং New York, New York-এ আগামী মাসে অনুষ্ঠিত হবে এমন রক ও জ্যাজ কনসার্ট খুঁজে দিতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard1",
+  "type": "term",
+  "english_kept": "rock",
+  "bangla_term": "রক",
+  "problem": "Music genre",
+  "fix": "আসন্ন রক কনসার্ট খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard2",
+  "type": "term",
+  "english_kept": "jazz",
+  "bangla_term": "জ্যাজ",
+  "problem": "Music genre",
+  "fix": "জ্যাজ কনসার্টও যোগ করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#question",
+  "type": "term",
+  "english_kept": "next Friday; classical",
+  "bangla_term": "আগামী শুক্রবার; ক্লাসিক্যাল",
+  "problem": "Day expression and genre have standard Bangla",
+  "fix": "আগামী শুক্রবার Berlin ও Paris-এর কাছাকাছি অনুষ্ঠিত সব ক্লাসিক্যাল কনসার্ট খুঁজে দিন, আর আমি শুধু যেগুলোতে পার্কিং সুবিধা আছে সেগুলোতেই আগ্রহী।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard1",
+  "type": "term",
+  "english_kept": "classical",
+  "bangla_term": "ক্লাসিক্যাল",
+  "problem": "Music genre",
+  "fix": "সব ক্লাসিক্যাল কনসার্ট খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard2",
+  "type": "term",
+  "english_kept": "next Friday",
+  "bangla_term": "আগামী শুক্রবার",
+  "problem": "Day expression",
+  "fix": "শুধু আগামী শুক্রবার অনুষ্ঠিত কনসার্ট দেখান"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#question",
+  "type": "term",
+  "english_kept": "team; id",
+  "bangla_term": "টিম; আইডি",
+  "problem": "Everyday words with standard Bangla",
+  "fix": "RocketLeague টিমের আইডি 3142 যুক্ত খেলোয়াড়টি 2017, 2018 এবং 2019 সিজনে শীর্ষ স্কোরারের মর্যাদা অর্জন করেছেন কিনা যাচাই করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard1",
+  "type": "term",
+  "english_kept": "id",
+  "bangla_term": "আইডি",
+  "problem": "Everyday word",
+  "fix": "আইডি 3142 যুক্ত খেলোয়াড়ের বিবরণ দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard2",
+  "type": "term",
+  "english_kept": "team",
+  "bangla_term": "টিম",
+  "problem": "Everyday word",
+  "fix": "উল্লেখ করুন যে খেলোয়াড়টি RocketLeague টিমে আছেন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#question",
+  "type": "term",
+  "english_kept": "downtown location; uptown location; large; pizza; salad",
+  "bangla_term": "downtown এলাকা; uptown এলাকা; বড়; পিজা; সালাদ",
+  "problem": "\"location\" should be এলাকা; common words have Bangla",
+  "fix": "আমি Whole Foods-এর downtown এলাকা থেকে একটি বড় pepperoni পিজা এবং একটি চিকেন Caesar সালাদ অর্ডার করতে চাই, এবং তারপর uptown এলাকা থেকে একই আইটেমগুলোর আরেকটি অর্ডার।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard1",
+  "type": "term",
+  "english_kept": "large; pizza",
+  "bangla_term": "বড়; পিজা",
+  "problem": "Common words",
+  "fix": "একটি বড় pepperoni পিজা অর্ডার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard2",
+  "type": "term",
+  "english_kept": "chicken; salad",
+  "bangla_term": "চিকেন; সালাদ",
+  "problem": "Common words",
+  "fix": "অর্ডারে একটি চিকেন Caesar সালাদ যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard3",
+  "type": "term",
+  "english_kept": "downtown location",
+  "bangla_term": "downtown এলাকা",
+  "problem": "\"location\" should be এলাকা",
+  "fix": "এই অর্ডারটি Whole Foods-এর downtown এলাকা থেকে দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard5",
+  "type": "term",
+  "english_kept": "uptown location",
+  "bangla_term": "uptown এলাকা",
+  "problem": "\"location\" should be এলাকা",
+  "fix": "দ্বিতীয় অর্ডারটি uptown এলাকা থেকে দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#question",
+  "type": "term",
+  "english_kept": "March; April",
+  "bangla_term": "মার্চ; এপ্রিল",
+  "problem": "English month names",
+  "fix": "Berlin, Germany-তে 'Queens Hotel'-এ 10 মার্চ, 2022 থেকে 20 মার্চ, 2022 পর্যন্ত এবং Paris, France-এ 'Royal Hotel'-এ 5 এপ্রিল, 2022 থেকে 15 এপ্রিল, 2022 পর্যন্ত হোটেল রুম খালি আছে কিনা যাচাই করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard3",
+  "type": "term",
+  "english_kept": "March",
+  "bangla_term": "মার্চ",
+  "problem": "English month name",
+  "fix": "Queens Hotel-এ 10 মার্চ, 2022 থেকে 20 মার্চ, 2022 পর্যন্ত খালি আছে কিনা দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard5",
+  "type": "term",
+  "english_kept": "April",
+  "bangla_term": "এপ্রিল",
+  "problem": "English month name",
+  "fix": "Royal Hotel-এ 5 এপ্রিল, 2022 থেকে 15 এপ্রিল, 2022 পর্যন্ত খালি আছে কিনা দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#question",
+  "type": "term",
+  "english_kept": "origin",
+  "bangla_term": "মূলবিন্দু",
+  "problem": "Math term; shards already use মূলবিন্দু",
+  "fix": "তুমি কি math.hypot ফাংশন ব্যবহার করে মূলবিন্দু থেকে (3, 4) বিন্দু পর্যন্ত ভেক্টরের ইউক্লিডীয় নর্ম, অর্থাৎ দৈর্ঘ্য, হিসাব করে দিতে পারবে? তারপর একই ফাংশন ব্যবহার করে মূলবিন্দু থেকে (6, 8) বিন্দু পর্যন্ত ইউক্লিডীয় নর্মও হিসাব করো। আর math.hypot ফাংশন দিয়ে মূলবিন্দু থেকে (9, 12, 15) বিন্দু পর্যন্ত ইউক্লিডীয় নর্মও কি হিসাব করে দিতে পারবে?"
+ }
+]

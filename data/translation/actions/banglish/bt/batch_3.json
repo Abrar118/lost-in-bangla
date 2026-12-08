@@ -1,0 +1,718 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_117#question",
+  "en_bt": "What is the population density of China in 2000 and 2010, if the population in 2000 was 1.267 billion and in 2010 was 1.341 billion and the land area remains unchanged at 9.597 million square kilometers?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard1",
+  "en_bt": "What is the population density of China?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard2",
+  "en_bt": "Calculate this for the year 2000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard3",
+  "en_bt": "Keep in mind, the population in 2000 was 1.267 billion"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard4",
+  "en_bt": "Calculate this for the year 2010 as well"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard5",
+  "en_bt": "The population in 2010 was 1.341 billion"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard6",
+  "en_bt": "Use this fact that the land area remained unchanged at 9.597 million square kilometers"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#question",
+  "en_bt": "What are the precipitation statistics of the Amazon rainforest for the last six months, the last year and the last five years?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard1",
+  "en_bt": "Precipitation statistics"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard2",
+  "en_bt": "Pay attention to the Amazon rainforest"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard3",
+  "en_bt": "Give data for the last six months"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard4",
+  "en_bt": "In addition, include data for the last year as well"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard5",
+  "en_bt": "Along with that, give data for the last five years as well"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#question",
+  "en_bt": "What is the population of tortoises of the Galapagos archipelago in the year 2015, and can you give species information as well? After that, can you tell the same information of the year 2020 for the same place?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard1",
+  "en_bt": "What is the population of tortoises?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard2",
+  "en_bt": "Specifically the population of the Galapagos archipelago."
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard3",
+  "en_bt": "Can you give the data for the year 2015?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard4",
+  "en_bt": "Add the species information as well."
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard5",
+  "en_bt": "Can you give the same data for the year 2020?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard6",
+  "en_bt": "Give all of this in a dashboard"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#question",
+  "en_bt": "If a petrol-powered car, a diesel-powered car and an electric car each run 15,000 miles per year, then what will the annual carbon emissions be if the default emission factor is used for the petrol car, 2.7 for the diesel car and an emission factor of 0 for the electric car?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard1",
+  "en_bt": "What is the annual carbon emission of a petrol car?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard2",
+  "en_bt": "Assume the car runs 15,000 miles a year"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard3",
+  "en_bt": "Use the default emission factor for the petrol car"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard4",
+  "en_bt": "Now calculate the annual carbon emission of a diesel car"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard5",
+  "en_bt": "Use an emission factor of 2.7 for the diesel car"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard6",
+  "en_bt": "Finally, calculate the annual carbon emission of an electric car"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard7",
+  "en_bt": "Use an emission factor of 0 for the electric car"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard8",
+  "en_bt": "Return all of these together so that they can be compared side by side"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#question",
+  "en_bt": "Can you create four separate DNA sequences of length 500, where in the first sequence the nucleotide 'A' predominates, in the second the nucleotide 'T' predominates, in the third the nucleotide 'C' predominates and in the fourth the nucleotide 'G' predominates?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard1",
+  "en_bt": "Create four separate DNA sequences"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard2",
+  "en_bt": "Make each sequence 500 nucleotides long"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard3",
+  "en_bt": "Ensure that in the first sequence the nucleotide 'A' predominates"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard4",
+  "en_bt": "Ensure that in the second sequence the nucleotide 'T' predominates"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard5",
+  "en_bt": "Ensure that in the third sequence the nucleotide 'C' predominates"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard6",
+  "en_bt": "Ensure that in the fourth sequence the nucleotide 'G' predominates"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#question",
+  "en_bt": "A group of researchers in the African savanna has been observing an elephant herd for several years. They have noted that the current number of elephants is 500 and the annual population growth rate is 2%. They are keen to know the estimated number of elephants after 10 years. However, due to the uncertainty of wild nature, they want to consider a scenario where the growth rate falls to 1.5% and another scenario where it rises to 2.5%. Can you give the estimated number of elephants after 10 years in these three scenarios?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard1",
+  "en_bt": "What will be the estimated number of elephants after 10 years?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard2",
+  "en_bt": "The current number of elephants is 500"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard3",
+  "en_bt": "Assume the annual population growth rate is 2%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard4",
+  "en_bt": "Calculate assuming a scenario of 1.5% growth rate as well"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard5",
+  "en_bt": "Calculate for the scenario of 2.5% growth rate as well"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard6",
+  "en_bt": "Return all scenarios together so that the range of estimates can be obtained in the dashboard"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#question",
+  "en_bt": "What will be the predicted rate of evolution of the African elephant species over a period of 5000 years using the Darwin model, and how will this prediction change if the Lamarck model is used instead?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#shard1",
+  "en_bt": "What is the predicted rate of evolution of the African elephant species?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#shard2",
+  "en_bt": "Give the prediction for a period of 5000 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#shard3",
+  "en_bt": "Use the Darwin model for the prediction"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#shard4",
+  "en_bt": "Explain how this prediction may change"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#shard5",
+  "en_bt": "Include the prediction using the Lamarck model as well"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#question",
+  "en_bt": "What is the average temperature of New York in Fahrenheit over the last 7 days, and how does it compare with the average temperature of Los Angeles in Celsius for the same time?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard1",
+  "en_bt": "What is the average temperature of New York?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard2",
+  "en_bt": "Mention the last 7 days as the time limit"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard3",
+  "en_bt": "Give the temperature in Fahrenheit"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard4",
+  "en_bt": "Compare with the average temperature of Los Angeles"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard5",
+  "en_bt": "Ensure this is for the same 7-day period"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard6",
+  "en_bt": "Give the temperature of Los Angeles in Celsius"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard7",
+  "en_bt": "Give these together so that a single-unit temperature dashboard can be obtained"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#question",
+  "en_bt": "You have been given two data sets, the first set is [12, 15, 11, 14, 18, 19, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26] and the second set is [32, 35, 31, 34, 38, 39, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46]. Can you, using the 'create_histogram' function, create one for each data set, two histograms in total, each with 5 bins?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard1",
+  "en_bt": "Create two histograms"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard2",
+  "en_bt": "We are working with two data sets"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard3",
+  "en_bt": "The first data set is [12, 15, 11, 14, 18, 19, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard4",
+  "en_bt": "The second data set is [32, 35, 31, 34, 38, 39, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard5",
+  "en_bt": "Use the 'create_histogram' function to create the histograms"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard6",
+  "en_bt": "Ensure each histogram has 5 bins"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#question",
+  "en_bt": "You have four sets of numbers: the first set is [23, 45, 67, 89], the second set is [12, 34, 56, 78], the third set is [98, 76, 54, 32] and the fourth set is [87, 65, 43, 21]. Can you calculate the average of each set of numbers?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard1",
+  "en_bt": "Calculate the average of each set of numbers"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard2",
+  "en_bt": "The first set of numbers is [23, 45, 67, 89]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard3",
+  "en_bt": "The second set of numbers is [12, 34, 56, 78]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard4",
+  "en_bt": "The third set of numbers is [98, 76, 54, 32]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard5",
+  "en_bt": "The fourth set of numbers is [87, 65, 43, 21]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard6",
+  "en_bt": "Return all of these together so that they can be compared in a dashboard"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#question",
+  "en_bt": "Can you calculate the Body Mass Index (BMI) of four people for me? The first person's weight is 85 kilograms and height 175 centimeters, the second person's weight is 60 kilograms and height 160 centimeters, the third person's weight is 75 kilograms and height 180 centimeters, and the fourth person's weight is 90 kilograms and height 185 centimeters. All measurements are given in the metric system."
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard1",
+  "en_bt": "Calculate Body Mass Index (BMI)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard2",
+  "en_bt": "This is for four people"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard3",
+  "en_bt": "The first person's weight is 85 kilograms and height 175 centimeters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard4",
+  "en_bt": "The second person's weight is 60 kilograms and height 160 centimeters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard5",
+  "en_bt": "The third person's weight is 75 kilograms and height 180 centimeters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard6",
+  "en_bt": "The fourth person's weight is 90 kilograms and height 185 centimeters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#question",
+  "en_bt": "If I start the journey from New York and go to Los Angeles, then go from Los Angeles to Miami and finally come back from Miami to New York again, what is the total distance in kilometers?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard1",
+  "en_bt": "What is the total distance in kilometers?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard2",
+  "en_bt": "The journey will start from New York"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard3",
+  "en_bt": "Then go to Los Angeles"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard4",
+  "en_bt": "After that go from Los Angeles to Miami"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard5",
+  "en_bt": "Finally come back again from Miami to New York"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#question",
+  "en_bt": "You have four lists of numbers: [45, 12, 67, 21, 89], [34, 78, 12, 56, 90], [23, 45, 67, 89, 12] and [56, 78, 90, 12, 34]. Can you, using the 'array_sort' function, sort these lists in both ascending and descending order?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard1",
+  "en_bt": "How will I use the 'array_sort' function to sort numbers?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard2",
+  "en_bt": "The first list of numbers is [45, 12, 67, 21, 89]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard3",
+  "en_bt": "The second list of numbers is [34, 78, 12, 56, 90]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard4",
+  "en_bt": "The third list of numbers is [23, 45, 67, 89, 12]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard5",
+  "en_bt": "The fourth list of numbers is [56, 78, 90, 12, 34]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard6",
+  "en_bt": "Can you help me sort these in ascending order?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard7",
+  "en_bt": "Can you add the descending order too for these four?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#question",
+  "en_bt": "John, whose weight is 85 kilograms and height 1.8 meters, and his friend Sarah, whose weight is 60 kilograms and height 1.65 meters, are arguing about their health. To settle the argument, they decide to calculate their Body Mass Index (BMI). Later they meet their friend Mike, whose weight is 75 kilograms and height 1.7 meters, and they decide to calculate his BMI too. Can you help calculate their BMI?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard1",
+  "en_bt": "Calculate the BMI of John, who weighs 85 kilograms"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard2",
+  "en_bt": "John's height is 1.8 meters, take his height as that"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard3",
+  "en_bt": "Then calculate the BMI of Sarah, who weighs 60 kilograms"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard4",
+  "en_bt": "Sarah's height is 1.65 meters, take her height as that"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard5",
+  "en_bt": "Finally calculate the BMI of Mike, who weighs 75 kilograms"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard6",
+  "en_bt": "Mike's height is 1.7 meters, take his height as that"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard7",
+  "en_bt": "Return the BMI of John, Sarah and Mike together"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#question",
+  "en_bt": "Can you, using the 'employee.fetch_data' function, fetch the 'Personal Info', 'Job History', 'Payroll' and 'Attendance' data fields of an employee with unique ID 12345 of the company named 'Tech Solutions'? After that, can you do the same process again for another employee with unique ID 67890 of the same company?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard1",
+  "en_bt": "Help me find the information of several employees"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard2",
+  "en_bt": "Fetch the data fields 'Personal Info', 'Job History', 'Payroll' and 'Attendance'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard3",
+  "en_bt": "Fetch the data of an employee with unique ID 12345"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard4",
+  "en_bt": "Take this data from the company 'Tech Solutions'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard5",
+  "en_bt": "Repeat the process for an employee with ID 67890"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard6",
+  "en_bt": "Use the same company 'Tech Solutions' for the second employee too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#question",
+  "en_bt": "Can you, using the 'update_user_info' function, update the name and email of a customer with user ID 12345 in the 'CustomerInfo' database to \"John\" and \"example@.com\" respectively, then do the same process for another customer with user ID 67890 and change their name and email to the same values as well?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard1",
+  "en_bt": "Use the 'update_user_info' function"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard2",
+  "en_bt": "Work within the 'CustomerInfo' database"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard3",
+  "en_bt": "Update the name of the customer with user ID 12345 to 'John'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard4",
+  "en_bt": "Update the email of the customer with user ID 12345 to 'example@.com'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard5",
+  "en_bt": "Repeat the process for user ID 67890"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard6",
+  "en_bt": "Change their name and email to 'John' and 'example@.com' as well"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard7",
+  "en_bt": "Return all operations together so that they can be run at once"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#question",
+  "en_bt": "You are planning to make three triangular gardens in your backyard. The base of the first garden is 10 meters and height 5 meters, the base of the second garden is 15 meters and height 7 meters, and the base of the third garden is 20 meters and height 10 meters. What is the total area of the three gardens?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard1",
+  "en_bt": "What is the total area of the three gardens?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard2",
+  "en_bt": "I am planning to make three triangular gardens in my backyard"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard3",
+  "en_bt": "The base of the first garden is 10 meters and height 5 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard4",
+  "en_bt": "The base of the second garden is 15 meters and height 7 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard5",
+  "en_bt": "The base of the third garden is 20 meters and height 10 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#question",
+  "en_bt": "If you calculate the factorial of 5, the factorial of 3, then the factorial of 4 and finally the factorial of 2, what will the result be?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#shard1",
+  "en_bt": "What is the factorial of 5?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#shard2",
+  "en_bt": "Now calculate the factorial of 3"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#shard3",
+  "en_bt": "Then calculate the factorial of 4"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#shard4",
+  "en_bt": "Finally calculate the factorial of 2"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#shard5",
+  "en_bt": "Return all of these together"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#question",
+  "en_bt": "What is the angle between the hour hand and the minute hand of the clock at 3:15, rounded to 2 places after the decimal, and how does it compare with the angle at 8:20 and 11:50, both rounded to 2 places after the decimal?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard1",
+  "en_bt": "What is the angle between the hour hand and the minute hand at 3:15?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard2",
+  "en_bt": "Which one: round to 2 places after the decimal"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard3",
+  "en_bt": "Also find the angle between the hour hand and the minute hand at 8:20"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard4",
+  "en_bt": "Besides that, calculate the angle at 11:50"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard5",
+  "en_bt": "Ensure all angles are rounded to 2 places after the decimal"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#question",
+  "en_bt": "Can you plot two sine waves for me? The first one's frequency will be 5 Hz, starting from 0 radians and ending at 10 radians, amplitude 2 and phase shift 1 radian. The second one's frequency will be 10 Hz, starting from 0 radians and ending at 20 radians, amplitude 3 and phase shift 2 radians."
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard1",
+  "en_bt": "Plot two sine waves"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard2",
+  "en_bt": "Set the frequency of the first sine wave to 5 Hz"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard3",
+  "en_bt": "Start the first wave from 0 radians and end it at 10 radians"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard4",
+  "en_bt": "Set the amplitude of the first wave to 2 and the phase shift to 1 radian"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard5",
+  "en_bt": "Set the frequency of the second sine wave to 10 Hz"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard6",
+  "en_bt": "Start the second wave from 0 radians and end it at 20 radians, and set its amplitude to 3 and phase shift to 2 radians"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#question",
+  "en_bt": "Can you calculate how much time it will take light to reach a newly discovered exoplanet 4.22 light-years from Earth? Then how much time will it take to go from there to another exoplanet 6.1 light-years from the first one? And finally how much time will it take to come back to Earth, 5.88 light-years from the second exoplanet? Assume the speed of light in vacuum is 299792458 m/s."
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard1",
+  "en_bt": "How much time does it take to travel by light?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard2",
+  "en_bt": "First calculate the travel time of light to a newly discovered exoplanet 4.22 light-years from Earth"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard3",
+  "en_bt": "Then calculate the time to go to another exoplanet located 6.1 light-years from the first one"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard4",
+  "en_bt": "Finally determine how much time it will take for light to come back to Earth, 5.88 light-years from the second exoplanet"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard5",
+  "en_bt": "Use the speed of light in vacuum, 299,792,458 m/s, for the calculation"
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#question",
+  "en_bt": "What is the distance in miles between the celestial objects Mars and Venus and then between Mars and Jupiter, since the 'calculate_distance' function needs the names of two celestial objects and a unit of measurement?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#shard1",
+  "en_bt": "What is the distance in miles?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#shard2",
+  "en_bt": "Start with the distance between Mars and Venus."
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#shard3",
+  "en_bt": "Then calculate the distance between Mars and Jupiter."
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#shard4",
+  "en_bt": "Do all this in one go"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#question",
+  "en_bt": "Can you help me calculate the total area of three separate triangles? The base of the first triangle is 15 meters and height 20 meters. The base of the second triangle is 25 feet and height 30 feet. And the base of the third triangle is 35 inches and height 40 inches. I want the area of each triangle in its own unit."
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard1",
+  "en_bt": "Help me calculate the total area of three triangles"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard2",
+  "en_bt": "The base of the first triangle is 15 meters and height 20 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard3",
+  "en_bt": "The base of the second triangle is 25 feet and height 30 feet"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard4",
+  "en_bt": "The base of the third triangle is 35 inches and height 40 inches"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard5",
+  "en_bt": "Calculate the area of each triangle in its own respective unit"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#question",
+  "en_bt": "You have been assigned the task of training a Random Forest classifier on two different datasets named 'dataset1' and 'dataset2'. For the first run, you have been told to set the maximum depth of the forest's trees to 10 and the number of trees to 100. For the second run, you have been told to set the maximum depth to 20 and the number of trees to 200. How will you run the 'train_random_forest_classifier' function to accomplish this task?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard1",
+  "en_bt": "I need to train a Random Forest classifier"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard2",
+  "en_bt": "Use 'dataset1' for the first run"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard3",
+  "en_bt": "For the first run, set the maximum depth of the trees to 10 and the number of trees to 100"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard4",
+  "en_bt": "Use 'dataset2' for the second run"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard5",
+  "en_bt": "For the second run, set the maximum depth of the trees to 20 and the number of trees to 200"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard6",
+  "en_bt": "Use more than one 'train_random_forest_classifier' function to do these operations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#question",
+  "en_bt": "Can you calculate the Body Mass Index (BMI) of four people for me? The first person's weight is 75 kilograms and height 180 centimeters, the second person's weight is 60 kilograms and height 165 centimeters, the third person's weight is 80 kilograms and height 175 centimeters, and the fourth person's weight is 90 kilograms and height 185 centimeters. Please use the metric system in all calculations."
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard1",
+  "en_bt": "Calculate BMI"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard2",
+  "en_bt": "This is for four people"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard3",
+  "en_bt": "The first person's weight is 75 kg and height 180 cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard4",
+  "en_bt": "The second person's weight is 60 kg and height 165 cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard5",
+  "en_bt": "The third person's weight is 80 kg and height 175 cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard6",
+  "en_bt": "The fourth person's weight is 90 kg and height 185 cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard7",
+  "en_bt": "Use the metric system for these calculations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#question",
+  "en_bt": "You have been given a dataset rich in various variables, including 'Age', 'Income', 'Education', 'Gender', 'Marital Status' and 'Spending Score'. You want to predict 'Spending Score' based on the other variables. Can you, using the 'run_linear_regression' function, taking 'Age', 'Income' and 'Education' as predictor variables and 'Spending Score' as the target variable, create a linear regression model without applying standardization on the predictors? Then can you run the same function again, but this time applying standardization on the predictors?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard1",
+  "en_bt": "I have a dataset with various variables"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard2",
+  "en_bt": "The dataset has variables like 'Age', 'Income', 'Education', 'Gender', 'Marital Status' and 'Spending Score'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard3",
+  "en_bt": "Use the 'run_linear_regression' function to create the model"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard4",
+  "en_bt": "Use 'Age', 'Income' and 'Education' as the predictor variables of the model"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard5",
+  "en_bt": "In the model 'Spending Score' will be the target variable"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard6",
+  "en_bt": "First run the model without applying standardization on the predictors, then run it applying standardization"
+ }
+]

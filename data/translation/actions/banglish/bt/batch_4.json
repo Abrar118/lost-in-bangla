@@ -1,0 +1,678 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_156#question",
+  "en_bt": "You have been given a dataset named \"data_random_forest\" in dataframe form, and you want to train a Random Forest model on this data. You decided to change the number of trees in the forest and the maximum depth of the trees separately, so that you can see what effect these parameters have on the model's performance.\n\nFirst you trained a model with 100 trees and maximum depth 10. Then you trained another model with 200 trees and maximum depth 20. After that you trained a third model with 300 trees and maximum depth 30. Finally you trained a fourth model with 400 trees and maximum depth 40.\n\nCan you run the 'random_forest.train' function four times with these separate parameters and compare the performance of the four models?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard1",
+  "en_bt": "Train a Random Forest model"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard2",
+  "en_bt": "Use the dataset 'data_random_forest' given in dataframe form"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard3",
+  "en_bt": "Try changing the number of trees for the forest, repeatedly"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard4",
+  "en_bt": "Change the maximum depth of the trees and see"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard5",
+  "en_bt": "Train four models with these specified parameters: 100 trees and depth 10, then 200 trees and depth 20, 300 trees and depth 30, and finally 400 trees and depth 40"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard6",
+  "en_bt": "Compare how the performance of the four models differs"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#question",
+  "en_bt": "Can you use the 'predict_house_price' function to compare the estimated prices of four separate houses? The first house is in New York, with 3 bedrooms, 2 bathrooms and an area of 1500 square feet. The second house is in Los Angeles, with 4 bedrooms, 3 bathrooms and an area of 2000 square feet. The third house is in Chicago, with 2 bedrooms, 1 bathroom and an area of 1200 square feet. The fourth house is in Miami, with 3 bedrooms, 2 bathrooms and an area of 1800 square feet."
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard1",
+  "en_bt": "Use the 'predict_house_price' function"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard2",
+  "en_bt": "Compare the estimated prices of four houses"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard3",
+  "en_bt": "The first house is in New York, 3 bedrooms, 2 bathrooms and 1500 square feet"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard4",
+  "en_bt": "The second house is in Los Angeles, 4 bedrooms, 3 bathrooms and 2000 square feet"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard5",
+  "en_bt": "The third house is in Chicago, 2 bedrooms, 1 bathroom and 1200 square feet"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard6",
+  "en_bt": "The fourth house is in Miami, 3 bedrooms, 2 bathrooms and 1800 square feet"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard7",
+  "en_bt": "Return all of these in one response for a single integrated dashboard"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#question",
+  "en_bt": "In a basketball game, a player's probability of making a shot successfully is 60%. In a particular match the player takes 10 shots. What is the probability that exactly 6 shots are successful? Now think of a different situation, where the player's success rate drops to 50% but the number of shots remains the same. In this situation, what is the probability that exactly 6 shots are successful? Finally, think of a third situation, where the success rate stays at 50% but the number of shots increases to 15. In this third situation, what is the probability that exactly 6 shots are successful?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard1",
+  "en_bt": "What is the probability for a player with a 60% success rate in basketball?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard2",
+  "en_bt": "The player takes 10 shots in the game"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard3",
+  "en_bt": "Calculate the probability that the player makes exactly 6 successful shots"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard4",
+  "en_bt": "Now suppose the player's success rate dropped to 50%, but the number of shots stayed at 10"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard5",
+  "en_bt": "Finally, suppose a situation where the success rate is 50%, but the number of shots increases to 15"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard6",
+  "en_bt": "Calculate the probability of exactly 6 successful shots in all three situations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#question",
+  "en_bt": "You are a data analyst, and you have been given two 2x2 contingency tables with the results of a survey done in two separate cities. The first table is [45, 55, 35, 65] and the second table is [30, 70, 50, 50]. To find out whether there is a notable relationship among the variables of each city, you have been asked to do a Chi-Squared test for independence on both tables. Use a significance level of 0.05 in both tests. Looking at the results of the Chi-Squared tests, can you say whether there is a notable relationship in each city?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard1",
+  "en_bt": "Do a Chi-Squared test for independence on two contingency tables"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard2",
+  "en_bt": "There are two 2x2 contingency tables in the data"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard3",
+  "en_bt": "The values of the first table are: [45, 55, 35, 65]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard4",
+  "en_bt": "The values of the second table are: [30, 70, 50, 50]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard5",
+  "en_bt": "Use a significance level of 0.05 for the tests"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard6",
+  "en_bt": "Looking at the results, check whether there is a notable relationship in each city"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#question",
+  "en_bt": "Can you please do a statistical t-test to see whether the means of two independent datasets are statistically different? The integers of the first dataset, Dataset A, are: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35. The integers of the second dataset, Dataset B, are: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36. Please do the test twice, once at a 0.05 significance level and once at a 0.01 significance level."
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard1",
+  "en_bt": "Do a statistical t-test"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard2",
+  "en_bt": "Check whether the means of two independent datasets are statistically different"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard3",
+  "en_bt": "Use dataset A with these values: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard4",
+  "en_bt": "Use dataset B with these values: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard5",
+  "en_bt": "Run the test at the 0.05 significance level"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard6",
+  "en_bt": "Run the test again at the 0.01 significance level"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#question",
+  "en_bt": "If we use the dataset at the address \"/user/home/datasets/finance.csv\", where 'income', 'age' and 'education' are independent variables and 'credit_score' is the dependent variable, and then repeat the same process taking 'income', 'age' and 'credit_score' as independent variables and 'education' as the dependent variable, what will be the coefficient of determination (R squared) of the regression model?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard1",
+  "en_bt": "What is the R squared of a regression model?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard2",
+  "en_bt": "Use the dataset at the address '/user/home/datasets/finance.csv'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard3",
+  "en_bt": "Use 'income', 'age' and 'education' as independent variables"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard4",
+  "en_bt": "Take 'credit_score' as the dependent variable"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard5",
+  "en_bt": "Repeat the process with 'income', 'age' and 'credit_score' as independent variables"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard6",
+  "en_bt": "Take 'education' as the dependent variable the second time, and return the results of both"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#question",
+  "en_bt": "Can you help calculate the quarterly dividend per share for my company? We have just paid a total dividend of $5,000,000 and currently we have 2,000,000 outstanding shares. And I am also thinking of a situation where we could increase the total payment to $6,000,000 keeping the number of outstanding shares the same. In that case, what will the quarterly dividend per share be? And if we keep the total payment at $6,000,000 and also increase the number of outstanding shares to 2,500,000, then what will it be?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard1",
+  "en_bt": "Calculate the quarterly dividend per share for my company"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard2",
+  "en_bt": "The company has paid a total dividend of $5,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard3",
+  "en_bt": "Currently there are 2,000,000 outstanding shares"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard4",
+  "en_bt": "Also calculate, if the total payment increases to $6,000,000 keeping the number of shares the same, what will the dividend per share be?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard5",
+  "en_bt": "And calculate, if the total payment stays at $6,000,000 and the outstanding shares increase to 2,500,000, how will the dividend per share change?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard6",
+  "en_bt": "Return the three situations to me together"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#question",
+  "en_bt": "Can you help me calculate the discounted cash flow of a bond? I have a bond whose annual coupon payment is $50, term 5 years and discount rate 5%. Also, the face value of the bond is $1000. I want to know the discounted cash flow of this bond. After that I want to compare it with another bond, whose annual coupon payment is $60, term 7 years and discount rate 4%, and the face value is the same $1000. Can you calculate the discounted cash flow of this second bond as well?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard1",
+  "en_bt": "Calculate the discounted cash flow of a bond"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard2",
+  "en_bt": "The bond's annual coupon payment is $50"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard3",
+  "en_bt": "The bond's term is 5 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard4",
+  "en_bt": "Use a 5% discount rate for the calculation"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard5",
+  "en_bt": "The bond's face value is $1000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard6",
+  "en_bt": "Then add the result of another bond"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard7",
+  "en_bt": "The second bond's annual coupon payment is $60"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard8",
+  "en_bt": "The second bond's term is 7 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard9",
+  "en_bt": "Use a 4% discount rate for the second bond"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard10",
+  "en_bt": "The second bond also has the same face value of $1000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#question",
+  "en_bt": "Can you help calculate the compound interest on my savings? I initially invested $5000 as principal. The bank is giving an annual interest rate of 2.5% (0.025 in decimal). I am planning to keep the money in the bank for 10 years. And the interest compounds quarterly, that is, it compounds 4 times a year. Can you calculate the compound interest for the first 2 years, then the next 3 years, and finally the remaining 5 years?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard1",
+  "en_bt": "Help me calculate compound interest"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard2",
+  "en_bt": "Principal $5000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard3",
+  "en_bt": "The annual interest rate is 2.5%, that is 0.025 in decimal"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard4",
+  "en_bt": "The interest compounds 4 times a year"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard5",
+  "en_bt": "Calculate the compound interest for the first 2 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard6",
+  "en_bt": "Then calculate for the next 3 years, and finally for the remaining 5 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#question",
+  "en_bt": "Can you calculate the return on equity of two companies? The first company's net income is $1,000,000, shareholders' equity $5,000,000, and they have paid a dividend of $200,000. The second company's net income is $2,000,000, shareholders' equity $10,000,000, but they have not paid any dividend."
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard1",
+  "en_bt": "Calculate the return on equity"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard2",
+  "en_bt": "This calculation is for two companies"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard3",
+  "en_bt": "The first company's net income is $1,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard4",
+  "en_bt": "The first company's shareholders' equity is $5,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard5",
+  "en_bt": "The first company has paid a dividend of $200,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard6",
+  "en_bt": "The second company's net income is $2,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard7",
+  "en_bt": "The second company's shareholders' equity is $10,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard8",
+  "en_bt": "The second company has not paid any dividend"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard9",
+  "en_bt": "Return both calculations in one response"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#question",
+  "en_bt": "Suppose you have two separate investment opportunities. The first one has a current value of $5000, an annual interest rate of 5%, and you are planning to hold it for 10 years. The second one has a current value of $7000, an annual interest rate of 4%, and you are planning to hold it for 15 years. In both investments the interest compounds annually. Can you use the finance.predict_future_value function to calculate the future values of the two investments?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard1",
+  "en_bt": "Calculate the future values of both investments"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard2",
+  "en_bt": "There are two separate investment opportunities to evaluate"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard3",
+  "en_bt": "The first investment's current value is $5000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard4",
+  "en_bt": "Its annual interest rate is 5%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard5",
+  "en_bt": "I am planning to hold the first investment for 10 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard6",
+  "en_bt": "The second investment's current value is $7000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard7",
+  "en_bt": "Its annual interest rate is 4%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard8",
+  "en_bt": "I am planning to hold the second investment for 15 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard9",
+  "en_bt": "In both investments the interest compounds once a year"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard10",
+  "en_bt": "Let the finance.predict_future_value function be used for this calculation"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#question",
+  "en_bt": "Can you please calculate the future values of my investments? I have invested $5000 in Apple Inc. (AAPL) and expect an annual return of 7% over the next 5 years. I have also invested $8000 in Microsoft Corporation (MSFT), where the annual expected return over the next 7 years is 6%. Finally, I have invested $10000 in Amazon.com, Inc. (AMZN), where I expect an annual return of 8% over the next 10 years."
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard1",
+  "en_bt": "Calculate the future values of my investments"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard2",
+  "en_bt": "Assume $5000 invested in Apple Inc. (AAPL), with an annual return of 7% over 5 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard3",
+  "en_bt": "Also assume $8000 invested in Microsoft Corporation (MSFT), with an annual return of 6% over 7 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard4",
+  "en_bt": "Finally, assume $10000 invested in Amazon.com, Inc. (AMZN), with an annual return of 8% over 10 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#question",
+  "en_bt": "John invested $5000 in a mutual fund 5 years ago. Today the value of his investment has increased to $7000. He wants to compare it with another investment of his, where he invested $8000 3 years ago and now its value is $12000. Can you help John calculate the compound annual growth rate (CAGR) of both of these investments?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard1",
+  "en_bt": "Calculate the CAGR of these investments"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard2",
+  "en_bt": "The first investment started with $5000 in a mutual fund"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard3",
+  "en_bt": "This first investment was made 5 years ago"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard4",
+  "en_bt": "The value of the first investment has increased to $7000 today"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard5",
+  "en_bt": "He made the second investment 3 years ago with $8000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard6",
+  "en_bt": "The value of the second investment has now increased to $12000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#question",
+  "en_bt": "What is the current price per ounce of gold, silver, platinum and palladium?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard1",
+  "en_bt": "What is the current price per ounce of gold?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard2",
+  "en_bt": "And what is the current price per ounce of silver?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard3",
+  "en_bt": "Can you tell the current price per ounce of platinum too?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard4",
+  "en_bt": "Finally, add the current price per ounce of palladium."
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#question",
+  "en_bt": "What were the 'Open', 'Close', 'High' and 'Low' of the stock prices of Microsoft and Apple over the last 30 days?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard1",
+  "en_bt": "The stock price of Microsoft and Apple"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard2",
+  "en_bt": "Show the 'Open' of the stock price"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard3",
+  "en_bt": "Keep the 'Close' of the stock price too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard4",
+  "en_bt": "Add the 'High' of the stock price in the result"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard5",
+  "en_bt": "Do not forget the 'Low' of the stock price"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard6",
+  "en_bt": "Keep the result limited to the last 30 days"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#question",
+  "en_bt": "John is planning to invest in a mutual fund. He is considering two situations. In the first situation he will initially invest $5000, the annual rate of return is 7%, and he will not deposit any additional money. In the second situation he will initially invest $3000, the annual rate of return is 6%, and he will regularly deposit an additional $200 every year. He wants to compare the future value of his investment after 10 years in the two situations. Can you help him calculate the future value of his investment in both situations?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard1",
+  "en_bt": "Compare the future value of the investment after 10 years in two situations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard2",
+  "en_bt": "John is investing in a mutual fund, so consider this scenario"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard3",
+  "en_bt": "In the first situation assume an initial investment of $5000, annual return 7%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard4",
+  "en_bt": "In the first situation there is no additional deposit"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard5",
+  "en_bt": "In the second situation the initial investment is $3000, annual return 6%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard6",
+  "en_bt": "In the second situation add an additional $200 deposit every year"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard7",
+  "en_bt": "Show the two situations side by side"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#question",
+  "en_bt": "Can you help find the roots of two separate quadratic equations? The first equation is 3x^2 + 7x + 2 = 0, where 'a' is the coefficient of x^2 (3), 'b' is the coefficient of x (7), and 'c' is the constant term (2). The second equation is 5x^2 - 4x + 1 = 0, where 'a' is the coefficient of x^2 (5), 'b' is the coefficient of x (-4), and 'c' is the constant term (1)."
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard1",
+  "en_bt": "Find the roots of two quadratic equations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard2",
+  "en_bt": "The first equation is 3x^2 + 7x + 2 = 0"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard3",
+  "en_bt": "In the first equation 'a' is 3"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard4",
+  "en_bt": "In the first equation 'b' is 7"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard5",
+  "en_bt": "In the first equation 'c' is 2"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard6",
+  "en_bt": "The second equation is 5x^2 - 4x + 1 = 0"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard7",
+  "en_bt": "In the second equation 'a' is 5"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard8",
+  "en_bt": "In the second equation 'b' is -4"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard9",
+  "en_bt": "In the second equation 'c' is 1"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#question",
+  "en_bt": "In the Midwest region of the United States, if I switch to solar energy for 12 months and to wind energy for 8 months, what will the potential savings in greenhouse gas emissions be?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard1",
+  "en_bt": "What are the potential savings in greenhouse gas emissions?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard2",
+  "en_bt": "Calculate the switch to solar energy for 12 months"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard3",
+  "en_bt": "Add the switch to wind energy for 8 months as well"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard4",
+  "en_bt": "Focus especially on the Midwest region of the United States"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#question",
+  "en_bt": "What is the air quality data of New York City for today, yesterday and the day before yesterday, along with additional data like PM2.5, PM10, ozone levels and sources of pollution? Today is 5 May, 2023"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard1",
+  "en_bt": "Show me the air quality data"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard2",
+  "en_bt": "Focus on New York City"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard3",
+  "en_bt": "Get the data for today, yesterday and the day before yesterday"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard4",
+  "en_bt": "Add PM2.5, PM10, ozone levels and sources of pollution"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard5",
+  "en_bt": "Keep in mind today is 5 May, 2023"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#question",
+  "en_bt": "Can you bring the latest news on \"climate change\" and \"artificial intelligence\", 5 articles for each, and especially for the \"Europe\" region?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard1",
+  "en_bt": "Bring the latest news about climate change"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard2",
+  "en_bt": "Bring the latest news about artificial intelligence too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard3",
+  "en_bt": "Limit the results to 5 articles for each topic"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard4",
+  "en_bt": "Make sure the news is especially from the Europe region"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard5",
+  "en_bt": "Combine all of this into a single news feed"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#question",
+  "en_bt": "Can you bring additional information like director, actors, awards etc. of the movie \"Inception\" and also of the movie \"The Dark Knight\" at the same time?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard1",
+  "en_bt": "Bring the details of the movie 'Inception'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard2",
+  "en_bt": "Add the details of the director"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard3",
+  "en_bt": "Add information about the cast"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard4",
+  "en_bt": "Add information about the awards"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard5",
+  "en_bt": "Add the details of the movie 'The Dark Knight' too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#question",
+  "en_bt": "Can you use the lawsuit_search function to find all cases related to \"Google\" from \"Santa Clara\" county, and then do the same for \"Facebook\" for \"San Mateo\" county, both in the state of California?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard1",
+  "en_bt": "Use the lawsuit_search function"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard2",
+  "en_bt": "First search for all cases related to 'Google'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard3",
+  "en_bt": "Limit the Google search to cases in 'Santa Clara' county"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard4",
+  "en_bt": "Make sure the cases are of the state of California"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard5",
+  "en_bt": "Then search for cases related to 'Facebook' too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard6",
+  "en_bt": "Limit the Facebook search to 'San Mateo' county"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#question",
+  "en_bt": "If I want to keep both temperature and humidity in the result, what are the current temperature and humidity in New York, Los Angeles, London and Tokyo?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard1",
+  "en_bt": "What is the current temperature?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard2",
+  "en_bt": "Add the current humidity too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard3",
+  "en_bt": "Bring this data for New York"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard4",
+  "en_bt": "Keep Los Angeles in the result too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard5",
+  "en_bt": "Add London to the query"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard6",
+  "en_bt": "And finally keep Tokyo in the result too"
+ },
+ {
+  "id": "instruction#system",
+  "en_bt": "You are an expert in composing functions. You will be given a question and a set of some possible functions. Based on the question, you will need to make one or more function/tool calls to achieve the purpose.\nIf none of the functions can be used, mention that. If the given question lacks the parameters required for the function, mention that too.\nIn your response, you will return only the function calls.\n\nIf you decide to call any function, you must give it in the format [func_name1(params_name1=params_value1, params_name2=params_value2...), func_name2(params)].\nNo other text may be kept in the response.\n\nBelow, a list of functions is given in JSON format, which you can call."
+ }
+]

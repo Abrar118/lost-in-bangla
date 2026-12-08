@@ -1,0 +1,1794 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_1#question",
+  "type": "term",
+  "english_kept": "Tesla; square meters",
+  "bangla_term": "টেসলা; বর্গমিটার",
+  "problem": "Standard Bangla unit names",
+  "fix": "5 টেসলা চৌম্বকক্ষেত্র, 2 বর্গমিটার ক্ষেত্রফল এবং 4 সেকেন্ড সময়ের পরিবর্তনের জন্য আবিষ্ট তড়িৎচালক বল হিসাব করুন, তারপর সময়ের পরিবর্তন 10 সেকেন্ড ধরে আবার হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard2",
+  "type": "term",
+  "english_kept": "Tesla",
+  "bangla_term": "টেসলা",
+  "problem": "Standard Bangla unit name",
+  "fix": "5 টেসলা চৌম্বকক্ষেত্র ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard3",
+  "type": "term",
+  "english_kept": "square meters",
+  "bangla_term": "বর্গমিটার",
+  "problem": "Standard Bangla area unit",
+  "fix": "ক্ষেত্রফল ধরুন 2 বর্গমিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#question",
+  "type": "term",
+  "english_kept": "copper; aluminum; 5m; 0.01m²",
+  "bangla_term": "তামা; অ্যালুমিনিয়াম; মিটার; বর্গমিটার",
+  "problem": "Common metal names and units have standard Bangla",
+  "fix": "তামা ও অ্যালুমিনিয়ামের আপেক্ষিক রোধ ব্যবহার করে 5 মিটার দৈর্ঘ্য ও 0.01 বর্গমিটার প্রস্থচ্ছেদের ক্ষেত্রফলবিশিষ্ট একটি তারের রোধ হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard2",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "Standard Bangla unit",
+  "fix": "তারটির দৈর্ঘ্য 5 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard3",
+  "type": "term",
+  "english_kept": "square meters",
+  "bangla_term": "বর্গমিটার",
+  "problem": "Standard Bangla area unit",
+  "fix": "এর প্রস্থচ্ছেদের ক্ষেত্রফল 0.01 বর্গমিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard4",
+  "type": "term",
+  "english_kept": "copper",
+  "bangla_term": "তামা",
+  "problem": "Common metal name",
+  "fix": "হিসাবের জন্য তামার আপেক্ষিক রোধ ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard5",
+  "type": "term",
+  "english_kept": "aluminum",
+  "bangla_term": "অ্যালুমিনিয়াম",
+  "problem": "Common metal name",
+  "fix": "এবং অ্যালুমিনিয়ামের আপেক্ষিক রোধ ব্যবহার করেও হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#question",
+  "type": "term",
+  "english_kept": "feet; kg",
+  "bangla_term": "ফুট; কেজি",
+  "problem": "Standard Bangla units",
+  "fix": "6 ফুট লম্বা এবং 80 কেজি ওজনের একজন ব্যক্তির বডি মাস ইনডেক্স হিসাব করুন, এবং 5.6 ফুট লম্বা ও 60 কেজি ওজনের আরেকজন ব্যক্তিরও।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard2",
+  "type": "term",
+  "english_kept": "feet",
+  "bangla_term": "ফুট",
+  "problem": "Standard Bangla unit",
+  "fix": "প্রথম ব্যক্তি 6 ফুট লম্বা"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard3",
+  "type": "term",
+  "english_kept": "kg",
+  "bangla_term": "কেজি",
+  "problem": "Standard Bangla unit",
+  "fix": "প্রথম ব্যক্তির ওজন 80 কেজি"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard4",
+  "type": "term",
+  "english_kept": "feet",
+  "bangla_term": "ফুট",
+  "problem": "Standard Bangla unit",
+  "fix": "দ্বিতীয় ব্যক্তি 5.6 ফুট লম্বা"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard5",
+  "type": "term",
+  "english_kept": "kg",
+  "bangla_term": "কেজি",
+  "problem": "Standard Bangla unit",
+  "fix": "দ্বিতীয় ব্যক্তির ওজন 60 কেজি"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#question",
+  "type": "term",
+  "english_kept": "state; USA",
+  "bangla_term": "রাজ্য; যুক্তরাষ্ট্র",
+  "problem": "Common nouns/country name with standard Bangla",
+  "fix": "US Census Database থেকে New York City, NY এবং Los Angeles, CA-এর জনসংখ্যা আনুন, এবং Alaska রাজ্য ও যুক্তরাষ্ট্রের জনসংখ্যার তথ্যও নিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard3",
+  "type": "term",
+  "english_kept": "state",
+  "bangla_term": "রাজ্য",
+  "problem": "Common noun with standard Bangla",
+  "fix": "Alaska রাজ্যের জনসংখ্যার তথ্য বের করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard4",
+  "type": "term",
+  "english_kept": "USA",
+  "bangla_term": "যুক্তরাষ্ট্র",
+  "problem": "Country name has standard Bangla",
+  "fix": "পুরো যুক্তরাষ্ট্রের জনসংখ্যার তথ্যও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#question",
+  "type": "term",
+  "english_kept": "price; volume",
+  "bangla_term": "দাম; লেনদেনের পরিমাণ",
+  "problem": "Everyday finance words have standard Bangla",
+  "fix": "New York Stock Exchange-এ Apple Inc., Google LLC. এবং Microsoft Corporation-এর সর্বশেষ ক্লোজিং দাম এবং লেনদেনের পরিমাণ আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard1",
+  "type": "term",
+  "english_kept": "price",
+  "bangla_term": "দাম",
+  "problem": "Everyday word",
+  "fix": "সর্বশেষ ক্লোজিং দাম আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard2",
+  "type": "term",
+  "english_kept": "volume",
+  "bangla_term": "লেনদেনের পরিমাণ",
+  "problem": "Standard Bangla for trading volume",
+  "fix": "সর্বশেষ লেনদেনের পরিমাণও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#question",
+  "type": "phrasing",
+  "english_kept": "",
+  "bangla_term": "",
+  "problem": "\"1,5\" with no space reads as the decimal 1.5; it is two values (1 and 5)",
+  "fix": "বছরে 5% সুদের হারে $1000 বিনিয়োগের ভবিষ্যৎ মূল্য 1, 5 এবং 10 বছরের জন্য হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#question",
+  "type": "phrasing",
+  "english_kept": "",
+  "bangla_term": "",
+  "problem": "\"প্রদানকারী স্বামী/স্ত্রীকে প্রাপক স্বামী/স্ত্রীকে\" repeats the object marker and can be misread; the payer pays the recipient",
+  "fix": "অনুগ্রহ করে California-তে প্রদানকারী স্বামী/স্ত্রীর মাসিক মোট আয় $10,000 এবং প্রাপক স্বামী/স্ত্রীর মাসিক মোট আয় $3,000 হলে, আগামী 10 বছর ও 20 বছরের জন্য প্রদানকারী স্বামী/স্ত্রীকে প্রাপক স্বামী/স্ত্রীর জন্য কত খোরপোশ দিতে হবে তা হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#question",
+  "type": "term",
+  "english_kept": "kilometers",
+  "bangla_term": "কিলোমিটার",
+  "problem": "Standard Bangla unit",
+  "fix": "Berkeley-র আশেপাশে 10 কিলোমিটারের মধ্যে পিকনিক টেবিল ও পাবলিক টয়লেট আছে এমন একটি প্রকৃতি সংরক্ষণ এলাকা খুঁজে দিন, এবং Tokyo-র আশেপাশে 5 কিলোমিটারের মধ্যে খেলার মাঠ ও বাইকিং ট্রেইল আছে এমন একটিও।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard2",
+  "type": "term",
+  "english_kept": "kilometers",
+  "bangla_term": "কিলোমিটার",
+  "problem": "Standard Bangla unit",
+  "fix": "নিশ্চিত করুন সংরক্ষণ এলাকাটি 10 কিলোমিটারের মধ্যে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard5",
+  "type": "term",
+  "english_kept": "kilometers",
+  "bangla_term": "কিলোমিটার",
+  "problem": "Standard Bangla unit",
+  "fix": "Tokyo-র আশেপাশে 5 কিলোমিটারের মধ্যেও একটি খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#question",
+  "type": "term",
+  "english_kept": "May 3rd; May 18th",
+  "bangla_term": "মে",
+  "problem": "English month names and ordinals; Bangla uses 3 মে",
+  "fix": "San Francisco থেকে Tokyo-তে 3 মে 2022 তারিখে একটি ফ্লাইট এবং Tokyo থেকে Sydney-তে 18 মে 2022 তারিখে আরেকটি ফ্লাইট বুক করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard2",
+  "type": "term",
+  "english_kept": "May 3rd",
+  "bangla_term": "মে",
+  "problem": "English month name and ordinal",
+  "fix": "এই ফ্লাইটের যাত্রার তারিখ 3 মে, 2022 করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard4",
+  "type": "term",
+  "english_kept": "May 18th",
+  "bangla_term": "মে",
+  "problem": "English month name and ordinal",
+  "fix": "দ্বিতীয় ফ্লাইটের যাত্রার তারিখ 18 মে, 2022 করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#question",
+  "type": "term",
+  "english_kept": "United States; president; vice president",
+  "bangla_term": "যুক্তরাষ্ট্র; প্রেসিডেন্ট; ভাইস প্রেসিডেন্ট",
+  "problem": "Country name and titles have standard Bangla",
+  "fix": "1980 এবং 2016 সালে যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন, আর 1975 এবং 2011 সালে ভাইস প্রেসিডেন্ট কে ছিলেন তা জানান।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard1",
+  "type": "term",
+  "english_kept": "United States; president",
+  "bangla_term": "যুক্তরাষ্ট্র; প্রেসিডেন্ট",
+  "problem": "Standard Bangla",
+  "fix": "1980 সালে যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard2",
+  "type": "term",
+  "english_kept": "United States; president",
+  "bangla_term": "যুক্তরাষ্ট্র; প্রেসিডেন্ট",
+  "problem": "Standard Bangla",
+  "fix": "আর 2016 সালে যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard3",
+  "type": "term",
+  "english_kept": "vice president",
+  "bangla_term": "ভাইস প্রেসিডেন্ট",
+  "problem": "Standard Bangla",
+  "fix": "1975 সালে ভাইস প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard4",
+  "type": "term",
+  "english_kept": "vice president",
+  "bangla_term": "ভাইস প্রেসিডেন্ট",
+  "problem": "Standard Bangla",
+  "fix": "আর 2011 সালে ভাইস প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#question",
+  "type": "term",
+  "english_kept": "Persian Empire; Mauryan Empire",
+  "bangla_term": "পারস্য সাম্রাজ্য; মৌর্য সাম্রাজ্য",
+  "problem": "Well-known empires have standard Bangla names",
+  "fix": "পারস্য সাম্রাজ্য এবং মৌর্য সাম্রাজ্য এই প্রাচীন সাম্রাজ্যগুলোর ধর্মীয় ইতিহাস ও প্রভাবসহ বিস্তারিত তথ্য আনুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard2",
+  "type": "term",
+  "english_kept": "Persian Empire",
+  "bangla_term": "পারস্য সাম্রাজ্য",
+  "problem": "Well-known empire",
+  "fix": "পারস্য সাম্রাজ্য সম্পর্কে তথ্য যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard3",
+  "type": "term",
+  "english_kept": "Mauryan Empire",
+  "bangla_term": "মৌর্য সাম্রাজ্য",
+  "problem": "Well-known empire",
+  "fix": "মৌর্য সাম্রাজ্য সম্পর্কে তথ্য যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#question",
+  "type": "term",
+  "english_kept": "National Museum; Louvre Museum",
+  "bangla_term": "জাতীয় জাদুঘর; লুভর জাদুঘর",
+  "problem": "Institution names have standard Bangla",
+  "fix": "Washington D.C.-র জাতীয় জাদুঘর এবং Paris-এর লুভর জাদুঘরের খোলার সময় এবং প্রাপ্তবয়স্ক ও শিশুদের টিকিটের দাম খুঁজে দিন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard2",
+  "type": "term",
+  "english_kept": "National Museum",
+  "bangla_term": "জাতীয় জাদুঘর",
+  "problem": "Institution name",
+  "fix": "বিশেষ করে Washington D.C.-র জাতীয় জাদুঘরের জন্য"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard3",
+  "type": "term",
+  "english_kept": "Louvre Museum",
+  "bangla_term": "লুভর জাদুঘর",
+  "problem": "Institution name",
+  "fix": "এছাড়া Paris-এর লুভর জাদুঘরের জন্যও দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#question",
+  "type": "term",
+  "english_kept": "piano",
+  "bangla_term": "পিয়ানো",
+  "problem": "Common noun, shards already use পিয়ানো",
+  "fix": "Berlin এবং Madrid-এর মিউজিক স্টোরগুলোতে Yamaha P125 পিয়ানোর দাম ও স্টকে আছে কিনা জানান।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#question",
+  "type": "term",
+  "english_kept": "rock; jazz",
+  "bangla_term": "রক; জ্যাজ",
+  "problem": "Music genres have standard Bangla spellings",
+  "fix": "San Francisco, California এবং New York, New York-এ আগামী মাসে অনুষ্ঠিত হবে এমন রক ও জ্যাজ কনসার্ট খুঁজে দিতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard1",
+  "type": "term",
+  "english_kept": "rock",
+  "bangla_term": "রক",
+  "problem": "Music genre",
+  "fix": "আসন্ন রক কনসার্ট খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard2",
+  "type": "term",
+  "english_kept": "jazz",
+  "bangla_term": "জ্যাজ",
+  "problem": "Music genre",
+  "fix": "জ্যাজ কনসার্টও যোগ করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#question",
+  "type": "term",
+  "english_kept": "next Friday; classical",
+  "bangla_term": "আগামী শুক্রবার; ক্লাসিক্যাল",
+  "problem": "Day expression and genre have standard Bangla",
+  "fix": "আগামী শুক্রবার Berlin ও Paris-এর কাছাকাছি অনুষ্ঠিত সব ক্লাসিক্যাল কনসার্ট খুঁজে দিন, আর আমি শুধু যেগুলোতে পার্কিং সুবিধা আছে সেগুলোতেই আগ্রহী।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard1",
+  "type": "term",
+  "english_kept": "classical",
+  "bangla_term": "ক্লাসিক্যাল",
+  "problem": "Music genre",
+  "fix": "সব ক্লাসিক্যাল কনসার্ট খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard2",
+  "type": "term",
+  "english_kept": "next Friday",
+  "bangla_term": "আগামী শুক্রবার",
+  "problem": "Day expression",
+  "fix": "শুধু আগামী শুক্রবার অনুষ্ঠিত কনসার্ট দেখান"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#question",
+  "type": "term",
+  "english_kept": "team; id",
+  "bangla_term": "টিম; আইডি",
+  "problem": "Everyday words with standard Bangla",
+  "fix": "RocketLeague টিমের আইডি 3142 যুক্ত খেলোয়াড়টি 2017, 2018 এবং 2019 সিজনে শীর্ষ স্কোরারের মর্যাদা অর্জন করেছেন কিনা যাচাই করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard1",
+  "type": "term",
+  "english_kept": "id",
+  "bangla_term": "আইডি",
+  "problem": "Everyday word",
+  "fix": "আইডি 3142 যুক্ত খেলোয়াড়ের বিবরণ দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard2",
+  "type": "term",
+  "english_kept": "team",
+  "bangla_term": "টিম",
+  "problem": "Everyday word",
+  "fix": "উল্লেখ করুন যে খেলোয়াড়টি RocketLeague টিমে আছেন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#question",
+  "type": "term",
+  "english_kept": "downtown location; uptown location; large; pizza; salad",
+  "bangla_term": "downtown এলাকা; uptown এলাকা; বড়; পিজা; সালাদ",
+  "problem": "\"location\" should be এলাকা; common words have Bangla",
+  "fix": "আমি Whole Foods-এর downtown এলাকা থেকে একটি বড় pepperoni পিজা এবং একটি চিকেন Caesar সালাদ অর্ডার করতে চাই, এবং তারপর uptown এলাকা থেকে একই আইটেমগুলোর আরেকটি অর্ডার।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard1",
+  "type": "term",
+  "english_kept": "large; pizza",
+  "bangla_term": "বড়; পিজা",
+  "problem": "Common words",
+  "fix": "একটি বড় pepperoni পিজা অর্ডার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard2",
+  "type": "term",
+  "english_kept": "chicken; salad",
+  "bangla_term": "চিকেন; সালাদ",
+  "problem": "Common words",
+  "fix": "অর্ডারে একটি চিকেন Caesar সালাদ যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard3",
+  "type": "term",
+  "english_kept": "downtown location",
+  "bangla_term": "downtown এলাকা",
+  "problem": "\"location\" should be এলাকা",
+  "fix": "এই অর্ডারটি Whole Foods-এর downtown এলাকা থেকে দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard5",
+  "type": "term",
+  "english_kept": "uptown location",
+  "bangla_term": "uptown এলাকা",
+  "problem": "\"location\" should be এলাকা",
+  "fix": "দ্বিতীয় অর্ডারটি uptown এলাকা থেকে দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#question",
+  "type": "term",
+  "english_kept": "March; April",
+  "bangla_term": "মার্চ; এপ্রিল",
+  "problem": "English month names",
+  "fix": "Berlin, Germany-তে 'Queens Hotel'-এ 10 মার্চ, 2022 থেকে 20 মার্চ, 2022 পর্যন্ত এবং Paris, France-এ 'Royal Hotel'-এ 5 এপ্রিল, 2022 থেকে 15 এপ্রিল, 2022 পর্যন্ত হোটেল রুম খালি আছে কিনা যাচাই করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard3",
+  "type": "term",
+  "english_kept": "March",
+  "bangla_term": "মার্চ",
+  "problem": "English month name",
+  "fix": "Queens Hotel-এ 10 মার্চ, 2022 থেকে 20 মার্চ, 2022 পর্যন্ত খালি আছে কিনা দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard5",
+  "type": "term",
+  "english_kept": "April",
+  "bangla_term": "এপ্রিল",
+  "problem": "English month name",
+  "fix": "Royal Hotel-এ 5 এপ্রিল, 2022 থেকে 15 এপ্রিল, 2022 পর্যন্ত খালি আছে কিনা দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#question",
+  "type": "term",
+  "english_kept": "origin",
+  "bangla_term": "মূলবিন্দু",
+  "problem": "Math term; shards already use মূলবিন্দু",
+  "fix": "তুমি কি math.hypot ফাংশন ব্যবহার করে মূলবিন্দু থেকে (3, 4) বিন্দু পর্যন্ত ভেক্টরের ইউক্লিডীয় নর্ম, অর্থাৎ দৈর্ঘ্য, হিসাব করে দিতে পারবে? তারপর একই ফাংশন ব্যবহার করে মূলবিন্দু থেকে (6, 8) বিন্দু পর্যন্ত ইউক্লিডীয় নর্মও হিসাব করো। আর math.hypot ফাংশন দিয়ে মূলবিন্দু থেকে (9, 12, 15) বিন্দু পর্যন্ত ইউক্লিডীয় নর্মও কি হিসাব করে দিতে পারবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#question",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "তিনটি বৃত্তের মোট ক্ষেত্রফল কত, যেখানে প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার, দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার এবং তৃতীয় বৃত্তের ব্যাসার্ধ 15 মিটার, সবকিছু মিটারে মাপা?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard2",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard3",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard4",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "তৃতীয় বৃত্তের ব্যাসার্ধ 15 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard5",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "সব পরিমাপ মিটারে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#question",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "তুমি কি দুটি বৃত্তের ক্ষেত্রফল হিসাব করে দিতে পারবে, যার একটির ব্যাসার্ধ 5 মিটার আর অন্যটির ব্যাসার্ধ 10 মিটার? তারপর দুটি ক্ষেত্রফল তুলনা করে বলো কোন বৃত্তটি বড় এবং কতটুকু বড়।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard2",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard3",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#question",
+  "type": "term",
+  "english_kept": "square meters, meters",
+  "bangla_term": "বর্গমিটার, মিটার",
+  "problem": "unit spelled in English",
+  "fix": "John একটা প্রজেক্টে কাজ করছে, যেখানে তাকে দুটি সমকোণী ত্রিভুজের ক্ষেত্রফল হিসাব করতে হবে। প্রথম ত্রিভুজের ভূমি 12 মিটার আর উচ্চতা 15 মিটার। দ্বিতীয় ত্রিভুজের ভূমি 18 মিটার আর উচ্চতা 24 মিটার। সে এই দুটি ত্রিভুজের মোট ক্ষেত্রফল বর্গমিটারে জানতে চায়। তুমি কি তাকে এটা হিসাব করতে সাহায্য করতে পারবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard2",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "প্রথম ত্রিভুজের ভূমি 12 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard3",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "প্রথম ত্রিভুজের উচ্চতা 15 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard4",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "দ্বিতীয় ত্রিভুজের ভূমি 18 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard5",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "দ্বিতীয় ত্রিভুজের উচ্চতা 24 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard6",
+  "type": "term",
+  "english_kept": "square meters",
+  "bangla_term": "বর্গমিটার",
+  "problem": "unit spelled in English",
+  "fix": "দুটি ত্রিভুজের মোট ক্ষেত্রফল বর্গমিটারে হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#question",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "চারটি বৃত্তের সম্মিলিত পরিধি কত, যেখানে প্রথম বৃত্তের ব্যাসার্ধ 5m, দ্বিতীয় বৃত্তের ব্যাসার্ধ 10m, তৃতীয় বৃত্তের ব্যাসার্ধ 15m এবং চতুর্থ বৃত্তের ব্যাসার্ধ 20m, আর আমি আউটপুট মিটারে চাই?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard2",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard3",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard4",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "তৃতীয় বৃত্তের ব্যাসার্ধ 15 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard5",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "চতুর্থ বৃত্তের ব্যাসার্ধ 20 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard6",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "আউটপুট মিটারে দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#question",
+  "type": "term",
+  "english_kept": "GCD",
+  "bangla_term": "গসাগু",
+  "problem": "standard Bangla term for GCD",
+  "fix": "সংখ্যার দুটি জোড়া (45, 60) এবং (81, 27)-এর গসাগু কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard1",
+  "type": "term",
+  "english_kept": "GCD",
+  "bangla_term": "গসাগু",
+  "problem": "standard Bangla term for GCD",
+  "fix": "গসাগু কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard2",
+  "type": "term",
+  "english_kept": "GCD",
+  "bangla_term": "গসাগু",
+  "problem": "standard Bangla term for GCD",
+  "fix": "গসাগু হিসাব করার জন্য সংখ্যার দুটি জোড়া বিবেচনা করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#question",
+  "type": "term",
+  "english_kept": "GCD",
+  "bangla_term": "গসাগু",
+  "problem": "standard Bangla term for GCD",
+  "fix": "John আর Mary একটা খেলা খেলছে, যেখানে তারা প্রত্যেকে দুটি করে সংখ্যা বেছে নেয় এবং তারপর নিজেদের বেছে নেওয়া সংখ্যাগুলোর গসাগু হিসাব করে। John বেছে নিয়েছে 36 আর 48, আর Mary বেছে নিয়েছে 60 আর 96। তুমি কি তাদের বেছে নেওয়া সংখ্যাগুলোর গসাগু বের করতে সাহায্য করতে পারবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard1",
+  "type": "term",
+  "english_kept": "GCD",
+  "bangla_term": "গসাগু",
+  "problem": "standard Bangla term for GCD",
+  "fix": "গসাগু হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard3",
+  "type": "term",
+  "english_kept": "GCD",
+  "bangla_term": "গসাগু",
+  "problem": "standard Bangla term for GCD",
+  "fix": "তারপর Mary যে সংখ্যাগুলো বেছেছে তার গসাগু হিসাব করুন: 60 এবং 96"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard4",
+  "type": "term",
+  "english_kept": "GCD",
+  "bangla_term": "গসাগু",
+  "problem": "standard Bangla term for GCD",
+  "fix": "John ও Mary-কে তাদের সংখ্যার গসাগু খুঁজে পেতে সাহায্য করতে ফলাফলগুলো একত্র করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#question",
+  "type": "term",
+  "english_kept": "car, Car",
+  "bangla_term": "গাড়ি, গাড়ি",
+  "problem": "common noun kept in English; \"Car A/B\" labels rendered as গাড়ি A/B",
+  "fix": "কল্পনা করো তুমি একটা সোজা ট্র্যাকে দুটি রেসিং গাড়ি দেখছ। প্রথম গাড়ি A স্থির অবস্থা থেকে শুরু করে 10 সেকেন্ড ধরে 6 m/s² হারে ত্বরণ পায়। দ্বিতীয় গাড়ি B 20 m/s প্রাথমিক বেগ নিয়ে শুরু করে 15 সেকেন্ড ধরে 4 m/s² হারে ত্বরণ পায়। 'calculate_final_velocity' ফাংশন ব্যবহার করে তুমি কি গাড়ি A এবং গাড়ি B দুটোরই শেষ বেগ বের করতে পারবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard1",
+  "type": "term",
+  "english_kept": "Car",
+  "bangla_term": "গাড়ি",
+  "problem": "common noun kept in English",
+  "fix": "গাড়ি A এবং গাড়ি B-এর শেষ বেগ নির্ণয় করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard2",
+  "type": "term",
+  "english_kept": "Car",
+  "bangla_term": "গাড়ি",
+  "problem": "common noun kept in English",
+  "fix": "গাড়ি A শুরুতে স্থির অবস্থায় থাকে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard3",
+  "type": "term",
+  "english_kept": "Car",
+  "bangla_term": "গাড়ি",
+  "problem": "common noun kept in English",
+  "fix": "গাড়ি A 10 সেকেন্ড ধরে 6 m/s² ত্বরণে চলে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard4",
+  "type": "term",
+  "english_kept": "Car",
+  "bangla_term": "গাড়ি",
+  "problem": "common noun kept in English",
+  "fix": "গাড়ি B-এর আদি বেগ 20 m/s"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard5",
+  "type": "term",
+  "english_kept": "Car",
+  "bangla_term": "গাড়ি",
+  "problem": "common noun kept in English",
+  "fix": "গাড়ি B 15 সেকেন্ড ধরে 4 m/s² ত্বরণে চলে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#question",
+  "type": "term",
+  "english_kept": "miles",
+  "bangla_term": "মাইল",
+  "problem": "unit spelled in English",
+  "fix": "New York City থেকে Los Angeles এবং তারপর Los Angeles থেকে Miami পর্যন্ত মাইলে সবচেয়ে কম ড্রাইভিং দূরত্ব কত, মনে রাখবেন Miami থেকে New York City-তে ফিরে আসতে হবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard1",
+  "type": "term",
+  "english_kept": "miles",
+  "bangla_term": "মাইল",
+  "problem": "unit spelled in English",
+  "fix": "মাইলে সবচেয়ে কম ড্রাইভিং দূরত্ব কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#question",
+  "type": "term",
+  "english_kept": "meters, Amperes",
+  "bangla_term": "মিটার, অ্যাম্পিয়ার",
+  "problem": "unit spelled in English",
+  "fix": "একদল বিজ্ঞানী একটা পরীক্ষা করছেন, যেখানে একটা বৃত্তাকার লুপ দিয়ে বিদ্যুৎ প্রবাহিত হচ্ছে। এই পরীক্ষার জন্য তাঁদের দুটি আলাদা সেটআপ আছে। প্রথম সেটআপে লুপের ব্যাসার্ধ 0.5 মিটার এবং এতে 10 অ্যাম্পিয়ার কারেন্ট প্রবাহিত হচ্ছে। দ্বিতীয় সেটআপে লুপের ব্যাসার্ধ 1 মিটার এবং এতে 15 অ্যাম্পিয়ার কারেন্ট প্রবাহিত হচ্ছে। তাঁরা দুটি সেটআপেই লুপের কেন্দ্রে সৃষ্ট চৌম্বক ক্ষেত্র তুলনা করতে চান। তাঁরা দুই ক্ষেত্রেই চৌম্বক ভেদ্যতা মুক্ত স্থানের মতোই ধরে নিয়েছেন। তুমি কি 'calculate_magnetic_field' ফাংশন ব্যবহার করে দুটি সেটআপের চৌম্বক ক্ষেত্র হিসাব করে তাঁদের বলে দিতে পারবে কোন সেটআপে শক্তিশালী চৌম্বক ক্ষেত্র তৈরি হয়?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard2",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "প্রথম সেটআপের জন্য ব্যাসার্ধ 0.5 মিটার ধরুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard3",
+  "type": "term",
+  "english_kept": "Amperes",
+  "bangla_term": "অ্যাম্পিয়ার",
+  "problem": "unit spelled in English",
+  "fix": "প্রথম সেটআপে 10 অ্যাম্পিয়ার প্রবাহ ধরুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard4",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "দ্বিতীয় সেটআপের জন্য ব্যাসার্ধ 1 মিটার ধরুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard5",
+  "type": "term",
+  "english_kept": "Amperes",
+  "bangla_term": "অ্যাম্পিয়ার",
+  "problem": "unit spelled in English",
+  "fix": "দ্বিতীয় সেটআপে 15 অ্যাম্পিয়ার প্রবাহ ধরুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#question",
+  "type": "term",
+  "english_kept": "meters, Coulombs, vacuum, air",
+  "bangla_term": "মিটার, কুলম্ব, শূন্যস্থান, বাতাস",
+  "problem": "unit spelled in English; common noun kept in English",
+  "fix": "তুমি কি শূন্যস্থানে থাকা 2 কুলম্বের একটি বিন্দু আধান থেকে 0.5 মিটার দূরত্বে তড়িৎ ক্ষেত্রের প্রাবল্য হিসাব করে দিতে পারবে? তারপর একই বিন্দু আধান থেকে 1 মিটার এবং 2 মিটার দূরত্বে তড়িৎ ক্ষেত্রের প্রাবল্যও কি হিসাব করে দিতে পারবে? সবশেষে, একই বিন্দু আধান থেকে 1 মিটার দূরত্বে তড়িৎ ক্ষেত্রের প্রাবল্য হিসাব করো, তবে এবার আধানটি বাতাসে আছে।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard2",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "0.5 মিটার দূরত্ব দিয়ে শুরু করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard3",
+  "type": "term",
+  "english_kept": "Coulombs, vacuum",
+  "bangla_term": "কুলম্ব, শূন্যস্থান",
+  "problem": "unit spelled in English; common noun kept in English",
+  "fix": "বিন্দু আধান 2 কুলম্ব এবং এটি শূন্যস্থানে অবস্থিত"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard4",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "এরপর 1 মিটার দূরত্বের জন্য হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard5",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "unit spelled in English",
+  "fix": "তারপর 2 মিটার দূরত্বের জন্য হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard6",
+  "type": "term",
+  "english_kept": "meters, air",
+  "bangla_term": "মিটার, বাতাস",
+  "problem": "unit spelled in English; common noun kept in English",
+  "fix": "সবশেষে আধানটি বাতাসে থাকলে 1 মিটার দূরত্বের জন্য হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#question",
+  "type": "term",
+  "english_kept": "water, melting, freezing, degrees Celsius, grams",
+  "bangla_term": "পানি, গলন, হিমায়ন, ডিগ্রি সেলসিয়াস, গ্রাম",
+  "problem": "common noun kept in English; English process word kept",
+  "fix": "তুমি কি আমাকে দশা পরিবর্তনের জন্য প্রয়োজনীয় শক্তি হিসাব করতে সাহায্য করতে পারবে? আমার একটা বিজ্ঞান পরীক্ষা আছে, যেখানে আমি প্রথমে 0 ডিগ্রি সেলসিয়াস তাপমাত্রায় 500 গ্রাম বরফ গলাচ্ছি (গলন), তারপর সেটাকে আবার জমাচ্ছি (হিমায়ন)। এরপর 100 ডিগ্রি সেলসিয়াস তাপমাত্রায় একই ভরের পানি বাষ্পীভূত করছি এবং তারপর সেটাকে আবার ঘনীভূত করে তরল অবস্থায় ফিরিয়ে আনছি। এই পরীক্ষায় আমি যে পদার্থটি ব্যবহার করছি সেটা হলো পানি। তুমি কি বলতে পারবে এই প্রতিটি দশা পরিবর্তনে কত শক্তি লাগে বা নির্গত হয়?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard3",
+  "type": "term",
+  "english_kept": "freezing",
+  "bangla_term": "জমে যাওয়া",
+  "problem": "English process word kept",
+  "fix": "এরপর 500 গ্রাম বরফ আবার জমে কঠিন অবস্থায় ফিরলে কত শক্তি নির্গত হয় তা হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard4",
+  "type": "term",
+  "english_kept": "water",
+  "bangla_term": "পানি",
+  "problem": "common noun kept in English",
+  "fix": "তারপর 100 ডিগ্রি সেলসিয়াসে 500 গ্রাম পানি বাষ্পীভূত করতে কত শক্তি লাগে তা হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard5",
+  "type": "term",
+  "english_kept": "water, condensation",
+  "bangla_term": "পানি, ঘনীভূত হওয়া",
+  "problem": "common noun kept in English; English process word kept",
+  "fix": "সবশেষে 500 গ্রাম পানি আবার তরল অবস্থায় ঘনীভূত হলে কত শক্তি নির্গত হয় তা হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard6",
+  "type": "term",
+  "english_kept": "water",
+  "bangla_term": "পানি",
+  "problem": "common noun kept in English",
+  "fix": "হিসাবগুলো এই তথ্যের ভিত্তিতে হবে যে এই পরীক্ষায় ব্যবহৃত পদার্থ হলো পানি।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#question",
+  "type": "term",
+  "english_kept": "Kelvin, air",
+  "bangla_term": "কেলভিন, বাতাস",
+  "problem": "unit spelled in English; common noun kept in English",
+  "fix": "আমি একটা বিজ্ঞান পরীক্ষা করছি, তার জন্য তুমি কি বাতাসের স্থির চাপে তাপধারণ ক্ষমতা হিসাব করে দিতে পারবে? আমার একটা পাত্র আছে যার আয়তন 2.5 m^3 এবং আমি তাপমাত্রা 300 কেলভিনে ধরে রাখতে পারি। আমি পরীক্ষাটা আরও বেশি তাপমাত্রা 350 কেলভিনে এবং তারপর কম আয়তন 1.5 m^3-এ আবার করব। এই সব পরীক্ষায় আমি বাতাস ব্যবহার করছি। তুমি কি এই তিনটি আলাদা অবস্থার জন্য তাপধারণ ক্ষমতা জানাতে পারবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard1",
+  "type": "term",
+  "english_kept": "air",
+  "bangla_term": "বাতাস",
+  "problem": "common noun kept in English",
+  "fix": "বাতাসের ধ্রুব চাপে তাপ ধারণক্ষমতা হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard3",
+  "type": "term",
+  "english_kept": "Kelvin",
+  "bangla_term": "কেলভিন",
+  "problem": "unit spelled in English",
+  "fix": "তাপমাত্রা 300 কেলভিনে বজায় রাখা হয়"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard4",
+  "type": "phrasing",
+  "english_kept": "Kelvin",
+  "bangla_term": "কেলভিন",
+  "problem": "\"350 কেলভিনের বেশি\" means above 350 K, not at 350 K; unit kept in English",
+  "fix": "এছাড়া 350 কেলভিন তাপমাত্রার জন্যও হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#question",
+  "type": "term",
+  "english_kept": "nucleus, mitochondria, cytoplasm",
+  "bangla_term": "নিউক্লিয়াস, মাইটোকন্ড্রিয়া, সাইটোপ্লাজম",
+  "problem": "standard Bangla/transliterated term",
+  "fix": "নিউক্লিয়াস, মাইটোকন্ড্রিয়া এবং সাইটোপ্লাজম — এই কোষীয় অংশগুলোতে কোন কোন প্রোটিন পাওয়া যায়, এবং প্রতিটি প্রোটিনের একটি সংক্ষিপ্ত বর্ণনাও কি দিতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard1",
+  "type": "term",
+  "english_kept": "nucleus",
+  "bangla_term": "নিউক্লিয়াস",
+  "problem": "standard Bangla/transliterated term",
+  "fix": "নিউক্লিয়াসে কোন কোন প্রোটিন পাওয়া যায়?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard2",
+  "type": "term",
+  "english_kept": "mitochondria",
+  "bangla_term": "মাইটোকন্ড্রিয়া",
+  "problem": "standard Bangla/transliterated term",
+  "fix": "মাইটোকন্ড্রিয়ায় পাওয়া প্রোটিনগুলো সম্পর্কে বলবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard3",
+  "type": "phrasing",
+  "english_kept": "cytoplasm",
+  "bangla_term": "সাইটোপ্লাজম",
+  "problem": "\"কী খবর\" reads like asking how the cytoplasm is doing; also term kept in English",
+  "fix": "সাইটোপ্লাজমে পাওয়া প্রোটিনগুলো সম্পর্কে বলবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#question",
+  "type": "term",
+  "english_kept": "Glucose, Sucrose",
+  "bangla_term": "গ্লুকোজ, সুক্রোজ",
+  "problem": "standard Bangla name",
+  "fix": "C6H12O6 (গ্লুকোজ) যৌগটির আণবিক ওজন 'grams/mole'-এ কত, এবং একই এককে C12H22O11 (সুক্রোজ) যৌগটির আণবিক ওজনের সাথে এটি কীভাবে তুলনীয়?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard1",
+  "type": "term",
+  "english_kept": "Glucose",
+  "bangla_term": "গ্লুকোজ",
+  "problem": "standard Bangla name",
+  "fix": "C6H12O6 (গ্লুকোজ)-এর আণবিক ওজন কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard3",
+  "type": "term",
+  "english_kept": "Sucrose",
+  "bangla_term": "সুক্রোজ",
+  "problem": "standard Bangla name",
+  "fix": "আমি C12H22O11 (সুক্রোজ)-এর আণবিক ওজনও যোগ করতে চাই।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard4",
+  "type": "term",
+  "english_kept": "Sucrose",
+  "bangla_term": "সুক্রোজ",
+  "problem": "standard Bangla name",
+  "fix": "সুক্রোজের আণবিক ওজনও যেন 'grams/mole'-এ দেওয়া হয় তা নিশ্চিত করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard5",
+  "type": "term",
+  "english_kept": "Glucose, Sucrose",
+  "bangla_term": "গ্লুকোজ, সুক্রোজ",
+  "problem": "standard Bangla name",
+  "fix": "গ্লুকোজের আণবিক ওজন সুক্রোজের তুলনায় কেমন তা ব্যাখ্যা করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#question",
+  "type": "term",
+  "english_kept": "lbs, inches",
+  "bangla_term": "পাউন্ড, ইঞ্চি",
+  "problem": "unit abbreviated in English; unit spelled in English",
+  "fix": "তুমি কি নিচের বৈশিষ্ট্যগুলো দেখে চারজন ব্যক্তির টাইপ 2 ডায়াবেটিস হওয়ার সম্ভাবনা অনুমান করে দিতে পারবে: প্রথম ব্যক্তির ওজন 180 পাউন্ড, উচ্চতা 70 ইঞ্চি, এবং তার জীবনযাত্রা 'lightly active'। দ্বিতীয় ব্যক্তির ওজন 200 পাউন্ড, উচ্চতা 65 ইঞ্চি, এবং সে 'very active'। তৃতীয় ব্যক্তির ওজন 150 পাউন্ড, উচ্চতা 72 ইঞ্চি, এবং সে 'moderately active'। চতুর্থ ব্যক্তির ওজন 220 পাউন্ড, উচ্চতা 68 ইঞ্চি, এবং সে 'extra active'।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard3",
+  "type": "term",
+  "english_kept": "lbs, inches",
+  "bangla_term": "পাউন্ড, ইঞ্চি",
+  "problem": "unit abbreviated in English; unit spelled in English",
+  "fix": "একজন ব্যক্তির তথ্য অন্তর্ভুক্ত করুন: 180 পাউন্ড, 70 ইঞ্চি লম্বা, এবং 'lightly active' জীবনযাত্রা"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard4",
+  "type": "term",
+  "english_kept": "lbs, inches",
+  "bangla_term": "পাউন্ড, ইঞ্চি",
+  "problem": "unit abbreviated in English; unit spelled in English",
+  "fix": "আরেকজন ব্যক্তি যোগ করুন: 200 পাউন্ড, 65 ইঞ্চি লম্বা, এবং 'very active'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard5",
+  "type": "term",
+  "english_kept": "lbs, inches",
+  "bangla_term": "পাউন্ড, ইঞ্চি",
+  "problem": "unit abbreviated in English; unit spelled in English",
+  "fix": "150 পাউন্ড, 72 ইঞ্চি লম্বা এবং 'moderately active'-ও অন্তর্ভুক্ত করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard6",
+  "type": "term",
+  "english_kept": "lbs, inches",
+  "bangla_term": "পাউন্ড, ইঞ্চি",
+  "problem": "unit abbreviated in English; unit spelled in English",
+  "fix": "সবশেষে 220 পাউন্ড, 68 ইঞ্চি লম্বা এবং 'extra active' যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#question",
+  "type": "term",
+  "english_kept": "Hardy Weinberg Principle",
+  "bangla_term": "হার্ডি-ওয়াইনবার্গ নীতি",
+  "problem": "\"Principle\" kept in English",
+  "fix": "একটা প্রজাপতির জনসংখ্যায় ডানার রঙের প্রকট অ্যালিলের ঘটমাত্রা 0.7। তুমি কি হার্ডি-ওয়াইনবার্গ নীতি ব্যবহার করে সমযুগ্ম প্রকট জিনোটাইপ (AA), অসমযুগ্ম জিনোটাইপ (Aa) এবং সমযুগ্ম প্রচ্ছন্ন জিনোটাইপ (aa)-এর ঘটমাত্রা হিসাব করে দিতে পারবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard2",
+  "type": "term",
+  "english_kept": "Hardy-Weinberg",
+  "bangla_term": "হার্ডি-ওয়াইনবার্গ",
+  "problem": "standard Bangla spelling",
+  "fix": "ফ্রিকোয়েন্সি হিসাব করতে হার্ডি-ওয়াইনবার্গ নীতি ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#question",
+  "type": "term",
+  "english_kept": "square kilometers-এ; China-র",
+  "bangla_term": "বর্গকিলোমিটারে; চীনের",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "2000 এবং 2010 সালে চীনের জনসংখ্যার ঘনত্ব কত, যদি 2000 সালে জনসংখ্যা 1.267 বিলিয়ন এবং 2010 সালে 1.341 বিলিয়ন হয় এবং ভূমির আয়তন 9.597 মিলিয়ন বর্গকিলোমিটারে অপরিবর্তিত থাকে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard1",
+  "type": "term",
+  "english_kept": "China-র",
+  "bangla_term": "চীনের",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "চীনের জনসংখ্যার ঘনত্ব কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard6",
+  "type": "term",
+  "english_kept": "square kilometers-এ",
+  "bangla_term": "বর্গকিলোমিটারে",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "এই তথ্য ব্যবহার করুন যে ভূমির আয়তন 9.597 মিলিয়ন বর্গকিলোমিটারে অপরিবর্তিত ছিল"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#question",
+  "type": "term",
+  "english_kept": "year-এর; Amazon rainforest-এর",
+  "bangla_term": "বছরের; আমাজন বৃষ্টিবনের",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "আমাজন বৃষ্টিবনের গত ছয় মাসের, গত বছরের এবং গত পাঁচ বছরের বৃষ্টিপাতের পরিসংখ্যান কী?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard2",
+  "type": "term",
+  "english_kept": "Amazon rainforest-এর",
+  "bangla_term": "আমাজন বৃষ্টিবনের",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "আমাজন বৃষ্টিবনের উপর মনোযোগ দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard4",
+  "type": "term",
+  "english_kept": "year-এর",
+  "bangla_term": "বছরের",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "এছাড়া গত বছরের ডেটাও অন্তর্ভুক্ত করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard5",
+  "type": "term",
+  "english_kept": "year-এর",
+  "bangla_term": "বছরের",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "এর পাশাপাশি গত পাঁচ বছরের ডেটাও দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#question",
+  "type": "term",
+  "english_kept": "Galapagos Islands-এ",
+  "bangla_term": "গালাপাগোস দ্বীপপুঞ্জে",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "2015 সালে গালাপাগোস দ্বীপপুঞ্জে কচ্ছপের জনসংখ্যা কত, এবং প্রজাতির তথ্যও কি দিতে পারবেন? এরপর একই জায়গার জন্য 2020 সালের একই তথ্যও কি বলতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard2",
+  "type": "term",
+  "english_kept": "Galapagos Islands-এ",
+  "bangla_term": "গালাপাগোস দ্বীপপুঞ্জে",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "বিশেষভাবে গালাপাগোস দ্বীপপুঞ্জের জনসংখ্যা।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#question",
+  "type": "term",
+  "english_kept": "miles; gasoline চালিত; diesel চালিত; gasoline; diesel",
+  "bangla_term": "মাইল; পেট্রলচালিত; ডিজেলচালিত; পেট্রল; ডিজেল",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "একটি পেট্রলচালিত গাড়ি, একটি ডিজেলচালিত গাড়ি এবং একটি ইলেকট্রিক গাড়ি যদি প্রত্যেকটি বছরে 15,000 মাইল চালায়, তাহলে পেট্রল গাড়ির জন্য ডিফল্ট নিঃসরণ গুণক, ডিজেল গাড়ির জন্য 2.7 এবং ইলেকট্রিক গাড়ির জন্য 0 নিঃসরণ গুণক ব্যবহার করলে বার্ষিক কার্বন নিঃসরণ কত হবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard1",
+  "type": "term",
+  "english_kept": "gasoline",
+  "bangla_term": "পেট্রল",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "একটি পেট্রল গাড়ির বার্ষিক কার্বন নিঃসরণ কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard2",
+  "type": "term",
+  "english_kept": "miles",
+  "bangla_term": "মাইল",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "ধরে নিন গাড়িটি বছরে 15,000 মাইল চালায়"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard3",
+  "type": "term",
+  "english_kept": "gasoline",
+  "bangla_term": "পেট্রল",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "পেট্রল গাড়ির জন্য ডিফল্ট নিঃসরণ গুণক ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard4",
+  "type": "term",
+  "english_kept": "diesel",
+  "bangla_term": "ডিজেল",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "এবার একটি ডিজেল গাড়ির বার্ষিক কার্বন নিঃসরণ হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard5",
+  "type": "term",
+  "english_kept": "diesel",
+  "bangla_term": "ডিজেল",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "ডিজেল গাড়ির জন্য 2.7 নিঃসরণ গুণক ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#question",
+  "type": "term",
+  "english_kept": "African savannah-এ",
+  "bangla_term": "আফ্রিকার সাভানায়",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "আফ্রিকার সাভানায় একদল গবেষক কয়েক বছর ধরে একটি হাতির পাল পর্যবেক্ষণ করছেন। তারা লক্ষ্য করেছেন যে হাতির বর্তমান সংখ্যা 500 এবং বার্ষিক জনসংখ্যা বৃদ্ধির হার 2%। তারা 10 বছর পরে হাতির আনুমানিক সংখ্যা জানতে আগ্রহী। তবে বন্যপ্রকৃতির অনিশ্চিত স্বভাবের কারণে তারা এমন একটি পরিস্থিতিও বিবেচনা করতে চান যেখানে বৃদ্ধির হার কমে 1.5% হয় এবং আরেকটি পরিস্থিতি যেখানে তা বেড়ে 2.5% হয়। আপনি কি এই তিনটি পরিস্থিতিতে 10 বছর পরে হাতির আনুমানিক সংখ্যা দিতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#question",
+  "type": "term",
+  "english_kept": "African Elephant",
+  "bangla_term": "আফ্রিকান হাতি",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "Darwin মডেল ব্যবহার করে 5000 বছরের সময়কালে আফ্রিকান হাতি প্রজাতির পূর্বাভাসিত বিবর্তনের হার কত হবে, এবং তার বদলে Lamarck মডেল ব্যবহার করলে এই পূর্বাভাস কীভাবে বদলাবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#shard1",
+  "type": "term",
+  "english_kept": "African Elephant",
+  "bangla_term": "আফ্রিকান হাতি",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "আফ্রিকান হাতি প্রজাতির পূর্বাভাসিত বিবর্তনের হার কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#question",
+  "type": "term",
+  "english_kept": "New York-এর; Los Angeles-এর; Fahrenheit-এ; Celsius-এ",
+  "bangla_term": "নিউ ইয়র্কের; লস অ্যাঞ্জেলেসের; ফারেনহাইটে; সেলসিয়াসে",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "গত 7 দিনে নিউ ইয়র্কের গড় তাপমাত্রা ফারেনহাইটে কত, এবং একই সময়ের জন্য লস অ্যাঞ্জেলেসের সেলসিয়াসে গড় তাপমাত্রার সাথে এটি কীভাবে তুলনীয়?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard1",
+  "type": "term",
+  "english_kept": "New York-এর",
+  "bangla_term": "নিউ ইয়র্কের",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "নিউ ইয়র্কের গড় তাপমাত্রা কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard3",
+  "type": "term",
+  "english_kept": "Fahrenheit-এ",
+  "bangla_term": "ফারেনহাইটে",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "তাপমাত্রা ফারেনহাইটে দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard4",
+  "type": "term",
+  "english_kept": "Los Angeles-এর",
+  "bangla_term": "লস অ্যাঞ্জেলেসের",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "লস অ্যাঞ্জেলেসের গড় তাপমাত্রার সাথে তুলনা করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard6",
+  "type": "term",
+  "english_kept": "Los Angeles-এর; Celsius-এ",
+  "bangla_term": "লস অ্যাঞ্জেলেসের; সেলসিয়াসে",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "লস অ্যাঞ্জেলেসের তাপমাত্রা সেলসিয়াসে দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#question",
+  "type": "term",
+  "english_kept": "kilograms; centimeters; metric পদ্ধতিতে",
+  "bangla_term": "কিলোগ্রাম; সেন্টিমিটার; মেট্রিক পদ্ধতিতে",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "তুমি কি আমার জন্য চারজন ব্যক্তির বডি মাস ইনডেক্স (BMI) হিসাব করে দিতে পারবে? প্রথম ব্যক্তির ওজন 85 কিলোগ্রাম এবং উচ্চতা 175 সেন্টিমিটার, দ্বিতীয় ব্যক্তির ওজন 60 কিলোগ্রাম এবং উচ্চতা 160 সেন্টিমিটার, তৃতীয় ব্যক্তির ওজন 75 কিলোগ্রাম এবং উচ্চতা 180 সেন্টিমিটার, আর চতুর্থ ব্যক্তির ওজন 90 কিলোগ্রাম এবং উচ্চতা 185 সেন্টিমিটার। সব পরিমাপ মেট্রিক পদ্ধতিতে দেওয়া।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard3",
+  "type": "term",
+  "english_kept": "kilograms; centimeters",
+  "bangla_term": "কিলোগ্রাম; সেন্টিমিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "প্রথম ব্যক্তির ওজন 85 কিলোগ্রাম এবং উচ্চতা 175 সেন্টিমিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard4",
+  "type": "term",
+  "english_kept": "kilograms; centimeters",
+  "bangla_term": "কিলোগ্রাম; সেন্টিমিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "দ্বিতীয় ব্যক্তির ওজন 60 কিলোগ্রাম এবং উচ্চতা 160 সেন্টিমিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard5",
+  "type": "term",
+  "english_kept": "kilograms; centimeters",
+  "bangla_term": "কিলোগ্রাম; সেন্টিমিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "তৃতীয় ব্যক্তির ওজন 75 কিলোগ্রাম এবং উচ্চতা 180 সেন্টিমিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard6",
+  "type": "term",
+  "english_kept": "kilograms; centimeters",
+  "bangla_term": "কিলোগ্রাম; সেন্টিমিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "চতুর্থ ব্যক্তির ওজন 90 কিলোগ্রাম এবং উচ্চতা 185 সেন্টিমিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#question",
+  "type": "term",
+  "english_kept": "kilometers-এ; New York; Los Angeles; Miami",
+  "bangla_term": "কিলোমিটারে; নিউ ইয়র্ক; লস অ্যাঞ্জেলেস; মিয়ামি",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "আমি যদি নিউ ইয়র্ক থেকে যাত্রা শুরু করে লস অ্যাঞ্জেলেস যাই, তারপর লস অ্যাঞ্জেলেস থেকে মিয়ামি যাই এবং সবশেষে মিয়ামি থেকে আবার নিউ ইয়র্ক ফিরে আসি, তাহলে মোট দূরত্ব কিলোমিটারে কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard1",
+  "type": "term",
+  "english_kept": "kilometers-এ",
+  "bangla_term": "কিলোমিটারে",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "কিলোমিটারে মোট দূরত্ব কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard2",
+  "type": "term",
+  "english_kept": "New York",
+  "bangla_term": "নিউ ইয়র্ক",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "যাত্রা শুরু হবে নিউ ইয়র্ক থেকে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard3",
+  "type": "term",
+  "english_kept": "Los Angeles",
+  "bangla_term": "লস অ্যাঞ্জেলেস",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "তারপর লস অ্যাঞ্জেলেস যান"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard4",
+  "type": "term",
+  "english_kept": "Los Angeles; Miami",
+  "bangla_term": "লস অ্যাঞ্জেলেস; মিয়ামি",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "এরপর লস অ্যাঞ্জেলেস থেকে মিয়ামি যান"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard5",
+  "type": "term",
+  "english_kept": "New York; Miami",
+  "bangla_term": "নিউ ইয়র্ক; মিয়ামি",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "সবশেষে মিয়ামি থেকে আবার নিউ ইয়র্ক ফিরে আসুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#question",
+  "type": "term",
+  "english_kept": "ascending; descending",
+  "bangla_term": "আরোহী; অবরোহী",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "আপনার কাছে চারটি সংখ্যার তালিকা আছে: [45, 12, 67, 21, 89], [34, 78, 12, 56, 90], [23, 45, 67, 89, 12] এবং [56, 78, 90, 12, 34]। আপনি কি 'array_sort' ফাংশন ব্যবহার করে এই তালিকাগুলো আরোহী এবং অবরোহী উভয় ক্রমে সাজাতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard6",
+  "type": "term",
+  "english_kept": "ascending ক্রমে",
+  "bangla_term": "আরোহী ক্রমে",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "এগুলো আরোহী ক্রমে সাজাতে কি আমাকে সাহায্য করতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard7",
+  "type": "term",
+  "english_kept": "descending ক্রমটিও",
+  "bangla_term": "অবরোহী ক্রমটিও",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "এই চারটির জন্য অবরোহী ক্রমটিও যোগ করতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#question",
+  "type": "term",
+  "english_kept": "kilograms; meters",
+  "bangla_term": "কিলোগ্রাম; মিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "John, যার ওজন 85 কিলোগ্রাম এবং উচ্চতা 1.8 মিটার, আর তার বন্ধু Sarah, যার ওজন 60 কিলোগ্রাম এবং উচ্চতা 1.65 মিটার, নিজেদের স্বাস্থ্য নিয়ে তর্ক করছে। তর্কটা মেটানোর জন্য তারা নিজেদের বডি মাস ইনডেক্স (BMI) হিসাব করার সিদ্ধান্ত নেয়। পরে তাদের বন্ধু Mike-এর সাথে দেখা হয়, যার ওজন 75 কিলোগ্রাম এবং উচ্চতা 1.7 মিটার, আর তারা তার BMI-ও হিসাব করার সিদ্ধান্ত নেয়। তুমি কি তাদের BMI হিসাব করতে সাহায্য করতে পারবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard1",
+  "type": "term",
+  "english_kept": "kilograms",
+  "bangla_term": "কিলোগ্রাম",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "85 কিলোগ্রাম ওজনের John-এর BMI হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard2",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "John-এর উচ্চতা 1.8 মিটার, হিসাবে তার উচ্চতা ধরুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard3",
+  "type": "term",
+  "english_kept": "kilograms",
+  "bangla_term": "কিলোগ্রাম",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "এরপর 60 কিলোগ্রাম ওজনের Sarah-র BMI হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard4",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "Sarah-র উচ্চতা 1.65 মিটার, হিসাবে তার উচ্চতা ধরুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard5",
+  "type": "term",
+  "english_kept": "kilograms",
+  "bangla_term": "কিলোগ্রাম",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "সবশেষে 75 কিলোগ্রাম ওজনের Mike-এর BMI হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard6",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "Mike-এর উচ্চতা 1.7 মিটার, হিসাবে তার উচ্চতা ধরুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#question",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "আপনি আপনার বাড়ির পেছনের উঠানে তিনটি ত্রিভুজাকার বাগান বানানোর পরিকল্পনা করছেন। প্রথম বাগানের ভূমি 10 মিটার এবং উচ্চতা 5 মিটার, দ্বিতীয় বাগানের ভূমি 15 মিটার এবং উচ্চতা 7 মিটার, এবং তৃতীয় বাগানের ভূমি 20 মিটার এবং উচ্চতা 10 মিটার। তিনটি বাগানের মোট ক্ষেত্রফল কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard3",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "প্রথম বাগানের ভূমি 10 মিটার এবং উচ্চতা 5 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard4",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "দ্বিতীয় বাগানের ভূমি 15 মিটার এবং উচ্চতা 7 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard5",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "তৃতীয় বাগানের ভূমি 20 মিটার এবং উচ্চতা 10 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#question",
+  "type": "term",
+  "english_kept": "radians; radian",
+  "bangla_term": "রেডিয়ান; রেডিয়ান",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "তুমি কি আমার জন্য দুটি সাইন তরঙ্গ প্লট করে দিতে পারবে? প্রথমটির কম্পাঙ্ক হবে 5 Hz, শুরু হবে 0 রেডিয়ান থেকে এবং শেষ হবে 10 রেডিয়ান-এ, তরঙ্গবিস্তার 2 এবং দশা সরণ 1 রেডিয়ান। দ্বিতীয়টির কম্পাঙ্ক হবে 10 Hz, শুরু হবে 0 রেডিয়ান থেকে এবং শেষ হবে 20 রেডিয়ান-এ, তরঙ্গবিস্তার 3 এবং দশা সরণ 2 রেডিয়ান।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard3",
+  "type": "term",
+  "english_kept": "radians",
+  "bangla_term": "রেডিয়ান",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "প্রথম তরঙ্গ 0 রেডিয়ান থেকে শুরু করে 10 রেডিয়ান-এ শেষ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard4",
+  "type": "term",
+  "english_kept": "radian",
+  "bangla_term": "রেডিয়ান",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "প্রথম তরঙ্গের অ্যামপ্লিচিউড 2 এবং ফেজ শিফট 1 রেডিয়ান সেট করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard6",
+  "type": "term",
+  "english_kept": "radians",
+  "bangla_term": "রেডিয়ান",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "দ্বিতীয় তরঙ্গ 0 রেডিয়ান থেকে শুরু করে 20 রেডিয়ান-এ শেষ করুন এবং এর অ্যামপ্লিচিউড 3 ও ফেজ শিফট 2 রেডিয়ান সেট করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#question",
+  "type": "phrasing",
+  "english_kept": "",
+  "bangla_term": "",
+  "problem": "\"আলোর পৃথিবী থেকে ... যেতে\" is garbled and \"যেটা ... 5.88 আলোকবর্ষ দূরে\" is ambiguous; also light years/Earth names",
+  "fix": "তুমি কি হিসাব করে বলতে পারবে, পৃথিবী থেকে 4.22 আলোকবর্ষ দূরের নতুন আবিষ্কৃত একটি এক্সোপ্ল্যানেটে আলোর পৌঁছাতে কত সময় লাগবে? তারপর সেখান থেকে প্রথমটি থেকে 6.1 আলোকবর্ষ দূরের আরেকটি এক্সোপ্ল্যানেটে যেতে কত সময় লাগবে? আর সবশেষে দ্বিতীয় এক্সোপ্ল্যানেট থেকে 5.88 আলোকবর্ষ দূরের পৃথিবীতে ফিরে আসতে কত সময় লাগবে? ধরে নাও শূন্যস্থানে আলোর বেগ 299792458 m/s।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard1",
+  "type": "phrasing",
+  "english_kept": "",
+  "bangla_term": "",
+  "problem": "\"আলোর ভ্রমণ করতে\" is ungrammatical",
+  "fix": "আলো ভ্রমণ করতে কত সময় লাগে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard2",
+  "type": "term",
+  "english_kept": "light years; Earth থেকে",
+  "bangla_term": "আলোকবর্ষ; পৃথিবী থেকে",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "শুরুতে পৃথিবী থেকে 4.22 আলোকবর্ষ দূরের একটি নতুন আবিষ্কৃত এক্সোপ্ল্যানেট পর্যন্ত আলোর ভ্রমণের সময় হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard3",
+  "type": "term",
+  "english_kept": "light years",
+  "bangla_term": "আলোকবর্ষ",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "তারপর প্রথমটি থেকে 6.1 আলোকবর্ষ দূরে অবস্থিত আরেকটি এক্সোপ্ল্যানেটে যেতে সময় হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard4",
+  "type": "phrasing",
+  "english_kept": "light years; Earth-এ",
+  "bangla_term": "আলোকবর্ষ; পৃথিবীতে",
+  "problem": "\"আলোর ফিরে আসতে\" awkward; light years/Earth have Bangla",
+  "fix": "সবশেষে দ্বিতীয় এক্সোপ্ল্যানেট থেকে 5.88 আলোকবর্ষ দূরের পৃথিবীতে আলোর ফিরে আসতে কত সময় লাগবে তা নির্ণয় করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#question",
+  "type": "term",
+  "english_kept": "miles-এ; Mars ও Venus-এর; Mars ও Jupiter-এর",
+  "bangla_term": "মাইলে; মঙ্গল ও শুক্রের; মঙ্গল ও বৃহস্পতির",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "মহাজাগতিক বস্তু মঙ্গল ও শুক্রের মধ্যে এবং তারপর মঙ্গল ও বৃহস্পতির মধ্যে মাইলে দূরত্ব কত, যেহেতু 'calculate_distance' ফাংশনে দুটি মহাজাগতিক বস্তুর নাম এবং পরিমাপের একক প্রয়োজন হয়?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#shard1",
+  "type": "term",
+  "english_kept": "miles-এ",
+  "bangla_term": "মাইলে",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "মাইলে দূরত্ব কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#shard2",
+  "type": "term",
+  "english_kept": "Mars ও Venus-এর",
+  "bangla_term": "মঙ্গল ও শুক্রের",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "মঙ্গল ও শুক্রের মধ্যকার দূরত্ব দিয়ে শুরু করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#shard3",
+  "type": "term",
+  "english_kept": "Mars ও Jupiter-এর",
+  "bangla_term": "মঙ্গল ও বৃহস্পতির",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "এরপর মঙ্গল ও বৃহস্পতির মধ্যকার দূরত্ব হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#question",
+  "type": "term",
+  "english_kept": "meters; feet; inches",
+  "bangla_term": "মিটার; ফুট; ইঞ্চি",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "তুমি কি আমাকে তিনটি আলাদা ত্রিভুজের মোট ক্ষেত্রফল হিসাব করতে সাহায্য করতে পারবে? প্রথম ত্রিভুজের ভূমি 15 মিটার এবং উচ্চতা 20 মিটার। দ্বিতীয় ত্রিভুজের ভূমি 25 ফুট এবং উচ্চতা 30 ফুট। আর তৃতীয় ত্রিভুজের ভূমি 35 ইঞ্চি এবং উচ্চতা 40 ইঞ্চি। আমি প্রতিটি ত্রিভুজের ক্ষেত্রফল তার নিজস্ব এককে চাই।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard2",
+  "type": "term",
+  "english_kept": "meters",
+  "bangla_term": "মিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "প্রথম ত্রিভুজের ভূমি 15 মিটার এবং উচ্চতা 20 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard3",
+  "type": "term",
+  "english_kept": "feet",
+  "bangla_term": "ফুট",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "দ্বিতীয় ত্রিভুজের ভূমি 25 ফুট এবং উচ্চতা 30 ফুট"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard4",
+  "type": "term",
+  "english_kept": "inches",
+  "bangla_term": "ইঞ্চি",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "তৃতীয় ত্রিভুজের ভূমি 35 ইঞ্চি এবং উচ্চতা 40 ইঞ্চি"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#question",
+  "type": "term",
+  "english_kept": "kilograms; centimeters",
+  "bangla_term": "কিলোগ্রাম; সেন্টিমিটার",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "তুমি কি চারজন ব্যক্তির বডি মাস ইনডেক্স (BMI) হিসাব করে দিতে পারবে? প্রথম ব্যক্তির ওজন 75 কিলোগ্রাম এবং উচ্চতা 180 সেন্টিমিটার, দ্বিতীয় ব্যক্তির ওজন 60 কিলোগ্রাম এবং উচ্চতা 165 সেন্টিমিটার, তৃতীয় ব্যক্তির ওজন 80 কিলোগ্রাম এবং উচ্চতা 175 সেন্টিমিটার, আর চতুর্থ ব্যক্তির ওজন 90 কিলোগ্রাম এবং উচ্চতা 185 সেন্টিমিটার। অনুগ্রহ করে সব হিসাবে metric পদ্ধতি ব্যবহার করো।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard7",
+  "type": "term",
+  "english_kept": "metric সিস্টেম",
+  "bangla_term": "মেট্রিক পদ্ধতি",
+  "problem": "English word has standard everyday Bangla equivalent",
+  "fix": "এই হিসাবগুলোর জন্য মেট্রিক পদ্ধতি ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#question",
+  "type": "term",
+  "english_kept": "square feet; New York; Los Angeles; Chicago; Miami",
+  "bangla_term": "বর্গফুট; নিউ ইয়র্ক; লস অ্যাঞ্জেলেস; শিকাগো; মায়ামি",
+  "problem": "Unit and well-known city names kept in English",
+  "fix": "তুমি কি 'predict_house_price' ফাংশন ব্যবহার করে চারটি আলাদা বাড়ির আনুমানিক দাম তুলনা করতে পারবে? প্রথম বাড়িটি নিউ ইয়র্কে, এতে 3টি বেডরুম, 2টি বাথরুম এবং ক্ষেত্রফল 1500 বর্গফুট। দ্বিতীয় বাড়িটি লস অ্যাঞ্জেলেসে, 4টি বেডরুম, 3টি বাথরুম এবং ক্ষেত্রফল 2000 বর্গফুট। তৃতীয় বাড়িটি শিকাগোতে, 2টি বেডরুম, 1টি বাথরুম এবং ক্ষেত্রফল 1200 বর্গফুট। চতুর্থ বাড়িটি মায়ামিতে, 3টি বেডরুম, 2টি বাথরুম এবং ক্ষেত্রফল 1800 বর্গফুট।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard3",
+  "type": "term",
+  "english_kept": "New York",
+  "bangla_term": "নিউ ইয়র্ক",
+  "problem": "Well-known city name",
+  "fix": "প্রথম বাড়িটি নিউ ইয়র্কে, 3টি বেডরুম, 2টি বাথরুম এবং 1500 বর্গফুট"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard4",
+  "type": "term",
+  "english_kept": "Los Angeles",
+  "bangla_term": "লস অ্যাঞ্জেলেস",
+  "problem": "Well-known city name",
+  "fix": "দ্বিতীয় বাড়িটি লস অ্যাঞ্জেলেসে, 4টি বেডরুম, 3টি বাথরুম এবং 2000 বর্গফুট"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard5",
+  "type": "term",
+  "english_kept": "Chicago",
+  "bangla_term": "শিকাগো",
+  "problem": "Well-known city name",
+  "fix": "তৃতীয় বাড়িটি শিকাগোতে, 2টি বেডরুম, 1টি বাথরুম এবং 1200 বর্গফুট"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard6",
+  "type": "term",
+  "english_kept": "Miami",
+  "bangla_term": "মায়ামি",
+  "problem": "Well-known city name",
+  "fix": "চতুর্থ বাড়িটি মায়ামিতে, 3টি বেডরুম, 2টি বাথরুম এবং 1800 বর্গফুট"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#question",
+  "type": "term",
+  "english_kept": "gold; silver; platinum; palladium; ounce",
+  "bangla_term": "সোনা; রুপা; প্ল্যাটিনাম; প্যালাডিয়াম; আউন্স",
+  "problem": "Common nouns and unit kept in English",
+  "fix": "সোনা, রুপা, প্ল্যাটিনাম এবং প্যালাডিয়ামের বর্তমান প্রতি আউন্স দাম কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard1",
+  "type": "term",
+  "english_kept": "gold; ounce",
+  "bangla_term": "সোনা; আউন্স",
+  "problem": "Common noun and unit kept in English",
+  "fix": "সোনার বর্তমান প্রতি আউন্স দাম কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard2",
+  "type": "term",
+  "english_kept": "silver; ounce",
+  "bangla_term": "রুপা; আউন্স",
+  "problem": "Common noun and unit kept in English",
+  "fix": "আর রুপার বর্তমান প্রতি আউন্স দাম কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard3",
+  "type": "term",
+  "english_kept": "platinum; ounce",
+  "bangla_term": "প্ল্যাটিনাম; আউন্স",
+  "problem": "Metal name and unit kept in English",
+  "fix": "প্ল্যাটিনামের বর্তমান প্রতি আউন্স দামও কি বলতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard4",
+  "type": "term",
+  "english_kept": "palladium; ounce",
+  "bangla_term": "প্যালাডিয়াম; আউন্স",
+  "problem": "Metal name and unit kept in English",
+  "fix": "সবশেষে প্যালাডিয়ামের বর্তমান প্রতি আউন্স দামও যোগ করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#question",
+  "type": "term",
+  "english_kept": "Midwest region; solar; wind",
+  "bangla_term": "মধ্যপশ্চিম অঞ্চল; সৌর শক্তি; বায়ু শক্তি",
+  "problem": "Standard Bangla for region and energy types",
+  "fix": "যুক্তরাষ্ট্রের মধ্যপশ্চিম অঞ্চলে আমি যদি 12 মাসের জন্য সৌর শক্তি এবং 8 মাসের জন্য বায়ু শক্তিতে পাল্টে যাই, তাহলে গ্রিনহাউস গ্যাস নির্গমনে সম্ভাব্য সাশ্রয় কত হবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard2",
+  "type": "term",
+  "english_kept": "solar",
+  "bangla_term": "সৌর শক্তি",
+  "problem": "Standard Bangla for solar energy",
+  "fix": "12 মাসের জন্য সৌর শক্তিতে পাল্টে যাওয়ার হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard3",
+  "type": "term",
+  "english_kept": "wind",
+  "bangla_term": "বায়ু শক্তি",
+  "problem": "Standard Bangla for wind energy",
+  "fix": "8 মাসের জন্য বায়ু শক্তিতে পাল্টে যাওয়াও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard4",
+  "type": "term",
+  "english_kept": "Midwest region",
+  "bangla_term": "মধ্যপশ্চিম অঞ্চল",
+  "problem": "Standard Bangla for the region",
+  "fix": "বিশেষভাবে যুক্তরাষ্ট্রের মধ্যপশ্চিম অঞ্চলের উপর ফোকাস করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#question",
+  "type": "term",
+  "english_kept": "New York City; May 5, 2023",
+  "bangla_term": "নিউ ইয়র্ক সিটি; 5 মে, 2023",
+  "problem": "Well-known city and English-format date",
+  "fix": "আজ, গতকাল এবং পরশুর জন্য নিউ ইয়র্ক সিটির বায়ুর মানের ডেটা কী, সাথে PM2.5, PM10, ওজোনের মাত্রা এবং দূষণের উৎসের মতো অতিরিক্ত ডেটাসহ? আজ 5 মে, 2023"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard2",
+  "type": "term",
+  "english_kept": "New York City",
+  "bangla_term": "নিউ ইয়র্ক সিটি",
+  "problem": "Well-known city name",
+  "fix": "নিউ ইয়র্ক সিটির উপর ফোকাস করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard5",
+  "type": "term",
+  "english_kept": "May 5, 2023",
+  "bangla_term": "5 মে, 2023",
+  "problem": "English-format date",
+  "fix": "মনে রাখবেন আজ 5 মে, 2023"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#question",
+  "type": "term",
+  "english_kept": "Climate Change; Artificial Intelligence; Europe",
+  "bangla_term": "জলবায়ু পরিবর্তন; কৃত্রিম বুদ্ধিমত্তা; ইউরোপ",
+  "problem": "Common topics and region kept in English",
+  "fix": "আপনি কি \"জলবায়ু পরিবর্তন\" এবং \"কৃত্রিম বুদ্ধিমত্তা\" বিষয়ে সর্বশেষ খবর আনতে পারবেন, প্রতিটির জন্য 5টি করে আর্টিকেল, এবং বিশেষভাবে \"ইউরোপ\" অঞ্চলের জন্য?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard1",
+  "type": "term",
+  "english_kept": "Climate Change",
+  "bangla_term": "জলবায়ু পরিবর্তন",
+  "problem": "Common topic kept in English",
+  "fix": "জলবায়ু পরিবর্তন সম্পর্কে সর্বশেষ খবর আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard2",
+  "type": "term",
+  "english_kept": "Artificial Intelligence",
+  "bangla_term": "কৃত্রিম বুদ্ধিমত্তা",
+  "problem": "Common topic kept in English",
+  "fix": "কৃত্রিম বুদ্ধিমত্তা সম্পর্কেও সর্বশেষ খবর আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard4",
+  "type": "term",
+  "english_kept": "Europe",
+  "bangla_term": "ইউরোপ",
+  "problem": "Well-known region name",
+  "fix": "খবর যেন বিশেষভাবে ইউরোপ অঞ্চলের হয় তা নিশ্চিত করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#question",
+  "type": "term",
+  "english_kept": "Director, Cast, Awards",
+  "bangla_term": "পরিচালক, অভিনয়শিল্পী, পুরস্কার",
+  "problem": "Common nouns kept in English",
+  "fix": "আপনি কি একই মুভি \"Inception\" এবং সাথে \"The Dark Knight\" মুভিটিরও পরিচালক, অভিনয়শিল্পী, পুরস্কার ইত্যাদি অতিরিক্ত তথ্য এনে দিতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#question",
+  "type": "term",
+  "english_kept": "California",
+  "bangla_term": "ক্যালিফোর্নিয়া",
+  "problem": "Well-known state name",
+  "fix": "আপনি কি lawsuit_search ফাংশন ব্যবহার করে \"Santa Clara\" কাউন্টি থেকে \"Google\" সত্তা জড়িত সব মামলা বের করতে পারবেন, এবং তারপর \"San Mateo\" কাউন্টির জন্য \"Facebook\" সত্তার ক্ষেত্রেও একই কাজ করবেন, দুটোই ক্যালিফোর্নিয়া রাজ্যে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard4",
+  "type": "term",
+  "english_kept": "California",
+  "bangla_term": "ক্যালিফোর্নিয়া",
+  "problem": "Well-known state name",
+  "fix": "মামলাগুলো যেন ক্যালিফোর্নিয়া রাজ্যের হয় তা নিশ্চিত করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#question",
+  "type": "term",
+  "english_kept": "New York; Los Angeles; London; Tokyo",
+  "bangla_term": "নিউ ইয়র্ক; লস অ্যাঞ্জেলেস; লন্ডন; টোকিও",
+  "problem": "Well-known city names",
+  "fix": "ফলাফলে তাপমাত্রা ও আর্দ্রতা দুটোই রাখতে চাইলে নিউ ইয়র্ক, লস অ্যাঞ্জেলেস, লন্ডন এবং টোকিওতে বর্তমান তাপমাত্রা ও আর্দ্রতা কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard3",
+  "type": "term",
+  "english_kept": "New York",
+  "bangla_term": "নিউ ইয়র্ক",
+  "problem": "Well-known city name",
+  "fix": "নিউ ইয়র্কের জন্য এই ডেটা আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard4",
+  "type": "term",
+  "english_kept": "Los Angeles",
+  "bangla_term": "লস অ্যাঞ্জেলেস",
+  "problem": "Well-known city name",
+  "fix": "ফলাফলে লস অ্যাঞ্জেলেসও রাখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard5",
+  "type": "term",
+  "english_kept": "London",
+  "bangla_term": "লন্ডন",
+  "problem": "Well-known city name",
+  "fix": "কোয়েরিতে লন্ডন যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard6",
+  "type": "term",
+  "english_kept": "Tokyo",
+  "bangla_term": "টোকিও",
+  "problem": "Well-known city name",
+  "fix": "সবশেষে ফলাফলে টোকিওও রাখুন"
+ }
+]

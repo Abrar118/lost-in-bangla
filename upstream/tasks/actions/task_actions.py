@@ -36,7 +36,7 @@ class TaskActions(Task):
         )
     
     def generate_system_prompt(self, sample: Dict[str, Any]) -> str:
-        return self.system_prompt.replace("[[FUNCTIONS]]", "{}".format(sample["function"]))
+        return (sample.get("system_prompt") or self.system_prompt).replace("[[FUNCTIONS]]", "{}".format(sample["function"]))  # OUR EDIT: translated message
 
     def evaluator_function(self, predicted_answer: str, sample: Dict[str, Any]) -> Dict:
         """
@@ -64,7 +64,7 @@ class TaskActions(Task):
     
     def populate_fully_specific_prompt(self, sample: Dict[str, Any]) -> str:
         # The official gorilla repo inserts functions as a un-indented one-liner
-        return self.fully_specified_prompt.replace("[[QUESTION]]", sample["fully_specified_question"][0][0]["content"])
+        return self.fully_specified_prompt.replace("[[QUESTION]]", sample.get("question") or sample["fully_specified_question"][0][0]["content"])  # OUR EDIT: translated question
     
     def populate_concat_prompt(self, sample: Dict[str, Any]) -> str:
         query = ""

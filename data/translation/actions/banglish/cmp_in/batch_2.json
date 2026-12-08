@@ -1,0 +1,1269 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_63#question",
+  "en": "\"Can you help me find the roots of two quadratic equations? The first equation has coefficients of x squared, x, and the constant term as 5, 6, and 1 respectively. The second equation has coefficients of x squared, x, and the constant term as 3, 2, and 1 respectively. Can you solve these equations using the 'solve_quadratic_equation' function?\"",
+  "bn": "তুমি কি আমাকে দুটি দ্বিঘাত সমীকরণের মূল বের করতে সাহায্য করতে পারবে? প্রথম সমীকরণে x বর্গ, x এবং ধ্রুবক পদের সহগ যথাক্রমে 5, 6 এবং 1। দ্বিতীয় সমীকরণে x বর্গ, x এবং ধ্রুবক পদের সহগ যথাক্রমে 3, 2 এবং 1। তুমি কি 'solve_quadratic_equation' ফাংশন ব্যবহার করে এই সমীকরণগুলো সমাধান করতে পারবে?",
+  "bl": "tumi ki amake duti dighat somikoroner mul ber korte sahajjo korte parbe? prothom somikorone x borgo, x ebong dhrubok poder sohoj jothakrome 5, 6 ebong 1. ditiyo somikorone x borgo, x ebong dhrubok poder sohoj jothakrome 3, 2 ebong 1. tumi ki 'solve_quadratic_equation' function byabohar kore ei somikoronguloke somadhan korte parbe?",
+  "en_bt": "Can you help me find the roots of two quadratic equations? In the first equation the coefficients of x squared, x and the constant term are 5, 6 and 1 respectively. In the second equation the coefficients of x squared, x and the constant term are 3, 2 and 1 respectively. Can you solve these equations using the 'solve_quadratic_equation' function?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard1",
+  "en": "Find the roots of two quadratic equations",
+  "bn": "দুটি দ্বিঘাত সমীকরণের মূল বের করুন",
+  "bl": "duti dighat somikoroner mul ber korun",
+  "en_bt": "Find the roots of two quadratic equations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard2",
+  "en": "The first equation has coefficients for x squared, x, and the constant term as 5, 6, and 1",
+  "bn": "প্রথম সমীকরণের x-এর বর্গ, x এবং ধ্রুবক পদের সহগ যথাক্রমে 5, 6 এবং 1",
+  "bl": "prothom somikoroner x-er borgo, x ebong dhrubok poder sohoj jothakrome 5, 6 ebong 1",
+  "en_bt": "The coefficients of x squared, x and the constant term of the first equation are 5, 6 and 1 respectively"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard3",
+  "en": "The second equation has coefficients for x squared, x, and the constant term as 3, 2, and 1",
+  "bn": "দ্বিতীয় সমীকরণের x-এর বর্গ, x এবং ধ্রুবক পদের সহগ যথাক্রমে 3, 2 এবং 1",
+  "bl": "ditiyo somikoroner x-er borgo, x ebong dhrubok poder sohoj jothakrome 3, 2 ebong 1",
+  "en_bt": "The coefficients of x squared, x and the constant term of the second equation are 3, 2 and 1 respectively"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard4",
+  "en": "Use the 'solve_quadratic_equation' function to solve both of these equations",
+  "bn": "এই দুটি সমীকরণই সমাধান করতে 'solve_quadratic_equation' ফাংশনটি ব্যবহার করুন",
+  "bl": "ei duti somikoronoi somadhan korte 'solve_quadratic_equation' function-ti byabohar korun",
+  "en_bt": "Use the 'solve_quadratic_equation' function to solve these two equations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#question",
+  "en": "What is the total circumference of four circles, where the first circle has a radius of 5cm, the second circle has a radius of 10cm, the third circle has a radius of 15cm, and the fourth circle has a radius of 20cm?",
+  "bn": "চারটি বৃত্তের মোট পরিধি কত, যেখানে প্রথম বৃত্তের ব্যাসার্ধ 5cm, দ্বিতীয় বৃত্তের ব্যাসার্ধ 10cm, তৃতীয় বৃত্তের ব্যাসার্ধ 15cm এবং চতুর্থ বৃত্তের ব্যাসার্ধ 20cm?",
+  "bl": "charti britter mot poridhi koto, jekhane prothom britter byasardho 5cm, ditiyo britter byasardho 10cm, tritiyo britter byasardho 15cm ebong choturtho britter byasardho 20cm?",
+  "en_bt": "What is the total circumference of four circles, where the radius of the first circle is 5cm, the radius of the second circle is 10cm, the radius of the third circle is 15cm and the radius of the fourth circle is 20cm?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard1",
+  "en": "What is the total circumference of four circles?",
+  "bn": "চারটি বৃত্তের মোট পরিধি কত?",
+  "bl": "charti britter mot poridhi koto?",
+  "en_bt": "What is the total circumference of four circles?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard2",
+  "en": "The first circle has a radius of 5cm",
+  "bn": "প্রথম বৃত্তের ব্যাসার্ধ 5cm",
+  "bl": "prothom britter byasardho 5cm",
+  "en_bt": "The radius of the first circle is 5cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard3",
+  "en": "The second circle has a radius of 10cm",
+  "bn": "দ্বিতীয় বৃত্তের ব্যাসার্ধ 10cm",
+  "bl": "ditiyo britter byasardho 10cm",
+  "en_bt": "The radius of the second circle is 10cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard4",
+  "en": "The third circle has a radius of 15cm",
+  "bn": "তৃতীয় বৃত্তের ব্যাসার্ধ 15cm",
+  "bl": "tritiyo britter byasardho 15cm",
+  "en_bt": "The radius of the third circle is 15cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard5",
+  "en": "The fourth circle has a radius of 20cm",
+  "bn": "চতুর্থ বৃত্তের ব্যাসার্ধ 20cm",
+  "bl": "choturtho britter byasardho 20cm",
+  "en_bt": "The radius of the fourth circle is 20cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#question",
+  "en": "What is the total area of three circles, where the first circle has a radius of 5 meters, the second circle has a radius of 10 meters, and the third circle has a radius of 15 meters, all measured in meters?",
+  "bn": "তিনটি বৃত্তের মোট ক্ষেত্রফল কত, যেখানে প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার, দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার এবং তৃতীয় বৃত্তের ব্যাসার্ধ 15 মিটার, সবকিছু মিটারে মাপা?",
+  "bl": "tinti britter mot khetrofol koto, jekhane prothom britter byasardho 5 meter, ditiyo britter byasardho 10 meter ebong tritiyo britter byasardho 15 meter, sobkichu meter-e mapa?",
+  "en_bt": "What is the total area of three circles, where the radius of the first circle is 5 meters, the radius of the second circle is 10 meters and the radius of the third circle is 15 meters, everything measured in meters?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard1",
+  "en": "What is the total area of three circles?",
+  "bn": "তিনটি বৃত্তের মোট ক্ষেত্রফল কত?",
+  "bl": "tinti britter mot khetrofol koto?",
+  "en_bt": "What is the total area of three circles?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard2",
+  "en": "The first circle has a radius of 5 meters",
+  "bn": "প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার",
+  "bl": "prothom britter byasardho 5 meter",
+  "en_bt": "The radius of the first circle is 5 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard3",
+  "en": "The second circle has a radius of 10 meters",
+  "bn": "দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার",
+  "bl": "ditiyo britter byasardho 10 meter",
+  "en_bt": "The radius of the second circle is 10 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard4",
+  "en": "The third circle has a radius of 15 meters",
+  "bn": "তৃতীয় বৃত্তের ব্যাসার্ধ 15 মিটার",
+  "bl": "tritiyo britter byasardho 15 meter",
+  "en_bt": "The radius of the third circle is 15 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard5",
+  "en": "All measurements are in meters",
+  "bn": "সব পরিমাপ মিটারে",
+  "bl": "sob poriman meter-e",
+  "en_bt": "All quantities in meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#question",
+  "en": "\"Can you calculate the area of two circles, one with a radius of 5 meters and the other with a radius of 10 meters, and then compare the two areas to determine which circle is larger and by how much?\"",
+  "bn": "তুমি কি দুটি বৃত্তের ক্ষেত্রফল হিসাব করে দিতে পারবে, যার একটির ব্যাসার্ধ 5 মিটার আর অন্যটির ব্যাসার্ধ 10 মিটার? তারপর দুটি ক্ষেত্রফল তুলনা করে বলো কোন বৃত্তটি বড় এবং কতটুকু বড়।",
+  "bl": "tumi ki duti britter khetrofol hisab kore dite parbe, jar ekti-r byasardho 5 meter ar onnoti-r byasardho 10 meter? tarpor duti khetrofol tulona kore bolo kon brittoti boro ebong kototuku boro.",
+  "en_bt": "Can you calculate the area of two circles, one of which has a radius of 5 meters and the other a radius of 10 meters? Then compare the two areas and say which circle is bigger and by how much."
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard1",
+  "en": "Calculate the area of two circles",
+  "bn": "দুটি বৃত্তের ক্ষেত্রফল হিসাব করুন",
+  "bl": "duti britter khetrofol hisab korun",
+  "en_bt": "Calculate the area of two circles"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard2",
+  "en": "The first circle has a radius of 5 meters",
+  "bn": "প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার",
+  "bl": "prothom britter byasardho 5 meter",
+  "en_bt": "The radius of the first circle is 5 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard3",
+  "en": "The second circle has a radius of 10 meters",
+  "bn": "দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার",
+  "bl": "ditiyo britter byasardho 10 meter",
+  "en_bt": "The radius of the second circle is 10 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard4",
+  "en": "Compare the areas of the two circles",
+  "bn": "দুটি বৃত্তের ক্ষেত্রফল তুলনা করুন",
+  "bl": "duti britter khetrofol tulona korun",
+  "en_bt": "Compare the area of the two circles"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard5",
+  "en": "Figure out which circle has a larger area",
+  "bn": "কোন বৃত্তের ক্ষেত্রফল বড় তা বের করুন",
+  "bl": "kon britter khetrofol boro ta ber korun",
+  "en_bt": "Find out which circle's area is bigger"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard6",
+  "en": "Calculate by how much the larger circle's area exceeds the smaller one",
+  "bn": "বড় বৃত্তের ক্ষেত্রফল ছোটটির চেয়ে কতটা বেশি তা হিসাব করুন",
+  "bl": "boro britter khetrofol chototi-r cheye kotota beshi ta hisab korun",
+  "en_bt": "Calculate by how much the area of the bigger circle is more than the smaller one"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#question",
+  "en": "\"John is working on a project where he needs to calculate the area of two right-angled triangles. The first triangle has a base of 12 meters and a height of 15 meters. The second triangle has a base of 18 meters and a height of 24 meters. He wants to know the total area of these two triangles in square meters. Can you help him calculate this?\"",
+  "bn": "John একটা প্রজেক্টে কাজ করছে, যেখানে তাকে দুটি সমকোণী ত্রিভুজের ক্ষেত্রফল হিসাব করতে হবে। প্রথম ত্রিভুজের ভূমি 12 মিটার আর উচ্চতা 15 মিটার। দ্বিতীয় ত্রিভুজের ভূমি 18 মিটার আর উচ্চতা 24 মিটার। সে এই দুটি ত্রিভুজের মোট ক্ষেত্রফল বর্গমিটারে জানতে চায়। তুমি কি তাকে এটা হিসাব করতে সাহায্য করতে পারবে?",
+  "bl": "John ekta project-e kaj korche, jekhane take duti somkoni tribhujer khetrofol hisab korte hobe. prothom tribhujer bhumi 12 meter ar uchchota 15 meter. ditiyo tribhujer bhumi 18 meter ar uchchota 24 meter. se ei duti tribhujer mot khetrofol borgo meter-e jante chay. tumi ki take eta hisab korte sahajjo korte parbe?",
+  "en_bt": "John is working on a project where he has to calculate the area of two right-angled triangles. The base of the first triangle is 12 meters and the height is 15 meters. The base of the second triangle is 18 meters and the height is 24 meters. He wants to know the total area of these two triangles in square meters. Can you help him calculate this?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard1",
+  "en": "Calculate the area of two right-angled triangles",
+  "bn": "দুটি সমকোণী ত্রিভুজের ক্ষেত্রফল হিসাব করুন",
+  "bl": "duti somkoni tribhujer khetrofol hisab korun",
+  "en_bt": "Calculate the area of two right-angled triangles"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard2",
+  "en": "The base of the first triangle is 12 meters",
+  "bn": "প্রথম ত্রিভুজের ভূমি 12 মিটার",
+  "bl": "prothom tribhujer bhumi 12 meter",
+  "en_bt": "The base of the first triangle is 12 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard3",
+  "en": "The height of the first triangle is 15 meters",
+  "bn": "প্রথম ত্রিভুজের উচ্চতা 15 মিটার",
+  "bl": "prothom tribhujer uchchota 15 meter",
+  "en_bt": "The height of the first triangle is 15 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard4",
+  "en": "The base of the second triangle is 18 meters",
+  "bn": "দ্বিতীয় ত্রিভুজের ভূমি 18 মিটার",
+  "bl": "ditiyo tribhujer bhumi 18 meter",
+  "en_bt": "The base of the second triangle is 18 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard5",
+  "en": "The height of the second triangle is 24 meters",
+  "bn": "দ্বিতীয় ত্রিভুজের উচ্চতা 24 মিটার",
+  "bl": "ditiyo tribhujer uchchota 24 meter",
+  "en_bt": "The height of the second triangle is 24 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard6",
+  "en": "Calculate the total area of both triangles in square meters",
+  "bn": "দুটি ত্রিভুজের মোট ক্ষেত্রফল বর্গমিটারে হিসাব করুন",
+  "bl": "duti tribhujer mot khetrofol borgo meter-e hisab korun",
+  "en_bt": "Calculate the total area of the two triangles in square meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#question",
+  "en": "\"John is a geometry teacher who is preparing a quiz for his students. He has drawn two triangles on the board. The first triangle has a base of 10 units and a height of 5 units. The second triangle has a base of 8 units and a height of 6 units. John wants to know the total area of the two triangles combined. Can you help him calculate this?\"",
+  "bn": "John একজন জ্যামিতির শিক্ষক এবং সে তার ছাত্রছাত্রীদের জন্য একটা কুইজ তৈরি করছে। সে বোর্ডে দুটি ত্রিভুজ এঁকেছে। প্রথম ত্রিভুজের ভূমি 10 একক আর উচ্চতা 5 একক। দ্বিতীয় ত্রিভুজের ভূমি 8 একক আর উচ্চতা 6 একক। John দুটি ত্রিভুজের মোট ক্ষেত্রফল একসাথে জানতে চায়। তুমি কি তাকে এটা হিসাব করতে সাহায্য করতে পারবে?",
+  "bl": "John ekjon jyamitir shikkhok ebong se tar chhatrochhatrider jonno ekta quiz toiri korche. se board-e duti tribhuj enkechhe. prothom tribhujer bhumi 10 ekok ar uchchota 5 ekok. ditiyo tribhujer bhumi 8 ekok ar uchchota 6 ekok. John duti tribhujer mot khetrofol eksathe jante chay. tumi ki take eta hisab korte sahajjo korte parbe?",
+  "en_bt": "John is a geometry teacher and he is making a quiz for his students. He has drawn two triangles on the board. The base of the first triangle is 10 units and the height is 5 units. The base of the second triangle is 8 units and the height is 6 units. John wants to know the total area of the two triangles together. Can you help him calculate this?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard1",
+  "en": "What is the total area of two triangles combined?",
+  "bn": "দুটি ত্রিভুজের মোট ক্ষেত্রফল একত্রে কত?",
+  "bl": "duti tribhujer mot khetrofol ekotre koto?",
+  "en_bt": "What is the total area of the two triangles together?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard2",
+  "en": "The first triangle has a base of 10 units",
+  "bn": "প্রথম ত্রিভুজের ভূমি 10 একক",
+  "bl": "prothom tribhujer bhumi 10 ekok",
+  "en_bt": "The base of the first triangle is 10 units"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard3",
+  "en": "The first triangle has a height of 5 units",
+  "bn": "প্রথম ত্রিভুজের উচ্চতা 5 একক",
+  "bl": "prothom tribhujer uchchota 5 ekok",
+  "en_bt": "The height of the first triangle is 5 units"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard4",
+  "en": "The second triangle has a base of 8 units",
+  "bn": "দ্বিতীয় ত্রিভুজের ভূমি 8 একক",
+  "bl": "ditiyo tribhujer bhumi 8 ekok",
+  "en_bt": "The base of the second triangle is 8 units"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard5",
+  "en": "The second triangle has a height of 6 units",
+  "bn": "দ্বিতীয় ত্রিভুজের উচ্চতা 6 একক",
+  "bl": "ditiyo tribhujer uchchota 6 ekok",
+  "en_bt": "The height of the second triangle is 6 units"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard6",
+  "en": "John is a geometry teacher preparing a quiz for his students",
+  "bn": "John একজন জ্যামিতির শিক্ষক, যিনি তাঁর ছাত্রছাত্রীদের জন্য একটি কুইজ তৈরি করছেন",
+  "bl": "John ekjon jyamitir shikkhok, jini tanr chhatrochhatrider jonno ekti quiz toiri korchen",
+  "en_bt": "John is a geometry teacher who is making a quiz for his students"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#question",
+  "en": "What is the combined circumference of four circles, where the first circle has a radius of 5m, the second circle has a radius of 10m, the third circle has a radius of 15m, and the fourth circle has a radius of 20m, and I want the output in meters?",
+  "bn": "চারটি বৃত্তের সম্মিলিত পরিধি কত, যেখানে প্রথম বৃত্তের ব্যাসার্ধ 5m, দ্বিতীয় বৃত্তের ব্যাসার্ধ 10m, তৃতীয় বৃত্তের ব্যাসার্ধ 15m এবং চতুর্থ বৃত্তের ব্যাসার্ধ 20m, আর আমি আউটপুট মিটারে চাই?",
+  "bl": "charti britter sommilito poridhi koto, jekhane prothom britter byasardho 5m, ditiyo britter byasardho 10m, tritiyo britter byasardho 15m ebong choturtho britter byasardho 20m, ar ami output meter-e chai?",
+  "en_bt": "What is the combined circumference of four circles, where the radius of the first circle is 5m, the radius of the second circle is 10m, the radius of the third circle is 15m and the radius of the fourth circle is 20m, and I want the output in meters?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard1",
+  "en": "What is the combined circumference of four circles?",
+  "bn": "চারটি বৃত্তের সম্মিলিত পরিধি কত?",
+  "bl": "charti britter sommilito poridhi koto?",
+  "en_bt": "What is the combined circumference of four circles?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard2",
+  "en": "The first circle has a radius of 5 meters",
+  "bn": "প্রথম বৃত্তের ব্যাসার্ধ 5 মিটার",
+  "bl": "prothom britter byasardho 5 meter",
+  "en_bt": "The radius of the first circle is 5 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard3",
+  "en": "The second circle has a radius of 10 meters",
+  "bn": "দ্বিতীয় বৃত্তের ব্যাসার্ধ 10 মিটার",
+  "bl": "ditiyo britter byasardho 10 meter",
+  "en_bt": "The radius of the second circle is 10 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard4",
+  "en": "The third circle has a radius of 15 meters",
+  "bn": "তৃতীয় বৃত্তের ব্যাসার্ধ 15 মিটার",
+  "bl": "tritiyo britter byasardho 15 meter",
+  "en_bt": "The radius of the third circle is 15 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard5",
+  "en": "The fourth circle has a radius of 20 meters",
+  "bn": "চতুর্থ বৃত্তের ব্যাসার্ধ 20 মিটার",
+  "bl": "choturtho britter byasardho 20 meter",
+  "en_bt": "The radius of the fourth circle is 20 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard6",
+  "en": "Provide the output in meters",
+  "bn": "আউটপুট মিটারে দিন",
+  "bl": "output meter-e din",
+  "en_bt": "Give the output in meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#question",
+  "en": "\"Could you calculate the area under the curve for the function 'x^3' between x values of 2 and 5 using the 'trapezoid' method of numerical integration, and then do the same calculation but using the 'simpson' method? After that, could you repeat these calculations but for the function '2x^2+3x-1' between x values of -1 and 3?\"",
+  "bn": "তুমি কি 'x^3' ফাংশনের জন্য x-এর মান 2 থেকে 5 পর্যন্ত সংখ্যাভিত্তিক ইন্টিগ্রেশনের 'trapezoid' পদ্ধতিতে বক্ররেখার নিচের ক্ষেত্রফল হিসাব করে দিতে পারবে, আর তারপর একই হিসাব 'simpson' পদ্ধতিতে করবে? এরপর '2x^2+3x-1' ফাংশনের জন্য x-এর মান -1 থেকে 3 পর্যন্ত এই হিসাবগুলো আবার করে দেবে?",
+  "bl": "tumi ki 'x^3' function-er jonno x-er man 2 theke 5 porjonto sonkhyabhittik integration-er 'trapezoid' poddhotite bokrorekhar niche-r khetrofol hisab kore dite parbe, ar tarpor ekoi hisab 'simpson' poddhotite korbe? erpor '2x^2+3x-1' function-er jonno x-er man -1 theke 3 porjonto ei hisabgulo abar kore debe?",
+  "en_bt": "Can you calculate the area under the curve for the function 'x^3' using the 'trapezoid' method of numerical integration for x values from 2 to 5, and then do the same calculation using the 'simpson' method? After that, will you redo these calculations for the function '2x^2+3x-1' for x values from -1 to 3?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard1",
+  "en": "Calculate the area under the curve",
+  "bn": "বক্ররেখার নিচের ক্ষেত্রফল হিসাব করুন",
+  "bl": "bokrorekhar niche-r khetrofol hisab korun",
+  "en_bt": "Calculate the area under the curve"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard2",
+  "en": "Evaluate it for the function 'x^3'",
+  "bn": "'x^3' ফাংশনের জন্য এটি নির্ণয় করুন",
+  "bl": "'x^3' function-er jonno eti nirnoy korun",
+  "en_bt": "Determine this for the function 'x^3'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard3",
+  "en": "Specify the range as between x=2 and x=5",
+  "bn": "পরিসর হবে x=2 থেকে x=5-এর মধ্যে",
+  "bl": "poriser hobe x=2 theke x=5-er moddhe",
+  "en_bt": "The range will be between x=2 and x=5"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard4",
+  "en": "Use the 'trapezoid' method to perform the integration",
+  "bn": "ইন্টিগ্রেশন করতে 'trapezoid' পদ্ধতি ব্যবহার করুন",
+  "bl": "integration korte 'trapezoid' poddhoti byabohar korun",
+  "en_bt": "Use the 'trapezoid' method for the integration"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard5",
+  "en": "Also perform the same calculation using the 'Simpson' method",
+  "bn": "একই হিসাব 'Simpson' পদ্ধতি ব্যবহার করেও করুন",
+  "bl": "ekoi hisab 'Simpson' poddhoti byabohar koreo korun",
+  "en_bt": "Do the same calculation using the 'Simpson' method as well"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard6",
+  "en": "Repeat both methods for the function '2x^2+3x-1' over the range x=-1 to x=3 and return all four calculations",
+  "bn": "'2x^2+3x-1' ফাংশনের জন্য x=-1 থেকে x=3 পরিসরে দুটি পদ্ধতিই আবার করুন এবং চারটি হিসাবই ফেরত দিন",
+  "bl": "'2x^2+3x-1' function-er jonno x=-1 theke x=3 porise duti poddhoti abar korun ebong charti hisabi ferot din",
+  "en_bt": "For the function '2x^2+3x-1', redo the two methods over the range x=-1 to x=3 and return all four calculations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#question",
+  "en": "What are the prime factors of the numbers 45, 100, and 150?",
+  "bn": "45, 100 এবং 150 সংখ্যাগুলোর মৌলিক উৎপাদক কী কী?",
+  "bl": "45, 100 ebong 150 songkhyagulor moulik utpadok ki ki?",
+  "en_bt": "What are the prime factors of the numbers 45, 100 and 150?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard1",
+  "en": "Find prime factors",
+  "bn": "মৌলিক উৎপাদক বের করুন",
+  "bl": "moulik utpadok ber korun",
+  "en_bt": "Find the prime factors"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard2",
+  "en": "What are the prime factors of 45?",
+  "bn": "45-এর মৌলিক উৎপাদক কী কী?",
+  "bl": "45-er moulik utpadok ki ki?",
+  "en_bt": "What are the prime factors of 45?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard3",
+  "en": "Now, find the prime factors of 100.",
+  "bn": "এবার 100-এর মৌলিক উৎপাদক বের করুন।",
+  "bl": "ebar 100-er moulik utpadok ber korun.",
+  "en_bt": "Now find the prime factors of 100."
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard4",
+  "en": "Lastly, determine the prime factors of 150.",
+  "bn": "সবশেষে 150-এর মৌলিক উৎপাদক নির্ণয় করুন।",
+  "bl": "sobsheshe 150-er moulik utpadok nirnoy korun.",
+  "en_bt": "Finally, determine the prime factors of 150."
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard5",
+  "en": "return all of these together",
+  "bn": "এগুলো সব একসাথে ফেরত দিন",
+  "bl": "egulo sob eksathe ferot din",
+  "en_bt": "Return all of these together"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#question",
+  "en": "What is the greatest common divisor (GCD) of the two pairs of numbers (45, 60) and (81, 27)?",
+  "bn": "সংখ্যার দুটি জোড়া (45, 60) এবং (81, 27)-এর গসাগু কত?",
+  "bl": "songkhyar duti jora (45, 60) ebong (81, 27)-er gosagu koto?",
+  "en_bt": "What is the GCD of the two pairs of numbers (45, 60) and (81, 27)?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard1",
+  "en": "What is the greatest common divisor (GCD)?",
+  "bn": "গসাগু কত?",
+  "bl": "gosagu koto?",
+  "en_bt": "What is the GCD?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard2",
+  "en": "Consider the two pairs of numbers to calculate the GCD.",
+  "bn": "গসাগু হিসাব করার জন্য সংখ্যার দুটি জোড়া বিবেচনা করুন।",
+  "bl": "gosagu hisab korar jonno songkhyar duti jora bibechona korun.",
+  "en_bt": "Consider two pairs of numbers to calculate the GCD."
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard3",
+  "en": "The first pair of numbers is (45, 60).",
+  "bn": "প্রথম জোড়া সংখ্যা হলো (45, 60)।",
+  "bl": "prothom jora songkhya holo (45, 60).",
+  "en_bt": "The first pair of numbers is (45, 60)."
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard4",
+  "en": "The second pair of numbers is (81, 27).",
+  "bn": "দ্বিতীয় জোড়া সংখ্যা হলো (81, 27)।",
+  "bl": "ditiyo jora songkhya holo (81, 27).",
+  "en_bt": "The second pair of numbers is (81, 27)."
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#question",
+  "en": "\"Can you help me find the greatest common divisor of the following pairs of integers: (45, 60) and (81, 63)? Please use the number_theory.gcd function to compute this.\"",
+  "bn": "তুমি কি নিচের পূর্ণসংখ্যার জোড়াগুলোর গরিষ্ঠ সাধারণ গুণনীয়ক বের করতে আমাকে সাহায্য করতে পারবে: (45, 60) এবং (81, 63)? হিসাবটা করার জন্য অনুগ্রহ করে number_theory.gcd ফাংশন ব্যবহার করো।",
+  "bl": "tumi ki niche-r purnosonkhyar jorargulor gorishtho sadharon gunoniyok ber korte amake sahajjo korte parbe: (45, 60) ebong (81, 63)? hisabta korar jonno onugroho kore number_theory.gcd function byabohar koro.",
+  "en_bt": "Can you help me find the greatest common factor of the following pairs of integers: (45, 60) and (81, 63)? Please use the number_theory.gcd function to do the calculation."
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard1",
+  "en": "Find the greatest common divisor",
+  "bn": "গরিষ্ঠ সাধারণ গুণনীয়ক বের করুন",
+  "bl": "gorishtho sadharon gunoniyok ber korun",
+  "en_bt": "Find the greatest common factor"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard2",
+  "en": "Start with the pair of integers (45, 60)",
+  "bn": "পূর্ণসংখ্যার জোড়া (45, 60) দিয়ে শুরু করুন",
+  "bl": "purnosonkhyar jora (45, 60) diye shuru korun",
+  "en_bt": "Start with the pair of integers (45, 60)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard3",
+  "en": "Also include the pair (81, 63)",
+  "bn": "জোড়া (81, 63)-ও যোগ করুন",
+  "bl": "jora (81, 63)-o jog korun",
+  "en_bt": "Add the pair (81, 63) too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard4",
+  "en": "Ensure you use the number_theory.gcd function for the calculation",
+  "bn": "হিসাবের জন্য অবশ্যই number_theory.gcd ফাংশন ব্যবহার করবেন",
+  "bl": "hisaber jonno oboshyoi number_theory.gcd function byabohar korben",
+  "en_bt": "You must use the number_theory.gcd function for the calculation"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard5",
+  "en": "Perform the computation as described",
+  "bn": "বর্ণনা অনুযায়ী হিসাবটি করুন",
+  "bl": "bornona onujayi hisabti korun",
+  "en_bt": "Do the calculation according to the description"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#question",
+  "en": "What is the prime factorization of the number 4567 and the number 7890, if we want the results to be returned in a 'dictionary' format?",
+  "bn": "4567 সংখ্যাটির এবং 7890 সংখ্যাটির মৌলিক উৎপাদকে বিশ্লেষণ কী, যদি আমরা ফলাফল 'dictionary' ফরম্যাটে ফেরত পেতে চাই?",
+  "bl": "4567 songkhyatir ebong 7890 songkhyatir moulik utpadoke bishleshon ki, jodi amra folafol 'dictionary' format-e ferot pete chai?",
+  "en_bt": "What is the prime factorization of the number 4567 and of the number 7890, if we want the result returned in 'dictionary' format?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard1",
+  "en": "Find the prime factorization",
+  "bn": "মৌলিক উৎপাদকে বিশ্লেষণ বের করুন",
+  "bl": "moulik utpadoke bishleshon ber korun",
+  "en_bt": "Find the prime factorization"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard2",
+  "en": "Start with the prime factorization of the number 4567",
+  "bn": "4567 সংখ্যাটির মৌলিক উৎপাদকে বিশ্লেষণ দিয়ে শুরু করুন",
+  "bl": "4567 songkhyatir moulik utpadoke bishleshon diye shuru korun",
+  "en_bt": "Start with the prime factorization of the number 4567"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard3",
+  "en": "Also, find the prime factorization of the number 7890",
+  "bn": "এছাড়া 7890 সংখ্যাটির মৌলিক উৎপাদকে বিশ্লেষণও বের করুন",
+  "bl": "echhara 7890 songkhyatir moulik utpadoke bishleshon-o ber korun",
+  "en_bt": "Also find the prime factorization of the number 7890"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard4",
+  "en": "Ensure the results are returned in a 'dictionary' style",
+  "bn": "ফলাফল 'dictionary' স্টাইলে ফেরত দেওয়া নিশ্চিত করুন",
+  "bl": "folafol 'dictionary' style-e ferot deoya nishchit korun",
+  "en_bt": "Make sure the result is returned in 'dictionary' style"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#question",
+  "en": "\"John and Mary are playing a game where they each choose two numbers and then calculate the greatest common divisor (GCD) of their chosen numbers. John chose the numbers 36 and 48, while Mary chose the numbers 60 and 96. Can you help them find the GCD of their chosen numbers?\"",
+  "bn": "John আর Mary একটা খেলা খেলছে, যেখানে তারা প্রত্যেকে দুটি করে সংখ্যা বেছে নেয় এবং তারপর নিজেদের বেছে নেওয়া সংখ্যাগুলোর গসাগু হিসাব করে। John বেছে নিয়েছে 36 আর 48, আর Mary বেছে নিয়েছে 60 আর 96। তুমি কি তাদের বেছে নেওয়া সংখ্যাগুলোর গসাগু বের করতে সাহায্য করতে পারবে?",
+  "bl": "John ar Mary ekta khela khelche, jekhane tara prottyeke duti kore songkhya bechhe ney ebong tarpor nijeder bechhe neoya songkhyagulor gosagu hisab kore. John bechhe niyechhe 36 ar 48, ar Mary bechhe niyechhe 60 ar 96. tumi ki tader bechhe neoya songkhyagulor gosagu ber korte sahajjo korte parbe?",
+  "en_bt": "John and Mary are playing a game where each of them picks two numbers and then calculates the GCD of their own picked numbers. John has picked 36 and 48, and Mary has picked 60 and 96. Can you help find the GCD of the numbers they picked?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard1",
+  "en": "Calculate the GCD",
+  "bn": "গসাগু হিসাব করুন",
+  "bl": "gosagu hisab korun",
+  "en_bt": "Calculate the GCD"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard2",
+  "en": "Start with the numbers John chose: 36 and 48",
+  "bn": "John যে সংখ্যাগুলো বেছেছে সেগুলো দিয়ে শুরু করুন: 36 এবং 48",
+  "bl": "John je songkhyagulo bechhechhe segulo diye shuru korun: 36 ebong 48",
+  "en_bt": "Start with the numbers John has picked: 36 and 48"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard3",
+  "en": "Then calculate the GCD for the numbers Mary chose: 60 and 96",
+  "bn": "তারপর Mary যে সংখ্যাগুলো বেছেছে তার গসাগু হিসাব করুন: 60 এবং 96",
+  "bl": "tarpor Mary je songkhyagulo bechhechhe tar gosagu hisab korun: 60 ebong 96",
+  "en_bt": "Then calculate the GCD of the numbers Mary has picked: 60 and 96"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard4",
+  "en": "Combine the results to help John and Mary find the GCD of their numbers",
+  "bn": "John ও Mary-কে তাদের সংখ্যার গসাগু খুঁজে পেতে সাহায্য করতে ফলাফলগুলো একত্র করুন",
+  "bl": "John o Mary-ke tader songkhyar gosagu khunje pete sahajjo korte folafolgulo ekotro korun",
+  "en_bt": "Combine the results to help John and Mary find the GCD of their numbers"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#question",
+  "en": "A group of cyclists are planning a two-day cycling trip. On the first day, they plan to cover a distance of 120 kilometers in 5 hours. On the second day, they plan to cover a distance of 150 kilometers in 6 hours. They want to know their average velocity for each day in km/h. Could you calculate their velocity for each day using the 'calculate_velocity' function?",
+  "bn": "একদল সাইক্লিস্ট দুই দিনের সাইকেল ভ্রমণের পরিকল্পনা করছে। প্রথম দিনে তারা 5 ঘণ্টায় 120 কিলোমিটার দূরত্ব অতিক্রম করার পরিকল্পনা করেছে। দ্বিতীয় দিনে তারা 6 ঘণ্টায় 150 কিলোমিটার দূরত্ব অতিক্রম করার পরিকল্পনা করেছে। তারা প্রতিদিনের গড় বেগ km/h-এ জানতে চায়। 'calculate_velocity' ফাংশন ব্যবহার করে কি প্রতিদিনের বেগ হিসাব করে দিতে পারবেন?",
+  "bl": "ekdol cyclist dui diner cycle bhromoner poriklponna korche. prothom dine tara 5 ghontay 120 kilometer durotto otikrom korar poriklponna korechhe. ditiyo dine tara 6 ghontay 150 kilometer durotto otikrom korar poriklponna korechhe. tara protidiner gor beg km/h-e jante chay. 'calculate_velocity' function byabohar kore ki protidiner beg hisab kore dite parben?",
+  "en_bt": "A group of cyclists is planning a two-day cycling trip. On the first day they have planned to cover a distance of 120 kilometers in 5 hours. On the second day they have planned to cover a distance of 150 kilometers in 6 hours. They want to know the average velocity of each day in km/h. Using the 'calculate_velocity' function, will you be able to calculate the velocity of each day?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard1",
+  "en": "Calculate for a two-day cycling trip",
+  "bn": "দুই দিনের সাইকেল ভ্রমণের জন্য হিসাব করুন",
+  "bl": "dui diner cycle bhromoner jonno hisab korun",
+  "en_bt": "Calculate for a two-day cycling trip"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard2",
+  "en": "On the first day, they covered 120 kilometers in 5 hours",
+  "bn": "প্রথম দিনে তারা 5 ঘণ্টায় 120 কিলোমিটার অতিক্রম করেছে",
+  "bl": "prothom dine tara 5 ghontay 120 kilometer otikrom korechhe",
+  "en_bt": "On the first day they covered 120 kilometers in 5 hours"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard3",
+  "en": "On the second day, they covered 150 kilometers in 6 hours",
+  "bn": "দ্বিতীয় দিনে তারা 6 ঘণ্টায় 150 কিলোমিটার অতিক্রম করেছে",
+  "bl": "ditiyo dine tara 6 ghontay 150 kilometer otikrom korechhe",
+  "en_bt": "On the second day they covered 150 kilometers in 6 hours"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard4",
+  "en": "Find the average velocity for each day in km/h",
+  "bn": "প্রতিদিনের গড় বেগ km/h-এ বের করুন",
+  "bl": "protidiner gor beg km/h-e ber korun",
+  "en_bt": "Find the average velocity of each day in km/h"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard5",
+  "en": "Use the 'calculate_velocity' function for this calculation",
+  "bn": "এই হিসাবের জন্য 'calculate_velocity' ফাংশন ব্যবহার করুন",
+  "bl": "ei hisaber jonno 'calculate_velocity' function byabohar korun",
+  "en_bt": "Use the 'calculate_velocity' function for this calculation"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard6",
+  "en": "It's for a group of cyclists",
+  "bn": "এটি একদল সাইক্লিস্টের জন্য",
+  "bl": "eti ekdol cyclist-er jonno",
+  "en_bt": "This is for a group of cyclists"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#question",
+  "en": "\"Imagine you are observing two racing cars on a straight track. The first car, Car A, starts from rest and accelerates at a rate of 6 m/s² for 10 seconds. The second car, Car B, starts with an initial velocity of 20 m/s and accelerates at a rate of 4 m/s² for 15 seconds. Using the function 'calculate_final_velocity', can you determine the final velocities of both Car A and Car B?\"",
+  "bn": "কল্পনা করো তুমি একটা সোজা ট্র্যাকে দুটি রেসিং গাড়ি দেখছ। প্রথম গাড়ি A স্থির অবস্থা থেকে শুরু করে 10 সেকেন্ড ধরে 6 m/s² হারে ত্বরণ পায়। দ্বিতীয় গাড়ি B 20 m/s প্রাথমিক বেগ নিয়ে শুরু করে 15 সেকেন্ড ধরে 4 m/s² হারে ত্বরণ পায়। 'calculate_final_velocity' ফাংশন ব্যবহার করে তুমি কি গাড়ি A এবং গাড়ি B দুটোরই শেষ বেগ বের করতে পারবে?",
+  "bl": "kolpona koro tumi ekta shoja track-e duti racing gari dekhcho. prothom gari A sthir obostha theke shuru kore 10 second dhore 6 m/s² hare toron pay. ditiyo gari B 20 m/s prathomik beg niye shuru kore 15 second dhore 4 m/s² hare toron pay. 'calculate_final_velocity' function byabohar kore tumi ki gari A ebong gari B duto-i shesh beg ber korte parbe?",
+  "en_bt": "Imagine you are watching two racing cars on a straight track. The first car A starts from a stationary state and accelerates at a rate of 6 m/s² for 10 seconds. The second car B starts with an initial velocity of 20 m/s and accelerates at a rate of 4 m/s² for 15 seconds. Using the 'calculate_final_velocity' function, will you be able to find the final velocity of both car A and car B?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard1",
+  "en": "Determine the final velocities of Car A and Car B",
+  "bn": "গাড়ি A এবং গাড়ি B-এর শেষ বেগ নির্ণয় করুন",
+  "bl": "gari A ebong gari B-er shesh beg nirnoy korun",
+  "en_bt": "Determine the final velocity of car A and car B"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard2",
+  "en": "Car A starts from rest initially",
+  "bn": "গাড়ি A শুরুতে স্থির অবস্থায় থাকে",
+  "bl": "gari A shuruto sthir obosthay thake",
+  "en_bt": "Car A is initially in a stationary state"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard3",
+  "en": "Car A accelerates at 6 m/s² for 10 seconds",
+  "bn": "গাড়ি A 10 সেকেন্ড ধরে 6 m/s² ত্বরণে চলে",
+  "bl": "gari A 10 second dhore 6 m/s² toron-e chole",
+  "en_bt": "Car A moves at an acceleration of 6 m/s² for 10 seconds"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard4",
+  "en": "Car B has an initial velocity of 20 m/s",
+  "bn": "গাড়ি B-এর আদি বেগ 20 m/s",
+  "bl": "gari B-er adi beg 20 m/s",
+  "en_bt": "The initial velocity of car B is 20 m/s"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard5",
+  "en": "Car B accelerates at 4 m/s² for 15 seconds",
+  "bn": "গাড়ি B 15 সেকেন্ড ধরে 4 m/s² ত্বরণে চলে",
+  "bl": "gari B 15 second dhore 4 m/s² toron-e chole",
+  "en_bt": "Car B moves at an acceleration of 4 m/s² for 15 seconds"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard6",
+  "en": "Use the function 'calculate_final_velocity' for the calculations",
+  "bn": "হিসাবের জন্য 'calculate_final_velocity' ফাংশন ব্যবহার করুন",
+  "bl": "hisaber jonno 'calculate_final_velocity' function byabohar korun",
+  "en_bt": "Use the 'calculate_final_velocity' function for the calculation"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#question",
+  "en": "Can you help me find vegan restaurants in Los Angeles, CA that are open until at least 22:00, and then do the same for San Francisco, CA and Seattle, WA?",
+  "bn": "Los Angeles, CA-এর ভেগান রেস্তোরাঁগুলো খুঁজে পেতে সাহায্য করবেন, যেগুলো অন্তত 22:00 পর্যন্ত খোলা থাকে, এবং তারপর San Francisco, CA ও Seattle, WA-এর জন্যও একই কাজ করবেন?",
+  "bl": "Los Angeles, CA-er vegan restaurant-gulo khuje pete sahajjo korben, jegulo ontoto 22:00 porjonto khola thake, ebong tarpor San Francisco, CA o Seattle, WA-er jonno-o ekoi kaj korben?",
+  "en_bt": "Will you help find vegan restaurants in Los Angeles, CA that stay open at least until 22:00, and then do the same for San Francisco, CA and Seattle, WA too?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard1",
+  "en": "Find vegan restaurants",
+  "bn": "ভেগান রেস্তোরাঁ খুঁজুন",
+  "bl": "vegan restaurant khujun",
+  "en_bt": "Look for vegan restaurants"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard2",
+  "en": "Focus on restaurants in Los Angeles, CA first",
+  "bn": "আগে Los Angeles, CA-এর রেস্তোরাঁগুলোর ওপর মনোযোগ দিন",
+  "bl": "age Los Angeles, CA-er restaurant-gulor opor monojog din",
+  "en_bt": "First focus on the restaurants of Los Angeles, CA"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard3",
+  "en": "Make sure they are open until at least 10 PM",
+  "bn": "নিশ্চিত করুন সেগুলো অন্তত রাত 10টা পর্যন্ত খোলা থাকে",
+  "bl": "nishchit korun segulo ontoto raat 10ta porjonto khola thake",
+  "en_bt": "Make sure they stay open at least until 10 at night"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard4",
+  "en": "After that, check for restaurants in San Francisco, CA",
+  "bn": "এরপর San Francisco, CA-এর রেস্তোরাঁ দেখুন",
+  "bl": "erpor San Francisco, CA-er restaurant dekhun",
+  "en_bt": "After that, look at the restaurants of San Francisco, CA"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard5",
+  "en": "Lastly, look for options in Seattle, WA",
+  "bn": "সবশেষে Seattle, WA-এর অপশনগুলো খুঁজুন",
+  "bl": "sobsheshe Seattle, WA-er option-gulo khujun",
+  "en_bt": "Finally, look for the options in Seattle, WA"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#question",
+  "en": "What is the shortest driving distance in miles from New York City to Los Angeles and then from Los Angeles to Miami, considering that you have to return to New York City from Miami?",
+  "bn": "New York City থেকে Los Angeles এবং তারপর Los Angeles থেকে Miami পর্যন্ত মাইলে সবচেয়ে কম ড্রাইভিং দূরত্ব কত, মনে রাখবেন Miami থেকে New York City-তে ফিরে আসতে হবে?",
+  "bl": "New York City theke Los Angeles ebong tarpor Los Angeles theke Miami porjonto mile-e sobcheye kom driving durotto koto, mone rakhben Miami theke New York City-te phire ashte hobe?",
+  "en_bt": "What is the minimum driving distance in miles from New York City to Los Angeles and then from Los Angeles to Miami, keep in mind that you have to come back from Miami to New York City?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard1",
+  "en": "What is the shortest driving distance in miles?",
+  "bn": "মাইলে সবচেয়ে কম ড্রাইভিং দূরত্ব কত?",
+  "bl": "mile-e sobcheye kom driving durotto koto?",
+  "en_bt": "What is the minimum driving distance in miles?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard2",
+  "en": "Include the distance from New York City to Los Angeles",
+  "bn": "New York City থেকে Los Angeles-এর দূরত্ব ধরুন",
+  "bl": "New York City theke Los Angeles-er durotto dhorun",
+  "en_bt": "Take the distance from New York City to Los Angeles"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard3",
+  "en": "Add the distance from Los Angeles to Miami",
+  "bn": "Los Angeles থেকে Miami-এর দূরত্ব যোগ করুন",
+  "bl": "Los Angeles theke Miami-er durotto jog korun",
+  "en_bt": "Add the distance from Los Angeles to Miami"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard4",
+  "en": "Make sure to account for the return from Miami to New York City",
+  "bn": "Miami থেকে New York City-তে ফেরার হিসাবও অবশ্যই ধরবেন",
+  "bl": "Miami theke New York City-te pherar hisab-o oboshyoi dhorben",
+  "en_bt": "Be sure to also account for the return from Miami to New York City"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#question",
+  "en": "\"A team of scientists is conducting an experiment involving a circular loop carrying an electric current. They have two different setups for this experiment. In the first setup, the loop has a radius of 0.5 meters and is carrying a current of 10 Amperes. In the second setup, the loop has a radius of 1 meter and is carrying a current of 15 Amperes. They want to compare the magnetic fields produced at the center of the loop in both setups. They assume the magnetic permeability to be the same as in free space in both cases. Can you calculate the magnetic fields for both setups using the 'calculate_magnetic_field' function and tell them which setup produces a stronger magnetic field?\"",
+  "bn": "একদল বিজ্ঞানী একটা পরীক্ষা করছেন, যেখানে একটা বৃত্তাকার লুপ দিয়ে বিদ্যুৎ প্রবাহিত হচ্ছে। এই পরীক্ষার জন্য তাঁদের দুটি আলাদা সেটআপ আছে। প্রথম সেটআপে লুপের ব্যাসার্ধ 0.5 মিটার এবং এতে 10 অ্যাম্পিয়ার কারেন্ট প্রবাহিত হচ্ছে। দ্বিতীয় সেটআপে লুপের ব্যাসার্ধ 1 মিটার এবং এতে 15 অ্যাম্পিয়ার কারেন্ট প্রবাহিত হচ্ছে। তাঁরা দুটি সেটআপেই লুপের কেন্দ্রে সৃষ্ট চৌম্বক ক্ষেত্র তুলনা করতে চান। তাঁরা দুই ক্ষেত্রেই চৌম্বক ভেদ্যতা মুক্ত স্থানের মতোই ধরে নিয়েছেন। তুমি কি 'calculate_magnetic_field' ফাংশন ব্যবহার করে দুটি সেটআপের চৌম্বক ক্ষেত্র হিসাব করে তাঁদের বলে দিতে পারবে কোন সেটআপে শক্তিশালী চৌম্বক ক্ষেত্র তৈরি হয়?",
+  "bl": "ekdol bigyani ekta porikkha korchen, jekhane ekta brittakar loop diye biddut probahito hochhe. ei porikkhar jonno tander duti alada setup achhe. prothom setup-e loop-er byasardho 0.5 meter ebong ete 10 ampere current probahito hochhe. ditiyo setup-e loop-er byasardho 1 meter ebong ete 15 ampere current probahito hochhe. tanra duti setup-ei loop-er kendre srishto choumbok khetro tulona korte chan. tanra dui khetrei choumbok bhedyota mukto sthaner motoi dhore niyechhen. tumi ki 'calculate_magnetic_field' function byabohar kore duti setup-er choumbok khetro hisab kore tander bole dite parbe kon setup-e shoktishali choumbok khetro toiri hoy?",
+  "en_bt": "A group of scientists is conducting an experiment in which electric current is flowing through a circular loop. They have two different setups for this experiment. In the first setup the radius of the loop is 0.5 meter and 10 amperes of current is flowing through it. In the second setup the radius of the loop is 1 meter and 15 amperes of current is flowing through it. They want to compare the magnetic field created at the center of the loop in both setups. They have taken the magnetic permeability in both cases to be the same as free space. Using the 'calculate_magnetic_field' function, can you calculate the magnetic field of the two setups and tell them in which setup a stronger magnetic field is created?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard1",
+  "en": "Calculate the magnetic field for a circular loop carrying an electric current",
+  "bn": "বিদ্যুৎ প্রবাহবাহী একটি বৃত্তাকার লুপের চৌম্বক ক্ষেত্র হিসাব করুন",
+  "bl": "biddut probahobahi ekti brittakar loop-er choumbok khetro hisab korun",
+  "en_bt": "Calculate the magnetic field of a circular loop carrying electric current"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard2",
+  "en": "Use a radius of 0.5 meters for the first setup",
+  "bn": "প্রথম সেটআপের জন্য ব্যাসার্ধ 0.5 মিটার ধরুন",
+  "bl": "prothom setup-er jonno byasardho 0.5 meter dhorun",
+  "en_bt": "Assume a radius of 0.5 meter for the first setup"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard3",
+  "en": "Account for a current of 10 Amperes in the first setup",
+  "bn": "প্রথম সেটআপে 10 অ্যাম্পিয়ার প্রবাহ ধরুন",
+  "bl": "prothom setup-e 10 ampere probah dhorun",
+  "en_bt": "Assume a current of 10 amperes in the first setup"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard4",
+  "en": "Use a radius of 1 meter for the second setup",
+  "bn": "দ্বিতীয় সেটআপের জন্য ব্যাসার্ধ 1 মিটার ধরুন",
+  "bl": "ditiyo setup-er jonno byasardho 1 meter dhorun",
+  "en_bt": "Assume a radius of 1 meter for the second setup"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard5",
+  "en": "Account for a current of 15 Amperes in the second setup",
+  "bn": "দ্বিতীয় সেটআপে 15 অ্যাম্পিয়ার প্রবাহ ধরুন",
+  "bl": "ditiyo setup-e 15 ampere probah dhorun",
+  "en_bt": "Assume a current of 15 amperes in the second setup"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard6",
+  "en": "Compare the magnetic fields at the center for both setups to determine which is stronger",
+  "bn": "কোনটি বেশি শক্তিশালী তা বের করতে দুটি সেটআপের কেন্দ্রে চৌম্বক ক্ষেত্র তুলনা করুন",
+  "bl": "konti beshi shoktishali ta ber korte duti setup-er kendre choumbok khetro tulona korun",
+  "en_bt": "Compare the magnetic field at the center of the two setups to find out which is stronger"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#question",
+  "en": "\"Can you calculate the electric field strength at a distance of 0.5 meters from a point charge of 2 Coulombs located in a vacuum? Then, can you also calculate the electric field strength at a distance of 1 meter and 2 meters from the same point charge? Lastly, can you calculate the electric field strength at a distance of 1 meter from the same point charge but this time located in air?\"",
+  "bn": "তুমি কি শূন্যস্থানে থাকা 2 কুলম্বের একটি বিন্দু আধান থেকে 0.5 মিটার দূরত্বে তড়িৎ ক্ষেত্রের প্রাবল্য হিসাব করে দিতে পারবে? তারপর একই বিন্দু আধান থেকে 1 মিটার এবং 2 মিটার দূরত্বে তড়িৎ ক্ষেত্রের প্রাবল্যও কি হিসাব করে দিতে পারবে? সবশেষে, একই বিন্দু আধান থেকে 1 মিটার দূরত্বে তড়িৎ ক্ষেত্রের প্রাবল্য হিসাব করো, তবে এবার আধানটি বাতাসে আছে।",
+  "bl": "tumi ki shunyosthane thaka 2 coulomb-er ekti bindu adhan theke 0.5 meter durotto torit khetrer prabolyo hisab kore dite parbe? tarpor ekoi bindu adhan theke 1 meter ebong 2 meter durotto torit khetrer prabolyo-o ki hisab kore dite parbe? sobsheshe, ekoi bindu adhan theke 1 meter durotto torit khetrer prabolyo hisab koro, tobe ebar adhanti batashe achhe.",
+  "en_bt": "Can you calculate the electric field strength at a distance of 0.5 meter from a point charge of 2 coulombs located in free space? Then can you also calculate the electric field strength at distances of 1 meter and 2 meters from the same point charge? Finally, calculate the electric field strength at a distance of 1 meter from the same point charge, but this time the charge is in air."
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard1",
+  "en": "Calculate the electric field strength",
+  "bn": "তড়িৎ ক্ষেত্রের প্রাবল্য হিসাব করুন",
+  "bl": "torit khetrer prabolyo hisab korun",
+  "en_bt": "Calculate the electric field strength"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard2",
+  "en": "Start with a distance of 0.5 meters",
+  "bn": "0.5 মিটার দূরত্ব দিয়ে শুরু করুন",
+  "bl": "0.5 meter durotto diye shuru korun",
+  "en_bt": "Start with a distance of 0.5 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard3",
+  "en": "The point charge is 2 Coulombs and located in a vacuum",
+  "bn": "বিন্দু আধান 2 কুলম্ব এবং এটি শূন্যস্থানে অবস্থিত",
+  "bl": "bindu adhan 2 coulomb ebong eti shunyosthane obosthito",
+  "en_bt": "The point charge is 2 coulombs and it is located in free space"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard4",
+  "en": "Next, calculate it for a distance of 1 meter",
+  "bn": "এরপর 1 মিটার দূরত্বের জন্য হিসাব করুন",
+  "bl": "erpor 1 meter durotter jonno hisab korun",
+  "en_bt": "Then calculate for a distance of 1 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard5",
+  "en": "Then calculate it for a distance of 2 meters",
+  "bn": "তারপর 2 মিটার দূরত্বের জন্য হিসাব করুন",
+  "bl": "tarpor 2 meter durotter jonno hisab korun",
+  "en_bt": "After that calculate for a distance of 2 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard6",
+  "en": "Finally, calculate for a distance of 1 meter when the charge is in air",
+  "bn": "সবশেষে আধানটি বাতাসে থাকলে 1 মিটার দূরত্বের জন্য হিসাব করুন",
+  "bl": "sobsheshe adhanti batashe thakle 1 meter durotter jonno hisab korun",
+  "en_bt": "Finally, calculate for a distance of 1 meter if the charge is in air"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard7",
+  "en": "do all these together so we know the total strength",
+  "bn": "এগুলো সব একসাথে করুন যাতে আমরা মোট প্রাবল্য জানতে পারি",
+  "bl": "egulo sob eksathe korun jate amra mot prabolyo jante pari",
+  "en_bt": "Do all of these together so that we can know the total field strengths"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#question",
+  "en": "\"Can you help me calculate the energy required for a phase change? I have a science experiment where I am first melting 500 grams of ice at 0 degrees Celsius, then I am freezing it back. After that, I am vaporizing the same mass of water at 100 degrees Celsius and then condensing it back to liquid state. The substance I am using for this experiment is water. Can you tell me how much energy is required or released during each of these phase changes?\"",
+  "bn": "তুমি কি আমাকে দশা পরিবর্তনের জন্য প্রয়োজনীয় শক্তি হিসাব করতে সাহায্য করতে পারবে? আমার একটা বিজ্ঞান পরীক্ষা আছে, যেখানে আমি প্রথমে 0 ডিগ্রি সেলসিয়াস তাপমাত্রায় 500 গ্রাম বরফ গলাচ্ছি (গলন), তারপর সেটাকে আবার জমাচ্ছি (হিমায়ন)। এরপর 100 ডিগ্রি সেলসিয়াস তাপমাত্রায় একই ভরের পানি বাষ্পীভূত করছি এবং তারপর সেটাকে আবার ঘনীভূত করে তরল অবস্থায় ফিরিয়ে আনছি। এই পরীক্ষায় আমি যে পদার্থটি ব্যবহার করছি সেটা হলো পানি। তুমি কি বলতে পারবে এই প্রতিটি দশা পরিবর্তনে কত শক্তি লাগে বা নির্গত হয়?",
+  "bl": "tumi ki amake dosha poribortoner jonno proyojoniyo shokti hisab korte sahajjo korte parbe? amar ekta bigyan porikkha achhe, jekhane ami prothome 0 degree Celsius tapmatray 500 gram boroph golachhi (golon), tarpor setake abar jomachhi (himayon). erpor 100 degree Celsius tapmatray ekoi vorer pani bashpibhuto korchhi ebong tarpor setake abar ghonibhuto kore torol obosthay phiriye anchhi. ei porikkhay ami je podarthati byabohar korchhi seta holo pani. tumi ki bolte parbe ei protiti dosha poriborton-e koto shokti lage ba nirgoto hoy?",
+  "en_bt": "Can you help me calculate the energy required for phase changes? I have a science experiment where I first melt (melting) 500 grams of ice at a temperature of 0 degrees Celsius, then freeze it again (freezing). After that I vaporize the same mass of water at a temperature of 100 degrees Celsius and then condense it and bring it back to the liquid state. The substance I am using in this experiment is water. Can you tell how much energy is needed or released in each of these phase changes?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard1",
+  "en": "How do I calculate the energy required for a phase change?",
+  "bn": "ফেজ পরিবর্তনের জন্য প্রয়োজনীয় শক্তি আমি কীভাবে হিসাব করব?",
+  "bl": "phase poriborton-er jonno proyojoniyo shokti ami kibhabe hisab korbo?",
+  "en_bt": "How do I calculate the energy required for phase changes?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard2",
+  "en": "Start by calculating the energy required to melt 500 grams of ice at 0 degrees Celsius.",
+  "bn": "শুরুতে 0 ডিগ্রি সেলসিয়াসে 500 গ্রাম বরফ গলাতে কত শক্তি লাগে তা হিসাব করুন।",
+  "bl": "shurute 0 degree Celsius-e 500 gram boroph golate koto shokti lage ta hisab korun.",
+  "en_bt": "First calculate how much energy it takes to melt 500 grams of ice at 0 degrees Celsius."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard3",
+  "en": "Next, calculate the energy released when freezing 500 grams of ice back to solid.",
+  "bn": "এরপর 500 গ্রাম বরফ আবার জমে কঠিন অবস্থায় ফিরলে কত শক্তি নির্গত হয় তা হিসাব করুন।",
+  "bl": "erpor 500 gram boroph abar jome kothin obosthay phirle koto shokti nirgoto hoy ta hisab korun.",
+  "en_bt": "Then calculate how much energy is released when the 500 grams of ice freezes again and returns to the solid state."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard4",
+  "en": "Then calculate the energy required to vaporize 500 grams of water at 100 degrees Celsius.",
+  "bn": "তারপর 100 ডিগ্রি সেলসিয়াসে 500 গ্রাম পানি বাষ্পীভূত করতে কত শক্তি লাগে তা হিসাব করুন।",
+  "bl": "tarpor 100 degree Celsius-e 500 gram pani bashpibhuto korte koto shokti lage ta hisab korun.",
+  "en_bt": "After that calculate how much energy it takes to vaporize 500 grams of water at 100 degrees Celsius."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard5",
+  "en": "Finally, calculate the energy released during the condensation of 500 grams of water back to liquid state.",
+  "bn": "সবশেষে 500 গ্রাম পানি আবার তরল অবস্থায় ঘনীভূত হলে কত শক্তি নির্গত হয় তা হিসাব করুন।",
+  "bl": "sobsheshe 500 gram pani abar torol obosthay ghonibhuto hole koto shokti nirgoto hoy ta hisab korun.",
+  "en_bt": "Finally calculate how much energy is released when 500 grams of water condenses again into the liquid state."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard6",
+  "en": "The calculations should be based on the fact that the substance used in this experiment is water.",
+  "bn": "হিসাবগুলো এই তথ্যের ভিত্তিতে হবে যে এই পরীক্ষায় ব্যবহৃত পদার্থ হলো পানি।",
+  "bl": "hisabgulo ei tothyer bhittite hobe je ei porikkhay byabohrito podarth holo pani.",
+  "en_bt": "The calculations should be based on the fact that the substance used in this experiment is water."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard7",
+  "en": "include all the calculations in one response",
+  "bn": "সব হিসাব একটি উত্তরে দিন",
+  "bl": "sob hisab ekti uttore din",
+  "en_bt": "Give all the calculations in one answer"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#question",
+  "en": "You are working in a lab and you have a sealed container with a gauge pressure of 2.5 atm. You are located at sea level where the atmospheric pressure is 1 atm. However, you need to transport the container to a high-altitude location where the atmospheric pressure is 0.85 atm. What will be the absolute pressure of the container at sea level and at the high-altitude location?",
+  "bn": "আপনি একটি ল্যাবে কাজ করছেন এবং আপনার কাছে 2.5 atm গেজ চাপের একটি সিল করা কনটেইনার আছে। আপনি সমুদ্রপৃষ্ঠে আছেন যেখানে বায়ুমণ্ডলীয় চাপ 1 atm। কিন্তু আপনাকে কনটেইনারটি একটি উচ্চ-উচ্চতার স্থানে নিয়ে যেতে হবে যেখানে বায়ুমণ্ডলীয় চাপ 0.85 atm। সমুদ্রপৃষ্ঠে এবং উচ্চ-উচ্চতার স্থানে কনটেইনারটির পরম চাপ কত হবে?",
+  "bl": "apni ekti lab-e kaj korchen ebong apnar kachhe 2.5 atm gej chaper ekti seal kora container achhe. apni somudropristhe achhen jekhane bayumondolio chap 1 atm. kintu apnake containerti ekti uchcho-uchchotar sthane niye jete hobe jekhane bayumondolio chap 0.85 atm. somudropristhe ebong uchcho-uchchotar sthane containerti-r porom chap koto hobe?",
+  "en_bt": "You are working in a lab and you have a sealed container at a gauge pressure of 2.5 atm. You are at sea level where the atmospheric pressure is 1 atm. But you have to take the container to a high-altitude place where the atmospheric pressure is 0.85 atm. What will be the absolute pressure of the container at sea level and at the high-altitude place?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard1",
+  "en": "What is the absolute pressure of the container at sea level?",
+  "bn": "সমুদ্রপৃষ্ঠে কনটেইনারটির পরম চাপ কত?",
+  "bl": "somudropristhe containerti-r porom chap koto?",
+  "en_bt": "What is the absolute pressure of the container at sea level?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard2",
+  "en": "The container is sealed",
+  "bn": "কনটেইনারটি সিল করা",
+  "bl": "containerti seal kora",
+  "en_bt": "The container is sealed"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard3",
+  "en": "The gauge pressure of the container is 2.5 atm",
+  "bn": "কনটেইনারটির গেজ চাপ 2.5 atm",
+  "bl": "containerti-r gej chap 2.5 atm",
+  "en_bt": "The gauge pressure of the container is 2.5 atm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard4",
+  "en": "The atmospheric pressure at sea level is 1 atm",
+  "bn": "সমুদ্রপৃষ্ঠে বায়ুমণ্ডলীয় চাপ 1 atm",
+  "bl": "somudropristhe bayumondolio chap 1 atm",
+  "en_bt": "The atmospheric pressure at sea level is 1 atm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard5",
+  "en": "Also, determine the absolute pressure of the container at a high-altitude location",
+  "bn": "এছাড়া একটি উচ্চ-উচ্চতার স্থানে কনটেইনারটির পরম চাপও নির্ণয় করুন",
+  "bl": "echhara ekti uchcho-uchchotar sthane containerti-r porom chap-o nirnoy korun",
+  "en_bt": "Also determine the absolute pressure of the container at a high-altitude place"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard6",
+  "en": "The atmospheric pressure at the high-altitude location is 0.85 atm",
+  "bn": "উচ্চ-উচ্চতার স্থানে বায়ুমণ্ডলীয় চাপ 0.85 atm",
+  "bl": "uchcho-uchchotar sthane bayumondolio chap 0.85 atm",
+  "en_bt": "The atmospheric pressure at the high-altitude place is 0.85 atm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard7",
+  "en": "return all calculations side by side",
+  "bn": "সব হিসাব পাশাপাশি ফেরত দিন",
+  "bl": "sob hisab pashapashi ferot din",
+  "en_bt": "Give all the calculations side by side"
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#question",
+  "en": "A chemist is conducting an experiment with a 2 kg sample of a specific substance A. The experiment begins with the substance at an initial temperature of 25 degrees Celsius. The chemist then heats the substance to a final temperature of 75 degrees Celsius. The experiment is conducted under a pressure of 1 atmosphere. The chemist repeats the experiment with the same substance, but this time the initial temperature is 10 degrees Celsius and the final temperature is 50 degrees Celsius. Can you calculate the change in entropy for the substance under these set initial and final conditions for both experiments?",
+  "bn": "একজন রসায়নবিদ A নামের একটি নির্দিষ্ট পদার্থের 2 kg নমুনা নিয়ে পরীক্ষা করছেন। পরীক্ষাটি শুরু হয় পদার্থটির প্রাথমিক তাপমাত্রা 25 ডিগ্রি সেলসিয়াসে থাকা অবস্থায়। এরপর রসায়নবিদ পদার্থটিকে চূড়ান্ত তাপমাত্রা 75 ডিগ্রি সেলসিয়াস পর্যন্ত গরম করেন। পরীক্ষাটি 1 বায়ুমণ্ডল চাপে করা হয়। রসায়নবিদ একই পদার্থ নিয়ে পরীক্ষাটি আবার করেন, তবে এবার প্রাথমিক তাপমাত্রা 10 ডিগ্রি সেলসিয়াস এবং চূড়ান্ত তাপমাত্রা 50 ডিগ্রি সেলসিয়াস। এই নির্ধারিত প্রাথমিক ও চূড়ান্ত অবস্থায় দুটি পরীক্ষার ক্ষেত্রেই পদার্থটির এনট্রপির পরিবর্তন কি হিসাব করে দিতে পারবেন?",
+  "bl": "ekjon roshayonbid A namer ekti nirdishto podarther 2 kg nomuna niye porikkha korchen. porikkhati shuru hoy podarthti-r prathomik tapmatra 25 degree Celsius-e thaka obosthay. erpor roshayonbid podarthtike churanto tapmatra 75 degree Celsius porjonto gorom koren. porikkhati 1 bayumondol chape kora hoy. roshayonbid ekoi podarth niye porikkhati abar koren, tobe ebar prathomik tapmatra 10 degree Celsius ebong churanto tapmatra 50 degree Celsius. ei nirdharito prathomik o churanto obosthay duti porikkhar khetrei podarthti-r entropy-r poriborton ki hisab kore dite parben?",
+  "en_bt": "A chemist is experimenting with a 2 kg sample of a specific substance named A. The experiment starts with the substance at an initial temperature of 25 degrees Celsius. Then the chemist heats the substance to a final temperature of 75 degrees Celsius. The experiment is done at 1 atmosphere pressure. The chemist repeats the experiment with the same substance, but this time the initial temperature is 10 degrees Celsius and the final temperature is 50 degrees Celsius. Can you calculate the change in entropy of the substance in both experiments at these specified initial and final states?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard1",
+  "en": "Calculate the change in entropy for the substance",
+  "bn": "পদার্থটির এনট্রপির পরিবর্তন হিসাব করুন",
+  "bl": "podarthti-r entropy-r poriborton hisab korun",
+  "en_bt": "Calculate the change in entropy of the substance"
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard2",
+  "en": "The sample is a 2 kg quantity of a specific substance A.",
+  "bn": "নমুনাটি A নামের একটি নির্দিষ্ট পদার্থের 2 kg পরিমাণ।",
+  "bl": "nomunati A namer ekti nirdishto podarther 2 kg poriman.",
+  "en_bt": "The sample is a quantity of 2 kg of a specific substance named A."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard3",
+  "en": "The experiment starts with an initial temperature of 25 degrees Celsius.",
+  "bn": "পরীক্ষাটি শুরু হয় 25 ডিগ্রি সেলসিয়াস প্রাথমিক তাপমাত্রায়।",
+  "bl": "porikkhati shuru hoy 25 degree Celsius prathomik tapmatray.",
+  "en_bt": "The experiment starts at an initial temperature of 25 degrees Celsius."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard4",
+  "en": "It is heated to a final temperature of 75 degrees Celsius.",
+  "bn": "এটিকে 75 ডিগ্রি সেলসিয়াস চূড়ান্ত তাপমাত্রা পর্যন্ত গরম করা হয়।",
+  "bl": "etike 75 degree Celsius churanto tapmatra porjonto gorom kora hoy.",
+  "en_bt": "It is heated up to a final temperature of 75 degrees Celsius."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard5",
+  "en": "The experiment is conducted under a pressure of 1 atmosphere.",
+  "bn": "পরীক্ষাটি 1 বায়ুমণ্ডল চাপে করা হয়।",
+  "bl": "porikkhati 1 bayumondol chape kora hoy.",
+  "en_bt": "The experiment is done at 1 atmosphere pressure."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard6",
+  "en": "Add a calculation for the same substance, but this time for an initial temperature of 10 degrees Celsius and a final temperature of 50 degrees Celsius.",
+  "bn": "একই পদার্থের জন্য আরেকটি হিসাব যোগ করুন, তবে এবার প্রাথমিক তাপমাত্রা 10 ডিগ্রি সেলসিয়াস এবং চূড়ান্ত তাপমাত্রা 50 ডিগ্রি সেলসিয়াস।",
+  "bl": "ekoi podarther jonno arekti hisab jog korun, tobe ebar prathomik tapmatra 10 degree Celsius ebong churanto tapmatra 50 degree Celsius.",
+  "en_bt": "Add another calculation for the same substance, but this time the initial temperature is 10 degrees Celsius and the final temperature is 50 degrees Celsius."
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#question",
+  "en": "\"Can you calculate the heat capacity at constant pressure of air for a science experiment I am conducting? I have a container with a volume of 2.5 m^3 and I am able to maintain the temperature at 300 Kelvin. I will be repeating the experiment at a higher temperature of 350 Kelvin and then at a lower volume of 1.5 m^3. I am using air for all these experiments. Can you provide the heat capacity for these three different conditions?\"",
+  "bn": "আমি একটা বিজ্ঞান পরীক্ষা করছি, তার জন্য তুমি কি বাতাসের স্থির চাপে তাপধারণ ক্ষমতা হিসাব করে দিতে পারবে? আমার একটা পাত্র আছে যার আয়তন 2.5 m^3 এবং আমি তাপমাত্রা 300 কেলভিনে ধরে রাখতে পারি। আমি পরীক্ষাটা আরও বেশি তাপমাত্রা 350 কেলভিনে এবং তারপর কম আয়তন 1.5 m^3-এ আবার করব। এই সব পরীক্ষায় আমি বাতাস ব্যবহার করছি। তুমি কি এই তিনটি আলাদা অবস্থার জন্য তাপধারণ ক্ষমতা জানাতে পারবে?",
+  "bl": "ami ekta bigyan porikkha korchhi, tar jonno tumi ki batasher sthir chape tap dharonkhomota hisab kore dite parbe? amar ekta patro achhe jar ayotan 2.5 m^3 ebong ami tapmatra 300 Kelvin-e dhore rakhte pari. ami porikkhata aro beshi tapmatra 350 Kelvin-e ebong tarpor kom ayotan 1.5 m^3-e abar korbo. ei sob porikkhay ami batash byabohar korchhi. tumi ki ei tinti alada obosthar jonno tap dharonkhomota janate parbe?",
+  "en_bt": "I am doing a science experiment, for which can you calculate the heat capacity at constant pressure of air? I have a container whose volume is 2.5 m^3 and I can hold the temperature at 300 Kelvin. I will do the experiment again at a higher temperature of 350 Kelvin and then at a smaller volume of 1.5 m^3. In all these experiments I am using air. Can you give the heat capacity for these three different states?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard1",
+  "en": "Calculate the heat capacity at constant pressure of air",
+  "bn": "বাতাসের ধ্রুব চাপে তাপ ধারণক্ষমতা হিসাব করুন",
+  "bl": "batasher dhrubo chape tap dharonkhomota hisab korun",
+  "en_bt": "Calculate the heat capacity at constant pressure of air"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard2",
+  "en": "The container has a volume of 2.5 m^3",
+  "bn": "কনটেইনারের আয়তন 2.5 m^3",
+  "bl": "containerer ayotan 2.5 m^3",
+  "en_bt": "The volume of the container is 2.5 m^3"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard3",
+  "en": "The temperature is maintained at 300 Kelvin",
+  "bn": "তাপমাত্রা 300 কেলভিনে বজায় রাখা হয়",
+  "bl": "tapmatra 300 Kelvin-e bojay rakha hoy",
+  "en_bt": "The temperature is kept at 300 Kelvin"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard4",
+  "en": "Additionally, calculate it for a higher temperature of 350 Kelvin",
+  "bn": "এছাড়া 350 কেলভিন তাপমাত্রার জন্যও হিসাব করুন",
+  "bl": "echhara 350 Kelvin tapmatrar jonno-o hisab korun",
+  "en_bt": "Also calculate for a temperature of 350 Kelvin"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard5",
+  "en": "Repeat the calculation a third time for a lower volume of 1.5 m^3",
+  "bn": "তৃতীয়বারের মতো হিসাবটি কম আয়তন 1.5 m^3-এর জন্য আবার করুন",
+  "bl": "tritiyobarer moto hisabti kom ayotan 1.5 m^3-er jonno abar korun",
+  "en_bt": "Like the third time, do the calculation again for the smaller volume of 1.5 m^3"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard6",
+  "en": "Provide the heat capacities for all three conditions specified",
+  "bn": "নির্ধারিত তিনটি অবস্থার সবগুলোর জন্য তাপ ধারণক্ষমতা দিন",
+  "bl": "nirdharito tinti obosthar sobgulor jonno tap dharonkhomota din",
+  "en_bt": "Give the heat capacity for all of the specified three states"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#question",
+  "en": "What are the protein sequences encoded by the BRCA1 and BRCA2 genes in Homo sapiens and Pan troglodytes (chimpanzee)?",
+  "bn": "Homo sapiens এবং Pan troglodytes (শিম্পাঞ্জি)-এর BRCA1 ও BRCA2 জিন দ্বারা কোডকৃত প্রোটিন সিকোয়েন্সগুলো কী কী?",
+  "bl": "Homo sapiens ebong Pan troglodytes (shimpanji)-er BRCA1 o BRCA2 gene dara kodkrito protein sequence-gulo ki ki?",
+  "en_bt": "What are the protein sequences encoded by the BRCA1 and BRCA2 genes of Homo sapiens and Pan troglodytes (chimpanzee)?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard1",
+  "en": "What are the protein sequences?",
+  "bn": "প্রোটিন সিকোয়েন্সগুলো কী কী?",
+  "bl": "protein sequence-gulo ki ki?",
+  "en_bt": "What are the protein sequences?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard2",
+  "en": "Specifically, look for the sequences encoded by the BRCA1 gene",
+  "bn": "বিশেষ করে BRCA1 জিন দ্বারা কোডকৃত সিকোয়েন্সগুলো খুঁজুন",
+  "bl": "bishesh kore BRCA1 gene dara kodkrito sequence-gulo khujun",
+  "en_bt": "Specifically look for the sequences encoded by the BRCA1 gene"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard3",
+  "en": "Also, include sequences encoded by the BRCA2 gene",
+  "bn": "BRCA2 জিন দ্বারা কোডকৃত সিকোয়েন্সও অন্তর্ভুক্ত করুন",
+  "bl": "BRCA2 gene dara kodkrito sequence-o ontorbhukto korun",
+  "en_bt": "Include the sequences encoded by the BRCA2 gene too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard4",
+  "en": "Focus on sequences in Homo sapiens (humans)",
+  "bn": "Homo sapiens (মানুষ)-এর সিকোয়েন্সের ওপর মনোযোগ দিন",
+  "bl": "Homo sapiens (manush)-er sequence-er opor monojog din",
+  "en_bt": "Focus on the sequences of Homo sapiens (human)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard5",
+  "en": "Additionally, look for sequences in Pan troglodytes (chimpanzee)",
+  "bn": "এছাড়া Pan troglodytes (শিম্পাঞ্জি)-এর সিকোয়েন্সও খুঁজুন",
+  "bl": "echhara Pan troglodytes (shimpanji)-er sequence-o khujun",
+  "en_bt": "Also look for the sequences of Pan troglodytes (chimpanzee)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard6",
+  "en": "return a single response with all the matches",
+  "bn": "সব মিল একসাথে একটি উত্তরে ফেরত দিন",
+  "bl": "sob mil eksathe ekti uttore ferot din",
+  "en_bt": "Return all matches together in one answer"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#question",
+  "en": "What are the proteins found in the cell compartments of the nucleus, mitochondria, and cytoplasm, and can you also provide a brief description of each protein?",
+  "bn": "নিউক্লিয়াস, মাইটোকন্ড্রিয়া এবং সাইটোপ্লাজম — এই কোষীয় অংশগুলোতে কোন কোন প্রোটিন পাওয়া যায়, এবং প্রতিটি প্রোটিনের একটি সংক্ষিপ্ত বর্ণনাও কি দিতে পারবেন?",
+  "bl": "nucleus, mitochondria ebong cytoplasm - ei koshiyo ongshgulote kon kon protein paoa jay, ebong protiti protein-er ekti songkhipto bornona-o ki dite parben?",
+  "en_bt": "Which proteins are found in these cellular parts: nucleus, mitochondria and cytoplasm, and will you also be able to give a brief description of each protein?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard1",
+  "en": "What are the proteins found in the nucleus?",
+  "bn": "নিউক্লিয়াসে কোন কোন প্রোটিন পাওয়া যায়?",
+  "bl": "nucleus-e kon kon protein paoa jay?",
+  "en_bt": "Which proteins are found in the nucleus?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard2",
+  "en": "Can you tell me about the proteins found in the mitochondria?",
+  "bn": "মাইটোকন্ড্রিয়ায় পাওয়া প্রোটিনগুলো সম্পর্কে বলবেন?",
+  "bl": "mitochondria-y paoa protein-gulo somporke bolben?",
+  "en_bt": "Will you tell about the proteins found in the mitochondria?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard3",
+  "en": "What about the proteins found in the cytoplasm?",
+  "bn": "সাইটোপ্লাজমে পাওয়া প্রোটিনগুলো সম্পর্কে বলবেন?",
+  "bl": "cytoplasm-e paoa protein-gulo somporke bolben?",
+  "en_bt": "Will you tell about the proteins found in the cytoplasm?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard4",
+  "en": "Can you also provide a brief description of each protein?",
+  "bn": "প্রতিটি প্রোটিনের একটি সংক্ষিপ্ত বর্ণনাও কি দিতে পারবেন?",
+  "bl": "protiti protein-er ekti songkhipto bornona-o ki dite parben?",
+  "en_bt": "Will you also be able to give a brief description of each protein?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#question",
+  "en": "What is the molecular weight of the compound C6H12O6 (Glucose) in 'grams/mole' and how does it compare to the molecular weight of the compound C12H22O11 (Sucrose) in the same unit?",
+  "bn": "C6H12O6 (গ্লুকোজ) যৌগটির আণবিক ওজন 'grams/mole'-এ কত, এবং একই এককে C12H22O11 (সুক্রোজ) যৌগটির আণবিক ওজনের সাথে এটি কীভাবে তুলনীয়?",
+  "bl": "C6H12O6 (glucose) jougti-r anobik ojon 'grams/mole'-e koto, ebong ekoi ekoke C12H22O11 (sucrose) jougti-r anobik ojoner sathe eti kibhabe tulonio?",
+  "en_bt": "What is the molecular weight of the compound C6H12O6 (glucose) in 'grams/mole', and how does it compare to the molecular weight of the compound C12H22O11 (sucrose) in the same unit?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard1",
+  "en": "What is the molecular weight of C6H12O6 (Glucose)?",
+  "bn": "C6H12O6 (গ্লুকোজ)-এর আণবিক ওজন কত?",
+  "bl": "C6H12O6 (glucose)-er anobik ojon koto?",
+  "en_bt": "What is the molecular weight of C6H12O6 (glucose)?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard2",
+  "en": "Provide the answer in 'grams/mole'.",
+  "bn": "উত্তরটি 'grams/mole'-এ দিন।",
+  "bl": "uttorti 'grams/mole'-e din.",
+  "en_bt": "Give the answer in 'grams/mole'."
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard3",
+  "en": "I'd also like to add the molecular weight of C12H22O11 (Sucrose).",
+  "bn": "আমি C12H22O11 (সুক্রোজ)-এর আণবিক ওজনও যোগ করতে চাই।",
+  "bl": "ami C12H22O11 (sucrose)-er anobik ojon-o jog korte chai.",
+  "en_bt": "I want to add the molecular weight of C12H22O11 (sucrose) as well."
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard4",
+  "en": "Ensure the molecular weight of Sucrose is also provided in 'grams/mole'.",
+  "bn": "সুক্রোজের আণবিক ওজনও যেন 'grams/mole'-এ দেওয়া হয় তা নিশ্চিত করুন।",
+  "bl": "sucrose-er anobik ojon-o jeno 'grams/mole'-e deoya hoy ta nishchit korun.",
+  "en_bt": "Make sure the molecular weight of sucrose is also given in 'grams/mole'."
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard5",
+  "en": "Explain how the molecular weight of Glucose compares to that of Sucrose.",
+  "bn": "গ্লুকোজের আণবিক ওজন সুক্রোজের তুলনায় কেমন তা ব্যাখ্যা করুন।",
+  "bl": "glucose-er anobik ojon sucrose-er tulonay kemon ta byakkha korun.",
+  "en_bt": "Explain how the molecular weight of glucose is in comparison with sucrose."
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#question",
+  "en": "\"Could you please predict the likelihood of type 2 diabetes for four individuals with the following characteristics: The first person weighs 180 lbs, is 70 inches tall, and has a 'lightly active' lifestyle. The second person weighs 200 lbs, is 65 inches tall, and is 'very active'. The third person weighs 150 lbs, is 72 inches tall, and is 'moderately active'. The fourth person weighs 220 lbs, is 68 inches tall, and is 'extra active'.\"",
+  "bn": "তুমি কি নিচের বৈশিষ্ট্যগুলো দেখে চারজন ব্যক্তির টাইপ 2 ডায়াবেটিস হওয়ার সম্ভাবনা অনুমান করে দিতে পারবে: প্রথম ব্যক্তির ওজন 180 পাউন্ড, উচ্চতা 70 ইঞ্চি, এবং তার জীবনযাত্রা 'lightly active'। দ্বিতীয় ব্যক্তির ওজন 200 পাউন্ড, উচ্চতা 65 ইঞ্চি, এবং সে 'very active'। তৃতীয় ব্যক্তির ওজন 150 পাউন্ড, উচ্চতা 72 ইঞ্চি, এবং সে 'moderately active'। চতুর্থ ব্যক্তির ওজন 220 পাউন্ড, উচ্চতা 68 ইঞ্চি, এবং সে 'extra active'।",
+  "bl": "tumi ki niche-r boishishtyogulo dekhe charjon byaktir type 2 diabetes howar sombhabona onuman kore dite parbe: prothom byaktir ojon 180 pound, uchchota 70 inch, ebong tar jibonjatra 'lightly active'. ditiyo byaktir ojon 200 pound, uchchota 65 inch, ebong se 'very active'. tritiyo byaktir ojon 150 pound, uchchota 72 inch, ebong se 'moderately active'. choturtho byaktir ojon 220 pound, uchchota 68 inch, ebong se 'extra active'.",
+  "en_bt": "Can you estimate the likelihood of type 2 diabetes of four persons by looking at the following characteristics: the first person's weight is 180 pounds, height 70 inches, and his lifestyle is 'lightly active'. The second person's weight is 200 pounds, height 65 inches, and he is 'very active'. The third person's weight is 150 pounds, height 72 inches, and he is 'moderately active'. The fourth person's weight is 220 pounds, height 68 inches, and he is 'extra active'."
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard1",
+  "en": "Predict the likelihood of type 2 diabetes",
+  "bn": "টাইপ 2 ডায়াবেটিসের সম্ভাবনা অনুমান করুন",
+  "bl": "type 2 diabetes-er sombhabona onuman korun",
+  "en_bt": "Estimate the likelihood of type 2 diabetes"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard2",
+  "en": "Focus on four individuals for the prediction",
+  "bn": "অনুমানের জন্য চারজন ব্যক্তির ওপর মনোযোগ দিন",
+  "bl": "onumaner jonno charjon byaktir opor monojog din",
+  "en_bt": "Focus on four persons for the estimate"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard3",
+  "en": "Include details for one individual: 180 lbs, 70 inches tall, and a 'lightly active' lifestyle",
+  "bn": "একজন ব্যক্তির তথ্য অন্তর্ভুক্ত করুন: 180 পাউন্ড, 70 ইঞ্চি লম্বা, এবং 'lightly active' জীবনযাত্রা",
+  "bl": "ekjon byaktir tothyo ontorbhukto korun: 180 pound, 70 inch lomba, ebong 'lightly active' jibonjatra",
+  "en_bt": "Include the information of one person: 180 pounds, 70 inches tall, and 'lightly active' lifestyle"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard4",
+  "en": "Add another individual: 200 lbs, 65 inches tall, and 'very active'",
+  "bn": "আরেকজন ব্যক্তি যোগ করুন: 200 পাউন্ড, 65 ইঞ্চি লম্বা, এবং 'very active'",
+  "bl": "arekjon byakti jog korun: 200 pound, 65 inch lomba, ebong 'very active'",
+  "en_bt": "Add another person: 200 pounds, 65 inches tall, and 'very active'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard5",
+  "en": "Also include 150 lbs, 72 inches tall, and 'moderately active'",
+  "bn": "150 পাউন্ড, 72 ইঞ্চি লম্বা এবং 'moderately active'-ও অন্তর্ভুক্ত করুন",
+  "bl": "150 pound, 72 inch lomba ebong 'moderately active'-o ontorbhukto korun",
+  "en_bt": "Include 150 pounds, 72 inches tall and 'moderately active' too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard6",
+  "en": "Finally, add 220 lbs, 68 inches tall, and 'extra active'",
+  "bn": "সবশেষে 220 পাউন্ড, 68 ইঞ্চি লম্বা এবং 'extra active' যোগ করুন",
+  "bl": "sobsheshe 220 pound, 68 inch lomba ebong 'extra active' jog korun",
+  "en_bt": "Finally add 220 pounds, 68 inches tall and 'extra active'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#question",
+  "en": "\"In a population of butterflies, the frequency of the dominant allele for wing color is 0.7. Can you calculate the frequency of the homozygous dominant genotype (AA), heterozygous genotype (Aa), and homozygous recessive genotype (aa) using the Hardy Weinberg Principle?\"",
+  "bn": "একটা প্রজাপতির জনসংখ্যায় ডানার রঙের প্রকট অ্যালিলের ঘটমাত্রা 0.7। তুমি কি হার্ডি-ওয়াইনবার্গ নীতি ব্যবহার করে সমযুগ্ম প্রকট জিনোটাইপ (AA), অসমযুগ্ম জিনোটাইপ (Aa) এবং সমযুগ্ম প্রচ্ছন্ন জিনোটাইপ (aa)-এর ঘটমাত্রা হিসাব করে দিতে পারবে?",
+  "bl": "ekta projapotir jonosonkhyay danar ronger prokot allele-er ghotomatra 0.7. tumi ki Hardy-Weinberg niti byabohar kore somojugmo prokot genotype (AA), osomojugmo genotype (Aa) ebong somojugmo procchonno genotype (aa)-er ghotomatra hisab kore dite parbe?",
+  "en_bt": "In the population of a butterfly, the frequency of the dominant allele of wing color is 0.7. Using the Hardy-Weinberg principle, can you calculate the frequency of the homozygous dominant genotype (AA), the heterozygous genotype (Aa) and the homozygous recessive genotype (aa)?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard1",
+  "en": "The dominant allele frequency is 0.7 in a butterfly population",
+  "bn": "প্রজাপতির একটি জনসংখ্যায় প্রভাবী অ্যালিলের ফ্রিকোয়েন্সি 0.7",
+  "bl": "projapotir ekti jonosonkhyay probhabi allele-er frequency 0.7",
+  "en_bt": "The frequency of the dominant allele in a butterfly population is 0.7"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard2",
+  "en": "Use the Hardy-Weinberg Principle to calculate frequencies",
+  "bn": "ফ্রিকোয়েন্সি হিসাব করতে হার্ডি-ওয়াইনবার্গ নীতি ব্যবহার করুন",
+  "bl": "frequency hisab korte Hardy-Weinberg niti byabohar korun",
+  "en_bt": "Use the Hardy-Weinberg principle to calculate the frequencies"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard3",
+  "en": "What is the frequency of the homozygous dominant genotype (AA)?",
+  "bn": "সমযুগ্ম প্রভাবী জিনোটাইপ (AA)-এর ফ্রিকোয়েন্সি কত?",
+  "bl": "somojugmo probhabi genotype (AA)-er frequency koto?",
+  "en_bt": "What is the frequency of the homozygous dominant genotype (AA)?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard4",
+  "en": "Determine the frequency of the heterozygous genotype (Aa)",
+  "bn": "অসমযুগ্ম জিনোটাইপ (Aa)-এর ফ্রিকোয়েন্সি নির্ণয় করুন",
+  "bl": "osomojugmo genotype (Aa)-er frequency nirnoy korun",
+  "en_bt": "Determine the frequency of the heterozygous genotype (Aa)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard5",
+  "en": "Calculate the frequency of the homozygous recessive genotype (aa)",
+  "bn": "সমযুগ্ম প্রচ্ছন্ন জিনোটাইপ (aa)-এর ফ্রিকোয়েন্সি হিসাব করুন",
+  "bl": "somojugmo procchonno genotype (aa)-er frequency hisab korun",
+  "en_bt": "Calculate the frequency of the homozygous recessive genotype (aa)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard6",
+  "en": "return all these together so they can be compared",
+  "bn": "এগুলো সব একসাথে ফেরত দিন যাতে তুলনা করা যায়",
+  "bl": "egulo sob eksathe ferot din jate tulona kora jay",
+  "en_bt": "Return all of these together so that they can be compared"
+ }
+]

@@ -1,0 +1,718 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_117#question",
+  "bl": "2000 ebong 2010 sale chiner jonoshonkhar ghonotto koto, jodi 2000 sale jonoshonkha 1.267 billion ebong 2010 sale 1.341 billion hoy ebong bhumir ayoton 9.597 million borgo kilometer-e oporibortito thake?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard1",
+  "bl": "Chiner jonoshonkhar ghonotto koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard2",
+  "bl": "2000 saler jonno eti hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard3",
+  "bl": "Mone rakhben, 2000 sale jonoshonkha chilo 1.267 billion"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard4",
+  "bl": "2010 saler jonno-o eti hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard5",
+  "bl": "2010 sale jonoshonkha chilo 1.341 billion"
+ },
+ {
+  "id": "sharded-BFCL/parallel_117#shard6",
+  "bl": "Ei tothyo byabohar korun je bhumir ayoton 9.597 million borgo kilometer-e oporibortito chilo"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#question",
+  "bl": "Amazon bristibboner goto choy masher, goto bochhorer ebong goto pach bochhorer bristipater porisonkhyan ki?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard1",
+  "bl": "Bristipater porisonkhyan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard2",
+  "bl": "Amazon bristibboner upor monoyog din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard3",
+  "bl": "Goto choy masher data din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard4",
+  "bl": "Echhara goto bochhorer data-o ontorbhukto korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_118#shard5",
+  "bl": "Er pashapashi goto pach bochhorer data-o din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#question",
+  "bl": "2015 sale Galapagos dwipopunje kocchoper jonoshonkha koto, ebong projatir tothyo-o ki dite parben? Erpor ek-i jayegar jonno 2020 saler ek-i tothyo-o ki bolte parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard1",
+  "bl": "Kocchoper jonoshonkha koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard2",
+  "bl": "Bishesh bhabe Galapagos dwipopunjer jonoshonkha."
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard3",
+  "bl": "2015 saler data ki dite parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard4",
+  "bl": "Projatir tothyo-o jog korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard5",
+  "bl": "Ek-i data 2020 saler jonno ki dite parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_121#shard6",
+  "bl": "Esob kichu ekti dashboard-e din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#question",
+  "bl": "Ekti petrolchalito gari, ekti dieselchalito gari ebong ekti electric gari jodi protyekti bochhore 15,000 mile chalay, tahole petrol garir jonno default nissoron gunok, diesel garir jonno 2.7 ebong electric garir jonno 0 nissoron gunok byabohar korle barshik carbon nissoron koto hobe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard1",
+  "bl": "Ekti petrol garir barshik carbon nissoron koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard2",
+  "bl": "Dhore nin garitti bochhore 15,000 mile chalay"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard3",
+  "bl": "Petrol garir jonno default nissoron gunok byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard4",
+  "bl": "Ebar ekti diesel garir barshik carbon nissoron hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard5",
+  "bl": "Diesel garir jonno 2.7 nissoron gunok byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard6",
+  "bl": "Sobshesh ekti electric garir barshik carbon nissoron hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard7",
+  "bl": "Electric garir jonno 0 nissoron gunok byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_122#shard8",
+  "bl": "Egulo sob eksathe ferot din jate pashapashi tulona kora jay"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#question",
+  "bl": "Apni ki doirgho 500 er charti alada DNA sequence toiri kore dite parben, jekhane prothom sequence-e nucleotide 'A'-er prodhanno, ditiyotite nucleotide 'T'-er prodhanno, tritiyotite nucleotide 'C'-er prodhanno ebong chaturthotite nucleotide 'G'-er prodhanno thakbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard1",
+  "bl": "Charti alada DNA sequence toiri korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard2",
+  "bl": "Protiti sequence 500 nucleotide lomba korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard3",
+  "bl": "Nishchit korun prothom sequence-e nucleotide 'A'-er prodhanno thake"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard4",
+  "bl": "Nishchit korun ditiyo sequence-e nucleotide 'T'-er prodhanno thake"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard5",
+  "bl": "Nishchit korun tritiyo sequence-e nucleotide 'C'-er prodhanno thake"
+ },
+ {
+  "id": "sharded-BFCL/parallel_123#shard6",
+  "bl": "Nishchit korun chaturtho sequence-e nucleotide 'G'-er prodhanno thake"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#question",
+  "bl": "Africar savannay ekdol gobeshok koyek bochhor dhore ekti hatir pal porjobekkhon korchen. Tara lokkho korechen je hatir bortoman shonkha 500 ebong barshik jonoshonkha briddhir har 2%. Tara 10 bochhor pore hatir anumanik shonkha jante agroho. Tobe bonnoprokritir onishchit shobhaber karone tara emon ekti poristhitio bebechona korte chan jekhane briddhir har kome 1.5% hoy ebong arekti poristhiti jekhane ta bere 2.5% hoy. Apni ki ei tinti poristhitite 10 bochhor pore hatir anumanik shonkha dite parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard1",
+  "bl": "10 bochhor pore hatir anumanik shonkha koto hobe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard2",
+  "bl": "Hatir bortoman shonkha 500"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard3",
+  "bl": "Dhore nin barshik jonoshonkha briddhir har 2%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard4",
+  "bl": "1.5% briddhir harer poristhiti dhoreo hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard5",
+  "bl": "2.5% briddhir harer poristhitir jonno-o hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_125#shard6",
+  "bl": "Sob poristhiti eksathe ferot din jate dashboard-e onumaner porisor-ti paoya jay"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#question",
+  "bl": "Darwin model byabohar kore 5000 bochhorer somoykale African hatir projatir purbabhashito bibortoner har koto hobe, ebong tar bodole Lamarck model byabohar korle ei purbabhash kibhabe bodlabe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#shard1",
+  "bl": "African hatir projatir purbabhashito bibortoner har koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#shard2",
+  "bl": "5000 bochhorer somoykaler jonno purbabhash din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#shard3",
+  "bl": "Purbabhasher jonno Darwin model byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#shard4",
+  "bl": "Byakkha korun ei purbabhash kibhabe bodlate pare"
+ },
+ {
+  "id": "sharded-BFCL/parallel_126#shard5",
+  "bl": "Lamarck model byabohar kore purbabhashti-o ontorbhukto korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#question",
+  "bl": "Goto 7 dine New Yorker gor tapmatra Fahrenheit-e koto, ebong ek-i somoyer jonno Los Angeles-er Celsius-e gor tapmatrar sathe eti kibhabe tulonio?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard1",
+  "bl": "New Yorker gor tapmatra koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard2",
+  "bl": "Somoyshima hishebe goto 7 din ullekh korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard3",
+  "bl": "Tapmatra Fahrenheit-e din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard4",
+  "bl": "Los Angeles-er gor tapmatrar sathe tulona korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard5",
+  "bl": "Nishchit korun eti ek-i 7 diner somoykaler jonno"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard6",
+  "bl": "Los Angeles-er tapmatra Celsius-e din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard7",
+  "bl": "Egulo eksathe din jate ekti ekok tapmatra dashboard paoya jay"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#question",
+  "bl": "Apnake duti data set deoya hoyechhe, prothom setti [12, 15, 11, 14, 18, 19, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26] ebong ditiyo setti [32, 35, 31, 34, 38, 39, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46]. Apni ki 'create_histogram' function byabohar kore protiti data setter jonno ekti kore, mot duti histogram toiri korte parben, protitite 5ti bin shoho?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard1",
+  "bl": "Duti histogram toiri korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard2",
+  "bl": "Amra duti data set niye kaj korchi"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard3",
+  "bl": "Prothom data setti holo [12, 15, 11, 14, 18, 19, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard4",
+  "bl": "Ditiyo data setti holo [32, 35, 31, 34, 38, 39, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard5",
+  "bl": "Histogramgulo toiri korte 'create_histogram' function byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_129#shard6",
+  "bl": "Nishchit korun protiti histogram-e 5ti bin achhe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#question",
+  "bl": "Apnar kachhe charti shonkhar set achhe: prothom setti [23, 45, 67, 89], ditiyo setti [12, 34, 56, 78], tritiyo setti [98, 76, 54, 32] ebong chaturtho setti [87, 65, 43, 21]. Apni ki protiti shonkhar setter gor hisab korte parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard1",
+  "bl": "Protiti shonkhar setter gor hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard2",
+  "bl": "Prothom shonkhar setti holo [23, 45, 67, 89]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard3",
+  "bl": "Ditiyo shonkhar setti holo [12, 34, 56, 78]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard4",
+  "bl": "Tritiyo shonkhar setti holo [98, 76, 54, 32]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard5",
+  "bl": "Chaturtho shonkhar setti holo [87, 65, 43, 21]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_132#shard6",
+  "bl": "Egulo sob eksathe ferot din jate dashboard-e tulona kora jay"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#question",
+  "bl": "Tumi ki amar jonno charjon byaktir Body Mass Index (BMI) hisab kore dite parbe? Prothom byaktir ojon 85 kilogram ebong uchchota 175 centimeter, ditiyo byaktir ojon 60 kilogram ebong uchchota 160 centimeter, tritiyo byaktir ojon 75 kilogram ebong uchchota 180 centimeter, ar chaturtho byaktir ojon 90 kilogram ebong uchchota 185 centimeter. Sob porimap metric poddhotite deoya."
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard1",
+  "bl": "Body Mass Index (BMI) hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard2",
+  "bl": "Eti charjon byaktir jonno"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard3",
+  "bl": "Prothom byaktir ojon 85 kilogram ebong uchchota 175 centimeter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard4",
+  "bl": "Ditiyo byaktir ojon 60 kilogram ebong uchchota 160 centimeter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard5",
+  "bl": "Tritiyo byaktir ojon 75 kilogram ebong uchchota 180 centimeter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#shard6",
+  "bl": "Chaturtho byaktir ojon 90 kilogram ebong uchchota 185 centimeter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#question",
+  "bl": "Ami jodi New York theke jatra shuru kore Los Angeles jai, tarpor Los Angeles theke Miami jai ebong sobshesh Miami theke abar New York phire ashi, tahole mot duratto kilometer-e koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard1",
+  "bl": "Kilometer-e mot duratto koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard2",
+  "bl": "Jatra shuru hobe New York theke"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard3",
+  "bl": "Tarpor Los Angeles jan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard4",
+  "bl": "Erpor Los Angeles theke Miami jan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_135#shard5",
+  "bl": "Sobshesh Miami theke abar New York phire ashun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#question",
+  "bl": "Apnar kachhe charti shonkhar talika achhe: [45, 12, 67, 21, 89], [34, 78, 12, 56, 90], [23, 45, 67, 89, 12] ebong [56, 78, 90, 12, 34]. Apni ki 'array_sort' function byabohar kore ei talikagulo arohi ebong orohi ubhoy kromey sajate parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard1",
+  "bl": "Shonkha sajate ami 'array_sort' function kibhabe byabohar korbo?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard2",
+  "bl": "Prothom shonkhar talikati holo [45, 12, 67, 21, 89]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard3",
+  "bl": "Ditiyo shonkhar talikati holo [34, 78, 12, 56, 90]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard4",
+  "bl": "Tritiyo shonkhar talikati holo [23, 45, 67, 89, 12]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard5",
+  "bl": "Chaturtho shonkhar talikati holo [56, 78, 90, 12, 34]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard6",
+  "bl": "Egulo arohi kromey sajate ki amake sahajjo korte parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_137#shard7",
+  "bl": "Ei chartir jonno orohi kromti-o jog korte parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#question",
+  "bl": "John, jar ojon 85 kilogram ebong uchchota 1.8 meter, ar tar bondhu Sarah, jar ojon 60 kilogram ebong uchchota 1.65 meter, nijeder shasthyo niye torko korchhe. Torkota metate tara nijeder Body Mass Index (BMI) hisab korar siddhanto nay. Pore tader bondhu Mike-er sathe dekha hoy, jar ojon 75 kilogram ebong uchchota 1.7 meter, ar tara tar BMI-o hisab korar siddhanto nay. Tumi ki tader BMI hisab korte sahajjo korte parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard1",
+  "bl": "85 kilogram ojoner John-er BMI hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard2",
+  "bl": "John-er uchchota 1.8 meter, hisabe tar uchchota dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard3",
+  "bl": "Erpor 60 kilogram ojoner Sarah-r BMI hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard4",
+  "bl": "Sarah-r uchchota 1.65 meter, hisabe tar uchchota dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard5",
+  "bl": "Sobshesh 75 kilogram ojoner Mike-er BMI hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard6",
+  "bl": "Mike-er uchchota 1.7 meter, hisabe tar uchchota dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#shard7",
+  "bl": "John, Sarah ebong Mike-er BMI eksathe ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#question",
+  "bl": "Apni ki 'employee.fetch_data' function byabohar kore 'Tech Solutions' namer companir unique ID 12345 shoho ekjon karmocharir 'Personal Info', 'Job History', 'Payroll' ebong 'Attendance' data fieldgulo ante parben? Erpor ek-i companir unique ID 67890 shoho arekjon karmocharir jonno ek-i prokriya ki abar korte parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard1",
+  "bl": "Koyekjon karmocharir tothyo khunje pete amake sahajjo korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard2",
+  "bl": "'Personal Info', 'Job History', 'Payroll' ebong 'Attendance' data fieldgulo anun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard3",
+  "bl": "Unique ID 12345 shoho ekjon karmocharir data anun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard4",
+  "bl": "'Tech Solutions' company theke ei data nin"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard5",
+  "bl": "ID 67890 shoho ekjon karmocharir jonno prokriyati punoraboritti korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_139#shard6",
+  "bl": "Ditiyo karmocharir jonno-o ek-i company 'Tech Solutions' byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#question",
+  "bl": "Apni ki 'update_user_info' function byabohar kore 'CustomerInfo' database-e user ID 12345 shoho ekjon grahoker nam ebong email jothakrome \"John\" ebong \"example@.com\"-e update korte parben, tarpor user ID 67890 shoho arekjon grahoker jonno-o ek-i prokriya kore tar nam o email-o ek-i mane poriborton korte parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard1",
+  "bl": "'update_user_info' functionti byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard2",
+  "bl": "'CustomerInfo' database-er moddhe kaj korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard3",
+  "bl": "User ID 12345 shoho grahoker nam 'John'-e update korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard4",
+  "bl": "User ID 12345 shoho grahoker email 'example@.com'-e update korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard5",
+  "bl": "User ID 67890-er jonno prokriyati punoraboritti korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard6",
+  "bl": "Tar nam o email-o 'John' ebong 'example@.com'-e poriborton korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_142#shard7",
+  "bl": "Sob operation eksathe ferot din jate ekbare chalano jay"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#question",
+  "bl": "Apni apnar barir pechoner unane tinti tribhujakar bagan banano porikolpona korchhen. Prothom baganer bhumi 10 meter ebong uchchota 5 meter, ditiyo baganer bhumi 15 meter ebong uchchota 7 meter, ebong tritiyo baganer bhumi 20 meter ebong uchchota 10 meter. Tinti baganer mot khetrofol koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard1",
+  "bl": "Tinti baganer mot khetrofol koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard2",
+  "bl": "Ami amar barir pechoner unane tinti tribhujakar bagan banano porikolpona korchhi"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard3",
+  "bl": "Prothom baganer bhumi 10 meter ebong uchchota 5 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard4",
+  "bl": "Ditiyo baganer bhumi 15 meter ebong uchchota 7 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_143#shard5",
+  "bl": "Tritiyo baganer bhumi 20 meter ebong uchchota 10 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#question",
+  "bl": "5-er factorial, 3-er factorial, tarpor 4-er factorial ebong sobshesh 2-er factorial hisab korle folafol ki hobe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#shard1",
+  "bl": "5-er factorial koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#shard2",
+  "bl": "Ebar 3-er factorial hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#shard3",
+  "bl": "Tarpor 4-er factorial hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#shard4",
+  "bl": "Sobshesh 2-er factorial hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_144#shard5",
+  "bl": "Egulo sob eksathe ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#question",
+  "bl": "3:15 somoye ghorir ghontar kanta o minuter kantar moddhoborti kon doshomiker por 2 ghor porjonto round korle koto hoy, ebong 8:20 o 11:50 somoyer koner sathe eti kibhabe tulonio, duti-o doshomiker por 2 ghor porjonto round kora?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard1",
+  "bl": "3:15 somoye ghontar kanta o minuter kantar moddhoborti kon koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard2",
+  "bl": "Konti doshomiker por 2 ghor porjonto round korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard3",
+  "bl": "8:20 somoye ghontar kanta o minuter kantar moddhoborti kon-o ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard4",
+  "bl": "Echhara 11:50 somoyer kon hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard5",
+  "bl": "Nishchit korun sob kon doshomiker por 2 ghor porjonto round kora hoyechhe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#question",
+  "bl": "Tumi ki amar jonno duti sine torongo plot kore dite parbe? Prothomtir kompanko hobe 5 Hz, shuru hobe 0 radian theke ebong shesh hobe 10 radian-e, torongobistar 2 ebong dosha soron 1 radian. Ditiyotir kompanko hobe 10 Hz, shuru hobe 0 radian theke ebong shesh hobe 20 radian-e, torongobistar 3 ebong dosha soron 2 radian."
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard1",
+  "bl": "Duti sine torongo plot korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard2",
+  "bl": "Prothom sine torongor frequency 5 Hz set korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard3",
+  "bl": "Prothom torongo 0 radian theke shuru kore 10 radian-e shesh korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard4",
+  "bl": "Prothom torongor amplitude 2 ebong phase shift 1 radian set korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard5",
+  "bl": "Ditiyo sine torongor frequency 10 Hz set korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#shard6",
+  "bl": "Ditiyo torongo 0 radian theke shuru kore 20 radian-e shesh korun ebong er amplitude 3 o phase shift 2 radian set korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#question",
+  "bl": "Tumi ki hisab kore bolte parbe, prithibi theke 4.22 alokborsho durer notun abishkrito ekti exoplanet-e aloor pouchhate koto somoy lagbe? Tarpor shekhan theke prothomti theke 6.1 alokborsho durer arekti exoplanet-e jete koto somoy lagbe? Ar sobshesh ditiyo exoplanet theke 5.88 alokborsho durer prithibite phire ashte koto somoy lagbe? Dhore nao shunyosthane aloor beg 299792458 m/s."
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard1",
+  "bl": "Alo bhromon korte koto somoy lage?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard2",
+  "bl": "Shurute prithibi theke 4.22 alokborsho durer ekti notun abishkrito exoplanet porjonto aloor bhromoner somoy hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard3",
+  "bl": "Tarpor prothomti theke 6.1 alokborsho dure obosthito arekti exoplanet-e jete somoy hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard4",
+  "bl": "Sobshesh ditiyo exoplanet theke 5.88 alokborsho durer prithibite aloor phire ashte koto somoy lagbe ta nirnoy korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#shard5",
+  "bl": "Hisaber jonno vacuum-e aloor gati 299,792,458 m/s byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#question",
+  "bl": "Mohajagotik bostu Mongol o Shukrer moddhe ebong tarpor Mongol o Brihospotir moddhe maile duratto koto, jehetu 'calculate_distance' functione duti mohajagotik bostur nam ebong porimaper ekok proyojon hoy?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#shard1",
+  "bl": "Maile duratto koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#shard2",
+  "bl": "Mongol o Shukrer moddhokar duratto diye shuru korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#shard3",
+  "bl": "Erpor Mongol o Brihospotir moddhokar duratto hisab korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_149#shard4",
+  "bl": "Esob ekbarei kore felun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#question",
+  "bl": "Tumi ki amake tinti alada tribhujer mot khetrofol hisab korte sahajjo korte parbe? Prothom tribhujer bhumi 15 meter ebong uchchota 20 meter. Ditiyo tribhujer bhumi 25 foot ebong uchchota 30 foot. Ar tritiyo tribhujer bhumi 35 inch ebong uchchota 40 inch. Ami protiti tribhujer khetrofol tar nijosho ekoke chai."
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard1",
+  "bl": "Tinti tribhujer mot khetrofol hisab korte amake sahajjo korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard2",
+  "bl": "Prothom tribhujer bhumi 15 meter ebong uchchota 20 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard3",
+  "bl": "Ditiyo tribhujer bhumi 25 foot ebong uchchota 30 foot"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard4",
+  "bl": "Tritiyo tribhujer bhumi 35 inch ebong uchchota 40 inch"
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#shard5",
+  "bl": "Protiti tribhujer khetrofol tar nijo nijo ekoke hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#question",
+  "bl": "Apnake 'dataset1' ebong 'dataset2' namer duti bhinno dataset-e ekti Random Forest classifier train korar kaj deoya hoyechhe. Prothom runer jonno forester gachgulor sorboccho gobhirota 10 ebong gacher shonkha 100 set korte bola hoyechhe. Ditiyo runer jonno sorboccho gobhirota 20 ebong gacher shonkha 200 set korte bola hoyechhe. Ei kajti shompanno korte apni 'train_random_forest_classifier' functionti kibhabe chalabene?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard1",
+  "bl": "Amake ekti Random Forest classifier train korte hobe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard2",
+  "bl": "Prothom runer jonno 'dataset1' byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard3",
+  "bl": "Prothom runer jonno gachgulor sorboccho gobhirota 10 ebong gacher shonkha 100 set korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard4",
+  "bl": "Ditiyo runer jonno 'dataset2' byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard5",
+  "bl": "Ditiyo runer jonno gachgulor sorboccho gobhirota 20 ebong gacher shonkha 200 set korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_153#shard6",
+  "bl": "Ei operationgulo korte ekadhik 'train_random_forest_classifier' function byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#question",
+  "bl": "Tumi ki charjon byaktir Body Mass Index (BMI) hisab kore dite parbe? Prothom byaktir ojon 75 kilogram ebong uchchota 180 centimeter, ditiyo byaktir ojon 60 kilogram ebong uchchota 165 centimeter, tritiyo byaktir ojon 80 kilogram ebong uchchota 175 centimeter, ar chaturtho byaktir ojon 90 kilogram ebong uchchota 185 centimeter. Onugroho kore sob hisabe metric poddhoti byabohar koro."
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard1",
+  "bl": "BMI hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard2",
+  "bl": "Eti charjon byaktir jonno"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard3",
+  "bl": "Prothom byaktir ojon 75 kg ebong uchchota 180 cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard4",
+  "bl": "Ditiyo byaktir ojon 60 kg ebong uchchota 165 cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard5",
+  "bl": "Tritiyo byaktir ojon 80 kg ebong uchchota 175 cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard6",
+  "bl": "Chaturtho byaktir ojon 90 kg ebong uchchota 185 cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#shard7",
+  "bl": "Ei hisabgulor jonno metric poddhoti byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#question",
+  "bl": "Apnake 'Age', 'Income', 'Education', 'Gender', 'Marital Status' ebong 'Spending Score' shoho bibhinno variable-shomriddho ekti dataset deoya hoyechhe. Apni onnanno variabler bhittite 'Spending Score' purbabhash korte chan. Apni ki 'run_linear_regression' function byabohar kore 'Age', 'Income' ebong 'Education'-ke predictor variable ebong 'Spending Score'-ke target variable dhore predictorgulor upor standardization proyog na kore ekti linear regression model toiri korte parben? Tarpor ki ek-i function abar chalate parben, kintu ebar predictorgulor upor standardization proyog kore?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard1",
+  "bl": "Amar kachhe bibhinno variable shoho ekti dataset achhe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard2",
+  "bl": "Datasete 'Age', 'Income', 'Education', 'Gender', 'Marital Status' ebong 'Spending Score'-er moto variable achhe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard3",
+  "bl": "Modelti toiri korte 'run_linear_regression' function byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard4",
+  "bl": "Modeler predictor variable hishebe 'Age', 'Income' ebong 'Education' byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard5",
+  "bl": "Modele 'Spending Score' target variable hobe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_155#shard6",
+  "bl": "Prothome predictorgulor upor standardization proyog na kore modelti chalan, tarpor standardization proyog kore chalan"
+ }
+]

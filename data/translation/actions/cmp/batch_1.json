@@ -1,0 +1,22 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_27#question",
+  "problem": "enum value (amenity) translated; must stay in English as written: picnic tables, public restrooms, playgrounds, biking trails",
+  "fix": "Berkeley-র আশেপাশে 10 kilometers-এর মধ্যে picnic tables ও public restrooms আছে এমন একটি প্রকৃতি সংরক্ষণ এলাকা খুঁজে দিন, এবং Tokyo-র আশেপাশে 5 kilometers-এর মধ্যে playgrounds ও biking trails আছে এমন একটিও।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard3",
+  "problem": "enum value (amenity) translated; must stay in English as written: picnic tables",
+  "fix": "যেখানে picnic tables পাওয়া যায় এমন সংরক্ষণ এলাকা খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard4",
+  "problem": "enum value (amenity) translated; must stay in English as written: public restrooms",
+  "fix": "নিশ্চিত করুন সংরক্ষণ এলাকাটিতে public restrooms আছে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard6",
+  "problem": "enum value (amenity) translated; must stay in English as written: playgrounds, biking trails",
+  "fix": "Tokyo-র কাছের সংরক্ষণ এলাকাটিতে playgrounds ও biking trails থাকতে হবে"
+ }
+]

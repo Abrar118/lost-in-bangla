@@ -1,0 +1,1185 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_156#question",
+  "en": "You are given a dataset \"data_random_forest\" in the form of a dataframe and you want to train a Random Forest Model on this data. You decide to experiment with different numbers of trees in the forest and different maximum depths of the trees to see how these parameters affect the model's performance. \n\nFirst, you train a model with 100 trees and a maximum depth of 10. Then, you train another model with 200 trees and a maximum depth of 20. After that, you train a third model with 300 trees and a maximum depth of 30. Finally, you train a fourth model with 400 trees and a maximum depth of 40. \n\nCan you invoke the 'random_forest.train' function four times with these different parameters and compare the performance of the four models?",
+  "bn": "তোমাকে ডেটাফ্রেম আকারে \"data_random_forest\" নামে একটা ডেটাসেট দেওয়া হয়েছে এবং তুমি এই ডেটার ওপর একটা Random Forest মডেল ট্রেন করতে চাও। তুমি ফরেস্টে গাছের সংখ্যা এবং গাছগুলোর সর্বোচ্চ গভীরতা আলাদা আলাদাভাবে বদলে পরীক্ষা করার সিদ্ধান্ত নিলে, যাতে দেখতে পারো এই প্যারামিটারগুলো মডেলের পারফরম্যান্সে কী প্রভাব ফেলে।\n\nপ্রথমে তুমি 100টি গাছ এবং সর্বোচ্চ গভীরতা 10 দিয়ে একটা মডেল ট্রেন করলে। তারপর 200টি গাছ এবং সর্বোচ্চ গভীরতা 20 দিয়ে আরেকটা মডেল ট্রেন করলে। এরপর 300টি গাছ এবং সর্বোচ্চ গভীরতা 30 দিয়ে তৃতীয় একটা মডেল ট্রেন করলে। সবশেষে 400টি গাছ এবং সর্বোচ্চ গভীরতা 40 দিয়ে চতুর্থ একটা মডেল ট্রেন করলে।\n\nতুমি কি এই আলাদা আলাদা প্যারামিটার দিয়ে 'random_forest.train' ফাংশনটি চারবার চালিয়ে চারটি মডেলের পারফরম্যান্স তুলনা করতে পারবে?",
+  "bl": "Tomake dataframe akare \"data_random_forest\" name ekta dataset deoya hoyeche ebong tumi ei datar opor ekta Random Forest model train korte chao. Tumi forest-e gachher songkha ebong gachgulor sorboccho govirota alada alada bhabe bodle porikkha korar siddhanto nile, jate dekhte paro ei parameter gulo modeler performance-e ki provab phele.\n\nProthome tumi 100ti gach ebong sorboccho govirota 10 diye ekta model train korle. Tarpor 200ti gach ebong sorboccho govirota 20 diye arekta model train korle. Erpor 300ti gach ebong sorboccho govirota 30 diye tritiyo ekta model train korle. Shoborshese 400ti gach ebong sorboccho govirota 40 diye chaturtho ekta model train korle.\n\nTumi ki ei alada alada parameter diye 'random_forest.train' function-ti charbar chaliye charti modeler performance tulona korte parbe?",
+  "en_bt": "You have been given a dataset named \"data_random_forest\" in dataframe form, and you want to train a Random Forest model on this data. You decided to change the number of trees in the forest and the maximum depth of the trees separately, so that you can see what effect these parameters have on the model's performance.\n\nFirst you trained a model with 100 trees and maximum depth 10. Then you trained another model with 200 trees and maximum depth 20. After that you trained a third model with 300 trees and maximum depth 30. Finally you trained a fourth model with 400 trees and maximum depth 40.\n\nCan you run the 'random_forest.train' function four times with these separate parameters and compare the performance of the four models?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard1",
+  "en": "Train a Random Forest Model",
+  "bn": "একটি Random Forest মডেল ট্রেইন করুন",
+  "bl": "Ekti Random Forest model train korun",
+  "en_bt": "Train a Random Forest model"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard2",
+  "en": "Use the dataset 'data_random_forest' provided as a dataframe",
+  "bn": "ডেটাফ্রেম আকারে দেওয়া 'data_random_forest' ডেটাসেটটি ব্যবহার করুন",
+  "bl": "Dataframe akare deoya 'data_random_forest' datasetti byabohar korun",
+  "en_bt": "Use the dataset 'data_random_forest' given in dataframe form"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard3",
+  "en": "Try different numbers of trees for the forest",
+  "bn": "ফরেস্টের জন্য গাছের সংখ্যা বদলে বদলে চেষ্টা করুন",
+  "bl": "Forest-er jonno gachher songkha bodle bodle chesta korun",
+  "en_bt": "Try changing the number of trees for the forest, repeatedly"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard4",
+  "en": "Vary the maximum depth of the trees",
+  "bn": "গাছের সর্বোচ্চ গভীরতা বদলে দেখুন",
+  "bl": "Gachher sorboccho govirota bodle dekhun",
+  "en_bt": "Change the maximum depth of the trees and see"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard5",
+  "en": "Train four models with these specific parameters: 100 trees and depth 10, then 200 trees and depth 20, 300 trees and depth 30, and lastly 400 trees and depth 40",
+  "bn": "এই নির্দিষ্ট প্যারামিটার দিয়ে চারটি মডেল ট্রেইন করুন: 100টি গাছ ও গভীরতা 10, তারপর 200টি গাছ ও গভীরতা 20, 300টি গাছ ও গভীরতা 30, এবং সবশেষে 400টি গাছ ও গভীরতা 40",
+  "bl": "Ei nirdishto parameter diye charti model train korun: 100ti gach o govirota 10, tarpor 200ti gach o govirota 20, 300ti gach o govirota 30, ebong shoborshese 400ti gach o govirota 40",
+  "en_bt": "Train four models with these specified parameters: 100 trees and depth 10, then 200 trees and depth 20, 300 trees and depth 30, and finally 400 trees and depth 40"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard6",
+  "en": "Compare how the performance of the four models differs",
+  "bn": "চারটি মডেলের পারফরম্যান্স কীভাবে আলাদা তা তুলনা করুন",
+  "bl": "Charti modeler performance kivabe alada ta tulona korun",
+  "en_bt": "Compare how the performance of the four models differs"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#question",
+  "en": "\"Could you use the 'predict_house_price' function to compare the estimated prices of four different houses? The first house is located in New York, has 3 bedrooms, 2 bathrooms, and an area of 1500 square feet. The second house is in Los Angeles, with 4 bedrooms, 3 bathrooms, and an area of 2000 square feet. The third house is in Chicago, with 2 bedrooms, 1 bathroom, and an area of 1200 square feet. The fourth house is in Miami, with 3 bedrooms, 2 bathrooms, and an area of 1800 square feet.\"",
+  "bn": "তুমি কি 'predict_house_price' ফাংশন ব্যবহার করে চারটি আলাদা বাড়ির আনুমানিক দাম তুলনা করতে পারবে? প্রথম বাড়িটি নিউ ইয়র্কে, এতে 3টি বেডরুম, 2টি বাথরুম এবং ক্ষেত্রফল 1500 বর্গফুট। দ্বিতীয় বাড়িটি লস অ্যাঞ্জেলেসে, 4টি বেডরুম, 3টি বাথরুম এবং ক্ষেত্রফল 2000 বর্গফুট। তৃতীয় বাড়িটি শিকাগোতে, 2টি বেডরুম, 1টি বাথরুম এবং ক্ষেত্রফল 1200 বর্গফুট। চতুর্থ বাড়িটি মায়ামিতে, 3টি বেডরুম, 2টি বাথরুম এবং ক্ষেত্রফল 1800 বর্গফুট।",
+  "bl": "Tumi ki 'predict_house_price' function byabohar kore charti alada barir anumanik dam tulona korte parbe? Prothom barita New York-e, ete 3ti bedroom, 2ti bathroom ebong khetrofol 1500 borgo fut. Ditiyo barita Los Angeles-e, 4ti bedroom, 3ti bathroom ebong khetrofol 2000 borgo fut. Tritiyo barita Chicago-te, 2ti bedroom, 1ti bathroom ebong khetrofol 1200 borgo fut. Chaturtho barita Miami-te, 3ti bedroom, 2ti bathroom ebong khetrofol 1800 borgo fut.",
+  "en_bt": "Can you use the 'predict_house_price' function to compare the estimated prices of four separate houses? The first house is in New York, with 3 bedrooms, 2 bathrooms and an area of 1500 square feet. The second house is in Los Angeles, with 4 bedrooms, 3 bathrooms and an area of 2000 square feet. The third house is in Chicago, with 2 bedrooms, 1 bathroom and an area of 1200 square feet. The fourth house is in Miami, with 3 bedrooms, 2 bathrooms and an area of 1800 square feet."
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard1",
+  "en": "Use the 'predict_house_price' function",
+  "bn": "'predict_house_price' ফাংশনটি ব্যবহার করুন",
+  "bl": "'predict_house_price' function-ti byabohar korun",
+  "en_bt": "Use the 'predict_house_price' function"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard2",
+  "en": "Compare the estimated prices of four houses",
+  "bn": "চারটি বাড়ির আনুমানিক দাম তুলনা করুন",
+  "bl": "Charti barir anumanik dam tulona korun",
+  "en_bt": "Compare the estimated prices of four houses"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard3",
+  "en": "The first house is in New York with 3 bedrooms, 2 bathrooms, and 1500 square feet",
+  "bn": "প্রথম বাড়িটি নিউ ইয়র্কে, 3টি বেডরুম, 2টি বাথরুম এবং 1500 বর্গফুট",
+  "bl": "Prothom barita New York-e, 3ti bedroom, 2ti bathroom ebong 1500 borgo fut",
+  "en_bt": "The first house is in New York, 3 bedrooms, 2 bathrooms and 1500 square feet"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard4",
+  "en": "The second house is in Los Angeles with 4 bedrooms, 3 bathrooms, and 2000 square feet",
+  "bn": "দ্বিতীয় বাড়িটি লস অ্যাঞ্জেলেসে, 4টি বেডরুম, 3টি বাথরুম এবং 2000 বর্গফুট",
+  "bl": "Ditiyo barita Los Angeles-e, 4ti bedroom, 3ti bathroom ebong 2000 borgo fut",
+  "en_bt": "The second house is in Los Angeles, 4 bedrooms, 3 bathrooms and 2000 square feet"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard5",
+  "en": "The third house is in Chicago with 2 bedrooms, 1 bathroom, and 1200 square feet",
+  "bn": "তৃতীয় বাড়িটি শিকাগোতে, 2টি বেডরুম, 1টি বাথরুম এবং 1200 বর্গফুট",
+  "bl": "Tritiyo barita Chicago-te, 2ti bedroom, 1ti bathroom ebong 1200 borgo fut",
+  "en_bt": "The third house is in Chicago, 2 bedrooms, 1 bathroom and 1200 square feet"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard6",
+  "en": "The fourth house is in Miami with 3 bedrooms, 2 bathrooms, and 1800 square feet",
+  "bn": "চতুর্থ বাড়িটি মায়ামিতে, 3টি বেডরুম, 2টি বাথরুম এবং 1800 বর্গফুট",
+  "bl": "Chaturtho barita Miami-te, 3ti bedroom, 2ti bathroom ebong 1800 borgo fut",
+  "en_bt": "The fourth house is in Miami, 3 bedrooms, 2 bathrooms and 1800 square feet"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard7",
+  "en": "return all of these in one response for a unified dashboard",
+  "bn": "একটি একীভূত ড্যাশবোর্ডের জন্য এগুলো সব একটি রেসপন্সে ফেরত দিন",
+  "bl": "Ekti ekibhuto dashboard-er jonno egulo shob ekti response-e ferot din",
+  "en_bt": "Return all of these in one response for a single integrated dashboard"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#question",
+  "en": "\"In a game of basketball, a player has a 60% chance of making a successful shot. In a particular match, the player attempts 10 shots. What is the probability that the player makes exactly 6 successful shots? Now, consider a different scenario where the player's success rate drops to 50% but the number of attempts remains the same. What is the probability of making exactly 6 successful shots in this scenario? Finally, consider a third scenario where the player's success rate remains at 50% but the number of attempts increases to 15. What is the probability of making exactly 6 successful shots in this third scenario?\"",
+  "bn": "একটা বাস্কেটবল খেলায় একজন খেলোয়াড়ের সফলভাবে শট করার সম্ভাবনা 60%। একটা নির্দিষ্ট ম্যাচে খেলোয়াড়টি 10টি শট নেয়। ঠিক 6টি শট সফল হওয়ার সম্ভাবনা কত? এখন একটা ভিন্ন পরিস্থিতি ভাবো, যেখানে খেলোয়াড়ের সফলতার হার কমে 50% হয়ে যায় কিন্তু শটের সংখ্যা একই থাকে। এই পরিস্থিতিতে ঠিক 6টি শট সফল হওয়ার সম্ভাবনা কত? সবশেষে তৃতীয় একটা পরিস্থিতি ভাবো, যেখানে সফলতার হার 50%-ই থাকে কিন্তু শটের সংখ্যা বেড়ে 15 হয়ে যায়। এই তৃতীয় পরিস্থিতিতে ঠিক 6টি শট সফল হওয়ার সম্ভাবনা কত?",
+  "bl": "Ekta basketball khelay ekjon khelowarer sofolbhabe shot korar somvabona 60%. Ekta nirdishto match-e khelowartti 10ti shot nay. Thik 6ti shot sofol howar somvabona koto? Ekhon ekta vinno poristhiti bhabo, jekhane khelowarer sofolotar har kome 50% hoye jay kintu shoter songkha ekoi thake. Ei poristhitite thik 6ti shot sofol howar somvabona koto? Shoborshese tritiyo ekta poristhiti bhabo, jekhane sofolotar har 50%-ei thake kintu shoter songkha bere 15 hoye jay. Ei tritiyo poristhitite thik 6ti shot sofol howar somvabona koto?",
+  "en_bt": "In a basketball game, a player's probability of making a shot successfully is 60%. In a particular match the player takes 10 shots. What is the probability that exactly 6 shots are successful? Now think of a different situation, where the player's success rate drops to 50% but the number of shots remains the same. In this situation, what is the probability that exactly 6 shots are successful? Finally, think of a third situation, where the success rate stays at 50% but the number of shots increases to 15. In this third situation, what is the probability that exactly 6 shots are successful?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard1",
+  "en": "What is the probability for a player with a 60% success rate in basketball?",
+  "bn": "বাস্কেটবলে 60% সাফল্যের হারের একজন খেলোয়াড়ের জন্য সম্ভাবনা কত?",
+  "bl": "Basketball-e 60% sofolotar harer ekjon khelowarer jonno somvabona koto?",
+  "en_bt": "What is the probability for a player with a 60% success rate in basketball?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard2",
+  "en": "The player attempts 10 shots in the game",
+  "bn": "খেলোয়াড়টি খেলায় 10টি শট নেয়",
+  "bl": "Khelowartti khelay 10ti shot nay",
+  "en_bt": "The player takes 10 shots in the game"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard3",
+  "en": "Calculate the probability that the player makes exactly 6 successful shots",
+  "bn": "খেলোয়াড়টি ঠিক 6টি সফল শট করার সম্ভাবনা হিসাব করুন",
+  "bl": "Khelowartti thik 6ti sofol shot korar somvabona hisab korun",
+  "en_bt": "Calculate the probability that the player makes exactly 6 successful shots"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard4",
+  "en": "Now, consider if the player's success rate drops to 50%, but the number of attempts remains at 10 shots",
+  "bn": "এবার ধরুন খেলোয়াড়ের সাফল্যের হার কমে 50% হয়ে গেল, কিন্তু শটের সংখ্যা 10-ই থাকল",
+  "bl": "Ebar dhorun khelowarer sofolotar har kome 50% hoye gelo, kintu shoter songkha 10-ei thaklo",
+  "en_bt": "Now suppose the player's success rate dropped to 50%, but the number of shots stayed at 10"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard5",
+  "en": "Finally, consider a scenario where the success rate is 50%, but the number of attempts increases to 15 shots",
+  "bn": "সবশেষে এমন একটি পরিস্থিতি ধরুন যেখানে সাফল্যের হার 50%, কিন্তু শটের সংখ্যা বেড়ে 15 হয়",
+  "bl": "Shoborshese emon ekti poristhiti dhorun jekhane sofolotar har 50%, kintu shoter songkha bere 15 hoy",
+  "en_bt": "Finally, suppose a situation where the success rate is 50%, but the number of shots increases to 15"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard6",
+  "en": "Calculate the probability of making exactly 6 successful shots in all three scenarios",
+  "bn": "তিনটি পরিস্থিতিতেই ঠিক 6টি সফল শট করার সম্ভাবনা হিসাব করুন",
+  "bl": "Tinti poristhitite-i thik 6ti sofol shot korar somvabona hisab korun",
+  "en_bt": "Calculate the probability of exactly 6 successful shots in all three situations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#question",
+  "en": "You are a data analyst and you have been given two 2x2 contingency tables representing the results of a survey conducted in two different cities. The first table is [45, 55, 35, 65] and the second table is [30, 70, 50, 50]. You are asked to perform a Chi-Squared test for independence on both tables to determine if there is a significant relationship between the variables in each city. Use a significance level of 0.05 for both tests. Can you tell if there is a significant relationship in each city based on the Chi-Squared test results?",
+  "bn": "আপনি একজন ডেটা অ্যানালিস্ট এবং আপনাকে দুটি আলাদা শহরে করা একটি জরিপের ফলাফল নিয়ে দুটি 2x2 কন্টিনজেন্সি টেবিল দেওয়া হয়েছে। প্রথম টেবিলটি [45, 55, 35, 65] এবং দ্বিতীয় টেবিলটি [30, 70, 50, 50]। প্রতিটি শহরের চলকগুলোর মধ্যে উল্লেখযোগ্য সম্পর্ক আছে কি না তা জানতে আপনাকে দুটি টেবিলেই স্বাধীনতার জন্য কাই-স্কয়ার্ড টেস্ট করতে বলা হয়েছে। দুটি টেস্টেই 0.05 তাৎপর্য স্তর ব্যবহার করুন। কাই-স্কয়ার্ড টেস্টের ফলাফল দেখে কি বলতে পারবেন প্রতিটি শহরে উল্লেখযোগ্য সম্পর্ক আছে কি না?",
+  "bl": "Apni ekjon data analyst ebong apnake duti alada shohore kora ekti jorip-er folafol niye duti 2x2 contingency table deoya hoyeche. Prothom tableti [45, 55, 35, 65] ebong ditiyo tableti [30, 70, 50, 50]. Protiti shohorer cholokgulor moddhe ullekhojogyo somporko ache ki na ta jante apnake duti tableti-i shadhinotar jonno Chi-Squared test korte bola hoyeche. Duti test-e-i 0.05 tatporjo stor byabohar korun. Chi-Squared test-er folafol dekhe ki bolte parben protiti shohore ullekhojogyo somporko ache ki na?",
+  "en_bt": "You are a data analyst, and you have been given two 2x2 contingency tables with the results of a survey done in two separate cities. The first table is [45, 55, 35, 65] and the second table is [30, 70, 50, 50]. To find out whether there is a notable relationship among the variables of each city, you have been asked to do a Chi-Squared test for independence on both tables. Use a significance level of 0.05 in both tests. Looking at the results of the Chi-Squared tests, can you say whether there is a notable relationship in each city?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard1",
+  "en": "Perform a Chi-Squared test for independence on two contingency tables",
+  "bn": "দুটি কন্টিনজেন্সি টেবিলের উপর স্বাধীনতার জন্য কাই-স্কয়ার্ড টেস্ট করুন",
+  "bl": "Duti contingency table-er opor shadhinotar jonno Chi-Squared test korun",
+  "en_bt": "Do a Chi-Squared test for independence on two contingency tables"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard2",
+  "en": "The data involves two 2x2 contingency tables",
+  "bn": "ডেটায় দুটি 2x2 কন্টিনজেন্সি টেবিল আছে",
+  "bl": "Data-te duti 2x2 contingency table ache",
+  "en_bt": "There are two 2x2 contingency tables in the data"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard3",
+  "en": "The first table contains the values: [45, 55, 35, 65]",
+  "bn": "প্রথম টেবিলের মানগুলো হলো: [45, 55, 35, 65]",
+  "bl": "Prothom table-er mangulo holo: [45, 55, 35, 65]",
+  "en_bt": "The values of the first table are: [45, 55, 35, 65]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard4",
+  "en": "The second table contains the values: [30, 70, 50, 50]",
+  "bn": "দ্বিতীয় টেবিলের মানগুলো হলো: [30, 70, 50, 50]",
+  "bl": "Ditiyo table-er mangulo holo: [30, 70, 50, 50]",
+  "en_bt": "The values of the second table are: [30, 70, 50, 50]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard5",
+  "en": "Use a significance level of 0.05 for the tests",
+  "bn": "টেস্টগুলোর জন্য 0.05 তাৎপর্য স্তর ব্যবহার করুন",
+  "bl": "Testgulor jonno 0.05 tatporjo stor byabohar korun",
+  "en_bt": "Use a significance level of 0.05 for the tests"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard6",
+  "en": "Check if there is a significant relationship in each city based on the results",
+  "bn": "ফলাফল দেখে প্রতিটি শহরে উল্লেখযোগ্য সম্পর্ক আছে কি না যাচাই করুন",
+  "bl": "Folafol dekhe protiti shohore ullekhojogyo somporko ache ki na jachai korun",
+  "en_bt": "Looking at the results, check whether there is a notable relationship in each city"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#question",
+  "en": "\"Could you please perform a statistical t-test to check if the means of two independent datasets are statistically different? The first dataset, Dataset A, includes the following integers: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35. The second dataset, Dataset B, includes these integers: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36. Please perform the test twice, once with a significance level of 0.05 and once with a significance level of 0.01.\"",
+  "bn": "তুমি কি অনুগ্রহ করে একটা পরিসংখ্যানগত t-test করে দেখতে পারবে দুটি স্বাধীন ডেটাসেটের গড় পরিসংখ্যানগতভাবে আলাদা কি না? প্রথম ডেটাসেট, Dataset A, এর পূর্ণসংখ্যাগুলো হলো: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35। দ্বিতীয় ডেটাসেট, Dataset B, এর পূর্ণসংখ্যাগুলো হলো: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36। অনুগ্রহ করে পরীক্ষাটা দুইবার করো, একবার 0.05 তাৎপর্য স্তরে আর একবার 0.01 তাৎপর্য স্তরে।",
+  "bl": "Tumi ki onugroho kore ekta porisonkhyangoto t-test kore dekhte parbe duti shadhin datasetter gor porisonkhyangotobhabe alada ki na? Prothom dataset, Dataset A, er purnosonkhyagulo holo: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35. Ditiyo dataset, Dataset B, er purnosonkhyagulo holo: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36. Onugroho kore porikkhata duibar koro, ekbar 0.05 tatporjo store ar ekbar 0.01 tatporjo store.",
+  "en_bt": "Can you please do a statistical t-test to see whether the means of two independent datasets are statistically different? The integers of the first dataset, Dataset A, are: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35. The integers of the second dataset, Dataset B, are: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36. Please do the test twice, once at a 0.05 significance level and once at a 0.01 significance level."
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard1",
+  "en": "Perform a statistical t-test",
+  "bn": "একটি পরিসংখ্যানিক t-টেস্ট করুন",
+  "bl": "Ekti porisonkhyanik t-test korun",
+  "en_bt": "Do a statistical t-test"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard2",
+  "en": "Check if the means of the two independent datasets are statistically different",
+  "bn": "দুটি স্বাধীন ডেটাসেটের গড় পরিসংখ্যানগতভাবে আলাদা কি না যাচাই করুন",
+  "bl": "Duti shadhin datasetter gor porisonkhyangotobhabe alada ki na jachai korun",
+  "en_bt": "Check whether the means of two independent datasets are statistically different"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard3",
+  "en": "Use Dataset A with these values: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35",
+  "bn": "এই মানগুলো নিয়ে ডেটাসেট A ব্যবহার করুন: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35",
+  "bl": "Ei mangulo niye dataset A byabohar korun: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35",
+  "en_bt": "Use dataset A with these values: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard4",
+  "en": "Use Dataset B with these values: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36",
+  "bn": "এই মানগুলো নিয়ে ডেটাসেট B ব্যবহার করুন: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36",
+  "bl": "Ei mangulo niye dataset B byabohar korun: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36",
+  "en_bt": "Use dataset B with these values: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard5",
+  "en": "Run the test with a significance level of 0.05",
+  "bn": "0.05 তাৎপর্য স্তরে টেস্টটি চালান",
+  "bl": "0.05 tatporjo store testi chalan",
+  "en_bt": "Run the test at the 0.05 significance level"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard6",
+  "en": "Run the test again with a significance level of 0.01",
+  "bn": "0.01 তাৎপর্য স্তরে টেস্টটি আবার চালান",
+  "bl": "0.01 tatporjo store testi abar chalan",
+  "en_bt": "Run the test again at the 0.01 significance level"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#question",
+  "en": "What is the coefficient of determination (R squared) of a regression model if we use the dataset located at \"/user/home/datasets/finance.csv\", with 'income', 'age' and 'education' as the independent variables and 'credit_score' as the dependent variable, and then repeat the same process with 'income', 'age' and 'credit_score' as the independent variables and 'education' as the dependent variable?",
+  "bn": "আমরা যদি \"/user/home/datasets/finance.csv\" ঠিকানার ডেটাসেটটি ব্যবহার করি, যেখানে 'income', 'age' এবং 'education' স্বাধীন চলক এবং 'credit_score' নির্ভরশীল চলক, এবং তারপর একই প্রক্রিয়া আবার করি 'income', 'age' এবং 'credit_score' কে স্বাধীন চলক ও 'education' কে নির্ভরশীল চলক ধরে, তাহলে রিগ্রেশন মডেলের নির্ণয় সহগ (R squared) কত হবে?",
+  "bl": "Amra jodi \"/user/home/datasets/finance.csv\" thikanar datasetti byabohar kori, jekhane 'income', 'age' ebong 'education' shadhin cholok ebong 'credit_score' nirbhorshil cholok, ebong tarpor ekoi prokriya abar kori 'income', 'age' ebong 'credit_score' ke shadhin cholok o 'education' ke nirbhorshil cholok dhore, tahole regression modeler nirnoy sohoj (R squared) koto hobe?",
+  "en_bt": "If we use the dataset at the address \"/user/home/datasets/finance.csv\", where 'income', 'age' and 'education' are independent variables and 'credit_score' is the dependent variable, and then repeat the same process taking 'income', 'age' and 'credit_score' as independent variables and 'education' as the dependent variable, what will be the coefficient of determination (R squared) of the regression model?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard1",
+  "en": "What is the R squared of a regression model?",
+  "bn": "একটি রিগ্রেশন মডেলের R squared কত?",
+  "bl": "Ekti regression modeler R squared koto?",
+  "en_bt": "What is the R squared of a regression model?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard2",
+  "en": "Use the dataset located at '/user/home/datasets/finance.csv'",
+  "bn": "'/user/home/datasets/finance.csv' ঠিকানার ডেটাসেটটি ব্যবহার করুন",
+  "bl": "'/user/home/datasets/finance.csv' thikanar datasetti byabohar korun",
+  "en_bt": "Use the dataset at the address '/user/home/datasets/finance.csv'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard3",
+  "en": "Use 'income', 'age', and 'education' as the independent variables",
+  "bn": "স্বাধীন চলক হিসেবে 'income', 'age' এবং 'education' ব্যবহার করুন",
+  "bl": "Shadhin cholok hishebe 'income', 'age' ebong 'education' byabohar korun",
+  "en_bt": "Use 'income', 'age' and 'education' as independent variables"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard4",
+  "en": "Set 'credit_score' as the dependent variable",
+  "bn": "'credit_score' কে নির্ভরশীল চলক ধরুন",
+  "bl": "'credit_score' ke nirbhorshil cholok dhorun",
+  "en_bt": "Take 'credit_score' as the dependent variable"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard5",
+  "en": "Repeat the process with 'income', 'age', and 'credit_score' as the independent variables",
+  "bn": "স্বাধীন চলক হিসেবে 'income', 'age' এবং 'credit_score' নিয়ে প্রক্রিয়াটি আবার করুন",
+  "bl": "Shadhin cholok hishebe 'income', 'age' ebong 'credit_score' niye prokriyati abar korun",
+  "en_bt": "Repeat the process with 'income', 'age' and 'credit_score' as independent variables"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard6",
+  "en": "Set 'education' as the dependent variable the second time & return both",
+  "bn": "দ্বিতীয়বার 'education' কে নির্ভরশীল চলক ধরুন এবং দুটোর ফলাফলই ফেরত দিন",
+  "bl": "Ditiyobar 'education' ke nirbhorshil cholok dhorun ebong duto-r folafolei ferot din",
+  "en_bt": "Take 'education' as the dependent variable the second time, and return the results of both"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#question",
+  "en": "\"Can you help me calculate the quarterly dividend per share for my company? We have just paid out a total of $5,000,000 in dividends and currently have 2,000,000 outstanding shares. Also, I am considering a scenario where we might increase our total payout to $6,000,000 while keeping the same number of outstanding shares. What would be the quarterly dividend per share in that case? And what if we also increase our outstanding shares to 2,500,000 while keeping the total payout at $6,000,000?\"",
+  "bn": "তুমি কি আমার কোম্পানির জন্য শেয়ারপ্রতি ত্রৈমাসিক লভ্যাংশ হিসাব করতে সাহায্য করতে পারবে? আমরা এইমাত্র মোট $5,000,000 লভ্যাংশ দিয়েছি এবং বর্তমানে আমাদের 2,000,000টি বকেয়া শেয়ার আছে। আর আমি এমন একটা পরিস্থিতিও ভাবছি যেখানে আমরা বকেয়া শেয়ারের সংখ্যা একই রেখে মোট প্রদান বাড়িয়ে $6,000,000 করতে পারি। সেক্ষেত্রে শেয়ারপ্রতি ত্রৈমাসিক লভ্যাংশ কত হবে? আর যদি মোট প্রদান $6,000,000-ই রেখে আমরা বকেয়া শেয়ারের সংখ্যাও বাড়িয়ে 2,500,000 করি, তাহলে কত হবে?",
+  "bl": "Tumi ki amar companyr jonno shareprati traimashik lovyansho hisab korte sahajjo korte parbe? Amra eimatro mot $5,000,000 lovyansho diyechi ebong bortomane amader 2,000,000ti bokeya share ache. Ar ami emon ekta poristhitio bhabchi jekhane amra bokeya shareer songkha ekoi rekhe mot prodan baraye $6,000,000 korte pari. Sekhetre shareprati traimashik lovyansho koto hobe? Ar jodi mot prodan $6,000,000-ei rekhe amra bokeya shareer songkhao barie 2,500,000 kori, tahole koto hobe?",
+  "en_bt": "Can you help calculate the quarterly dividend per share for my company? We have just paid a total dividend of $5,000,000 and currently we have 2,000,000 outstanding shares. And I am also thinking of a situation where we could increase the total payment to $6,000,000 keeping the number of outstanding shares the same. In that case, what will the quarterly dividend per share be? And if we keep the total payment at $6,000,000 and also increase the number of outstanding shares to 2,500,000, then what will it be?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard1",
+  "en": "Calculate the quarterly dividend per share for my company",
+  "bn": "আমার কোম্পানির শেয়ারপ্রতি ত্রৈমাসিক লভ্যাংশ হিসাব করুন",
+  "bl": "Amar companyr shareprati traimashik lovyansho hisab korun",
+  "en_bt": "Calculate the quarterly dividend per share for my company"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard2",
+  "en": "The company has paid out a total of $5,000,000 in dividends",
+  "bn": "কোম্পানি মোট $5,000,000 লভ্যাংশ দিয়েছে",
+  "bl": "Company mot $5,000,000 lovyansho diyeche",
+  "en_bt": "The company has paid a total dividend of $5,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard3",
+  "en": "There are currently 2,000,000 outstanding shares",
+  "bn": "বর্তমানে 2,000,000 বকেয়া শেয়ার আছে",
+  "bl": "Bortomane 2,000,000 bokeya share ache",
+  "en_bt": "Currently there are 2,000,000 outstanding shares"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard4",
+  "en": "Also calculate what would the dividend per share be if the total payout increases to $6,000,000, while keeping the number of shares the same?",
+  "bn": "আরও হিসাব করুন, শেয়ারের সংখ্যা একই রেখে মোট পরিশোধ বেড়ে $6,000,000 হলে শেয়ারপ্রতি লভ্যাংশ কত হবে?",
+  "bl": "Aro hisab korun, shareer songkha ekoi rekhe mot porishodh bere $6,000,000 hole shareprati lovyansho koto hobe?",
+  "en_bt": "Also calculate, if the total payment increases to $6,000,000 keeping the number of shares the same, what will the dividend per share be?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard5",
+  "en": "and calculate how would the dividend per share change if the outstanding shares increase to 2,500,000, while the total payout remains $6,000,000?",
+  "bn": "এবং হিসাব করুন, মোট পরিশোধ $6,000,000-ই থাকলে বকেয়া শেয়ার বেড়ে 2,500,000 হলে শেয়ারপ্রতি লভ্যাংশ কীভাবে বদলাবে?",
+  "bl": "Ebong hisab korun, mot porishodh $6,000,000-ei thakle bokeya share bere 2,500,000 hole shareprati lovyansho kivabe bodlabe?",
+  "en_bt": "And calculate, if the total payment stays at $6,000,000 and the outstanding shares increase to 2,500,000, how will the dividend per share change?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard6",
+  "en": "return all three scenarios to me together",
+  "bn": "তিনটি পরিস্থিতিই আমাকে একসাথে ফেরত দিন",
+  "bl": "Tinti poristhiti amake eksathe ferot din",
+  "en_bt": "Return the three situations to me together"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#question",
+  "en": "\"Can you help me calculate the discounted cash flow of a bond? I have a bond with an annual coupon payment of $50, a time frame of 5 years, and a discount rate of 5%. Also, the face value of the bond is $1000. I would like to know the discounted cash flow for this bond. After that, I want to compare it with another bond that has an annual coupon payment of $60, a time frame of 7 years, and a discount rate of 4%, with the same face value of $1000. Can you calculate the discounted cash flow for this second bond as well?\"",
+  "bn": "তুমি কি আমাকে একটা বন্ডের ডিসকাউন্টেড ক্যাশ ফ্লো হিসাব করতে সাহায্য করতে পারবে? আমার একটা বন্ড আছে যার বার্ষিক কুপন পেমেন্ট $50, সময়কাল 5 বছর এবং ডিসকাউন্ট রেট 5%। এছাড়া বন্ডটির ফেস ভ্যালু $1000। আমি এই বন্ডের ডিসকাউন্টেড ক্যাশ ফ্লো জানতে চাই। এরপর আমি এটাকে আরেকটা বন্ডের সাথে তুলনা করতে চাই, যার বার্ষিক কুপন পেমেন্ট $60, সময়কাল 7 বছর এবং ডিসকাউন্ট রেট 4%, আর ফেস ভ্যালু একই $1000। তুমি কি এই দ্বিতীয় বন্ডের ডিসকাউন্টেড ক্যাশ ফ্লোও হিসাব করে দিতে পারবে?",
+  "bl": "Tumi ki amake ekta bonder discounted cash flow hisab korte sahajjo korte parbe? Amar ekta bond ache jar barshik coupon payment $50, somoykal 5 bochhor ebong discount rate 5%. Echhara bondtir face value $1000. Ami ei bonder discounted cash flow jante chai. Erpor ami etake arekta bonder shathe tulona korte chai, jar barshik coupon payment $60, somoykal 7 bochhor ebong discount rate 4%, ar face value ekoi $1000. Tumi ki ei ditiyo bonder discounted cash flowo hisab kore dite parbe?",
+  "en_bt": "Can you help me calculate the discounted cash flow of a bond? I have a bond whose annual coupon payment is $50, term 5 years and discount rate 5%. Also, the face value of the bond is $1000. I want to know the discounted cash flow of this bond. After that I want to compare it with another bond, whose annual coupon payment is $60, term 7 years and discount rate 4%, and the face value is the same $1000. Can you calculate the discounted cash flow of this second bond as well?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard1",
+  "en": "Calculate the discounted cash flow of a bond",
+  "bn": "একটি বন্ডের ডিসকাউন্টেড ক্যাশ ফ্লো হিসাব করুন",
+  "bl": "Ekti bonder discounted cash flow hisab korun",
+  "en_bt": "Calculate the discounted cash flow of a bond"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard2",
+  "en": "The bond has an annual coupon payment of $50",
+  "bn": "বন্ডটির বার্ষিক কুপন পেমেন্ট $50",
+  "bl": "Bondtir barshik coupon payment $50",
+  "en_bt": "The bond's annual coupon payment is $50"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard3",
+  "en": "The bond has a time frame of 5 years",
+  "bn": "বন্ডটির সময়কাল 5 বছর",
+  "bl": "Bondtir somoykal 5 bochhor",
+  "en_bt": "The bond's term is 5 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard4",
+  "en": "Use a discount rate of 5% for the calculation",
+  "bn": "হিসাবের জন্য 5% ডিসকাউন্ট রেট ব্যবহার করুন",
+  "bl": "Hishaber jonno 5% discount rate byabohar korun",
+  "en_bt": "Use a 5% discount rate for the calculation"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard5",
+  "en": "The face value of the bond is $1000",
+  "bn": "বন্ডটির ফেস ভ্যালু $1000",
+  "bl": "Bondtir face value $1000",
+  "en_bt": "The bond's face value is $1000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard6",
+  "en": "After that, add the result for another bond",
+  "bn": "এরপর আরেকটি বন্ডের ফলাফলও যোগ করুন",
+  "bl": "Erpor arekti bonder folafolo jog korun",
+  "en_bt": "Then add the result of another bond"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard7",
+  "en": "The second bond has an annual coupon payment of $60",
+  "bn": "দ্বিতীয় বন্ডটির বার্ষিক কুপন পেমেন্ট $60",
+  "bl": "Ditiyo bondtir barshik coupon payment $60",
+  "en_bt": "The second bond's annual coupon payment is $60"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard8",
+  "en": "The second bond has a time frame of 7 years",
+  "bn": "দ্বিতীয় বন্ডটির সময়কাল 7 বছর",
+  "bl": "Ditiyo bondtir somoykal 7 bochhor",
+  "en_bt": "The second bond's term is 7 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard9",
+  "en": "Use a discount rate of 4% for the second bond",
+  "bn": "দ্বিতীয় বন্ডের জন্য 4% ডিসকাউন্ট রেট ব্যবহার করুন",
+  "bl": "Ditiyo bonder jonno 4% discount rate byabohar korun",
+  "en_bt": "Use a 4% discount rate for the second bond"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard10",
+  "en": "The second bond has the same face value of $1000",
+  "bn": "দ্বিতীয় বন্ডটিরও একই ফেস ভ্যালু $1000",
+  "bl": "Ditiyo bondtirio ekoi face value $1000",
+  "en_bt": "The second bond also has the same face value of $1000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#question",
+  "en": "\"Can you help me calculate the compound interest for my savings? I initially invested $5000 as the principal amount. The bank offers an annual interest rate of 2.5% (or 0.025 in decimal form). I plan to keep my money in the bank for 10 years. Also, the interest is compounded quarterly, so it's compounded 4 times in a year. Can you calculate the compound interest for the first 2 years, then for the next 3 years and finally for the remaining 5 years?\"",
+  "bn": "তুমি কি আমার সঞ্চয়ের চক্রবৃদ্ধি সুদ হিসাব করতে সাহায্য করতে পারবে? আমি শুরুতে মূলধন হিসেবে $5000 বিনিয়োগ করেছি। ব্যাংক বার্ষিক 2.5% সুদের হার দিচ্ছে (দশমিকে 0.025)। আমি টাকাটা 10 বছর ব্যাংকে রাখার পরিকল্পনা করছি। আর সুদ ত্রৈমাসিকভাবে চক্রবৃদ্ধি হয়, অর্থাৎ বছরে 4 বার চক্রবৃদ্ধি হয়। তুমি কি প্রথম 2 বছরের, তারপর পরের 3 বছরের এবং সবশেষে বাকি 5 বছরের চক্রবৃদ্ধি সুদ হিসাব করে দিতে পারবে?",
+  "bl": "Tumi ki amar shonchoyer chakrobriddhi sud hisab korte sahajjo korte parbe? Ami shurute muldhon hishebe $5000 biniyog korechi. Bank barshik 2.5% suder har dichchhe (doshomike 0.025). Ami takata 10 bochhor banke rakhar porikolpona korchi. Ar sud traimashikbhabe chakrobriddhi hoy, orthat bochhore 4 bar chakrobriddhi hoy. Tumi ki prothom 2 bochhorer, tarpor porer 3 bochhorer ebong shoborshese baki 5 bochhorer chakrobriddhi sud hisab kore dite parbe?",
+  "en_bt": "Can you help calculate the compound interest on my savings? I initially invested $5000 as principal. The bank is giving an annual interest rate of 2.5% (0.025 in decimal). I am planning to keep the money in the bank for 10 years. And the interest compounds quarterly, that is, it compounds 4 times a year. Can you calculate the compound interest for the first 2 years, then the next 3 years, and finally the remaining 5 years?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard1",
+  "en": "Help me calculate the compound interest",
+  "bn": "চক্রবৃদ্ধি সুদ হিসাব করতে আমাকে সাহায্য করুন",
+  "bl": "Chakrobriddhi sud hisab korte amake sahajjo korun",
+  "en_bt": "Help me calculate compound interest"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard2",
+  "en": "The principal amount is $5000",
+  "bn": "মূলধন $5000",
+  "bl": "Muldhon $5000",
+  "en_bt": "Principal $5000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard3",
+  "en": "The annual interest rate is 2.5%, or 0.025 in decimal form",
+  "bn": "বার্ষিক সুদের হার 2.5%, অর্থাৎ দশমিকে 0.025",
+  "bl": "Barshik suder har 2.5%, orthat doshomike 0.025",
+  "en_bt": "The annual interest rate is 2.5%, that is 0.025 in decimal"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard4",
+  "en": "The interest is compounded 4 times a year",
+  "bn": "সুদ বছরে 4 বার চক্রবৃদ্ধি হয়",
+  "bl": "Sud bochhore 4 bar chakrobriddhi hoy",
+  "en_bt": "The interest compounds 4 times a year"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard5",
+  "en": "Calculate the compound interest for the first 2 years",
+  "bn": "প্রথম 2 বছরের চক্রবৃদ্ধি সুদ হিসাব করুন",
+  "bl": "Prothom 2 bochhorer chakrobriddhi sud hisab korun",
+  "en_bt": "Calculate the compound interest for the first 2 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard6",
+  "en": "Then calculate it for the next 3 years, and finally for the remaining 5 years",
+  "bn": "তারপর পরের 3 বছরের জন্য হিসাব করুন, এবং সবশেষে বাকি 5 বছরের জন্য",
+  "bl": "Tarpor porer 3 bochhorer jonno hisab korun, ebong shoborshese baki 5 bochhorer jonno",
+  "en_bt": "Then calculate for the next 3 years, and finally for the remaining 5 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#question",
+  "en": "\"Can you calculate the return on equity for two companies? The first company has a net income of $1,000,000, shareholder's equity of $5,000,000, and paid dividends of $200,000. The second company has a net income of $2,000,000, shareholder's equity of $10,000,000, but did not pay any dividends.\"",
+  "bn": "তুমি কি দুটি কোম্পানির রিটার্ন অন ইকুইটি হিসাব করে দিতে পারবে? প্রথম কোম্পানির নিট আয় $1,000,000, শেয়ারহোল্ডারদের ইকুইটি $5,000,000, এবং তারা লভ্যাংশ দিয়েছে $200,000। দ্বিতীয় কোম্পানির নিট আয় $2,000,000, শেয়ারহোল্ডারদের ইকুইটি $10,000,000, কিন্তু তারা কোনো লভ্যাংশ দেয়নি।",
+  "bl": "Tumi ki duti companyr return on equity hisab kore dite parbe? Prothom companyr nit ay $1,000,000, shareholderder equity $5,000,000, ebong tara lovyansho diyeche $200,000. Ditiyo companyr nit ay $2,000,000, shareholderder equity $10,000,000, kintu tara kono lovyansho deyni.",
+  "en_bt": "Can you calculate the return on equity of two companies? The first company's net income is $1,000,000, shareholders' equity $5,000,000, and they have paid a dividend of $200,000. The second company's net income is $2,000,000, shareholders' equity $10,000,000, but they have not paid any dividend."
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard1",
+  "en": "Calculate the return on equity",
+  "bn": "রিটার্ন অন ইকুইটি হিসাব করুন",
+  "bl": "Return on equity hisab korun",
+  "en_bt": "Calculate the return on equity"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard2",
+  "en": "This calculation is for two companies",
+  "bn": "এই হিসাবটি দুটি কোম্পানির জন্য",
+  "bl": "Ei hisabti duti companyr jonno",
+  "en_bt": "This calculation is for two companies"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard3",
+  "en": "The first company has a net income of $1,000,000",
+  "bn": "প্রথম কোম্পানির নিট আয় $1,000,000",
+  "bl": "Prothom companyr nit ay $1,000,000",
+  "en_bt": "The first company's net income is $1,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard4",
+  "en": "The shareholder's equity for the first company is $5,000,000",
+  "bn": "প্রথম কোম্পানির শেয়ারহোল্ডারদের ইকুইটি $5,000,000",
+  "bl": "Prothom companyr shareholderder equity $5,000,000",
+  "en_bt": "The first company's shareholders' equity is $5,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard5",
+  "en": "The first company also paid dividends of $200,000",
+  "bn": "প্রথম কোম্পানি $200,000 লভ্যাংশও দিয়েছে",
+  "bl": "Prothom company $200,000 lovyanshoo diyeche",
+  "en_bt": "The first company has paid a dividend of $200,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard6",
+  "en": "The second company has a net income of $2,000,000",
+  "bn": "দ্বিতীয় কোম্পানির নিট আয় $2,000,000",
+  "bl": "Ditiyo companyr nit ay $2,000,000",
+  "en_bt": "The second company's net income is $2,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard7",
+  "en": "The shareholder's equity for the second company is $10,000,000",
+  "bn": "দ্বিতীয় কোম্পানির শেয়ারহোল্ডারদের ইকুইটি $10,000,000",
+  "bl": "Ditiyo companyr shareholderder equity $10,000,000",
+  "en_bt": "The second company's shareholders' equity is $10,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard8",
+  "en": "The second company did not pay any dividends",
+  "bn": "দ্বিতীয় কোম্পানি কোনো লভ্যাংশ দেয়নি",
+  "bl": "Ditiyo company kono lovyansho deyni",
+  "en_bt": "The second company has not paid any dividend"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard9",
+  "en": "return both calculations in one response",
+  "bn": "দুটি হিসাবই একটি রেসপন্সে ফেরত দিন",
+  "bl": "Duti hisabi-i ekti response-e ferot din",
+  "en_bt": "Return both calculations in one response"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#question",
+  "en": "\"Imagine you have two different investment opportunities. The first one has a present value of $5000, an annual interest rate of 5%, and you plan to hold it for 10 years. The second one has a present value of $7000, an annual interest rate of 4%, and you plan to hold it for 15 years. Both investments compound interest annually. Can you calculate the future value of both investments using the finance.predict_future_value function?\"",
+  "bn": "ধরো তোমার কাছে দুটি আলাদা বিনিয়োগের সুযোগ আছে। প্রথমটির বর্তমান মূল্য $5000, বার্ষিক সুদের হার 5%, এবং তুমি এটা 10 বছর ধরে রাখার পরিকল্পনা করছ। দ্বিতীয়টির বর্তমান মূল্য $7000, বার্ষিক সুদের হার 4%, এবং তুমি এটা 15 বছর ধরে রাখার পরিকল্পনা করছ। দুটি বিনিয়োগেই সুদ বার্ষিকভাবে চক্রবৃদ্ধি হয়। তুমি কি finance.predict_future_value ফাংশন ব্যবহার করে দুটি বিনিয়োগের ভবিষ্যৎ মূল্য হিসাব করে দিতে পারবে?",
+  "bl": "Dhoro tomar kachhe duti alada binioyoger shujog ache. Prothomtir bortoman mulyo $5000, barshik suder har 5%, ebong tumi eta 10 bochhor dhore rakhar porikolpona korcho. Ditiyotir bortoman mulyo $7000, barshik suder har 4%, ebong tumi eta 15 bochhor dhore rakhar porikolpona korcho. Duti binioyoge-i sud barshikbhabe chakrobriddhi hoy. Tumi ki finance.predict_future_value function byabohar kore duti binioyoger bhobishyot mulyo hisab kore dite parbe?",
+  "en_bt": "Suppose you have two separate investment opportunities. The first one has a current value of $5000, an annual interest rate of 5%, and you are planning to hold it for 10 years. The second one has a current value of $7000, an annual interest rate of 4%, and you are planning to hold it for 15 years. In both investments the interest compounds annually. Can you use the finance.predict_future_value function to calculate the future values of the two investments?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard1",
+  "en": "Calculate the future value of both investments",
+  "bn": "দুটি বিনিয়োগেরই ভবিষ্যৎ মূল্য হিসাব করুন",
+  "bl": "Duti binioyoger-i bhobishyot mulyo hisab korun",
+  "en_bt": "Calculate the future values of both investments"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard2",
+  "en": "There are two different investment opportunities to evaluate",
+  "bn": "মূল্যায়ন করার জন্য দুটি আলাদা বিনিয়োগের সুযোগ আছে",
+  "bl": "Mulyayon korar jonno duti alada binioyoger shujog ache",
+  "en_bt": "There are two separate investment opportunities to evaluate"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard3",
+  "en": "The first investment has a present value of $5000",
+  "bn": "প্রথম বিনিয়োগের বর্তমান মূল্য $5000",
+  "bl": "Prothom binioyoger bortoman mulyo $5000",
+  "en_bt": "The first investment's current value is $5000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard4",
+  "en": "It has an annual interest rate of 5%",
+  "bn": "এর বার্ষিক সুদের হার 5%",
+  "bl": "Er barshik suder har 5%",
+  "en_bt": "Its annual interest rate is 5%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard5",
+  "en": "I plan to hold the first investment for 10 years",
+  "bn": "আমি প্রথম বিনিয়োগটি 10 বছর ধরে রাখার পরিকল্পনা করছি",
+  "bl": "Ami prothom binioyogti 10 bochhor dhore rakhar porikolpona korchi",
+  "en_bt": "I am planning to hold the first investment for 10 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard6",
+  "en": "The second investment has a present value of $7000",
+  "bn": "দ্বিতীয় বিনিয়োগের বর্তমান মূল্য $7000",
+  "bl": "Ditiyo binioyoger bortoman mulyo $7000",
+  "en_bt": "The second investment's current value is $7000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard7",
+  "en": "It has an annual interest rate of 4%",
+  "bn": "এর বার্ষিক সুদের হার 4%",
+  "bl": "Er barshik suder har 4%",
+  "en_bt": "Its annual interest rate is 4%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard8",
+  "en": "I plan to hold the second investment for 15 years",
+  "bn": "আমি দ্বিতীয় বিনিয়োগটি 15 বছর ধরে রাখার পরিকল্পনা করছি",
+  "bl": "Ami ditiyo binioyogti 15 bochhor dhore rakhar porikolpona korchi",
+  "en_bt": "I am planning to hold the second investment for 15 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard9",
+  "en": "Both investments compound interest annually",
+  "bn": "দুটি বিনিয়োগেই সুদ বছরে একবার চক্রবৃদ্ধি হয়",
+  "bl": "Duti binioyoge-i sud bochhore ekbar chakrobriddhi hoy",
+  "en_bt": "In both investments the interest compounds once a year"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard10",
+  "en": "Let's use the finance.predict_future_value function to perform this calculation",
+  "bn": "এই হিসাবের জন্য finance.predict_future_value ফাংশনটি ব্যবহার করা যাক",
+  "bl": "Ei hishaber jonno finance.predict_future_value function-ti byabohar kora jak",
+  "en_bt": "Let the finance.predict_future_value function be used for this calculation"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#question",
+  "en": "\"Could you please calculate the future value of my investments? I have invested $5000 in Apple Inc. (AAPL) and expect an annual return of 7% over the next 5 years. I have also invested $8000 in Microsoft Corporation (MSFT) with an expected annual return of 6% for the next 7 years. Lastly, I have invested $10000 in Amazon.com, Inc. (AMZN) expecting an annual return of 8% for the next 10 years.\"",
+  "bn": "তুমি কি অনুগ্রহ করে আমার বিনিয়োগগুলোর ভবিষ্যৎ মূল্য হিসাব করে দিতে পারবে? আমি Apple Inc. (AAPL)-এ $5000 বিনিয়োগ করেছি এবং আগামী 5 বছরে বার্ষিক 7% রিটার্ন আশা করছি। আমি Microsoft Corporation (MSFT)-এও $8000 বিনিয়োগ করেছি, যেখানে পরের 7 বছরে বার্ষিক প্রত্যাশিত রিটার্ন 6%। সবশেষে, আমি Amazon.com, Inc. (AMZN)-এ $10000 বিনিয়োগ করেছি, যেখানে পরের 10 বছরে বার্ষিক 8% রিটার্ন আশা করছি।",
+  "bl": "Tumi ki onugroho kore amar binioyoggulor bhobishyot mulyo hisab kore dite parbe? Ami Apple Inc. (AAPL)-e $5000 binioyog korechi ebong agami 5 bochhore barshik 7% return asha korchi. Ami Microsoft Corporation (MSFT)-e-o $8000 binioyog korechi, jekhane porer 7 bochhore barshik prottashito return 6%. Shoborshese, ami Amazon.com, Inc. (AMZN)-e $10000 binioyog korechi, jekhane porer 10 bochhore barshik 8% return asha korchi.",
+  "en_bt": "Can you please calculate the future values of my investments? I have invested $5000 in Apple Inc. (AAPL) and expect an annual return of 7% over the next 5 years. I have also invested $8000 in Microsoft Corporation (MSFT), where the annual expected return over the next 7 years is 6%. Finally, I have invested $10000 in Amazon.com, Inc. (AMZN), where I expect an annual return of 8% over the next 10 years."
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard1",
+  "en": "Calculate the future value of my investments",
+  "bn": "আমার বিনিয়োগগুলোর ভবিষ্যৎ মূল্য হিসাব করুন",
+  "bl": "Amar binioyoggulor bhobishyot mulyo hisab korun",
+  "en_bt": "Calculate the future values of my investments"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard2",
+  "en": "Include $5000 invested in Apple Inc. (AAPL) with a 7% annual return over 5 years",
+  "bn": "Apple Inc. (AAPL)-এ বিনিয়োগ করা $5000 ধরুন, 5 বছরে বার্ষিক 7% রিটার্নসহ",
+  "bl": "Apple Inc. (AAPL)-e binioyog kora $5000 dhorun, 5 bochhore barshik 7% returnshoho",
+  "en_bt": "Assume $5000 invested in Apple Inc. (AAPL), with an annual return of 7% over 5 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard3",
+  "en": "Also, consider $8000 invested in Microsoft Corporation (MSFT) with a 6% annual return over 7 years",
+  "bn": "আরও ধরুন, Microsoft Corporation (MSFT)-এ বিনিয়োগ করা $8000, 7 বছরে বার্ষিক 6% রিটার্নসহ",
+  "bl": "Aro dhorun, Microsoft Corporation (MSFT)-e binioyog kora $8000, 7 bochhore barshik 6% returnshoho",
+  "en_bt": "Also assume $8000 invested in Microsoft Corporation (MSFT), with an annual return of 6% over 7 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard4",
+  "en": "Finally, include $10000 invested in Amazon.com, Inc. (AMZN) with an 8% annual return over 10 years",
+  "bn": "সবশেষে, Amazon.com, Inc. (AMZN)-এ বিনিয়োগ করা $10000 ধরুন, 10 বছরে বার্ষিক 8% রিটার্নসহ",
+  "bl": "Shoborshese, Amazon.com, Inc. (AMZN)-e binioyog kora $10000 dhorun, 10 bochhore barshik 8% returnshoho",
+  "en_bt": "Finally, assume $10000 invested in Amazon.com, Inc. (AMZN), with an annual return of 8% over 10 years"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#question",
+  "en": "\"John invested $5000 in a mutual fund 5 years ago. Today, the value of his investment has grown to $7000. He wants to compare this with another investment he made 3 years ago where he invested $8000 and now it's worth $12000. Can you help John calculate the Compound Annual Growth Rate (CAGR) for both these investments?\"",
+  "bn": "John 5 বছর আগে একটা মিউচুয়াল ফান্ডে $5000 বিনিয়োগ করেছিল। আজ তার বিনিয়োগের মূল্য বেড়ে $7000 হয়েছে। সে এটাকে তার আরেকটা বিনিয়োগের সাথে তুলনা করতে চায়, যেখানে সে 3 বছর আগে $8000 বিনিয়োগ করেছিল আর এখন সেটার মূল্য $12000। তুমি কি John-কে এই দুটি বিনিয়োগেরই চক্রবৃদ্ধি বার্ষিক প্রবৃদ্ধির হার (CAGR) হিসাব করতে সাহায্য করতে পারবে?",
+  "bl": "John 5 bochhor age ekta mutual fund-e $5000 binioyog korechilo. Aj tar binioyoger mulyo bere $7000 hoyeche. Se etake tar arekta binioyoger shathe tulona korte chay, jekhane se 3 bochhor age $8000 binioyog korechilo ar ekhon setar mulyo $12000. Tumi ki John-ke ei duti binioyoger-i chakrobriddhi barshik probriddhir har (CAGR) hisab korte sahajjo korte parbe?",
+  "en_bt": "John invested $5000 in a mutual fund 5 years ago. Today the value of his investment has increased to $7000. He wants to compare it with another investment of his, where he invested $8000 3 years ago and now its value is $12000. Can you help John calculate the compound annual growth rate (CAGR) of both of these investments?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard1",
+  "en": "Calculate the CAGR for these investments",
+  "bn": "এই বিনিয়োগগুলোর CAGR হিসাব করুন",
+  "bl": "Ei binioyoggulor CAGR hisab korun",
+  "en_bt": "Calculate the CAGR of these investments"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard2",
+  "en": "The first investment started with $5000 in a mutual fund",
+  "bn": "প্রথম বিনিয়োগটি একটি মিউচুয়াল ফান্ডে $5000 দিয়ে শুরু হয়েছিল",
+  "bl": "Prothom binioyogti ekti mutual fund-e $5000 diye shuru hoyechilo",
+  "en_bt": "The first investment started with $5000 in a mutual fund"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard3",
+  "en": "This first investment was made 5 years ago",
+  "bn": "এই প্রথম বিনিয়োগটি 5 বছর আগে করা হয়েছিল",
+  "bl": "Ei prothom binioyogti 5 bochhor age kora hoyechilo",
+  "en_bt": "This first investment was made 5 years ago"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard4",
+  "en": "The first value has grown to $7000 today",
+  "bn": "প্রথম বিনিয়োগের মূল্য আজ বেড়ে $7000 হয়েছে",
+  "bl": "Prothom binioyoger mulyo aj bere $7000 hoyeche",
+  "en_bt": "The value of the first investment has increased to $7000 today"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard5",
+  "en": "The second investment was $8000 he made 3 years ago",
+  "bn": "দ্বিতীয় বিনিয়োগটি সে 3 বছর আগে $8000 দিয়ে করেছিল",
+  "bl": "Ditiyo binioyogti se 3 bochhor age $8000 diye korechilo",
+  "en_bt": "He made the second investment 3 years ago with $8000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard6",
+  "en": "The second investment has grown to $12000 now",
+  "bn": "দ্বিতীয় বিনিয়োগের মূল্য এখন বেড়ে $12000 হয়েছে",
+  "bl": "Ditiyo binioyoger mulyo ekhon bere $12000 hoyeche",
+  "en_bt": "The value of the second investment has now increased to $12000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#question",
+  "en": "What is the current price per ounce of gold, silver, platinum, and palladium?",
+  "bn": "সোনা, রুপা, প্ল্যাটিনাম এবং প্যালাডিয়ামের বর্তমান প্রতি আউন্স দাম কত?",
+  "bl": "Shona, rupa, platinum ebong palladium-er bortoman proti ounce dam koto?",
+  "en_bt": "What is the current price per ounce of gold, silver, platinum and palladium?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard1",
+  "en": "What is the current price per ounce of gold?",
+  "bn": "সোনার বর্তমান প্রতি আউন্স দাম কত?",
+  "bl": "Shonar bortoman proti ounce dam koto?",
+  "en_bt": "What is the current price per ounce of gold?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard2",
+  "en": "Also, what is the current price per ounce of silver?",
+  "bn": "আর রুপার বর্তমান প্রতি আউন্স দাম কত?",
+  "bl": "Ar rupar bortoman proti ounce dam koto?",
+  "en_bt": "And what is the current price per ounce of silver?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard3",
+  "en": "Can you tell me the current price per ounce of platinum as well?",
+  "bn": "প্ল্যাটিনামের বর্তমান প্রতি আউন্স দামও কি বলতে পারবেন?",
+  "bl": "Platinumer bortoman proti ounce damo ki bolte parben?",
+  "en_bt": "Can you tell the current price per ounce of platinum too?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard4",
+  "en": "Finally, also add the current price per ounce of palladium.",
+  "bn": "সবশেষে প্যালাডিয়ামের বর্তমান প্রতি আউন্স দামও যোগ করুন।",
+  "bl": "Shoborshese palladiumer bortoman proti ounce damo jog korun.",
+  "en_bt": "Finally, add the current price per ounce of palladium."
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#question",
+  "en": "What were the 'Open', 'Close', 'High', and 'Low' stock prices for Microsoft and Apple over the past 30 days?",
+  "bn": "গত 30 দিনে Microsoft এবং Apple-এর স্টক প্রাইসের 'Open', 'Close', 'High' এবং 'Low' কত ছিল?",
+  "bl": "Gato 30 dine Microsoft ebong Apple-er stock price-er 'Open', 'Close', 'High' ebong 'Low' koto chilo?",
+  "en_bt": "What were the 'Open', 'Close', 'High' and 'Low' of the stock prices of Microsoft and Apple over the last 30 days?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard1",
+  "en": "Stock prices for Microsoft and Apple",
+  "bn": "Microsoft এবং Apple-এর স্টক প্রাইস",
+  "bl": "Microsoft ebong Apple-er stock price",
+  "en_bt": "The stock price of Microsoft and Apple"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard2",
+  "en": "Show the 'Open' stock prices",
+  "bn": "স্টক প্রাইসের 'Open' দেখান",
+  "bl": "Stock price-er 'Open' dekhan",
+  "en_bt": "Show the 'Open' of the stock price"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard3",
+  "en": "Include the 'Close' stock prices",
+  "bn": "স্টক প্রাইসের 'Close'-ও রাখুন",
+  "bl": "Stock price-er 'Close'-o rakhun",
+  "en_bt": "Keep the 'Close' of the stock price too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard4",
+  "en": "Add the 'High' stock prices to the results",
+  "bn": "ফলাফলে স্টক প্রাইসের 'High' যোগ করুন",
+  "bl": "Folafole stock price-er 'High' jog korun",
+  "en_bt": "Add the 'High' of the stock price in the result"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard5",
+  "en": "Don't forget the 'Low' stock prices",
+  "bn": "স্টক প্রাইসের 'Low' ভুলবেন না",
+  "bl": "Stock price-er 'Low' bhulben na",
+  "en_bt": "Do not forget the 'Low' of the stock price"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard6",
+  "en": "Filter results to the past 30 days",
+  "bn": "ফলাফল গত 30 দিনের মধ্যে সীমিত করুন",
+  "bl": "Folafol gato 30 diner moddhe simito rakhun",
+  "en_bt": "Keep the result limited to the last 30 days"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#question",
+  "en": "\"John is planning to invest in a mutual fund. He is considering two scenarios. In the first scenario, he will make an initial investment of $5000 with an annual rate of return of 7% and he will not make any additional contributions. In the second scenario, he will make an initial investment of $3000 with an annual rate of return of 6% and he will make additional regular contributions of $200 every year. He wants to compare the future value of his investment after 10 years in both scenarios. Can you help him calculate the future value of his investment in both scenarios?\"",
+  "bn": "John একটা মিউচুয়াল ফান্ডে বিনিয়োগ করার পরিকল্পনা করছে। সে দুটি পরিস্থিতি বিবেচনা করছে। প্রথম পরিস্থিতিতে সে শুরুতে $5000 বিনিয়োগ করবে, বার্ষিক রিটার্নের হার 7%, এবং সে আর কোনো অতিরিক্ত অর্থ জমা দেবে না। দ্বিতীয় পরিস্থিতিতে সে শুরুতে $3000 বিনিয়োগ করবে, বার্ষিক রিটার্নের হার 6%, এবং সে প্রতি বছর নিয়মিতভাবে অতিরিক্ত $200 করে জমা দেবে। সে দুটি পরিস্থিতিতে 10 বছর পর তার বিনিয়োগের ভবিষ্যৎ মূল্য তুলনা করতে চায়। তুমি কি তাকে দুটি পরিস্থিতিতেই তার বিনিয়োগের ভবিষ্যৎ মূল্য হিসাব করতে সাহায্য করতে পারবে?",
+  "bl": "John ekta mutual fund-e binioyog korar porikolpona korche. Se duti poristhiti bibechona korche. Prothom poristhitite se shurute $5000 binioyog korbe, barshik returner har 7%, ebong se ar kono atirikto orth joma debe na. Ditiyo poristhitite se shurute $3000 binioyog korbe, barshik returner har 6%, ebong se prothi bochhor niyomitobhabe atirikto $200 kore joma debe. Se duti poristhitite 10 bochhor por tar binioyoger bhobishyot mulyo tulona korte chay. Tumi ki take duti poristhitite-i tar binioyoger bhobishyot mulyo hisab korte sahajjo korte parbe?",
+  "en_bt": "John is planning to invest in a mutual fund. He is considering two situations. In the first situation he will initially invest $5000, the annual rate of return is 7%, and he will not deposit any additional money. In the second situation he will initially invest $3000, the annual rate of return is 6%, and he will regularly deposit an additional $200 every year. He wants to compare the future value of his investment after 10 years in the two situations. Can you help him calculate the future value of his investment in both situations?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard1",
+  "en": "Compare the future value of investments after 10 years in two scenarios",
+  "bn": "দুটি পরিস্থিতিতে 10 বছর পর বিনিয়োগের ভবিষ্যৎ মূল্য তুলনা করুন",
+  "bl": "Duti poristhitite 10 bochhor por binioyoger bhobishyot mulyo tulona korun",
+  "en_bt": "Compare the future value of the investment after 10 years in two situations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard2",
+  "en": "John is investing in a mutual fund, so consider that context",
+  "bn": "John একটি মিউচুয়াল ফান্ডে বিনিয়োগ করছে, তাই এই প্রেক্ষাপটটি বিবেচনা করুন",
+  "bl": "John ekti mutual fund-e binioyog korche, tai ei prekkhapotti bibechona korun",
+  "en_bt": "John is investing in a mutual fund, so consider this scenario"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard3",
+  "en": "In the first scenario, consider an initial investment of $5000 with a 7% annual return",
+  "bn": "প্রথম পরিস্থিতিতে প্রাথমিক বিনিয়োগ $5000 ধরুন, বার্ষিক রিটার্ন 7%",
+  "bl": "Prothom poristhitite prarombhik binioyog $5000 dhorun, barshik return 7%",
+  "en_bt": "In the first situation assume an initial investment of $5000, annual return 7%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard4",
+  "en": "There are no additional contributions in the first scenario",
+  "bn": "প্রথম পরিস্থিতিতে কোনো অতিরিক্ত জমা নেই",
+  "bl": "Prothom poristhitite kono atirikto joma nei",
+  "en_bt": "In the first situation there is no additional deposit"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard5",
+  "en": "In the second scenario, there's an initial investment of $3000 with a 6% annual return",
+  "bn": "দ্বিতীয় পরিস্থিতিতে প্রাথমিক বিনিয়োগ $3000, বার্ষিক রিটার্ন 6%",
+  "bl": "Ditiyo poristhitite prarombhik binioyog $3000, barshik return 6%",
+  "en_bt": "In the second situation the initial investment is $3000, annual return 6%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard6",
+  "en": "For the second scenario, include an additional yearly contribution of $200",
+  "bn": "দ্বিতীয় পরিস্থিতিতে প্রতি বছর অতিরিক্ত $200 জমা যোগ করুন",
+  "bl": "Ditiyo poristhitite prothi bochhor atirikto $200 joma jog korun",
+  "en_bt": "In the second situation add an additional $200 deposit every year"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard7",
+  "en": "return both scenarios side-to-side",
+  "bn": "দুটি পরিস্থিতি পাশাপাশি দেখান",
+  "bl": "Duti poristhiti pashapashi dekhan",
+  "en_bt": "Show the two situations side by side"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#question",
+  "en": "\"Can you help me find the roots of two different quadratic equations? The first equation is 3x^2 + 7x + 2 = 0, where 'a' is the coefficient of x^2 (3), 'b' is the coefficient of x (7), and 'c' is the constant term (2). The second equation is 5x^2 - 4x + 1 = 0, where 'a' is the coefficient of x^2 (5), 'b' is the coefficient of x (-4), and 'c' is the constant term (1).\"",
+  "bn": "তুমি কি আমাকে দুটি আলাদা দ্বিঘাত সমীকরণের মূল বের করতে সাহায্য করতে পারবে? প্রথম সমীকরণটি 3x^2 + 7x + 2 = 0, যেখানে 'a' হলো x^2-এর সহগ (3), 'b' হলো x-এর সহগ (7), আর 'c' হলো ধ্রুবক পদ (2)। দ্বিতীয় সমীকরণটি 5x^2 - 4x + 1 = 0, যেখানে 'a' হলো x^2-এর সহগ (5), 'b' হলো x-এর সহগ (-4), আর 'c' হলো ধ্রুবক পদ (1)।",
+  "bl": "Tumi ki amake duti alada dighat somikoroner mul ber korte sahajjo korte parbe? Prothom somikoronti 3x^2 + 7x + 2 = 0, jekhane 'a' holo x^2-er sohoj (3), 'b' holo x-er sohoj (7), ar 'c' holo dhrubok pod (2). Ditiyo somikoronti 5x^2 - 4x + 1 = 0, jekhane 'a' holo x^2-er sohoj (5), 'b' holo x-er sohoj (-4), ar 'c' holo dhrubok pod (1).",
+  "en_bt": "Can you help find the roots of two separate quadratic equations? The first equation is 3x^2 + 7x + 2 = 0, where 'a' is the coefficient of x^2 (3), 'b' is the coefficient of x (7), and 'c' is the constant term (2). The second equation is 5x^2 - 4x + 1 = 0, where 'a' is the coefficient of x^2 (5), 'b' is the coefficient of x (-4), and 'c' is the constant term (1)."
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard1",
+  "en": "Find the roots of two quadratic equations",
+  "bn": "দুটি দ্বিঘাত সমীকরণের মূল বের করুন",
+  "bl": "Duti dighat somikoroner mul ber korun",
+  "en_bt": "Find the roots of two quadratic equations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard2",
+  "en": "The first equation is 3x^2 + 7x + 2 = 0",
+  "bn": "প্রথম সমীকরণটি 3x^2 + 7x + 2 = 0",
+  "bl": "Prothom somikoronti 3x^2 + 7x + 2 = 0",
+  "en_bt": "The first equation is 3x^2 + 7x + 2 = 0"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard3",
+  "en": "In the first equation, 'a' is 3",
+  "bn": "প্রথম সমীকরণে 'a' হলো 3",
+  "bl": "Prothom somikorone 'a' holo 3",
+  "en_bt": "In the first equation 'a' is 3"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard4",
+  "en": "In the first equation, 'b' is 7",
+  "bn": "প্রথম সমীকরণে 'b' হলো 7",
+  "bl": "Prothom somikorone 'b' holo 7",
+  "en_bt": "In the first equation 'b' is 7"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard5",
+  "en": "In the first equation, 'c' is 2",
+  "bn": "প্রথম সমীকরণে 'c' হলো 2",
+  "bl": "Prothom somikorone 'c' holo 2",
+  "en_bt": "In the first equation 'c' is 2"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard6",
+  "en": "The second equation is 5x^2 - 4x + 1 = 0",
+  "bn": "দ্বিতীয় সমীকরণটি 5x^2 - 4x + 1 = 0",
+  "bl": "Ditiyo somikoronti 5x^2 - 4x + 1 = 0",
+  "en_bt": "The second equation is 5x^2 - 4x + 1 = 0"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard7",
+  "en": "In the second equation, 'a' is 5",
+  "bn": "দ্বিতীয় সমীকরণে 'a' হলো 5",
+  "bl": "Ditiyo somikorone 'a' holo 5",
+  "en_bt": "In the second equation 'a' is 5"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard8",
+  "en": "In the second equation, 'b' is -4",
+  "bn": "দ্বিতীয় সমীকরণে 'b' হলো -4",
+  "bl": "Ditiyo somikorone 'b' holo -4",
+  "en_bt": "In the second equation 'b' is -4"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard9",
+  "en": "In the second equation, 'c' is 1",
+  "bn": "দ্বিতীয় সমীকরণে 'c' হলো 1",
+  "bl": "Ditiyo somikorone 'c' holo 1",
+  "en_bt": "In the second equation 'c' is 1"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#question",
+  "en": "What are the potential greenhouse gas emissions savings if I switch to solar energy for 12 months and wind energy for 8 months in the Midwest region of the United States?",
+  "bn": "যুক্তরাষ্ট্রের মধ্যপশ্চিম অঞ্চলে আমি যদি 12 মাসের জন্য সৌর শক্তি এবং 8 মাসের জন্য বায়ু শক্তিতে পাল্টে যাই, তাহলে গ্রিনহাউস গ্যাস নির্গমনে সম্ভাব্য সাশ্রয় কত হবে?",
+  "bl": "Juktorashtrer moddhoposchim ounchole ami jodi 12 masher jonno souro shokti ebong 8 masher jonno bayu shoktite palte jai, tahole greenhouse gas nirgomone shombhabyo shashroy koto hobe?",
+  "en_bt": "In the Midwest region of the United States, if I switch to solar energy for 12 months and to wind energy for 8 months, what will the potential savings in greenhouse gas emissions be?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard1",
+  "en": "What are the potential greenhouse gas emissions savings?",
+  "bn": "গ্রিনহাউস গ্যাস নির্গমনে সম্ভাব্য সাশ্রয় কত?",
+  "bl": "Greenhouse gas nirgomone shombhabyo shashroy koto?",
+  "en_bt": "What are the potential savings in greenhouse gas emissions?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard2",
+  "en": "Calculate for switching to solar energy for 12 months",
+  "bn": "12 মাসের জন্য সৌর শক্তিতে পাল্টে যাওয়ার হিসাব করুন",
+  "bl": "12 masher jonno souro shoktite palte jawar hisab korun",
+  "en_bt": "Calculate the switch to solar energy for 12 months"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard3",
+  "en": "Also include switching to wind energy for 8 months",
+  "bn": "8 মাসের জন্য বায়ু শক্তিতে পাল্টে যাওয়াও যোগ করুন",
+  "bl": "8 masher jonno bayu shoktite palte jawaao jog korun",
+  "en_bt": "Add the switch to wind energy for 8 months as well"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard4",
+  "en": "Focus on the Midwest region specifically in the United States",
+  "bn": "বিশেষভাবে যুক্তরাষ্ট্রের মধ্যপশ্চিম অঞ্চলের উপর ফোকাস করুন",
+  "bl": "Bishesh bhabe Juktorashtrer moddhoposchim ouncholer opor focus korun",
+  "en_bt": "Focus especially on the Midwest region of the United States"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#question",
+  "en": "What is the air quality data for New York City, including additional data like PM2.5, PM10, ozone levels, and pollution sources, for today, yesterday, and the day before yesterday? Today is May 5, 2023",
+  "bn": "আজ, গতকাল এবং পরশুর জন্য নিউ ইয়র্ক সিটির বায়ুর মানের ডেটা কী, সাথে PM2.5, PM10, ওজোনের মাত্রা এবং দূষণের উৎসের মতো অতিরিক্ত ডেটাসহ? আজ 5 মে, 2023",
+  "bl": "Aj, gotokal ebong poroshur jonno New York City-r bayur maner data ki, shathe PM2.5, PM10, ozoner matra ebong dushoner utshor moto atirikto data-shoho? Aj 5 May, 2023",
+  "en_bt": "What is the air quality data of New York City for today, yesterday and the day before yesterday, along with additional data like PM2.5, PM10, ozone levels and sources of pollution? Today is 5 May, 2023"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard1",
+  "en": "Show me air quality data",
+  "bn": "আমাকে বায়ুর মানের ডেটা দেখান",
+  "bl": "Amake bayur maner data dekhan",
+  "en_bt": "Show me the air quality data"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard2",
+  "en": "Focus on New York City",
+  "bn": "নিউ ইয়র্ক সিটির উপর ফোকাস করুন",
+  "bl": "New York City-r opor focus korun",
+  "en_bt": "Focus on New York City"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard3",
+  "en": "Get data for today, yesterday, and the day before yesterday",
+  "bn": "আজ, গতকাল এবং পরশুর ডেটা আনুন",
+  "bl": "Aj, gotokal ebong poroshur data anun",
+  "en_bt": "Get the data for today, yesterday and the day before yesterday"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard4",
+  "en": "Include PM2.5, PM10, ozone levels, and pollution sources",
+  "bn": "PM2.5, PM10, ওজোনের মাত্রা এবং দূষণের উৎস যোগ করুন",
+  "bl": "PM2.5, PM10, ozoner matra ebong dushoner utshor jog korun",
+  "en_bt": "Add PM2.5, PM10, ozone levels and sources of pollution"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard5",
+  "en": "Note that today is May 5, 2023",
+  "bn": "মনে রাখবেন আজ 5 মে, 2023",
+  "bl": "Mone rakhben aj 5 May, 2023",
+  "en_bt": "Keep in mind today is 5 May, 2023"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#question",
+  "en": "Can you fetch the latest news on the topic of \"Climate Change\" and \"Artificial Intelligence\", each with 5 articles, and specifically for the region \"Europe\"?",
+  "bn": "আপনি কি \"জলবায়ু পরিবর্তন\" এবং \"কৃত্রিম বুদ্ধিমত্তা\" বিষয়ে সর্বশেষ খবর আনতে পারবেন, প্রতিটির জন্য 5টি করে আর্টিকেল, এবং বিশেষভাবে \"ইউরোপ\" অঞ্চলের জন্য?",
+  "bl": "Apni ki \"jolobayu poriborton\" ebong \"kritrim buddhimotta\" bishoye shorboshesh khobor ante parben, protitir jonno 5ti kore article, ebong bishesh bhabe \"Europe\" ouncholer jonno?",
+  "en_bt": "Can you bring the latest news on \"climate change\" and \"artificial intelligence\", 5 articles for each, and especially for the \"Europe\" region?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard1",
+  "en": "Fetch the latest news on Climate Change",
+  "bn": "জলবায়ু পরিবর্তন সম্পর্কে সর্বশেষ খবর আনুন",
+  "bl": "Jolobayu poriborton shomporke shorboshesh khobor anun",
+  "en_bt": "Bring the latest news about climate change"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard2",
+  "en": "Also fetch the latest news on Artificial Intelligence",
+  "bn": "কৃত্রিম বুদ্ধিমত্তা সম্পর্কেও সর্বশেষ খবর আনুন",
+  "bl": "Kritrim buddhimotta shomporkeo shorboshesh khobor anun",
+  "en_bt": "Bring the latest news about artificial intelligence too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard3",
+  "en": "Limit the results to 5 articles for each topic",
+  "bn": "প্রতিটি বিষয়ের জন্য ফলাফল 5টি আর্টিকেলে সীমিত রাখুন",
+  "bl": "Protiti bishoyer jonno folafol 5ti articlee simito rakhun",
+  "en_bt": "Limit the results to 5 articles for each topic"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard4",
+  "en": "Make sure the news is specific to the region Europe",
+  "bn": "খবর যেন বিশেষভাবে ইউরোপ অঞ্চলের হয় তা নিশ্চিত করুন",
+  "bl": "Khobor jeno bishesh bhabe Europe ouncholer hoy ta nishchit korun",
+  "en_bt": "Make sure the news is especially from the Europe region"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard5",
+  "en": "aggregate all this into a single news feed",
+  "bn": "এই সবকিছু একটি একক নিউজ ফিডে একত্র করুন",
+  "bl": "Ei shobkichu ekti ek news feed-e ekotro korun",
+  "en_bt": "Combine all of this into a single news feed"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#question",
+  "en": "Can you retrieve additional information like Director, Cast, Awards etc. for the same movie \"Inception\" and also for the movie \"The Dark Knight\"?",
+  "bn": "আপনি কি একই মুভি \"Inception\" এবং সাথে \"The Dark Knight\" মুভিটিরও পরিচালক, অভিনয়শিল্পী, পুরস্কার ইত্যাদি অতিরিক্ত তথ্য এনে দিতে পারবেন?",
+  "bl": "Apni ki ekoi movie \"Inception\" ebong shathe \"The Dark Knight\" movietirio porichalok, obhinoyshilpi, puroshkar ityadi atirikto tothyo ene dite parben?",
+  "en_bt": "Can you bring additional information like director, actors, awards etc. of the movie \"Inception\" and also of the movie \"The Dark Knight\" at the same time?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard1",
+  "en": "Get details for the movie 'Inception'",
+  "bn": "'Inception' মুভির বিস্তারিত আনুন",
+  "bl": "'Inception' movir bistarito anun",
+  "en_bt": "Bring the details of the movie 'Inception'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard2",
+  "en": "Include details about the director",
+  "bn": "পরিচালকের বিস্তারিত যোগ করুন",
+  "bl": "Porichaloker bistarito jog korun",
+  "en_bt": "Add the details of the director"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard3",
+  "en": "Add information about the cast",
+  "bn": "কাস্ট সম্পর্কে তথ্য যোগ করুন",
+  "bl": "Cast shomporke tothyo jog korun",
+  "en_bt": "Add information about the cast"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard4",
+  "en": "Include information about awards",
+  "bn": "পুরস্কার সম্পর্কে তথ্য যোগ করুন",
+  "bl": "Puroshkar shomporke tothyo jog korun",
+  "en_bt": "Add information about the awards"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard5",
+  "en": "Also add details for the movie 'The Dark Knight'",
+  "bn": "'The Dark Knight' মুভির বিস্তারিতও যোগ করুন",
+  "bl": "'The Dark Knight' movir bistaritoo jog korun",
+  "en_bt": "Add the details of the movie 'The Dark Knight' too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#question",
+  "en": "Can you use the lawsuit_search function to retrieve all lawsuits involving the entity \"Google\" from the county of \"Santa Clara\" and then do the same for the entity \"Facebook\" in the county of \"San Mateo\", both in the state of California?",
+  "bn": "আপনি কি lawsuit_search ফাংশন ব্যবহার করে \"Santa Clara\" কাউন্টি থেকে \"Google\" সত্তা জড়িত সব মামলা বের করতে পারবেন, এবং তারপর \"San Mateo\" কাউন্টির জন্য \"Facebook\" সত্তার ক্ষেত্রেও একই কাজ করবেন, দুটোই ক্যালিফোর্নিয়া রাজ্যে?",
+  "bl": "Apni ki lawsuit_search function byabohar kore \"Santa Clara\" county theke \"Google\" sotta jorito shob mamla ber korte parben, ebong tarpor \"San Mateo\" countyr jonno \"Facebook\" sottar khetreo ekoi kaj korben, duto-i California rajje?",
+  "en_bt": "Can you use the lawsuit_search function to find all cases related to \"Google\" from \"Santa Clara\" county, and then do the same for \"Facebook\" for \"San Mateo\" county, both in the state of California?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard1",
+  "en": "Use the lawsuit_search function",
+  "bn": "lawsuit_search ফাংশনটি ব্যবহার করুন",
+  "bl": "lawsuit_search function-ti byabohar korun",
+  "en_bt": "Use the lawsuit_search function"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard2",
+  "en": "Start by searching for all lawsuits involving the entity 'Google'",
+  "bn": "শুরুতে 'Google' সত্তা জড়িত সব মামলা খুঁজুন",
+  "bl": "Shurute 'Google' sotta jorito shob mamla khujun",
+  "en_bt": "First search for all cases related to 'Google'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard3",
+  "en": "Limit the Google search to lawsuits in the county of 'Santa Clara'",
+  "bn": "Google-এর সার্চ 'Santa Clara' কাউন্টির মামলায় সীমিত রাখুন",
+  "bl": "Google-er search 'Santa Clara' countyr mamlay simito rakhun",
+  "en_bt": "Limit the Google search to cases in 'Santa Clara' county"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard4",
+  "en": "Make sure the lawsuits are in the state of California",
+  "bn": "মামলাগুলো যেন ক্যালিফোর্নিয়া রাজ্যের হয় তা নিশ্চিত করুন",
+  "bl": "Mamlagulo jeno California rajjer hoy ta nishchit korun",
+  "en_bt": "Make sure the cases are of the state of California"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard5",
+  "en": "Then, also search for lawsuits involving the entity 'Facebook'",
+  "bn": "তারপর 'Facebook' সত্তা জড়িত মামলাও খুঁজুন",
+  "bl": "Tarpor 'Facebook' sotta jorito mamlao khujun",
+  "en_bt": "Then search for cases related to 'Facebook' too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard6",
+  "en": "Limit the Facebook search to the county of 'San Mateo'",
+  "bn": "Facebook-এর সার্চ 'San Mateo' কাউন্টিতে সীমিত রাখুন",
+  "bl": "Facebook-er search 'San Mateo' countyte simito rakhun",
+  "en_bt": "Limit the Facebook search to 'San Mateo' county"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#question",
+  "en": "What is the current temperature and humidity in New York, Los Angeles, London and Tokyo, if I want to include both temperature and humidity in the results?",
+  "bn": "ফলাফলে তাপমাত্রা ও আর্দ্রতা দুটোই রাখতে চাইলে নিউ ইয়র্ক, লস অ্যাঞ্জেলেস, লন্ডন এবং টোকিওতে বর্তমান তাপমাত্রা ও আর্দ্রতা কত?",
+  "bl": "Folafole tapmatra o ardrota duto-i rakhte chaile New York, Los Angeles, London ebong Tokyo-te bortoman tapmatra o ardrota koto?",
+  "en_bt": "If I want to keep both temperature and humidity in the result, what are the current temperature and humidity in New York, Los Angeles, London and Tokyo?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard1",
+  "en": "What is the current temperature?",
+  "bn": "বর্তমান তাপমাত্রা কত?",
+  "bl": "Bortoman tapmatra koto?",
+  "en_bt": "What is the current temperature?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard2",
+  "en": "Include the current humidity as well",
+  "bn": "বর্তমান আর্দ্রতাও যোগ করুন",
+  "bl": "Bortoman ardrataao jog korun",
+  "en_bt": "Add the current humidity too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard3",
+  "en": "Get this data for New York",
+  "bn": "নিউ ইয়র্কের জন্য এই ডেটা আনুন",
+  "bl": "New Yorker jonno ei data anun",
+  "en_bt": "Bring this data for New York"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard4",
+  "en": "Also include Los Angeles in the results",
+  "bn": "ফলাফলে লস অ্যাঞ্জেলেসও রাখুন",
+  "bl": "Folafole Los Angelesao rakhun",
+  "en_bt": "Keep Los Angeles in the result too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard5",
+  "en": "Add London to the query",
+  "bn": "কোয়েরিতে লন্ডন যোগ করুন",
+  "bl": "Query-te London jog korun",
+  "en_bt": "Add London to the query"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard6",
+  "en": "Finally, include Tokyo in the results",
+  "bn": "সবশেষে ফলাফলে টোকিওও রাখুন",
+  "bl": "Shoborshese folafole Tokyoo rakhun",
+  "en_bt": "And finally keep Tokyo in the result too"
+ },
+ {
+  "id": "instruction#system",
+  "en": "You are an expert in composing functions. You are given a question and a set of possible functions. Based on the question, you will need to make one or more function/tool calls to achieve the purpose.\nIf none of the functions can be used, point it out. If the given question lacks the parameters required by the function, also point it out.\nYou should only return the function calls in your response.\n\nIf you decide to invoke any of the function(s), you MUST put it in the format of [func_name1(params_name1=params_value1, params_name2=params_value2...), func_name2(params)]\nYou SHOULD NOT include any other text in the response.\n\nHere is a list of functions in JSON format that you can invoke.",
+  "bn": "আপনি ফাংশন কম্পোজ করায় একজন বিশেষজ্ঞ। আপনাকে একটি প্রশ্ন এবং কিছু সম্ভাব্য ফাংশনের একটি সেট দেওয়া হবে। প্রশ্নের উপর ভিত্তি করে উদ্দেশ্য পূরণের জন্য আপনাকে এক বা একাধিক ফাংশন/টুল কল করতে হবে।\nযদি কোনো ফাংশনই ব্যবহার করা না যায়, তা উল্লেখ করুন। যদি প্রদত্ত প্রশ্নে ফাংশনটির জন্য প্রয়োজনীয় প্যারামিটার না থাকে, সেটিও উল্লেখ করুন।\nআপনার রেসপন্সে শুধু ফাংশন কলগুলোই ফেরত দেবেন।\n\nআপনি যদি কোনো ফাংশন কল করার সিদ্ধান্ত নেন, তাহলে অবশ্যই সেটি [func_name1(params_name1=params_value1, params_name2=params_value2...), func_name2(params)] ফরম্যাটে দিতে হবে।\nরেসপন্সে অন্য কোনো টেক্সট রাখা যাবে না।\n\nনিচে JSON ফরম্যাটে ফাংশনের একটি তালিকা দেওয়া হলো, যেগুলো আপনি কল করতে পারেন।",
+  "bl": "Apni function compose koray ekjon bisheshoggo. Apnake ekti proshno ebong kichu shombhabyo functioner ekti set deoya hobe. Proshner opor bhitti kore uddeshyo puroner jonno apnake ek ba akadhik function/tool call korte hobe.\nJodi kono function-i byabohar kora na jay, ta ullekh korun. Jodi prodotto proshne functionti-r jonno proyojoniyo parameter na thake, setio ullekh korun.\nApnar response-e shudhu function callgulo-i ferot debeno.\n\nApni jodi kono function call korar siddhanto nen, tahole obosshoi seti [func_name1(params_name1=params_value1, params_name2=params_value2...), func_name2(params)] format-e dite hobe.\nResponse-e onno kono text rakha jabe na.\n\nNiche JSON format-e functioner ekti talika deoya holo, gulo apni call korte paren.",
+  "en_bt": "You are an expert in composing functions. You will be given a question and a set of some possible functions. Based on the question, you will need to make one or more function/tool calls to achieve the purpose.\nIf none of the functions can be used, mention that. If the given question lacks the parameters required for the function, mention that too.\nIn your response, you will return only the function calls.\n\nIf you decide to call any function, you must give it in the format [func_name1(params_name1=params_value1, params_name2=params_value2...), func_name2(params)].\nNo other text may be kept in the response.\n\nBelow, a list of functions is given in JSON format, which you can call."
+ }
+]

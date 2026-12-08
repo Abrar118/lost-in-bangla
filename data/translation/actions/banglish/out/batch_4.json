@@ -1,0 +1,678 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_156#question",
+  "bl": "Tomake dataframe akare \"data_random_forest\" name ekta dataset deoya hoyeche ebong tumi ei datar opor ekta Random Forest model train korte chao. Tumi forest-e gachher songkha ebong gachgulor sorboccho govirota alada alada bhabe bodle porikkha korar siddhanto nile, jate dekhte paro ei parameter gulo modeler performance-e ki provab phele.\n\nProthome tumi 100ti gach ebong sorboccho govirota 10 diye ekta model train korle. Tarpor 200ti gach ebong sorboccho govirota 20 diye arekta model train korle. Erpor 300ti gach ebong sorboccho govirota 30 diye tritiyo ekta model train korle. Shoborshese 400ti gach ebong sorboccho govirota 40 diye chaturtho ekta model train korle.\n\nTumi ki ei alada alada parameter diye 'random_forest.train' function-ti charbar chaliye charti modeler performance tulona korte parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard1",
+  "bl": "Ekti Random Forest model train korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard2",
+  "bl": "Dataframe akare deoya 'data_random_forest' datasetti byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard3",
+  "bl": "Forest-er jonno gachher songkha bodle bodle chesta korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard4",
+  "bl": "Gachher sorboccho govirota bodle dekhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard5",
+  "bl": "Ei nirdishto parameter diye charti model train korun: 100ti gach o govirota 10, tarpor 200ti gach o govirota 20, 300ti gach o govirota 30, ebong shoborshese 400ti gach o govirota 40"
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#shard6",
+  "bl": "Charti modeler performance kivabe alada ta tulona korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#question",
+  "bl": "Tumi ki 'predict_house_price' function byabohar kore charti alada barir anumanik dam tulona korte parbe? Prothom barita New York-e, ete 3ti bedroom, 2ti bathroom ebong khetrofol 1500 borgo fut. Ditiyo barita Los Angeles-e, 4ti bedroom, 3ti bathroom ebong khetrofol 2000 borgo fut. Tritiyo barita Chicago-te, 2ti bedroom, 1ti bathroom ebong khetrofol 1200 borgo fut. Chaturtho barita Miami-te, 3ti bedroom, 2ti bathroom ebong khetrofol 1800 borgo fut."
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard1",
+  "bl": "'predict_house_price' function-ti byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard2",
+  "bl": "Charti barir anumanik dam tulona korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard3",
+  "bl": "Prothom barita New York-e, 3ti bedroom, 2ti bathroom ebong 1500 borgo fut"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard4",
+  "bl": "Ditiyo barita Los Angeles-e, 4ti bedroom, 3ti bathroom ebong 2000 borgo fut"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard5",
+  "bl": "Tritiyo barita Chicago-te, 2ti bedroom, 1ti bathroom ebong 1200 borgo fut"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard6",
+  "bl": "Chaturtho barita Miami-te, 3ti bedroom, 2ti bathroom ebong 1800 borgo fut"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard7",
+  "bl": "Ekti ekibhuto dashboard-er jonno egulo shob ekti response-e ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#question",
+  "bl": "Ekta basketball khelay ekjon khelowarer sofolbhabe shot korar somvabona 60%. Ekta nirdishto match-e khelowartti 10ti shot nay. Thik 6ti shot sofol howar somvabona koto? Ekhon ekta vinno poristhiti bhabo, jekhane khelowarer sofolotar har kome 50% hoye jay kintu shoter songkha ekoi thake. Ei poristhitite thik 6ti shot sofol howar somvabona koto? Shoborshese tritiyo ekta poristhiti bhabo, jekhane sofolotar har 50%-ei thake kintu shoter songkha bere 15 hoye jay. Ei tritiyo poristhitite thik 6ti shot sofol howar somvabona koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard1",
+  "bl": "Basketball-e 60% sofolotar harer ekjon khelowarer jonno somvabona koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard2",
+  "bl": "Khelowartti khelay 10ti shot nay"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard3",
+  "bl": "Khelowartti thik 6ti sofol shot korar somvabona hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard4",
+  "bl": "Ebar dhorun khelowarer sofolotar har kome 50% hoye gelo, kintu shoter songkha 10-ei thaklo"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard5",
+  "bl": "Shoborshese emon ekti poristhiti dhorun jekhane sofolotar har 50%, kintu shoter songkha bere 15 hoy"
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#shard6",
+  "bl": "Tinti poristhitite-i thik 6ti sofol shot korar somvabona hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#question",
+  "bl": "Apni ekjon data analyst ebong apnake duti alada shohore kora ekti jorip-er folafol niye duti 2x2 contingency table deoya hoyeche. Prothom tableti [45, 55, 35, 65] ebong ditiyo tableti [30, 70, 50, 50]. Protiti shohorer cholokgulor moddhe ullekhojogyo somporko ache ki na ta jante apnake duti tableti-i shadhinotar jonno Chi-Squared test korte bola hoyeche. Duti test-e-i 0.05 tatporjo stor byabohar korun. Chi-Squared test-er folafol dekhe ki bolte parben protiti shohore ullekhojogyo somporko ache ki na?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard1",
+  "bl": "Duti contingency table-er opor shadhinotar jonno Chi-Squared test korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard2",
+  "bl": "Data-te duti 2x2 contingency table ache"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard3",
+  "bl": "Prothom table-er mangulo holo: [45, 55, 35, 65]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard4",
+  "bl": "Ditiyo table-er mangulo holo: [30, 70, 50, 50]"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard5",
+  "bl": "Testgulor jonno 0.05 tatporjo stor byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_164#shard6",
+  "bl": "Folafol dekhe protiti shohore ullekhojogyo somporko ache ki na jachai korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#question",
+  "bl": "Tumi ki onugroho kore ekta porisonkhyangoto t-test kore dekhte parbe duti shadhin datasetter gor porisonkhyangotobhabe alada ki na? Prothom dataset, Dataset A, er purnosonkhyagulo holo: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35. Ditiyo dataset, Dataset B, er purnosonkhyagulo holo: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36. Onugroho kore porikkhata duibar koro, ekbar 0.05 tatporjo store ar ekbar 0.01 tatporjo store."
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard1",
+  "bl": "Ekti porisonkhyanik t-test korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard2",
+  "bl": "Duti shadhin datasetter gor porisonkhyangotobhabe alada ki na jachai korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard3",
+  "bl": "Ei mangulo niye dataset A byabohar korun: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard4",
+  "bl": "Ei mangulo niye dataset B byabohar korun: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard5",
+  "bl": "0.05 tatporjo store testi chalan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#shard6",
+  "bl": "0.01 tatporjo store testi abar chalan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#question",
+  "bl": "Amra jodi \"/user/home/datasets/finance.csv\" thikanar datasetti byabohar kori, jekhane 'income', 'age' ebong 'education' shadhin cholok ebong 'credit_score' nirbhorshil cholok, ebong tarpor ekoi prokriya abar kori 'income', 'age' ebong 'credit_score' ke shadhin cholok o 'education' ke nirbhorshil cholok dhore, tahole regression modeler nirnoy sohoj (R squared) koto hobe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard1",
+  "bl": "Ekti regression modeler R squared koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard2",
+  "bl": "'/user/home/datasets/finance.csv' thikanar datasetti byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard3",
+  "bl": "Shadhin cholok hishebe 'income', 'age' ebong 'education' byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard4",
+  "bl": "'credit_score' ke nirbhorshil cholok dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard5",
+  "bl": "Shadhin cholok hishebe 'income', 'age' ebong 'credit_score' niye prokriyati abar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_167#shard6",
+  "bl": "Ditiyobar 'education' ke nirbhorshil cholok dhorun ebong duto-r folafolei ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#question",
+  "bl": "Tumi ki amar companyr jonno shareprati traimashik lovyansho hisab korte sahajjo korte parbe? Amra eimatro mot $5,000,000 lovyansho diyechi ebong bortomane amader 2,000,000ti bokeya share ache. Ar ami emon ekta poristhitio bhabchi jekhane amra bokeya shareer songkha ekoi rekhe mot prodan baraye $6,000,000 korte pari. Sekhetre shareprati traimashik lovyansho koto hobe? Ar jodi mot prodan $6,000,000-ei rekhe amra bokeya shareer songkhao barie 2,500,000 kori, tahole koto hobe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard1",
+  "bl": "Amar companyr shareprati traimashik lovyansho hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard2",
+  "bl": "Company mot $5,000,000 lovyansho diyeche"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard3",
+  "bl": "Bortomane 2,000,000 bokeya share ache"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard4",
+  "bl": "Aro hisab korun, shareer songkha ekoi rekhe mot porishodh bere $6,000,000 hole shareprati lovyansho koto hobe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard5",
+  "bl": "Ebong hisab korun, mot porishodh $6,000,000-ei thakle bokeya share bere 2,500,000 hole shareprati lovyansho kivabe bodlabe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#shard6",
+  "bl": "Tinti poristhiti amake eksathe ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#question",
+  "bl": "Tumi ki amake ekta bonder discounted cash flow hisab korte sahajjo korte parbe? Amar ekta bond ache jar barshik coupon payment $50, somoykal 5 bochhor ebong discount rate 5%. Echhara bondtir face value $1000. Ami ei bonder discounted cash flow jante chai. Erpor ami etake arekta bonder shathe tulona korte chai, jar barshik coupon payment $60, somoykal 7 bochhor ebong discount rate 4%, ar face value ekoi $1000. Tumi ki ei ditiyo bonder discounted cash flowo hisab kore dite parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard1",
+  "bl": "Ekti bonder discounted cash flow hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard2",
+  "bl": "Bondtir barshik coupon payment $50"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard3",
+  "bl": "Bondtir somoykal 5 bochhor"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard4",
+  "bl": "Hishaber jonno 5% discount rate byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard5",
+  "bl": "Bondtir face value $1000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard6",
+  "bl": "Erpor arekti bonder folafolo jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard7",
+  "bl": "Ditiyo bondtir barshik coupon payment $60"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard8",
+  "bl": "Ditiyo bondtir somoykal 7 bochhor"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard9",
+  "bl": "Ditiyo bonder jonno 4% discount rate byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#shard10",
+  "bl": "Ditiyo bondtirio ekoi face value $1000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#question",
+  "bl": "Tumi ki amar shonchoyer chakrobriddhi sud hisab korte sahajjo korte parbe? Ami shurute muldhon hishebe $5000 biniyog korechi. Bank barshik 2.5% suder har dichchhe (doshomike 0.025). Ami takata 10 bochhor banke rakhar porikolpona korchi. Ar sud traimashikbhabe chakrobriddhi hoy, orthat bochhore 4 bar chakrobriddhi hoy. Tumi ki prothom 2 bochhorer, tarpor porer 3 bochhorer ebong shoborshese baki 5 bochhorer chakrobriddhi sud hisab kore dite parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard1",
+  "bl": "Chakrobriddhi sud hisab korte amake sahajjo korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard2",
+  "bl": "Muldhon $5000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard3",
+  "bl": "Barshik suder har 2.5%, orthat doshomike 0.025"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard4",
+  "bl": "Sud bochhore 4 bar chakrobriddhi hoy"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard5",
+  "bl": "Prothom 2 bochhorer chakrobriddhi sud hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#shard6",
+  "bl": "Tarpor porer 3 bochhorer jonno hisab korun, ebong shoborshese baki 5 bochhorer jonno"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#question",
+  "bl": "Tumi ki duti companyr return on equity hisab kore dite parbe? Prothom companyr nit ay $1,000,000, shareholderder equity $5,000,000, ebong tara lovyansho diyeche $200,000. Ditiyo companyr nit ay $2,000,000, shareholderder equity $10,000,000, kintu tara kono lovyansho deyni."
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard1",
+  "bl": "Return on equity hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard2",
+  "bl": "Ei hisabti duti companyr jonno"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard3",
+  "bl": "Prothom companyr nit ay $1,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard4",
+  "bl": "Prothom companyr shareholderder equity $5,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard5",
+  "bl": "Prothom company $200,000 lovyanshoo diyeche"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard6",
+  "bl": "Ditiyo companyr nit ay $2,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard7",
+  "bl": "Ditiyo companyr shareholderder equity $10,000,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard8",
+  "bl": "Ditiyo company kono lovyansho deyni"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#shard9",
+  "bl": "Duti hisabi-i ekti response-e ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#question",
+  "bl": "Dhoro tomar kachhe duti alada binioyoger shujog ache. Prothomtir bortoman mulyo $5000, barshik suder har 5%, ebong tumi eta 10 bochhor dhore rakhar porikolpona korcho. Ditiyotir bortoman mulyo $7000, barshik suder har 4%, ebong tumi eta 15 bochhor dhore rakhar porikolpona korcho. Duti binioyoge-i sud barshikbhabe chakrobriddhi hoy. Tumi ki finance.predict_future_value function byabohar kore duti binioyoger bhobishyot mulyo hisab kore dite parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard1",
+  "bl": "Duti binioyoger-i bhobishyot mulyo hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard2",
+  "bl": "Mulyayon korar jonno duti alada binioyoger shujog ache"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard3",
+  "bl": "Prothom binioyoger bortoman mulyo $5000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard4",
+  "bl": "Er barshik suder har 5%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard5",
+  "bl": "Ami prothom binioyogti 10 bochhor dhore rakhar porikolpona korchi"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard6",
+  "bl": "Ditiyo binioyoger bortoman mulyo $7000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard7",
+  "bl": "Er barshik suder har 4%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard8",
+  "bl": "Ami ditiyo binioyogti 15 bochhor dhore rakhar porikolpona korchi"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard9",
+  "bl": "Duti binioyoge-i sud bochhore ekbar chakrobriddhi hoy"
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#shard10",
+  "bl": "Ei hishaber jonno finance.predict_future_value function-ti byabohar kora jak"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#question",
+  "bl": "Tumi ki onugroho kore amar binioyoggulor bhobishyot mulyo hisab kore dite parbe? Ami Apple Inc. (AAPL)-e $5000 binioyog korechi ebong agami 5 bochhore barshik 7% return asha korchi. Ami Microsoft Corporation (MSFT)-e-o $8000 binioyog korechi, jekhane porer 7 bochhore barshik prottashito return 6%. Shoborshese, ami Amazon.com, Inc. (AMZN)-e $10000 binioyog korechi, jekhane porer 10 bochhore barshik 8% return asha korchi."
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard1",
+  "bl": "Amar binioyoggulor bhobishyot mulyo hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard2",
+  "bl": "Apple Inc. (AAPL)-e binioyog kora $5000 dhorun, 5 bochhore barshik 7% returnshoho"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard3",
+  "bl": "Aro dhorun, Microsoft Corporation (MSFT)-e binioyog kora $8000, 7 bochhore barshik 6% returnshoho"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#shard4",
+  "bl": "Shoborshese, Amazon.com, Inc. (AMZN)-e binioyog kora $10000 dhorun, 10 bochhore barshik 8% returnshoho"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#question",
+  "bl": "John 5 bochhor age ekta mutual fund-e $5000 binioyog korechilo. Aj tar binioyoger mulyo bere $7000 hoyeche. Se etake tar arekta binioyoger shathe tulona korte chay, jekhane se 3 bochhor age $8000 binioyog korechilo ar ekhon setar mulyo $12000. Tumi ki John-ke ei duti binioyoger-i chakrobriddhi barshik probriddhir har (CAGR) hisab korte sahajjo korte parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard1",
+  "bl": "Ei binioyoggulor CAGR hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard2",
+  "bl": "Prothom binioyogti ekti mutual fund-e $5000 diye shuru hoyechilo"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard3",
+  "bl": "Ei prothom binioyogti 5 bochhor age kora hoyechilo"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard4",
+  "bl": "Prothom binioyoger mulyo aj bere $7000 hoyeche"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard5",
+  "bl": "Ditiyo binioyogti se 3 bochhor age $8000 diye korechilo"
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#shard6",
+  "bl": "Ditiyo binioyoger mulyo ekhon bere $12000 hoyeche"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#question",
+  "bl": "Shona, rupa, platinum ebong palladium-er bortoman proti ounce dam koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard1",
+  "bl": "Shonar bortoman proti ounce dam koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard2",
+  "bl": "Ar rupar bortoman proti ounce dam koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard3",
+  "bl": "Platinumer bortoman proti ounce damo ki bolte parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard4",
+  "bl": "Shoborshese palladiumer bortoman proti ounce damo jog korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#question",
+  "bl": "Gato 30 dine Microsoft ebong Apple-er stock price-er 'Open', 'Close', 'High' ebong 'Low' koto chilo?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard1",
+  "bl": "Microsoft ebong Apple-er stock price"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard2",
+  "bl": "Stock price-er 'Open' dekhan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard3",
+  "bl": "Stock price-er 'Close'-o rakhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard4",
+  "bl": "Folafole stock price-er 'High' jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard5",
+  "bl": "Stock price-er 'Low' bhulben na"
+ },
+ {
+  "id": "sharded-BFCL/parallel_180#shard6",
+  "bl": "Folafol gato 30 diner moddhe simito rakhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#question",
+  "bl": "John ekta mutual fund-e binioyog korar porikolpona korche. Se duti poristhiti bibechona korche. Prothom poristhitite se shurute $5000 binioyog korbe, barshik returner har 7%, ebong se ar kono atirikto orth joma debe na. Ditiyo poristhitite se shurute $3000 binioyog korbe, barshik returner har 6%, ebong se prothi bochhor niyomitobhabe atirikto $200 kore joma debe. Se duti poristhitite 10 bochhor por tar binioyoger bhobishyot mulyo tulona korte chay. Tumi ki take duti poristhitite-i tar binioyoger bhobishyot mulyo hisab korte sahajjo korte parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard1",
+  "bl": "Duti poristhitite 10 bochhor por binioyoger bhobishyot mulyo tulona korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard2",
+  "bl": "John ekti mutual fund-e binioyog korche, tai ei prekkhapotti bibechona korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard3",
+  "bl": "Prothom poristhitite prarombhik binioyog $5000 dhorun, barshik return 7%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard4",
+  "bl": "Prothom poristhitite kono atirikto joma nei"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard5",
+  "bl": "Ditiyo poristhitite prarombhik binioyog $3000, barshik return 6%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard6",
+  "bl": "Ditiyo poristhitite prothi bochhor atirikto $200 joma jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#shard7",
+  "bl": "Duti poristhiti pashapashi dekhan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#question",
+  "bl": "Tumi ki amake duti alada dighat somikoroner mul ber korte sahajjo korte parbe? Prothom somikoronti 3x^2 + 7x + 2 = 0, jekhane 'a' holo x^2-er sohoj (3), 'b' holo x-er sohoj (7), ar 'c' holo dhrubok pod (2). Ditiyo somikoronti 5x^2 - 4x + 1 = 0, jekhane 'a' holo x^2-er sohoj (5), 'b' holo x-er sohoj (-4), ar 'c' holo dhrubok pod (1)."
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard1",
+  "bl": "Duti dighat somikoroner mul ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard2",
+  "bl": "Prothom somikoronti 3x^2 + 7x + 2 = 0"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard3",
+  "bl": "Prothom somikorone 'a' holo 3"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard4",
+  "bl": "Prothom somikorone 'b' holo 7"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard5",
+  "bl": "Prothom somikorone 'c' holo 2"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard6",
+  "bl": "Ditiyo somikoronti 5x^2 - 4x + 1 = 0"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard7",
+  "bl": "Ditiyo somikorone 'a' holo 5"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard8",
+  "bl": "Ditiyo somikorone 'b' holo -4"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#shard9",
+  "bl": "Ditiyo somikorone 'c' holo 1"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#question",
+  "bl": "Juktorashtrer moddhoposchim ounchole ami jodi 12 masher jonno souro shokti ebong 8 masher jonno bayu shoktite palte jai, tahole greenhouse gas nirgomone shombhabyo shashroy koto hobe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard1",
+  "bl": "Greenhouse gas nirgomone shombhabyo shashroy koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard2",
+  "bl": "12 masher jonno souro shoktite palte jawar hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard3",
+  "bl": "8 masher jonno bayu shoktite palte jawaao jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard4",
+  "bl": "Bishesh bhabe Juktorashtrer moddhoposchim ouncholer opor focus korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#question",
+  "bl": "Aj, gotokal ebong poroshur jonno New York City-r bayur maner data ki, shathe PM2.5, PM10, ozoner matra ebong dushoner utshor moto atirikto data-shoho? Aj 5 May, 2023"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard1",
+  "bl": "Amake bayur maner data dekhan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard2",
+  "bl": "New York City-r opor focus korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard3",
+  "bl": "Aj, gotokal ebong poroshur data anun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard4",
+  "bl": "PM2.5, PM10, ozoner matra ebong dushoner utshor jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard5",
+  "bl": "Mone rakhben aj 5 May, 2023"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#question",
+  "bl": "Apni ki \"jolobayu poriborton\" ebong \"kritrim buddhimotta\" bishoye shorboshesh khobor ante parben, protitir jonno 5ti kore article, ebong bishesh bhabe \"Europe\" ouncholer jonno?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard1",
+  "bl": "Jolobayu poriborton shomporke shorboshesh khobor anun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard2",
+  "bl": "Kritrim buddhimotta shomporkeo shorboshesh khobor anun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard3",
+  "bl": "Protiti bishoyer jonno folafol 5ti articlee simito rakhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard4",
+  "bl": "Khobor jeno bishesh bhabe Europe ouncholer hoy ta nishchit korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard5",
+  "bl": "Ei shobkichu ekti ek news feed-e ekotro korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#question",
+  "bl": "Apni ki ekoi movie \"Inception\" ebong shathe \"The Dark Knight\" movietirio porichalok, obhinoyshilpi, puroshkar ityadi atirikto tothyo ene dite parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard1",
+  "bl": "'Inception' movir bistarito anun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard2",
+  "bl": "Porichaloker bistarito jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard3",
+  "bl": "Cast shomporke tothyo jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard4",
+  "bl": "Puroshkar shomporke tothyo jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#shard5",
+  "bl": "'The Dark Knight' movir bistaritoo jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#question",
+  "bl": "Apni ki lawsuit_search function byabohar kore \"Santa Clara\" county theke \"Google\" sotta jorito shob mamla ber korte parben, ebong tarpor \"San Mateo\" countyr jonno \"Facebook\" sottar khetreo ekoi kaj korben, duto-i California rajje?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard1",
+  "bl": "lawsuit_search function-ti byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard2",
+  "bl": "Shurute 'Google' sotta jorito shob mamla khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard3",
+  "bl": "Google-er search 'Santa Clara' countyr mamlay simito rakhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard4",
+  "bl": "Mamlagulo jeno California rajjer hoy ta nishchit korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard5",
+  "bl": "Tarpor 'Facebook' sotta jorito mamlao khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard6",
+  "bl": "Facebook-er search 'San Mateo' countyte simito rakhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#question",
+  "bl": "Folafole tapmatra o ardrota duto-i rakhte chaile New York, Los Angeles, London ebong Tokyo-te bortoman tapmatra o ardrota koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard1",
+  "bl": "Bortoman tapmatra koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard2",
+  "bl": "Bortoman ardrataao jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard3",
+  "bl": "New Yorker jonno ei data anun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard4",
+  "bl": "Folafole Los Angelesao rakhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard5",
+  "bl": "Query-te London jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard6",
+  "bl": "Shoborshese folafole Tokyoo rakhun"
+ },
+ {
+  "id": "instruction#system",
+  "bl": "Apni function compose koray ekjon bisheshoggo. Apnake ekti proshno ebong kichu shombhabyo functioner ekti set deoya hobe. Proshner opor bhitti kore uddeshyo puroner jonno apnake ek ba akadhik function/tool call korte hobe.\nJodi kono function-i byabohar kora na jay, ta ullekh korun. Jodi prodotto proshne functionti-r jonno proyojoniyo parameter na thake, setio ullekh korun.\nApnar response-e shudhu function callgulo-i ferot debeno.\n\nApni jodi kono function call korar siddhanto nen, tahole obosshoi seti [func_name1(params_name1=params_value1, params_name2=params_value2...), func_name2(params)] format-e dite hobe.\nResponse-e onno kono text rakha jabe na.\n\nNiche JSON format-e functioner ekti talika deoya holo, gulo apni call korte paren."
+ }
+]

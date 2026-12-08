@@ -1,0 +1,7 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_147#question",
+  "problem": "Unit \"light years\" translated to Bangla (আলোকবর্ষ) instead of kept in English as in the other units and the shards",
+  "fix": "তুমি কি হিসাব করে বলতে পারবে আলোর পৃথিবী থেকে নতুন আবিষ্কৃত একটা এক্সোপ্ল্যানেটে, যেটা 4.22 light years দূরে, যেতে কত সময় লাগবে, তারপর সেখান থেকে আরেকটা এক্সোপ্ল্যানেটে, যেটা প্রথমটি থেকে 6.1 light years দূরে, যেতে কত সময় লাগবে, আর সবশেষে সেখান থেকে পৃথিবীতে ফিরে আসতে কত সময় লাগবে, যেটা দ্বিতীয় এক্সোপ্ল্যানেট থেকে 5.88 light years দূরে? ধরে নাও শূন্যস্থানে আলোর বেগ 299792458 m/s।"
+ }
+]

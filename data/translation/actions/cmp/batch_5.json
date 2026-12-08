@@ -1,0 +1,22 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_39#question",
+  "problem": "enum value 'opening hours' translated; keep in English (mechanical check, fix by Claude Opus)",
+  "fix": "Washington D.C.-র National Museum এবং Paris-এর Louvre Museum-এর opening hours এবং প্রাপ্তবয়স্ক ও শিশুদের টিকিটের দাম খুঁজে দিন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard1",
+  "problem": "enum value 'opening hours' translated; keep in English (mechanical check, fix by Claude Opus)",
+  "fix": "opening hours কী?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#question",
+  "problem": "enum value 'parking' translated; keep in English (mechanical check, fix by Claude Opus)",
+  "fix": "next Friday-তে Berlin ও Paris-এর কাছাকাছি অনুষ্ঠিত সব classical কনসার্ট খুঁজে দিন, আর আমি শুধু যেগুলোতে parking সুবিধা আছে সেগুলোতেই আগ্রহী।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard5",
+  "problem": "enum value 'parking' translated; keep in English (mechanical check, fix by Claude Opus)",
+  "fix": "শুধু parking সুবিধা আছে এমন কনসার্ট রাখুন"
+ }
+]

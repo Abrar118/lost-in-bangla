@@ -55,6 +55,11 @@ def load_set(set_name, language):
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
     ins = data["instructions"][language]
+    if set_name == "actions":  # upstream BFCL fields stay as they are; only the user-facing text is per language
+        keep = ("task", "task_id", "function", "reference_answer", "language", "test_category")
+        samples = [{**{k: p[k] for k in keep}, "question": p[language]["question"], "shards": p[language]["shards"],
+                    "system_prompt": ins["system_prompt"], "verbatim_shards": True} for p in data["problems"]]
+        return samples, path
     samples = [{"task": "math", "task_id": p["task_id"], "answer": p["answer"], "question": p[language]["question"],
                 "shards": p[language]["shards"], "system_prompt": ins["system_prompt"], "qa_template": ins["qa_template"],
                 "verbatim_shards": True} for p in data["problems"]]
@@ -190,7 +195,7 @@ def run_attempt(job, attempt):
     sim_name = next((c["model"] for c in calls if c["role"] == "simulator"), sim_key)  # name the server itself reports
     rec = {
         "conversation_id": hashlib.sha1(f"{args.phase}|{problem_id}|{setting}|{args.language}|{run_id}|{args.model}|{attempt}".encode()).hexdigest()[:12],
-        "phase": args.phase, "task": "math", "setting": SETTINGS[setting], "language": args.language,
+        "phase": args.phase, "task": sample["task"], "setting": SETTINGS[setting], "language": args.language,
         "problem_id": problem_id, "run_id": run_id,
         "tested_model": args.model, "tested_quant": model_cfg["quant"], "tested_file_sha256": model_cfg["sha256"],
         "simulator_model": sim_name, "simulator_quant": CFG["simulator"]["quant"] if sim_name == sim_key else "unknown (not the configured simulator)",
@@ -224,8 +229,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--phase", required=True, help="label written to the log, e.g. smoke, repro")
     ap.add_argument("--model", required=True, help="tested-model key from config.yaml")
-    ap.add_argument("--language", default="en", choices=["en", "bn"])
-    ap.add_argument("--set", choices=["pilot", "main", "reserve"],
+    ap.add_argument("--language", default="en", choices=["en", "bn", "bl"], help="bl = Banglish (Romanized Bangla), --set actions only")
+    ap.add_argument("--set", choices=["pilot", "main", "reserve", "actions"],
                     help="Phase 4: use data/final/<set>.json (both languages, translated prompts, shards word for word, our checker)")
     ap.add_argument("--ids", help="only these problems: a JSON list of problem ids, e.g. data/final/snowball_30.json")
     ap.add_argument("--dataset", default=CFG["paths"]["dataset"], help="Phase 3 only; relative to the upstream folder")
@@ -254,6 +259,8 @@ def main():
         samples = [s for s in samples if s["task_id"] in wanted]
         if len(samples) != len(wanted):
             raise SystemExit(f"{len(wanted) - len(samples)} of the ids in {args.ids} are not in the {args.set or 'dataset'} set")
+    if "snowball" in args.settings and args.set == "actions":
+        raise SystemExit("SNOWBALL is run on math only (data/final/snowball_30.json)")
     if "snowball" in args.settings and args.set:
         samples = [dict(s, snowball_message=snowball_template(args.language)) for s in samples]
     if args.problems:

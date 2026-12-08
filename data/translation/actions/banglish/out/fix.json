@@ -1,0 +1,22 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_105#shard5",
+  "bl": "tritiyobar hisabti abar korun, ebar kom ayotan 1.5 m^3-er jonno",
+  "problem": "'Like the third time' misreading: 'tritiyobarer moto' reads as 'as in the third time'; EN means repeat a third time with a lower volume"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard4",
+  "bl": "echhara aro beshi tapmatra 350 Kelvin-er jonno-o hisab korun",
+  "problem": "Dropped 'higher' (higher temperature of 350 Kelvin)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_128#shard7",
+  "bl": "Egulo eksathe din jate ekti-i tapmatra dashboard paoya jay",
+  "problem": "'ekok' means 'unit', so 'ekti ekok tapmatra dashboard' reads as 'single-unit dashboard' instead of one single/combined dashboard"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard2",
+  "bl": "Koner man doshomiker por 2 ghor porjonto round korun",
+  "problem": "'Konti' reads as the question word 'which one'; the sentence should say 'round the angle'"
+ }
+]

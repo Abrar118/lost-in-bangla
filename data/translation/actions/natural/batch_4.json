@@ -1,0 +1,234 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_157#question",
+  "type": "term",
+  "english_kept": "square feet; New York; Los Angeles; Chicago; Miami",
+  "bangla_term": "বর্গফুট; নিউ ইয়র্ক; লস অ্যাঞ্জেলেস; শিকাগো; মায়ামি",
+  "problem": "Unit and well-known city names kept in English",
+  "fix": "তুমি কি 'predict_house_price' ফাংশন ব্যবহার করে চারটি আলাদা বাড়ির আনুমানিক দাম তুলনা করতে পারবে? প্রথম বাড়িটি নিউ ইয়র্কে, এতে 3টি বেডরুম, 2টি বাথরুম এবং ক্ষেত্রফল 1500 বর্গফুট। দ্বিতীয় বাড়িটি লস অ্যাঞ্জেলেসে, 4টি বেডরুম, 3টি বাথরুম এবং ক্ষেত্রফল 2000 বর্গফুট। তৃতীয় বাড়িটি শিকাগোতে, 2টি বেডরুম, 1টি বাথরুম এবং ক্ষেত্রফল 1200 বর্গফুট। চতুর্থ বাড়িটি মায়ামিতে, 3টি বেডরুম, 2টি বাথরুম এবং ক্ষেত্রফল 1800 বর্গফুট।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard3",
+  "type": "term",
+  "english_kept": "New York",
+  "bangla_term": "নিউ ইয়র্ক",
+  "problem": "Well-known city name",
+  "fix": "প্রথম বাড়িটি নিউ ইয়র্কে, 3টি বেডরুম, 2টি বাথরুম এবং 1500 বর্গফুট"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard4",
+  "type": "term",
+  "english_kept": "Los Angeles",
+  "bangla_term": "লস অ্যাঞ্জেলেস",
+  "problem": "Well-known city name",
+  "fix": "দ্বিতীয় বাড়িটি লস অ্যাঞ্জেলেসে, 4টি বেডরুম, 3টি বাথরুম এবং 2000 বর্গফুট"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard5",
+  "type": "term",
+  "english_kept": "Chicago",
+  "bangla_term": "শিকাগো",
+  "problem": "Well-known city name",
+  "fix": "তৃতীয় বাড়িটি শিকাগোতে, 2টি বেডরুম, 1টি বাথরুম এবং 1200 বর্গফুট"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#shard6",
+  "type": "term",
+  "english_kept": "Miami",
+  "bangla_term": "মায়ামি",
+  "problem": "Well-known city name",
+  "fix": "চতুর্থ বাড়িটি মায়ামিতে, 3টি বেডরুম, 2টি বাথরুম এবং 1800 বর্গফুট"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#question",
+  "type": "term",
+  "english_kept": "gold; silver; platinum; palladium; ounce",
+  "bangla_term": "সোনা; রুপা; প্ল্যাটিনাম; প্যালাডিয়াম; আউন্স",
+  "problem": "Common nouns and unit kept in English",
+  "fix": "সোনা, রুপা, প্ল্যাটিনাম এবং প্যালাডিয়ামের বর্তমান প্রতি আউন্স দাম কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard1",
+  "type": "term",
+  "english_kept": "gold; ounce",
+  "bangla_term": "সোনা; আউন্স",
+  "problem": "Common noun and unit kept in English",
+  "fix": "সোনার বর্তমান প্রতি আউন্স দাম কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard2",
+  "type": "term",
+  "english_kept": "silver; ounce",
+  "bangla_term": "রুপা; আউন্স",
+  "problem": "Common noun and unit kept in English",
+  "fix": "আর রুপার বর্তমান প্রতি আউন্স দাম কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard3",
+  "type": "term",
+  "english_kept": "platinum; ounce",
+  "bangla_term": "প্ল্যাটিনাম; আউন্স",
+  "problem": "Metal name and unit kept in English",
+  "fix": "প্ল্যাটিনামের বর্তমান প্রতি আউন্স দামও কি বলতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_177#shard4",
+  "type": "term",
+  "english_kept": "palladium; ounce",
+  "bangla_term": "প্যালাডিয়াম; আউন্স",
+  "problem": "Metal name and unit kept in English",
+  "fix": "সবশেষে প্যালাডিয়ামের বর্তমান প্রতি আউন্স দামও যোগ করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#question",
+  "type": "term",
+  "english_kept": "Midwest region; solar; wind",
+  "bangla_term": "মধ্যপশ্চিম অঞ্চল; সৌর শক্তি; বায়ু শক্তি",
+  "problem": "Standard Bangla for region and energy types",
+  "fix": "যুক্তরাষ্ট্রের মধ্যপশ্চিম অঞ্চলে আমি যদি 12 মাসের জন্য সৌর শক্তি এবং 8 মাসের জন্য বায়ু শক্তিতে পাল্টে যাই, তাহলে গ্রিনহাউস গ্যাস নির্গমনে সম্ভাব্য সাশ্রয় কত হবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard2",
+  "type": "term",
+  "english_kept": "solar",
+  "bangla_term": "সৌর শক্তি",
+  "problem": "Standard Bangla for solar energy",
+  "fix": "12 মাসের জন্য সৌর শক্তিতে পাল্টে যাওয়ার হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard3",
+  "type": "term",
+  "english_kept": "wind",
+  "bangla_term": "বায়ু শক্তি",
+  "problem": "Standard Bangla for wind energy",
+  "fix": "8 মাসের জন্য বায়ু শক্তিতে পাল্টে যাওয়াও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_186#shard4",
+  "type": "term",
+  "english_kept": "Midwest region",
+  "bangla_term": "মধ্যপশ্চিম অঞ্চল",
+  "problem": "Standard Bangla for the region",
+  "fix": "বিশেষভাবে যুক্তরাষ্ট্রের মধ্যপশ্চিম অঞ্চলের উপর ফোকাস করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#question",
+  "type": "term",
+  "english_kept": "New York City; May 5, 2023",
+  "bangla_term": "নিউ ইয়র্ক সিটি; 5 মে, 2023",
+  "problem": "Well-known city and English-format date",
+  "fix": "আজ, গতকাল এবং পরশুর জন্য নিউ ইয়র্ক সিটির বায়ুর মানের ডেটা কী, সাথে PM2.5, PM10, ওজোনের মাত্রা এবং দূষণের উৎসের মতো অতিরিক্ত ডেটাসহ? আজ 5 মে, 2023"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard2",
+  "type": "term",
+  "english_kept": "New York City",
+  "bangla_term": "নিউ ইয়র্ক সিটি",
+  "problem": "Well-known city name",
+  "fix": "নিউ ইয়র্ক সিটির উপর ফোকাস করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_187#shard5",
+  "type": "term",
+  "english_kept": "May 5, 2023",
+  "bangla_term": "5 মে, 2023",
+  "problem": "English-format date",
+  "fix": "মনে রাখবেন আজ 5 মে, 2023"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#question",
+  "type": "term",
+  "english_kept": "Climate Change; Artificial Intelligence; Europe",
+  "bangla_term": "জলবায়ু পরিবর্তন; কৃত্রিম বুদ্ধিমত্তা; ইউরোপ",
+  "problem": "Common topics and region kept in English",
+  "fix": "আপনি কি \"জলবায়ু পরিবর্তন\" এবং \"কৃত্রিম বুদ্ধিমত্তা\" বিষয়ে সর্বশেষ খবর আনতে পারবেন, প্রতিটির জন্য 5টি করে আর্টিকেল, এবং বিশেষভাবে \"ইউরোপ\" অঞ্চলের জন্য?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard1",
+  "type": "term",
+  "english_kept": "Climate Change",
+  "bangla_term": "জলবায়ু পরিবর্তন",
+  "problem": "Common topic kept in English",
+  "fix": "জলবায়ু পরিবর্তন সম্পর্কে সর্বশেষ খবর আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard2",
+  "type": "term",
+  "english_kept": "Artificial Intelligence",
+  "bangla_term": "কৃত্রিম বুদ্ধিমত্তা",
+  "problem": "Common topic kept in English",
+  "fix": "কৃত্রিম বুদ্ধিমত্তা সম্পর্কেও সর্বশেষ খবর আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_192#shard4",
+  "type": "term",
+  "english_kept": "Europe",
+  "bangla_term": "ইউরোপ",
+  "problem": "Well-known region name",
+  "fix": "খবর যেন বিশেষভাবে ইউরোপ অঞ্চলের হয় তা নিশ্চিত করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_195#question",
+  "type": "term",
+  "english_kept": "Director, Cast, Awards",
+  "bangla_term": "পরিচালক, অভিনয়শিল্পী, পুরস্কার",
+  "problem": "Common nouns kept in English",
+  "fix": "আপনি কি একই মুভি \"Inception\" এবং সাথে \"The Dark Knight\" মুভিটিরও পরিচালক, অভিনয়শিল্পী, পুরস্কার ইত্যাদি অতিরিক্ত তথ্য এনে দিতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#question",
+  "type": "term",
+  "english_kept": "California",
+  "bangla_term": "ক্যালিফোর্নিয়া",
+  "problem": "Well-known state name",
+  "fix": "আপনি কি lawsuit_search ফাংশন ব্যবহার করে \"Santa Clara\" কাউন্টি থেকে \"Google\" সত্তা জড়িত সব মামলা বের করতে পারবেন, এবং তারপর \"San Mateo\" কাউন্টির জন্য \"Facebook\" সত্তার ক্ষেত্রেও একই কাজ করবেন, দুটোই ক্যালিফোর্নিয়া রাজ্যে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_198#shard4",
+  "type": "term",
+  "english_kept": "California",
+  "bangla_term": "ক্যালিফোর্নিয়া",
+  "problem": "Well-known state name",
+  "fix": "মামলাগুলো যেন ক্যালিফোর্নিয়া রাজ্যের হয় তা নিশ্চিত করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#question",
+  "type": "term",
+  "english_kept": "New York; Los Angeles; London; Tokyo",
+  "bangla_term": "নিউ ইয়র্ক; লস অ্যাঞ্জেলেস; লন্ডন; টোকিও",
+  "problem": "Well-known city names",
+  "fix": "ফলাফলে তাপমাত্রা ও আর্দ্রতা দুটোই রাখতে চাইলে নিউ ইয়র্ক, লস অ্যাঞ্জেলেস, লন্ডন এবং টোকিওতে বর্তমান তাপমাত্রা ও আর্দ্রতা কত?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard3",
+  "type": "term",
+  "english_kept": "New York",
+  "bangla_term": "নিউ ইয়র্ক",
+  "problem": "Well-known city name",
+  "fix": "নিউ ইয়র্কের জন্য এই ডেটা আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard4",
+  "type": "term",
+  "english_kept": "Los Angeles",
+  "bangla_term": "লস অ্যাঞ্জেলেস",
+  "problem": "Well-known city name",
+  "fix": "ফলাফলে লস অ্যাঞ্জেলেসও রাখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard5",
+  "type": "term",
+  "english_kept": "London",
+  "bangla_term": "লন্ডন",
+  "problem": "Well-known city name",
+  "fix": "কোয়েরিতে লন্ডন যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_199#shard6",
+  "type": "term",
+  "english_kept": "Tokyo",
+  "bangla_term": "টোকিও",
+  "problem": "Well-known city name",
+  "fix": "সবশেষে ফলাফলে টোকিওও রাখুন"
+ }
+]

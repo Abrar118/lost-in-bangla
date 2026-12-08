@@ -1,0 +1,12 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_128#shard7",
+  "problem": "'ekok' means 'unit', so 'ekti ekok tapmatra dashboard' reads as 'single-unit dashboard' instead of one single/combined dashboard",
+  "fix": "Egulo eksathe din jate ekti-i tapmatra dashboard paoya jay"
+ },
+ {
+  "id": "sharded-BFCL/parallel_145#shard2",
+  "problem": "'Konti' reads as the question word 'which one'; the sentence should say 'round the angle'",
+  "fix": "Koner man doshomiker por 2 ghor porjonto round korun"
+ }
+]

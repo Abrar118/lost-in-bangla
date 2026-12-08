@@ -1,0 +1,7 @@
+[
+  {
+    "id": "sharded-BFCL/parallel_105#shard4",
+    "problem": "English asks for a higher temperature of 350 Kelvin; Bangla says 'higher than 350 Kelvin' (350 Kelvin-এর বেশি), changing the value into a lower bound.",
+    "fix": "এছাড়া আরও বেশি তাপমাত্রা 350 Kelvin-এর জন্যও হিসাব করুন"
+  }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_61#question",
+  "en_bt": "Can you use the math.hypot function to calculate the Euclidean norm, that is, the length, of the vector from the origin to the point (3, 4)? Then, using the same function, also calculate the Euclidean norm from the origin to the point (6, 8). And can you also calculate the Euclidean norm from the origin to the point (9, 12, 15) with the math.hypot function?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#question",
+  "en_bt": "Can you find the roots of two quadratic equations for me? The first equation is 3x^2 + 4x + 2 = 0, where 'a' is the coefficient of x^2, 'b' is the coefficient of x, and 'c' is the constant term. The second equation is 5x^2 - 7x + 3 = 0, where 'a' is the coefficient of x^2, 'b' is the coefficient of x, and 'c' is the constant term."
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#question",
+  "en_bt": "Can you help me find the roots of two quadratic equations? In the first equation, the coefficients of x squared, x and the constant term are 5, 6 and 1 respectively. In the second equation, the coefficients of x squared, x and the constant term are 3, 2 and 1 respectively. Can you solve these equations using the 'solve_quadratic_equation' function?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#question",
+  "en_bt": "Can you calculate the areas of two circles, one of which has a radius of 5 meters and the other a radius of 10 meters? Then compare the two areas and tell which circle is bigger and by how much."
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#question",
+  "en_bt": "John is working on a project in which he has to calculate the areas of two right-angled triangles. The first triangle has a base of 12 meters and a height of 15 meters. The second triangle has a base of 18 meters and a height of 24 meters. He wants to know the total area of these two triangles in square meters. Can you help him calculate this?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#question",
+  "en_bt": "John is a geometry teacher and he is preparing a quiz for his students. He has drawn two triangles on the board. The first triangle has a base of 10 units and a height of 5 units. The second triangle has a base of 8 units and a height of 6 units. John wants to know the total area of the two triangles together. Can you help him calculate this?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#question",
+  "en_bt": "Can you calculate the area under the curve for the function 'x^3' by numerical integration with the 'trapezoid' method for values of x from 2 to 5, and then do the same calculation with the 'simpson' method? After that, will you repeat these calculations for the function '2x^2+3x-1' for values of x from -1 to 3?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#question",
+  "en_bt": "Can you help me find the greatest common divisor of the following pairs of integers: (45, 60) and (81, 63)? Please use the number_theory.gcd function to do the calculation."
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#question",
+  "en_bt": "John and Mary are playing a game in which they each choose two numbers and then calculate the greatest common divisor (GCD) of the numbers they have chosen. John chose 36 and 48, and Mary chose 60 and 96. Can you help find the GCD of the numbers they chose?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#question",
+  "en_bt": "Imagine you are watching two racing cars on a straight track. The first car, Car A, starting from rest, accelerates at 6 m/s² for 10 seconds. The second car, Car B, starting with an initial velocity of 20 m/s, accelerates at 4 m/s² for 15 seconds. Using the 'calculate_final_velocity' function, can you find the final velocity of both Car A and Car B?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#question",
+  "en_bt": "A group of scientists is conducting an experiment in which electric current is flowing through a circular loop. They have two different setups for this experiment. In the first setup the radius of the loop is 0.5 meters and a current of 10 Amperes is flowing through it. In the second setup the radius of the loop is 1 meter and a current of 15 Amperes is flowing through it. They want to compare the magnetic field produced at the center of the loop in both setups. They have assumed the magnetic permeability to be the same as free space in both cases. Using the 'calculate_magnetic_field' function, can you calculate the magnetic field of the two setups and tell them which setup produces the stronger magnetic field?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#question",
+  "en_bt": "Can you calculate the intensity of the electric field at a distance of 0.5 meters from a point charge of 2 Coulombs located in a vacuum? Then can you also calculate the intensity of the electric field at distances of 1 meter and 2 meters from the same point charge? Finally, calculate the intensity of the electric field at a distance of 1 meter from the same point charge, but this time the charge is in air."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#question",
+  "en_bt": "Can you help me calculate the energy required for phase changes? I have a science experiment in which I first melt (melting) 500 grams of ice at a temperature of 0 degrees Celsius, then freeze it again (freezing). After that I vaporize the same mass of water at a temperature of 100 degrees Celsius and then condense it back to the liquid state. The substance I am using in this experiment is water. Can you tell how much energy is required or released in each of these phase changes?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#question",
+  "en_bt": "I am doing a science experiment, and for it can you calculate the heat capacity of air at constant pressure? I have a container with a volume of 2.5 m^3 and I can hold the temperature at 300 Kelvin. I will repeat the experiment at a higher temperature of 350 Kelvin and then at a smaller volume of 1.5 m^3. I am using air in all these experiments. Can you tell the heat capacity for these three different conditions?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#question",
+  "en_bt": "Can you estimate the probability of four people having type 2 diabetes by looking at the following characteristics: the first person weighs 180 lbs, is 70 inches tall, and his lifestyle is 'lightly active'. The second person weighs 200 lbs, is 65 inches tall, and is 'very active'. The third person weighs 150 lbs, is 72 inches tall, and is 'moderately active'. The fourth person weighs 220 lbs, is 68 inches tall, and is 'extra active'."
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#question",
+  "en_bt": "In a butterfly population, the frequency of the dominant allele for wing color is 0.7. Can you use the Hardy Weinberg Principle to calculate the frequencies of the homozygous dominant genotype (AA), the heterozygous genotype (Aa) and the homozygous recessive genotype (aa)?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_134#question",
+  "en_bt": "Can you calculate the body mass index (BMI) of four people for me? The first person weighs 85 kilograms and is 175 centimeters tall, the second person weighs 60 kilograms and is 160 centimeters tall, the third person weighs 75 kilograms and is 180 centimeters tall, and the fourth person weighs 90 kilograms and is 185 centimeters tall. All measurements are given in the metric system."
+ },
+ {
+  "id": "sharded-BFCL/parallel_138#question",
+  "en_bt": "John, who weighs 85 kilograms and is 1.8 meters tall, and his friend Sarah, who weighs 60 kilograms and is 1.65 meters tall, are arguing about their health. To settle the argument they decide to calculate their body mass index (BMI). Later they meet their friend Mike, who weighs 75 kilograms and is 1.7 meters tall, and they decide to calculate his BMI too. Can you help them calculate their BMI?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_146#question",
+  "en_bt": "Can you plot two sine waves for me? The first will have a frequency of 5 Hz, start from 0 radians and end at 10 radians, with an amplitude of 2 and a phase shift of 1 radian. The second will have a frequency of 10 Hz, start from 0 radians and end at 20 radians, with an amplitude of 3 and a phase shift of 2 radians."
+ },
+ {
+  "id": "sharded-BFCL/parallel_147#question",
+  "en_bt": "Can you calculate how long it would take light to go from the Earth to a newly discovered exoplanet that is 4.22 light-years away, then from there to another exoplanet that is 6.1 light-years from the first one, and finally how long it would take to come back from there to the Earth, which is 5.88 light-years from the second exoplanet? Assume the speed of light in vacuum is 299792458 m/s."
+ },
+ {
+  "id": "sharded-BFCL/parallel_151#question",
+  "en_bt": "Can you help me calculate the total area of three different triangles? The first triangle has a base of 15 meters and a height of 20 meters. The second triangle has a base of 25 feet and a height of 30 feet. And the third triangle has a base of 35 inches and a height of 40 inches. I want the area of each triangle in its own unit."
+ },
+ {
+  "id": "sharded-BFCL/parallel_154#question",
+  "en_bt": "Can you calculate the body mass index (BMI) of four people? The first person weighs 75 kilograms and is 180 centimeters tall, the second person weighs 60 kilograms and is 165 centimeters tall, the third person weighs 80 kilograms and is 175 centimeters tall, and the fourth person weighs 90 kilograms and is 185 centimeters tall. Please use the metric system in all the calculations."
+ },
+ {
+  "id": "sharded-BFCL/parallel_156#question",
+  "en_bt": "You have been given a dataset in the form of a dataframe named \"data_random_forest\" and you want to train a Random Forest model on this data. You decided to experiment by changing the number of trees in the forest and the maximum depth of the trees separately, so that you can see what effect these parameters have on the model's performance.\n\nFirst you trained a model with 100 trees and a maximum depth of 10. Then you trained another model with 200 trees and a maximum depth of 20. After that you trained a third model with 300 trees and a maximum depth of 30. Finally you trained a fourth model with 400 trees and a maximum depth of 40.\n\nCan you run the 'random_forest.train' function four times with these different parameters and compare the performance of the four models?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_157#question",
+  "en_bt": "Can you compare the estimated prices of four different houses using the 'predict_house_price' function? The first house is in New York, with 3 bedrooms, 2 bathrooms and an area of 1500 square feet. The second house is in Los Angeles, with 4 bedrooms, 3 bathrooms and an area of 2000 square feet. The third house is in Chicago, with 2 bedrooms, 1 bathroom and an area of 1200 square feet. The fourth house is in Miami, with 3 bedrooms, 2 bathrooms and an area of 1800 square feet."
+ },
+ {
+  "id": "sharded-BFCL/parallel_163#question",
+  "en_bt": "In a basketball game, a player's probability of making a shot successfully is 60%. In a particular match the player takes 10 shots. What is the probability that exactly 6 shots are successful? Now consider a different situation, in which the player's success rate drops to 50% but the number of shots stays the same. In this situation, what is the probability that exactly 6 shots are successful? Finally, consider a third situation, in which the success rate stays at 50% but the number of shots increases to 15. In this third situation, what is the probability that exactly 6 shots are successful?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_165#question",
+  "en_bt": "Could you please perform a statistical t-test to see whether the means of two independent datasets are statistically different or not? The integers of the first dataset, Dataset A, are: 12, 15, 18, 20, 22, 25, 28, 30, 32, 35. The integers of the second dataset, Dataset B, are: 14, 17, 19, 21, 23, 26, 29, 31, 33, 36. Please do the test twice, once at the 0.05 significance level and once at the 0.01 significance level."
+ },
+ {
+  "id": "sharded-BFCL/parallel_168#question",
+  "en_bt": "Can you help me calculate the quarterly dividend per share for my company? We have just paid a total dividend of $5,000,000 and currently we have 2,000,000 outstanding shares. And I am also considering a situation in which we could increase the total payout to $6,000,000 while keeping the number of outstanding shares the same. In that case, what would the quarterly dividend per share be? And if we keep the total payout at $6,000,000 and also increase the number of outstanding shares to 2,500,000, then what would it be?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_169#question",
+  "en_bt": "Can you help me calculate the discounted cash flow of a bond? I have a bond with an annual coupon payment of $50, a duration of 5 years and a discount rate of 5%. In addition, the bond's face value is $1000. I want to know the discounted cash flow of this bond. Then I want to compare it with another bond, which has an annual coupon payment of $60, a duration of 7 years and a discount rate of 4%, and the same face value of $1000. Can you also calculate the discounted cash flow of this second bond?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_170#question",
+  "en_bt": "Can you help me calculate the compound interest on my savings? I initially invested $5000 as principal. The bank is giving an annual interest rate of 2.5% (0.025 in decimal). I plan to keep the money in the bank for 10 years. And the interest is compounded quarterly, that is, it is compounded 4 times a year. Can you calculate the compound interest for the first 2 years, then for the next 3 years, and finally for the remaining 5 years?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_171#question",
+  "en_bt": "Can you calculate the return on equity of two companies? The first company's net income is $1,000,000, shareholders' equity is $5,000,000, and they paid dividends of $200,000. The second company's net income is $2,000,000, shareholders' equity is $10,000,000, but they paid no dividends."
+ },
+ {
+  "id": "sharded-BFCL/parallel_172#question",
+  "en_bt": "Suppose you have two different investment opportunities. The first has a present value of $5000, an annual interest rate of 5%, and you plan to hold it for 10 years. The second has a present value of $7000, an annual interest rate of 4%, and you plan to hold it for 15 years. In both investments the interest is compounded annually. Can you use the finance.predict_future_value function to calculate the future value of the two investments?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_175#question",
+  "en_bt": "Could you please calculate the future value of my investments? I have invested $5000 in Apple Inc. (AAPL) and expect an annual return of 7% over the next 5 years. I have also invested $8000 in Microsoft Corporation (MSFT), where the expected annual return over the next 7 years is 6%. Finally, I have invested $10000 in Amazon.com, Inc. (AMZN), where I expect an annual return of 8% over the next 10 years."
+ },
+ {
+  "id": "sharded-BFCL/parallel_176#question",
+  "en_bt": "John invested $5000 in a mutual fund 5 years ago. Today the value of his investment has increased to $7000. He wants to compare it with another of his investments, in which he invested $8000 3 years ago and whose value is now $12000. Can you help John calculate the compound annual growth rate (CAGR) of both of these investments?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_182#question",
+  "en_bt": "John is planning to invest in a mutual fund. He is considering two scenarios. In the first scenario he will initially invest $5000, the annual rate of return is 7%, and he will not deposit any additional money. In the second scenario he will initially invest $3000, the annual rate of return is 6%, and he will regularly deposit an additional $200 every year. He wants to compare the future value of his investment after 10 years in the two scenarios. Can you help him calculate the future value of his investment in both scenarios?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_184#question",
+  "en_bt": "Can you help me find the roots of two different quadratic equations? The first equation is 3x^2 + 7x + 2 = 0, where 'a' is the coefficient of x^2 (3), 'b' is the coefficient of x (7), and 'c' is the constant term (2). The second equation is 5x^2 - 4x + 1 = 0, where 'a' is the coefficient of x^2 (5), 'b' is the coefficient of x (-4), and 'c' is the constant term (1)."
+ }
+]

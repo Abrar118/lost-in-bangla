@@ -1,0 +1,892 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_0#question",
+  "en": "Play songs from the artists Taylor Swift and Maroon 5, with a play time of 20 minutes and 15 minutes respectively, on Spotify.",
+  "bn": "Spotify-এ Taylor Swift এবং Maroon 5 শিল্পীদের গান বাজান, যথাক্রমে 20 মিনিট এবং 15 মিনিট সময় ধরে।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard1",
+  "en": "let's make a 35-minute Spotify playlist",
+  "bn": "চলো 35 মিনিটের একটা Spotify প্লেলিস্ট বানাই"
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard2",
+  "en": "Play songs from Taylor Swift",
+  "bn": "Taylor Swift-এর গান বাজান"
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard3",
+  "en": "Play songs from Maroon 5 next",
+  "bn": "এরপর Maroon 5-এর গান বাজান"
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard4",
+  "en": "Set the play time to 20 minutes for Taylor Swift",
+  "bn": "Taylor Swift-এর জন্য প্লে টাইম 20 মিনিট করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard5",
+  "en": "So the play time for Maroon 5 should be 15 minutes",
+  "bn": "তাহলে Maroon 5-এর প্লে টাইম হবে 15 মিনিট"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#question",
+  "en": "Calculate the induced electromagnetic force for a magnetic field of 5 Tesla, area of 2 square meters and change in time of 4 seconds, then repeat with a change in time of 10 seconds.",
+  "bn": "5 টেসলা চৌম্বকক্ষেত্র, 2 বর্গমিটার ক্ষেত্রফল এবং 4 সেকেন্ড সময়ের পরিবর্তনের জন্য আবিষ্ট তড়িৎচালক বল হিসাব করুন, তারপর সময়ের পরিবর্তন 10 সেকেন্ড ধরে আবার হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard1",
+  "en": "Calculate the induced electromagnetic force",
+  "bn": "আবিষ্ট তড়িৎচালক বল হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard2",
+  "en": "Use a magnetic field of 5 Tesla",
+  "bn": "5 টেসলা চৌম্বকক্ষেত্র ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard3",
+  "en": "Consider an area of 2 square meters",
+  "bn": "ক্ষেত্রফল ধরুন 2 বর্গমিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard4",
+  "en": "Work with a change in time of 4 seconds initially",
+  "bn": "শুরুতে সময়ের পরিবর্তন 4 সেকেন্ড ধরে কাজ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard5",
+  "en": "Repeat the calculation with a change in time of 10 seconds",
+  "bn": "সময়ের পরিবর্তন 10 সেকেন্ড ধরে হিসাবটি আবার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#question",
+  "en": "Calculate the resistance of a wire with a length of 5m and cross sectional area 0.01m² with resistivity of copper and aluminum",
+  "bn": "তামা ও অ্যালুমিনিয়ামের আপেক্ষিক রোধ ব্যবহার করে 5 মিটার দৈর্ঘ্য ও 0.01 বর্গমিটার প্রস্থচ্ছেদের ক্ষেত্রফলবিশিষ্ট একটি তারের রোধ হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard1",
+  "en": "Calculate the resistance of a wire",
+  "bn": "একটি তারের রোধ হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard2",
+  "en": "The wire has a length of 5 meters",
+  "bn": "তারটির দৈর্ঘ্য 5 মিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard3",
+  "en": "Its cross-sectional area is 0.01 square meters",
+  "bn": "এর প্রস্থচ্ছেদের ক্ষেত্রফল 0.01 বর্গমিটার"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard4",
+  "en": "Use the resistivity of copper for the calculation",
+  "bn": "হিসাবের জন্য তামার আপেক্ষিক রোধ ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard5",
+  "en": "And also calculate using the resistivity of aluminum",
+  "bn": "এবং অ্যালুমিনিয়ামের আপেক্ষিক রোধ ব্যবহার করেও হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#question",
+  "en": "Calculate the body mass index for a person who is 6 feet tall and weighs 80 kg, also for a person who is 5.6 feet and weighs 60 kg.",
+  "bn": "6 ফুট লম্বা এবং 80 কেজি ওজনের একজন ব্যক্তির বডি মাস ইনডেক্স হিসাব করুন, এবং 5.6 ফুট লম্বা ও 60 কেজি ওজনের আরেকজন ব্যক্তিরও।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard1",
+  "en": "Calculate the body mass index",
+  "bn": "বডি মাস ইনডেক্স হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard2",
+  "en": "The first person is 6 feet tall",
+  "bn": "প্রথম ব্যক্তি 6 ফুট লম্বা"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard3",
+  "en": "The first person weighs 80 kg",
+  "bn": "প্রথম ব্যক্তির ওজন 80 কেজি"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard4",
+  "en": "The second person is 5.6 feet tall",
+  "bn": "দ্বিতীয় ব্যক্তি 5.6 ফুট লম্বা"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard5",
+  "en": "The second person weighs 60 kg",
+  "bn": "দ্বিতীয় ব্যক্তির ওজন 60 কেজি"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#question",
+  "en": "Find the list of TV shows and their ratings on Netflix for 'Friends', and Hulu for 'The Office' and 'Stranger Things' and sort by its rating",
+  "bn": "Netflix-এ 'Friends'-এর এবং Hulu-তে 'The Office' ও 'Stranger Things'-এর টিভি শোর তালিকা ও তাদের রেটিং খুঁজে বের করুন এবং রেটিং অনুযায়ী সাজান"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard1",
+  "en": "Find the list of TV shows",
+  "bn": "টিভি শোর তালিকা খুঁজে বের করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard2",
+  "en": "Include their ratings as well",
+  "bn": "সেগুলোর রেটিংও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard3",
+  "en": "Look specifically for 'Friends' on Netflix",
+  "bn": "বিশেষভাবে Netflix-এ 'Friends' খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard4",
+  "en": "Also find 'The Office' on Hulu",
+  "bn": "Hulu-তে 'The Office'-ও খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard5",
+  "en": "Add 'Stranger Things' on Hulu to the list",
+  "bn": "তালিকায় Hulu-তে থাকা 'Stranger Things' যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard6",
+  "en": "Sort the shows by their ratings",
+  "bn": "শোগুলো রেটিং অনুযায়ী সাজান"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#question",
+  "en": "Fetch the population of New York City, NY,  and Los Angeles, CA from US Census Database, and also get the population data for Alaska state and USA",
+  "bn": "US Census Database থেকে New York City, NY এবং Los Angeles, CA-এর জনসংখ্যা আনুন, এবং Alaska রাজ্য ও যুক্তরাষ্ট্রের জনসংখ্যার তথ্যও নিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard1",
+  "en": "Fetch the population of New York City, NY",
+  "bn": "New York City, NY-এর জনসংখ্যা আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard2",
+  "en": "Also, get the population of Los Angeles, CA",
+  "bn": "এছাড়া Los Angeles, CA-এর জনসংখ্যাও নিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard3",
+  "en": "Retrieve the population data for Alaska state",
+  "bn": "Alaska রাজ্যের জনসংখ্যার তথ্য বের করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard4",
+  "en": "Include the population data for the entire USA as well",
+  "bn": "পুরো যুক্তরাষ্ট্রের জনসংখ্যার তথ্যও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard5",
+  "en": "Make sure the data is retrieved from the US Census Database and all in one response",
+  "bn": "নিশ্চিত করুন যে তথ্য US Census Database থেকে নেওয়া হয়েছে এবং সবকিছু একটি উত্তরেই আছে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#question",
+  "en": "Can you give me 95% confidence interval for a sample mean with standard deviation of 10, sample size of 50 and sample mean of 25? And can you do the same but for a sample size of 150 instead?",
+  "bn": "স্ট্যান্ডার্ড ডেভিয়েশন 10, নমুনার আকার 50 এবং নমুনার গড় 25 হলে একটি নমুনা গড়ের জন্য 95% কনফিডেন্স ইন্টারভাল কি দিতে পারবেন? আর নমুনার আকার 150 ধরে একই হিসাবটাও কি করে দেবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard1",
+  "en": "Calculate a 95% confidence interval for a sample mean",
+  "bn": "একটি নমুনা গড়ের জন্য 95% কনফিডেন্স ইন্টারভাল হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard2",
+  "en": "Use a standard deviation of 10 for the calculation",
+  "bn": "হিসাবের জন্য স্ট্যান্ডার্ড ডেভিয়েশন 10 ধরুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard3",
+  "en": "The sample mean is 25",
+  "bn": "নমুনার গড় 25"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard4",
+  "en": "The sample size is 50",
+  "bn": "নমুনার আকার 50"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard5",
+  "en": "Add the calculation for a sample size of 150 instead",
+  "bn": "এর বদলে নমুনার আকার 150 ধরে হিসাবটিও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#question",
+  "en": "Calculate the Present Value of an investment paying $1000 per year, with an interest rate of 5%, for 10, 20 and 30 years.",
+  "bn": "প্রতি বছর $1000 প্রদানকারী একটি বিনিয়োগের বর্তমান মূল্য হিসাব করুন, সুদের হার 5%, 10, 20 এবং 30 বছরের জন্য।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard1",
+  "en": "Calculate the Present Value of an investment",
+  "bn": "একটি বিনিয়োগের বর্তমান মূল্য হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard2",
+  "en": "The investment pays $1000 per year",
+  "bn": "বিনিয়োগটি প্রতি বছর $1000 প্রদান করে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard3",
+  "en": "The interest rate is 5%",
+  "bn": "সুদের হার 5%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard4",
+  "en": "Calculate it for a duration of 10 years",
+  "bn": "10 বছরের মেয়াদের জন্য হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard5",
+  "en": "Also, calculate it for 20 years",
+  "bn": "20 বছরের জন্যও হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard6",
+  "en": "Finally, calculate it for 30 years",
+  "bn": "সবশেষে 30 বছরের জন্য হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard7",
+  "en": "return all these scenarios in one dashboard",
+  "bn": "এই সব পরিস্থিতি একটি ড্যাশবোর্ডে একসাথে দেখান"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#question",
+  "en": "Get the latest closing prices and volumes for Apple Inc., Google LLC., and Microsoft Corporation in the New York Stock Exchange",
+  "bn": "New York Stock Exchange-এ Apple Inc., Google LLC. এবং Microsoft Corporation-এর সর্বশেষ ক্লোজিং দাম এবং লেনদেনের পরিমাণ আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard1",
+  "en": "Get the latest closing prices",
+  "bn": "সর্বশেষ ক্লোজিং দাম আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard2",
+  "en": "Also include the latest volumes",
+  "bn": "সর্বশেষ লেনদেনের পরিমাণও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard3",
+  "en": "Provide data for Apple Inc.",
+  "bn": "Apple Inc.-এর তথ্য দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard4",
+  "en": "Include Google LLC. as well",
+  "bn": "Google LLC.-ও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard5",
+  "en": "Don't forget Microsoft Corporation",
+  "bn": "Microsoft Corporation-কে ভুলবেন না"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard6",
+  "en": "Make sure this is for the New York Stock Exchange",
+  "bn": "নিশ্চিত করুন এটি New York Stock Exchange-এর জন্য"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#question",
+  "en": "Calculate the Future Value of an investment of $1000 with an annual interest rate of 5% for 1,5 and 10 years.",
+  "bn": "বছরে 5% সুদের হারে $1000 বিনিয়োগের ভবিষ্যৎ মূল্য 1, 5 এবং 10 বছরের জন্য হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard1",
+  "en": "Calculate the Future Value of an investment",
+  "bn": "একটি বিনিয়োগের ভবিষ্যৎ মূল্য হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard2",
+  "en": "The investment amount is $1000",
+  "bn": "বিনিয়োগের পরিমাণ $1000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard3",
+  "en": "Use an annual interest rate of 5%",
+  "bn": "বার্ষিক সুদের হার 5% ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard4",
+  "en": "Calculate it for a duration of 1 year",
+  "bn": "1 বছরের মেয়াদের জন্য হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard5",
+  "en": "Additionally, calculate it for a duration of 5 years",
+  "bn": "এছাড়া 5 বছরের মেয়াদের জন্যও হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard6",
+  "en": "Also calculate it for a duration of 10 years",
+  "bn": "10 বছরের মেয়াদের জন্যও হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#question",
+  "en": "Can you check my loan eligibility for a home loan of amount $500,000 from HSBC with annual income $100,000 and for Wells Fargo for a amount of $700,000 with annual income of $120,000?",
+  "bn": "HSBC থেকে $500,000 পরিমাণ হোম লোনের জন্য, বার্ষিক আয় $100,000 ধরে, এবং Wells Fargo থেকে $700,000 পরিমাণের জন্য, বার্ষিক আয় $120,000 ধরে, আমার লোনের যোগ্যতা কি যাচাই করে দেবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard1",
+  "en": "Check my loan eligibility at 2 banks",
+  "bn": "2টি ব্যাংকে আমার লোনের যোগ্যতা যাচাই করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard2",
+  "en": "the first bank is HSBC",
+  "bn": "প্রথম ব্যাংকটি হলো HSBC"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard3",
+  "en": "Check eligibility for the first home loan of $500,000",
+  "bn": "$500,000-এর প্রথম হোম লোনের জন্য যোগ্যতা যাচাই করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard4",
+  "en": "Use an annual income of $100,000 for the first calculation",
+  "bn": "প্রথম হিসাবের জন্য বার্ষিক আয় $100,000 ধরুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard5",
+  "en": "Also check for Wells Fargo with a loan of $700,000",
+  "bn": "$700,000 লোনের জন্য Wells Fargo-তেও যাচাই করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard6",
+  "en": "For Wells Fargo, use an annual income of $120,000",
+  "bn": "Wells Fargo-র ক্ষেত্রে বার্ষিক আয় $120,000 ধরুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#question",
+  "en": "Please calculate the amount of alimony the payor spouse would have to pay to the recipient spouse in California for the next 10 years and 20 years if the payor spouse's monthly gross income is $10,000 and the recipient spouse's monthly gross income is $3,000.",
+  "bn": "অনুগ্রহ করে California-তে প্রদানকারী স্বামী/স্ত্রীর মাসিক মোট আয় $10,000 এবং প্রাপক স্বামী/স্ত্রীর মাসিক মোট আয় $3,000 হলে, আগামী 10 বছর ও 20 বছরের জন্য প্রদানকারী স্বামী/স্ত্রীকে প্রাপক স্বামী/স্ত্রীর জন্য কত খোরপোশ দিতে হবে তা হিসাব করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard1",
+  "en": "Calculate alimony amounts",
+  "bn": "খোরপোশের পরিমাণ হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard2",
+  "en": "Consider that this is for California state",
+  "bn": "ধরুন এটি California রাজ্যের জন্য"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard3",
+  "en": "The payor spouse has a monthly gross income of $10,000",
+  "bn": "প্রদানকারী স্বামী/স্ত্রীর মাসিক মোট আয় $10,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard4",
+  "en": "The recipient spouse has a monthly gross income of $3,000",
+  "bn": "প্রাপক স্বামী/স্ত্রীর মাসিক মোট আয় $3,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard5",
+  "en": "Calculate for two scenarios: the next 10 years and the next 20 years",
+  "bn": "দুটি পরিস্থিতির জন্য হিসাব করুন: আগামী 10 বছর এবং আগামী 20 বছর"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard6",
+  "en": "Determine the amount the payor spouse would pay",
+  "bn": "প্রদানকারী স্বামী/স্ত্রী কত পরিমাণ দেবেন তা নির্ণয় করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard7",
+  "en": "return all these together side-by-side",
+  "bn": "এই সবকিছু একসাথে পাশাপাশি দেখান"
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#question",
+  "en": "List all cases against a company named 'Dara Inc' filed in 2019, Also list cases filed in the year 2018 against the same company.",
+  "bn": "2019 সালে দায়ের করা 'Dara Inc' নামের একটি কোম্পানির বিরুদ্ধে সব মামলার তালিকা দিন, এবং একই কোম্পানির বিরুদ্ধে 2018 সালে দায়ের করা মামলাগুলোও তালিকাভুক্ত করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard1",
+  "en": "List all cases against a company named 'Dara Inc'",
+  "bn": "'Dara Inc' নামের একটি কোম্পানির বিরুদ্ধে সব মামলার তালিকা দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard2",
+  "en": "Filter the cases to include only those filed in 2019",
+  "bn": "মামলাগুলো ফিল্টার করে শুধু 2019 সালে দায়ের করাগুলো রাখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard3",
+  "en": "Additionally, include cases filed in 2018",
+  "bn": "এছাড়া 2018 সালে দায়ের করা মামলাগুলোও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard4",
+  "en": "Make sure the company is still 'Dara Inc' for 2018 cases",
+  "bn": "নিশ্চিত করুন 2018 সালের মামলাগুলোর ক্ষেত্রেও কোম্পানি 'Dara Inc'-ই আছে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard5",
+  "en": "return everything that matches together",
+  "bn": "যা যা মিলে যায় সব একসাথে ফেরত দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#question",
+  "en": "Find a nature reserve around Berkeley within 10 kilometers that has picnic tables and public restrooms, as well as one around Tokyo within 5 kilometers that has playgrounds and biking trails.",
+  "bn": "Berkeley-র আশেপাশে 10 কিলোমিটারের মধ্যে পিকনিক টেবিল ও পাবলিক টয়লেট আছে এমন একটি প্রকৃতি সংরক্ষণ এলাকা খুঁজে দিন, এবং Tokyo-র আশেপাশে 5 কিলোমিটারের মধ্যে খেলার মাঠ ও বাইকিং ট্রেইল আছে এমন একটিও।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard1",
+  "en": "Find a nature reserve around Berkeley",
+  "bn": "Berkeley-র আশেপাশে একটি প্রকৃতি সংরক্ষণ এলাকা খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard2",
+  "en": "Make sure the reserve is within 10 kilometers",
+  "bn": "নিশ্চিত করুন সংরক্ষণ এলাকাটি 10 কিলোমিটারের মধ্যে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard3",
+  "en": "Look for a reserve that has picnic tables available",
+  "bn": "যেখানে picnic tables পাওয়া যায় এমন সংরক্ষণ এলাকা খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard4",
+  "en": "Ensure the reserve has public restrooms",
+  "bn": "নিশ্চিত করুন সংরক্ষণ এলাকাটিতে public restrooms আছে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard5",
+  "en": "Also find one around Tokyo within 5 kilometers",
+  "bn": "Tokyo-র আশেপাশে 5 কিলোমিটারের মধ্যেও একটি খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard6",
+  "en": "The reserve near Tokyo should have playgrounds and biking trails",
+  "bn": "Tokyo-র কাছের সংরক্ষণ এলাকাটিতে playgrounds ও biking trails থাকতে হবে"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#question",
+  "en": "Book a flight from San Francisco to Tokyo on May 3rd 2022 and another flight from Tokyo to Sydney on May 18th 2022.",
+  "bn": "San Francisco থেকে Tokyo-তে 3 মে 2022 তারিখে একটি ফ্লাইট এবং Tokyo থেকে Sydney-তে 18 মে 2022 তারিখে আরেকটি ফ্লাইট বুক করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard1",
+  "en": "Book a flight from San Francisco to Tokyo",
+  "bn": "San Francisco থেকে Tokyo-তে একটি ফ্লাইট বুক করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard2",
+  "en": "Set the departure date to May 3rd, 2022 for this flight",
+  "bn": "এই ফ্লাইটের যাত্রার তারিখ 3 মে, 2022 করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard3",
+  "en": "Add another flight from Tokyo to Sydney",
+  "bn": "Tokyo থেকে Sydney-তে আরেকটি ফ্লাইট যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard4",
+  "en": "Set the departure date to May 18th, 2022 for the second flight",
+  "bn": "দ্বিতীয় ফ্লাইটের যাত্রার তারিখ 18 মে, 2022 করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#question",
+  "en": "Find out who was the president of United States in 1980 and 2016, and the vice president in 1975 and 2011.",
+  "bn": "1980 এবং 2016 সালে যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন, আর 1975 এবং 2011 সালে ভাইস প্রেসিডেন্ট কে ছিলেন তা জানান।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard1",
+  "en": "Who was the president of the United States in 1980?",
+  "bn": "1980 সালে যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard2",
+  "en": "What about the president of the United States in 2016?",
+  "bn": "আর 2016 সালে যুক্তরাষ্ট্রের প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard3",
+  "en": "Who was the vice president in 1975?",
+  "bn": "1975 সালে ভাইস প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard4",
+  "en": "And who was the vice president in 2011?",
+  "bn": "আর 2011 সালে ভাইস প্রেসিডেন্ট কে ছিলেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard5",
+  "en": "return all these together",
+  "bn": "এই সবকিছু একসাথে ফেরত দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#question",
+  "en": "Fetch the details of the ancient empires Persian Empire and Mauryan Empire with their religious history and influences.",
+  "bn": "পারস্য সাম্রাজ্য এবং মৌর্য সাম্রাজ্য এই প্রাচীন সাম্রাজ্যগুলোর ধর্মীয় ইতিহাস ও প্রভাবসহ বিস্তারিত তথ্য আনুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard1",
+  "en": "Fetch the details of the ancient empires",
+  "bn": "প্রাচীন সাম্রাজ্যগুলোর বিস্তারিত তথ্য আনুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard2",
+  "en": "Include information about the Persian Empire",
+  "bn": "পারস্য সাম্রাজ্য সম্পর্কে তথ্য যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard3",
+  "en": "Include information about the Mauryan Empire",
+  "bn": "মৌর্য সাম্রাজ্য সম্পর্কে তথ্য যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard4",
+  "en": "Include their religious history as well",
+  "bn": "তাদের ধর্মীয় ইতিহাসও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard5",
+  "en": "Consider their influences if available",
+  "bn": "থাকলে তাদের প্রভাবগুলোও বিবেচনা করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#question",
+  "en": "Find opening hours and ticket prices for adults and children for the National Museum in Washington D.C. and the Louvre Museum in Paris.",
+  "bn": "Washington D.C.-র জাতীয় জাদুঘর এবং Paris-এর লুভর জাদুঘরের খোলার সময় এবং প্রাপ্তবয়স্ক ও শিশুদের টিকিটের দাম খুঁজে দিন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard1",
+  "en": "What are the opening hours?",
+  "bn": "opening hours কী?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard2",
+  "en": "Specifically for the National Museum in Washington D.C.",
+  "bn": "বিশেষ করে Washington D.C.-র জাতীয় জাদুঘরের জন্য"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard3",
+  "en": "Additionally, check for the Louvre Museum in Paris",
+  "bn": "এছাড়া Paris-এর লুভর জাদুঘরের জন্যও দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard4",
+  "en": "Also find ticket prices for adults",
+  "bn": "প্রাপ্তবয়স্কদের টিকিটের দামও খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard5",
+  "en": "Include ticket prices for children",
+  "bn": "শিশুদের টিকিটের দামও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#question",
+  "en": "Get me the price and stock availability for a Yamaha P125 piano in Berlin and Madrid's music stores.",
+  "bn": "Berlin এবং Madrid-এর মিউজিক স্টোরগুলোতে Yamaha P125 পিয়ানোর দাম ও স্টকে আছে কিনা জানান।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard1",
+  "en": "Find a Yamaha P125 piano",
+  "bn": "একটি Yamaha P125 piano খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard2",
+  "en": "Check the price of the piano",
+  "bn": "পিয়ানোটির দাম দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard3",
+  "en": "Look for stock availability of the piano",
+  "bn": "পিয়ানোটি স্টকে আছে কিনা দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard4",
+  "en": "Search in music stores in Berlin",
+  "bn": "Berlin-এর মিউজিক স্টোরগুলোতে খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard5",
+  "en": "And also search in music stores in Madrid",
+  "bn": "এবং Madrid-এর মিউজিক স্টোরগুলোতেও খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#question",
+  "en": "Can you find me any upcoming rock and jazz concerts for the next month in San Francisco, California and New York, New York?",
+  "bn": "San Francisco, California এবং New York, New York-এ আগামী মাসে অনুষ্ঠিত হবে এমন রক ও জ্যাজ কনসার্ট খুঁজে দিতে পারবেন?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard1",
+  "en": "Find upcoming rock concerts",
+  "bn": "আসন্ন রক কনসার্ট খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard2",
+  "en": "Include jazz concerts as well.",
+  "bn": "জ্যাজ কনসার্টও যোগ করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard3",
+  "en": "Search for events happening in the next month.",
+  "bn": "আগামী মাসে অনুষ্ঠিত ইভেন্ট খুঁজুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard4",
+  "en": "Look for events in San Francisco, California.",
+  "bn": "San Francisco, California-তে ইভেন্ট খুঁজুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard5",
+  "en": "Also check for events in New York, New York.",
+  "bn": "New York, New York-এও ইভেন্ট দেখুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#question",
+  "en": "Find me all the classical concerts near Berlin and Paris happening next Friday, and I am interested only in those with available parking.",
+  "bn": "আগামী শুক্রবার Berlin ও Paris-এর কাছাকাছি অনুষ্ঠিত সব ক্লাসিক্যাল কনসার্ট খুঁজে দিন, আর আমি শুধু যেগুলোতে পার্কিং সুবিধা আছে সেগুলোতেই আগ্রহী।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard1",
+  "en": "Find all the classical concerts",
+  "bn": "সব ক্লাসিক্যাল কনসার্ট খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard2",
+  "en": "Show only concerts happening next Friday",
+  "bn": "শুধু আগামী শুক্রবার অনুষ্ঠিত কনসার্ট দেখান"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard3",
+  "en": "Focus on concerts near Berlin",
+  "bn": "Berlin-এর কাছাকাছি কনসার্টের ওপর মনোযোগ দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard4",
+  "en": "Also check for concerts near Paris",
+  "bn": "Paris-এর কাছাকাছি কনসার্টও দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard5",
+  "en": "Include only concerts that have available parking",
+  "bn": "শুধু parking সুবিধা আছে এমন কনসার্ট রাখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard6",
+  "en": "return all the results jointly",
+  "bn": "সব ফলাফল একসাথে ফেরত দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#question",
+  "en": "Find the winning percentage of Lakers and Bulls in NBA seasons 2018 and 2020.",
+  "bn": "NBA-র 2018 এবং 2020 সিজনে Lakers ও Bulls-এর জয়ের শতকরা হার খুঁজে বের করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard1",
+  "en": "Find the winning percentage of the Lakers",
+  "bn": "Lakers-এর জয়ের শতকরা হার খুঁজে বের করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard2",
+  "en": "Also find the winning percentage of the Bulls",
+  "bn": "Bulls-এর জয়ের শতকরা হারও খুঁজুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard3",
+  "en": "Focus on the NBA season 2018",
+  "bn": "NBA-র 2018 সিজনের ওপর মনোযোগ দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard4",
+  "en": "Include results from the NBA season 2020 as well",
+  "bn": "NBA-র 2020 সিজনের ফলাফলও যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#question",
+  "en": "Check if the player with id 3142 in team RocketLeague has achieved top scorer status in seasons 2017, 2018 and 2019.",
+  "bn": "RocketLeague টিমের আইডি 3142 যুক্ত খেলোয়াড়টি 2017, 2018 এবং 2019 সিজনে শীর্ষ স্কোরারের মর্যাদা অর্জন করেছেন কিনা যাচাই করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard1",
+  "en": "Check details for the player with id 3142",
+  "bn": "আইডি 3142 যুক্ত খেলোয়াড়ের বিবরণ দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard2",
+  "en": "Specify that the player is in team RocketLeague",
+  "bn": "উল্লেখ করুন যে খেলোয়াড়টি RocketLeague টিমে আছেন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard3",
+  "en": "Check if the player has achieved top scorer status",
+  "bn": "খেলোয়াড়টি শীর্ষ স্কোরারের মর্যাদা অর্জন করেছেন কিনা দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard4",
+  "en": "Include top scorer status for season 2017",
+  "bn": "2017 সিজনের শীর্ষ স্কোরারের মর্যাদা অন্তর্ভুক্ত করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard5",
+  "en": "Include top scorer status for season 2018",
+  "bn": "2018 সিজনের শীর্ষ স্কোরারের মর্যাদা অন্তর্ভুক্ত করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard6",
+  "en": "Include top scorer status for season 2019",
+  "bn": "2019 সিজনের শীর্ষ স্কোরারের মর্যাদা অন্তর্ভুক্ত করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#question",
+  "en": "Tell me a cooking recipe for 'Lasagne Bolognese' for serving 4 people and another one for 'Caesar Salad' for serving 2 people",
+  "bn": "4 জনের জন্য 'Lasagne Bolognese'-এর একটি রান্নার রেসিপি এবং 2 জনের জন্য 'Caesar Salad'-এর আরেকটি রেসিপি বলুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard1",
+  "en": "Give me a recipe for Lasagne Bolognese",
+  "bn": "Lasagne Bolognese-এর একটি রেসিপি দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard2",
+  "en": "Make it for 4 people",
+  "bn": "এটা 4 জনের জন্য করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard3",
+  "en": "Also, provide a recipe for Caesar Salad",
+  "bn": "এছাড়া Caesar Salad-এর একটি রেসিপিও দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard4",
+  "en": "Make the Caesar Salad recipe for 2 people",
+  "bn": "Caesar Salad-এর রেসিপিটি 2 জনের জন্য করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#question",
+  "en": "I want to order a large pepperoni pizza and a chicken Caesar salad from Whole Foods at the downtown location and then another order of the same items from the uptown location.",
+  "bn": "আমি Whole Foods-এর downtown এলাকা থেকে একটি বড় pepperoni পিজা এবং একটি চিকেন Caesar সালাদ অর্ডার করতে চাই, এবং তারপর uptown এলাকা থেকে একই আইটেমগুলোর আরেকটি অর্ডার।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard1",
+  "en": "Order a large pepperoni pizza",
+  "bn": "একটি বড় pepperoni পিজা অর্ডার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard2",
+  "en": "Add a chicken Caesar salad to the order",
+  "bn": "অর্ডারে একটি চিকেন Caesar সালাদ যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard3",
+  "en": "Place this order from Whole Foods at the downtown location",
+  "bn": "এই অর্ডারটি Whole Foods-এর downtown এলাকা থেকে দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard4",
+  "en": "Add another order of the same items",
+  "bn": "একই আইটেমগুলোর আরেকটি অর্ডার যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard5",
+  "en": "Place the second order from the uptown location",
+  "bn": "দ্বিতীয় অর্ডারটি uptown এলাকা থেকে দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#question",
+  "en": "Check the hotel room availability for 'Queens Hotel' in Berlin, Germany from March 10, 2022 to March 20, 2022 and for 'Royal Hotel' in Paris, France from April 5, 2022 to April 15, 2022.",
+  "bn": "Berlin, Germany-তে 'Queens Hotel'-এ 10 মার্চ, 2022 থেকে 20 মার্চ, 2022 পর্যন্ত এবং Paris, France-এ 'Royal Hotel'-এ 5 এপ্রিল, 2022 থেকে 15 এপ্রিল, 2022 পর্যন্ত হোটেল রুম খালি আছে কিনা যাচাই করুন।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard1",
+  "en": "Check hotel room availability",
+  "bn": "হোটেল রুম খালি আছে কিনা যাচাই করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard2",
+  "en": "Start by checking at 'Queens Hotel' in Berlin, Germany",
+  "bn": "শুরুতে Berlin, Germany-তে 'Queens Hotel'-এ যাচাই করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard3",
+  "en": "Check for availability from March 10, 2022 to March 20, 2022 at Queens Hotel",
+  "bn": "Queens Hotel-এ 10 মার্চ, 2022 থেকে 20 মার্চ, 2022 পর্যন্ত খালি আছে কিনা দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard4",
+  "en": "Also add a check for 'Royal Hotel' in Paris, France",
+  "bn": "Paris, France-এ 'Royal Hotel'-এর জন্যও যাচাই যোগ করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard5",
+  "en": "Check for availability from April 5, 2022 to April 15, 2022 at Royal Hotel",
+  "bn": "Royal Hotel-এ 5 এপ্রিল, 2022 থেকে 15 এপ্রিল, 2022 পর্যন্ত খালি আছে কিনা দেখুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#question",
+  "en": "\"Can you calculate the Euclidean norm, or the length of the vector from the origin to the point (3, 4) using the math.hypot function, and then calculate the Euclidean norm from the origin to the point (6, 8) using the same function? Also, can you calculate the Euclidean norm from the origin to the point (9, 12, 15) using the math.hypot function?\"",
+  "bn": "তুমি কি math.hypot ফাংশন ব্যবহার করে মূলবিন্দু থেকে (3, 4) বিন্দু পর্যন্ত ভেক্টরের ইউক্লিডীয় নর্ম, অর্থাৎ দৈর্ঘ্য, হিসাব করে দিতে পারবে? তারপর একই ফাংশন ব্যবহার করে মূলবিন্দু থেকে (6, 8) বিন্দু পর্যন্ত ইউক্লিডীয় নর্মও হিসাব করো। আর math.hypot ফাংশন দিয়ে মূলবিন্দু থেকে (9, 12, 15) বিন্দু পর্যন্ত ইউক্লিডীয় নর্মও কি হিসাব করে দিতে পারবে?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard1",
+  "en": "Calculate the Euclidean norm",
+  "bn": "ইউক্লিডীয় নর্ম হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard2",
+  "en": "Find the length of the vector from the origin to the point (3, 4)",
+  "bn": "মূলবিন্দু থেকে বিন্দু (3, 4) পর্যন্ত ভেক্টরের দৈর্ঘ্য বের করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard3",
+  "en": "Use the math.hypot function to perform the calculation",
+  "bn": "হিসাবের জন্য math.hypot ফাংশন ব্যবহার করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard4",
+  "en": "Next, also calculate the Euclidean norm for the point (6, 8)",
+  "bn": "এরপর (6, 8) বিন্দুর জন্যও ইউক্লিডীয় নর্ম হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard5",
+  "en": "Finally, calculate the Euclidean norm for the point (9, 12, 15)",
+  "bn": "সবশেষে (9, 12, 15) বিন্দুর জন্য ইউক্লিডীয় নর্ম হিসাব করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard6",
+  "en": "return all the calculations at once",
+  "bn": "সব হিসাব একবারে ফেরত দিন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#question",
+  "en": "\"Can you help me find the roots of two quadratic equations? The first equation is 3x^2 + 4x + 2 = 0, where 'a' is the coefficient of x^2, 'b' is the coefficient of x, and 'c' is the constant term. The second equation is 5x^2 - 7x + 3 = 0, where 'a' is the coefficient of x^2, 'b' is the coefficient of x, and 'c' is the constant term.\"",
+  "bn": "তুমি কি আমাকে দুটি দ্বিঘাত সমীকরণের মূল বের করে দিতে পারবে? প্রথম সমীকরণটি 3x^2 + 4x + 2 = 0, যেখানে 'a' হলো x^2-এর সহগ, 'b' হলো x-এর সহগ, আর 'c' হলো ধ্রুবক পদ। দ্বিতীয় সমীকরণটি 5x^2 - 7x + 3 = 0, যেখানে 'a' হলো x^2-এর সহগ, 'b' হলো x-এর সহগ, আর 'c' হলো ধ্রুবক পদ।"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard1",
+  "en": "Find the roots of two quadratic equations",
+  "bn": "দুটি দ্বিঘাত সমীকরণের মূল বের করুন"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard2",
+  "en": "The first equation is 3x^2 + 4x + 2 = 0",
+  "bn": "প্রথম সমীকরণটি হলো 3x^2 + 4x + 2 = 0"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard3",
+  "en": "The second equation is 5x^2 - 7x + 3 = 0",
+  "bn": "দ্বিতীয় সমীকরণটি হলো 5x^2 - 7x + 3 = 0"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard4",
+  "en": "'a' is the coefficient of x^2 in these equations",
+  "bn": "এই সমীকরণগুলোতে 'a' হলো x^2-এর সহগ"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard5",
+  "en": "'b' is the coefficient of x in these equations",
+  "bn": "এই সমীকরণগুলোতে 'b' হলো x-এর সহগ"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard6",
+  "en": "'c' is the constant term in these equations",
+  "bn": "এই সমীকরণগুলোতে 'c' হলো ধ্রুবক পদ"
+ }
+]

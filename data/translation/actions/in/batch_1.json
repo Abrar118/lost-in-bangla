@@ -1,0 +1,1111 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_0#question",
+  "en": "Play songs from the artists Taylor Swift and Maroon 5, with a play time of 20 minutes and 15 minutes respectively, on Spotify.",
+  "keep": [
+   "Maroon 5",
+   "Taylor Swift"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard1",
+  "en": "let's make a 35-minute Spotify playlist",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard2",
+  "en": "Play songs from Taylor Swift",
+  "keep": [
+   "Taylor Swift"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard3",
+  "en": "Play songs from Maroon 5 next",
+  "keep": [
+   "Maroon 5"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard4",
+  "en": "Set the play time to 20 minutes for Taylor Swift",
+  "keep": [
+   "Taylor Swift"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard5",
+  "en": "So the play time for Maroon 5 should be 15 minutes",
+  "keep": [
+   "Maroon 5"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#question",
+  "en": "Calculate the induced electromagnetic force for a magnetic field of 5 Tesla, area of 2 square meters and change in time of 4 seconds, then repeat with a change in time of 10 seconds.",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard1",
+  "en": "Calculate the induced electromagnetic force",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard2",
+  "en": "Use a magnetic field of 5 Tesla",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard3",
+  "en": "Consider an area of 2 square meters",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard4",
+  "en": "Work with a change in time of 4 seconds initially",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard5",
+  "en": "Repeat the calculation with a change in time of 10 seconds",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#question",
+  "en": "Calculate the resistance of a wire with a length of 5m and cross sectional area 0.01m² with resistivity of copper and aluminum",
+  "keep": [
+   "aluminum",
+   "copper"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard1",
+  "en": "Calculate the resistance of a wire",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard2",
+  "en": "The wire has a length of 5 meters",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard3",
+  "en": "Its cross-sectional area is 0.01 square meters",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard4",
+  "en": "Use the resistivity of copper for the calculation",
+  "keep": [
+   "copper"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard5",
+  "en": "And also calculate using the resistivity of aluminum",
+  "keep": [
+   "aluminum"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#question",
+  "en": "Calculate the body mass index for a person who is 6 feet tall and weighs 80 kg, also for a person who is 5.6 feet and weighs 60 kg.",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard1",
+  "en": "Calculate the body mass index",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard2",
+  "en": "The first person is 6 feet tall",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard3",
+  "en": "The first person weighs 80 kg",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard4",
+  "en": "The second person is 5.6 feet tall",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard5",
+  "en": "The second person weighs 60 kg",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#question",
+  "en": "Find the list of TV shows and their ratings on Netflix for 'Friends', and Hulu for 'The Office' and 'Stranger Things' and sort by its rating",
+  "keep": [
+   "'Friends'",
+   "'Stranger Things'",
+   "'The Office'",
+   "Hulu",
+   "Netflix"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard1",
+  "en": "Find the list of TV shows",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard2",
+  "en": "Include their ratings as well",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard3",
+  "en": "Look specifically for 'Friends' on Netflix",
+  "keep": [
+   "'Friends'",
+   "Netflix"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard4",
+  "en": "Also find 'The Office' on Hulu",
+  "keep": [
+   "'The Office'",
+   "Hulu"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard5",
+  "en": "Add 'Stranger Things' on Hulu to the list",
+  "keep": [
+   "'Stranger Things'",
+   "Hulu"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard6",
+  "en": "Sort the shows by their ratings",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#question",
+  "en": "Fetch the population of New York City, NY,  and Los Angeles, CA from US Census Database, and also get the population data for Alaska state and USA",
+  "keep": [
+   "Alaska",
+   "Los Angeles, CA",
+   "New York City, NY",
+   "USA",
+   "state"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard1",
+  "en": "Fetch the population of New York City, NY",
+  "keep": [
+   "New York City, NY"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard2",
+  "en": "Also, get the population of Los Angeles, CA",
+  "keep": [
+   "Los Angeles, CA"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard3",
+  "en": "Retrieve the population data for Alaska state",
+  "keep": [
+   "Alaska",
+   "state"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard4",
+  "en": "Include the population data for the entire USA as well",
+  "keep": [
+   "USA"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard5",
+  "en": "Make sure the data is retrieved from the US Census Database and all in one response",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#question",
+  "en": "Can you give me 95% confidence interval for a sample mean with standard deviation of 10, sample size of 50 and sample mean of 25? And can you do the same but for a sample size of 150 instead?",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard1",
+  "en": "Calculate a 95% confidence interval for a sample mean",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard2",
+  "en": "Use a standard deviation of 10 for the calculation",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard3",
+  "en": "The sample mean is 25",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard4",
+  "en": "The sample size is 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard5",
+  "en": "Add the calculation for a sample size of 150 instead",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#question",
+  "en": "Calculate the Present Value of an investment paying $1000 per year, with an interest rate of 5%, for 10, 20 and 30 years.",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard1",
+  "en": "Calculate the Present Value of an investment",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard2",
+  "en": "The investment pays $1000 per year",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard3",
+  "en": "The interest rate is 5%",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard4",
+  "en": "Calculate it for a duration of 10 years",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard5",
+  "en": "Also, calculate it for 20 years",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard6",
+  "en": "Finally, calculate it for 30 years",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard7",
+  "en": "return all these scenarios in one dashboard",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#question",
+  "en": "Get the latest closing prices and volumes for Apple Inc., Google LLC., and Microsoft Corporation in the New York Stock Exchange",
+  "keep": [
+   "price",
+   "volume"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard1",
+  "en": "Get the latest closing prices",
+  "keep": [
+   "price"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard2",
+  "en": "Also include the latest volumes",
+  "keep": [
+   "volume"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard3",
+  "en": "Provide data for Apple Inc.",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard4",
+  "en": "Include Google LLC. as well",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard5",
+  "en": "Don't forget Microsoft Corporation",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard6",
+  "en": "Make sure this is for the New York Stock Exchange",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#question",
+  "en": "Calculate the Future Value of an investment of $1000 with an annual interest rate of 5% for 1,5 and 10 years.",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard1",
+  "en": "Calculate the Future Value of an investment",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard2",
+  "en": "The investment amount is $1000",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard3",
+  "en": "Use an annual interest rate of 5%",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard4",
+  "en": "Calculate it for a duration of 1 year",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard5",
+  "en": "Additionally, calculate it for a duration of 5 years",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard6",
+  "en": "Also calculate it for a duration of 10 years",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#question",
+  "en": "Can you check my loan eligibility for a home loan of amount $500,000 from HSBC with annual income $100,000 and for Wells Fargo for a amount of $700,000 with annual income of $120,000?",
+  "keep": [
+   "HSBC",
+   "Wells Fargo"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard1",
+  "en": "Check my loan eligibility at 2 banks",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard2",
+  "en": "the first bank is HSBC",
+  "keep": [
+   "HSBC"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard3",
+  "en": "Check eligibility for the first home loan of $500,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard4",
+  "en": "Use an annual income of $100,000 for the first calculation",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard5",
+  "en": "Also check for Wells Fargo with a loan of $700,000",
+  "keep": [
+   "Wells Fargo"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard6",
+  "en": "For Wells Fargo, use an annual income of $120,000",
+  "keep": [
+   "Wells Fargo"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#question",
+  "en": "Please calculate the amount of alimony the payor spouse would have to pay to the recipient spouse in California for the next 10 years and 20 years if the payor spouse's monthly gross income is $10,000 and the recipient spouse's monthly gross income is $3,000.",
+  "keep": [
+   "'s monthly gross income is $10,000 and the recipient spouse'"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard1",
+  "en": "Calculate alimony amounts",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard2",
+  "en": "Consider that this is for California state",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard3",
+  "en": "The payor spouse has a monthly gross income of $10,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard4",
+  "en": "The recipient spouse has a monthly gross income of $3,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard5",
+  "en": "Calculate for two scenarios: the next 10 years and the next 20 years",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard6",
+  "en": "Determine the amount the payor spouse would pay",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard7",
+  "en": "return all these together side-by-side",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#question",
+  "en": "List all cases against a company named 'Dara Inc' filed in 2019, Also list cases filed in the year 2018 against the same company.",
+  "keep": [
+   "'Dara Inc'"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard1",
+  "en": "List all cases against a company named 'Dara Inc'",
+  "keep": [
+   "'Dara Inc'"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard2",
+  "en": "Filter the cases to include only those filed in 2019",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard3",
+  "en": "Additionally, include cases filed in 2018",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard4",
+  "en": "Make sure the company is still 'Dara Inc' for 2018 cases",
+  "keep": [
+   "'Dara Inc'"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard5",
+  "en": "return everything that matches together",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#question",
+  "en": "Find a nature reserve around Berkeley within 10 kilometers that has picnic tables and public restrooms, as well as one around Tokyo within 5 kilometers that has playgrounds and biking trails.",
+  "keep": [
+   "Berkeley",
+   "Tokyo"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard1",
+  "en": "Find a nature reserve around Berkeley",
+  "keep": [
+   "Berkeley"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard2",
+  "en": "Make sure the reserve is within 10 kilometers",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard3",
+  "en": "Look for a reserve that has picnic tables available",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard4",
+  "en": "Ensure the reserve has public restrooms",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard5",
+  "en": "Also find one around Tokyo within 5 kilometers",
+  "keep": [
+   "Tokyo"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard6",
+  "en": "The reserve near Tokyo should have playgrounds and biking trails",
+  "keep": [
+   "Tokyo"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#question",
+  "en": "Book a flight from San Francisco to Tokyo on May 3rd 2022 and another flight from Tokyo to Sydney on May 18th 2022.",
+  "keep": [
+   "May 18th 2022",
+   "May 3rd 2022",
+   "San Francisco",
+   "Sydney",
+   "Tokyo"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard1",
+  "en": "Book a flight from San Francisco to Tokyo",
+  "keep": [
+   "San Francisco",
+   "Tokyo"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard2",
+  "en": "Set the departure date to May 3rd, 2022 for this flight",
+  "keep": [
+   "May 3rd, 2022"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard3",
+  "en": "Add another flight from Tokyo to Sydney",
+  "keep": [
+   "Sydney",
+   "Tokyo"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard4",
+  "en": "Set the departure date to May 18th, 2022 for the second flight",
+  "keep": [
+   "May 18th, 2022"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#question",
+  "en": "Find out who was the president of United States in 1980 and 2016, and the vice president in 1975 and 2011.",
+  "keep": [
+   "vice president"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard1",
+  "en": "Who was the president of the United States in 1980?",
+  "keep": [
+   "president"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard2",
+  "en": "What about the president of the United States in 2016?",
+  "keep": [
+   "president"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard3",
+  "en": "Who was the vice president in 1975?",
+  "keep": [
+   "vice president"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard4",
+  "en": "And who was the vice president in 2011?",
+  "keep": [
+   "vice president"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard5",
+  "en": "return all these together",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#question",
+  "en": "Fetch the details of the ancient empires Persian Empire and Mauryan Empire with their religious history and influences.",
+  "keep": [
+   "Mauryan Empire",
+   "Persian Empire"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard1",
+  "en": "Fetch the details of the ancient empires",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard2",
+  "en": "Include information about the Persian Empire",
+  "keep": [
+   "Persian Empire"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard3",
+  "en": "Include information about the Mauryan Empire",
+  "keep": [
+   "Mauryan Empire"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard4",
+  "en": "Include their religious history as well",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard5",
+  "en": "Consider their influences if available",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#question",
+  "en": "Find opening hours and ticket prices for adults and children for the National Museum in Washington D.C. and the Louvre Museum in Paris.",
+  "keep": [
+   "Paris",
+   "Washington D.C."
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard1",
+  "en": "What are the opening hours?",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard2",
+  "en": "Specifically for the National Museum in Washington D.C.",
+  "keep": [
+   "Washington D.C."
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard3",
+  "en": "Additionally, check for the Louvre Museum in Paris",
+  "keep": [
+   "Paris"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard4",
+  "en": "Also find ticket prices for adults",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard5",
+  "en": "Include ticket prices for children",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#question",
+  "en": "Get me the price and stock availability for a Yamaha P125 piano in Berlin and Madrid's music stores.",
+  "keep": [
+   "Berlin",
+   "Madrid",
+   "Yamaha P125 piano"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard1",
+  "en": "Find a Yamaha P125 piano",
+  "keep": [
+   "Yamaha P125 piano"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard2",
+  "en": "Check the price of the piano",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard3",
+  "en": "Look for stock availability of the piano",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard4",
+  "en": "Search in music stores in Berlin",
+  "keep": [
+   "Berlin"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard5",
+  "en": "And also search in music stores in Madrid",
+  "keep": [
+   "Madrid"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#question",
+  "en": "Can you find me any upcoming rock and jazz concerts for the next month in San Francisco, California and New York, New York?",
+  "keep": [
+   "New York, New York",
+   "San Francisco, California",
+   "jazz",
+   "rock"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard1",
+  "en": "Find upcoming rock concerts",
+  "keep": [
+   "rock"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard2",
+  "en": "Include jazz concerts as well.",
+  "keep": [
+   "jazz"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard3",
+  "en": "Search for events happening in the next month.",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard4",
+  "en": "Look for events in San Francisco, California.",
+  "keep": [
+   "San Francisco, California"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard5",
+  "en": "Also check for events in New York, New York.",
+  "keep": [
+   "New York, New York"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#question",
+  "en": "Find me all the classical concerts near Berlin and Paris happening next Friday, and I am interested only in those with available parking.",
+  "keep": [
+   "Berlin",
+   "Paris",
+   "classical",
+   "next Friday"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard1",
+  "en": "Find all the classical concerts",
+  "keep": [
+   "classical"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard2",
+  "en": "Show only concerts happening next Friday",
+  "keep": [
+   "next Friday"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard3",
+  "en": "Focus on concerts near Berlin",
+  "keep": [
+   "Berlin"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard4",
+  "en": "Also check for concerts near Paris",
+  "keep": [
+   "Paris"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard5",
+  "en": "Include only concerts that have available parking",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard6",
+  "en": "return all the results jointly",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#question",
+  "en": "Find the winning percentage of Lakers and Bulls in NBA seasons 2018 and 2020.",
+  "keep": [
+   "Bulls",
+   "Lakers"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard1",
+  "en": "Find the winning percentage of the Lakers",
+  "keep": [
+   "Lakers"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard2",
+  "en": "Also find the winning percentage of the Bulls",
+  "keep": [
+   "Bulls"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard3",
+  "en": "Focus on the NBA season 2018",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard4",
+  "en": "Include results from the NBA season 2020 as well",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#question",
+  "en": "Check if the player with id 3142 in team RocketLeague has achieved top scorer status in seasons 2017, 2018 and 2019.",
+  "keep": [
+   "RocketLeague"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard1",
+  "en": "Check details for the player with id 3142",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard2",
+  "en": "Specify that the player is in team RocketLeague",
+  "keep": [
+   "RocketLeague"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard3",
+  "en": "Check if the player has achieved top scorer status",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard4",
+  "en": "Include top scorer status for season 2017",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard5",
+  "en": "Include top scorer status for season 2018",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard6",
+  "en": "Include top scorer status for season 2019",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#question",
+  "en": "Tell me a cooking recipe for 'Lasagne Bolognese' for serving 4 people and another one for 'Caesar Salad' for serving 2 people",
+  "keep": [
+   "'Caesar Salad'",
+   "'Lasagne Bolognese'"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard1",
+  "en": "Give me a recipe for Lasagne Bolognese",
+  "keep": [
+   "Lasagne Bolognese"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard2",
+  "en": "Make it for 4 people",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard3",
+  "en": "Also, provide a recipe for Caesar Salad",
+  "keep": [
+   "Caesar Salad"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard4",
+  "en": "Make the Caesar Salad recipe for 2 people",
+  "keep": [
+   "Caesar Salad"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#question",
+  "en": "I want to order a large pepperoni pizza and a chicken Caesar salad from Whole Foods at the downtown location and then another order of the same items from the uptown location.",
+  "keep": [
+   "chicken Caesar salad",
+   "downtown",
+   "large",
+   "pepperoni pizza",
+   "uptown"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard1",
+  "en": "Order a large pepperoni pizza",
+  "keep": [
+   "large",
+   "pepperoni pizza"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard2",
+  "en": "Add a chicken Caesar salad to the order",
+  "keep": [
+   "chicken Caesar salad"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard3",
+  "en": "Place this order from Whole Foods at the downtown location",
+  "keep": [
+   "downtown"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard4",
+  "en": "Add another order of the same items",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard5",
+  "en": "Place the second order from the uptown location",
+  "keep": [
+   "uptown"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#question",
+  "en": "Check the hotel room availability for 'Queens Hotel' in Berlin, Germany from March 10, 2022 to March 20, 2022 and for 'Royal Hotel' in Paris, France from April 5, 2022 to April 15, 2022.",
+  "keep": [
+   "'Queens Hotel'",
+   "'Royal Hotel'",
+   "Berlin, Germany",
+   "Paris, France"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard1",
+  "en": "Check hotel room availability",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard2",
+  "en": "Start by checking at 'Queens Hotel' in Berlin, Germany",
+  "keep": [
+   "'Queens Hotel'",
+   "Berlin, Germany"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard3",
+  "en": "Check for availability from March 10, 2022 to March 20, 2022 at Queens Hotel",
+  "keep": [
+   "Queens Hotel"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard4",
+  "en": "Also add a check for 'Royal Hotel' in Paris, France",
+  "keep": [
+   "'Royal Hotel'",
+   "Paris, France"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard5",
+  "en": "Check for availability from April 5, 2022 to April 15, 2022 at Royal Hotel",
+  "keep": [
+   "Royal Hotel"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#question",
+  "en": "\"Can you calculate the Euclidean norm, or the length of the vector from the origin to the point (3, 4) using the math.hypot function, and then calculate the Euclidean norm from the origin to the point (6, 8) using the same function? Also, can you calculate the Euclidean norm from the origin to the point (9, 12, 15) using the math.hypot function?\"",
+  "keep": [
+   "\"Can you calculate the Euclidean norm, or the length of the vector from the origin to the point (3, 4) using the math.hypot function, and then calculate the Euclidean norm from the origin to the point (6, 8) using the same function? Also, can you calculate the Euclidean norm from the origin to the point (9, 12, 15) using the math.hypot function?\""
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard1",
+  "en": "Calculate the Euclidean norm",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard2",
+  "en": "Find the length of the vector from the origin to the point (3, 4)",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard3",
+  "en": "Use the math.hypot function to perform the calculation",
+  "keep": [
+   "math.hypot"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard4",
+  "en": "Next, also calculate the Euclidean norm for the point (6, 8)",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard5",
+  "en": "Finally, calculate the Euclidean norm for the point (9, 12, 15)",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard6",
+  "en": "return all the calculations at once",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#question",
+  "en": "\"Can you help me find the roots of two quadratic equations? The first equation is 3x^2 + 4x + 2 = 0, where 'a' is the coefficient of x^2, 'b' is the coefficient of x, and 'c' is the constant term. The second equation is 5x^2 - 7x + 3 = 0, where 'a' is the coefficient of x^2, 'b' is the coefficient of x, and 'c' is the constant term.\"",
+  "keep": [
+   "\"Can you help me find the roots of two quadratic equations? The first equation is 3x^2 + 4x + 2 = 0, where 'a' is the coefficient of x^2, 'b' is the coefficient of x, and 'c' is the constant term. The second equation is 5x^2 - 7x + 3 = 0, where 'a' is the coefficient of x^2, 'b' is the coefficient of x, and 'c' is the constant term.\""
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard1",
+  "en": "Find the roots of two quadratic equations",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard2",
+  "en": "The first equation is 3x^2 + 4x + 2 = 0",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard3",
+  "en": "The second equation is 5x^2 - 7x + 3 = 0",
+  "keep": []
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard4",
+  "en": "'a' is the coefficient of x^2 in these equations",
+  "keep": [
+   "'a'"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard5",
+  "en": "'b' is the coefficient of x in these equations",
+  "keep": [
+   "'b'"
+  ]
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard6",
+  "en": "'c' is the constant term in these equations",
+  "keep": [
+   "'c'"
+  ]
+ }
+]

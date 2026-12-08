@@ -1,0 +1,1180 @@
+[
+ {
+  "task_id": "sharded-BFCL/parallel_0",
+  "gold_string_values": [
+   "Maroon 5",
+   "Taylor Swift"
+  ],
+  "bl_question": "Spotify-e Taylor Swift ebong Maroon 5 shilpidor gaan bajan, jothakrome 20 minute ebong 15 minute shomoy dhore.",
+  "bl_shards": [
+   "cholo 35 minute-er ekta Spotify playlist banai",
+   "Taylor Swift-er gaan bajan",
+   "erpor Maroon 5-er gaan bajan",
+   "Taylor Swift-er jonno play time 20 minute korun",
+   "tahole Maroon 5-er play time hobe 15 minute"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_2",
+  "gold_string_values": [
+   "aluminum",
+   "copper"
+  ],
+  "bl_question": "tama o aluminiumer apekkhik rodh bebohar kore 5 meter doirgho o 0.01 borgo meter prosthochhedher khetrofolbishishto ekti tarer rodh hisab korun",
+  "bl_shards": [
+   "ekti tarer rodh hisab korun",
+   "tarti-r doirgho 5 meter",
+   "er prosthochhedher khetrofol 0.01 borgo meter",
+   "hisabher jonno tamar apekkhik rodh bebohar korun",
+   "ebong aluminiumer apekkhik rodh bebohar koreo hisab korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_5",
+  "gold_string_values": [
+   "Friends",
+   "Hulu",
+   "Netflix",
+   "Stranger Things",
+   "The Office"
+  ],
+  "bl_question": "Netflix-e 'Friends'-er ebong Hulu-te 'The Office' o 'Stranger Things'-er TV show-r talika o tader rating khuje ber korun ebong rating onujayi sajan",
+  "bl_shards": [
+   "TV show-r talika khuje ber korun",
+   "segulor rating-o jog korun",
+   "bisheshbhabe Netflix-e 'Friends' khujun",
+   "Hulu-te 'The Office'-o khujun",
+   "talikay Hulu-te thaka 'Stranger Things' jog korun",
+   "show-gulo rating onujayi sajan"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_8",
+  "gold_string_values": [
+   "Alaska",
+   "CA",
+   "Los Angeles",
+   "Los Angeles, CA",
+   "NY",
+   "NYC",
+   "New York City",
+   "New York City, NY",
+   "USA",
+   "United States",
+   "United States of America",
+   "city",
+   "country",
+   "state"
+  ],
+  "bl_question": "US Census Database theke New York City, NY ebong Los Angeles, CA-er jonoshonkha anun, ebong Alaska rajjo o juktorashtrer jonoshonkhar tothyo-o nin",
+  "bl_shards": [
+   "New York City, NY-er jonoshonkha anun",
+   "echhara Los Angeles, CA-er jonoshonkha-o nin",
+   "Alaska rajjer jonoshonkhar tothyo ber korun",
+   "puro juktorashtrer jonoshonkhar tothyo-o jog korun",
+   "nishchit korun je tothyo US Census Database theke neowa hoyeche ebong shobkichu ekti uttorei achhe"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_17",
+  "gold_string_values": [
+   "AAPL",
+   "GOOG",
+   "GOOGL",
+   "MSFT",
+   "price",
+   "volume"
+  ],
+  "bl_question": "New York Stock Exchange-e Apple Inc., Google LLC. ebong Microsoft Corporation-er shorboshesh closing dam ebong lendener poriman anun",
+  "bl_shards": [
+   "shorboshesh closing dam anun",
+   "shorboshesh lendener poriman-o jog korun",
+   "Apple Inc.-er tothyo din",
+   "Google LLC.-o jog korun",
+   "Microsoft Corporation-ke bhulben na",
+   "nishchit korun eti New York Stock Exchange-er jonno"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_20",
+  "gold_string_values": [
+   "HSBC",
+   "Wells Fargo"
+  ],
+  "bl_question": "HSBC theke $500,000 poriman home loan-er jonno, barshik ay $100,000 dhore, ebong Wells Fargo theke $700,000 porimaner jonno, barshik ay $120,000 dhore, amar loan-er jogyota ki jachai kore deben?",
+  "bl_shards": [
+   "2ti banke amar loan-er jogyota jachai korun",
+   "prothom bankti holo HSBC",
+   "$500,000-er prothom home loan-er jonno jogyota jachai korun",
+   "prothom hisabher jonno barshik ay $100,000 dhorun",
+   "$700,000 loan-er jonno Wells Fargo-teo jachai korun",
+   "Wells Fargo-r khetre barshik ay $120,000 dhorun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_25",
+  "gold_string_values": [
+   "Dara Inc"
+  ],
+  "bl_question": "2019 shale dayer kora 'Dara Inc' namer ekti company-r biruddhe shob mamlar talika din, ebong ekoi company-r biruddhe 2018 shale dayer kora mamlagulo-o talikabhukto korun.",
+  "bl_shards": [
+   "'Dara Inc' namer ekti company-r biruddhe shob mamlar talika din",
+   "mamlagulo filter kore shudhu 2019 shale dayer koragulo rakhun",
+   "echhara 2018 shale dayer kora mamlagulo-o jog korun",
+   "nishchit korun 2018 shaler mamlagulor khetreo company 'Dara Inc'-i achhe",
+   "ja ja mile jay shob ekshathe ferot din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_27",
+  "gold_string_values": [
+   "Berkeley",
+   "Berkeley,California",
+   "Biking Trails",
+   "CA",
+   "Picnic Tables",
+   "Playgrounds",
+   "Public Restrooms",
+   "Tokyo"
+  ],
+  "bl_question": "Berkeley-r ashepashe 10 kilometer-er moddhe picnic table o public toilet achhe emon ekti prokriti songrokkhon elaka khuje din, ebong Tokyo-r ashepashe 5 kilometer-er moddhe khelar math o biking trail achhe emon ektio.",
+  "bl_shards": [
+   "Berkeley-r ashepashe ekti prokriti songrokkhon elaka khujun",
+   "nishchit korun songrokkhon elakati 10 kilometer-er moddhe",
+   "jekhane picnic tables pawa jay emon songrokkhon elaka khujun",
+   "nishchit korun songrokkhon elakatite public restrooms achhe",
+   "Tokyo-r ashepashe 5 kilometer-er moddheo ekti khujun",
+   "Tokyo-r kachher songrokkhon elakatite playgrounds o biking trails thakte hobe"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_30",
+  "gold_string_values": [
+   "05/03/2022",
+   "05/18/2022",
+   "2022-05-03",
+   "2022-05-18",
+   "May 18, 2022",
+   "May 18th 2022",
+   "May 18th, 2022",
+   "May 3, 2022",
+   "May 3rd 2022",
+   "May 3rd, 2022",
+   "SF",
+   "San Francisco",
+   "Sydney",
+   "Tokyo"
+  ],
+  "bl_question": "San Francisco theke Tokyo-te 3 May 2022 tarikhe ekti flight ebong Tokyo theke Sydney-te 18 May 2022 tarikhe arekti flight book korun.",
+  "bl_shards": [
+   "San Francisco theke Tokyo-te ekti flight book korun",
+   "ei flight-er jatrar tarikh 3 May, 2022 korun",
+   "Tokyo theke Sydney-te arekti flight jog korun",
+   "ditio flight-er jatrar tarikh 18 May, 2022 korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_33",
+  "gold_string_values": [
+   "president",
+   "vice president"
+  ],
+  "bl_question": "1980 ebong 2016 shale juktorashtrer president ke chhilen, ar 1975 ebong 2011 shale vice president ke chhilen ta janan.",
+  "bl_shards": [
+   "1980 shale juktorashtrer president ke chhilen?",
+   "ar 2016 shale juktorashtrer president ke chhilen?",
+   "1975 shale vice president ke chhilen?",
+   "ar 2011 shale vice president ke chhilen?",
+   "ei shobkichu ekshathe ferot din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_35",
+  "gold_string_values": [
+   "Mauryan Empire",
+   "Persian Empire"
+  ],
+  "bl_question": "Parossho Shomrajjo ebong Mourjo Shomrajjo ei prachin shomrajjogulor dhormiyo itihash o provabshoho bistarito tothyo anun.",
+  "bl_shards": [
+   "prachin shomrajjogulor bistarito tothyo anun",
+   "Parossho Shomrajjo shomporke tothyo jog korun",
+   "Mourjo Shomrajjo shomporke tothyo jog korun",
+   "tader dhormiyo itihash-o jog korun",
+   "thakle tader provabgulo-o bibechona korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_39",
+  "gold_string_values": [
+   "Adult tickets",
+   "Child tickets",
+   "Opening hours",
+   "Paris",
+   "Washington D.C.",
+   "Washington DC"
+  ],
+  "bl_question": "Washington D.C.-r Jatiyo Jadughor ebong Paris-er Louvre jadughorer kholar shomoy ebong praptoboshko o shishuder ticketer dam khuje din.",
+  "bl_shards": [
+   "opening hours ki?",
+   "bishesh kore Washington D.C.-r Jatiyo Jadughorer jonno",
+   "echhara Paris-er Louvre jadughorer jonno-o dekhun",
+   "praptoboshkoder ticketer dam-o khujun",
+   "shishuder ticketer dam-o jog korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_42",
+  "gold_string_values": [
+   "Berlin",
+   "Madrid",
+   "Yamaha P125",
+   "Yamaha P125 piano"
+  ],
+  "bl_question": "Berlin ebong Madrid-er music storegulote Yamaha P125 pianor dam o stoke achhe kina janan.",
+  "bl_shards": [
+   "ekti Yamaha P125 piano khujun",
+   "pianotir dam dekhun",
+   "pianoti stoke achhe kina dekhun",
+   "Berlin-er music storegulote khujun",
+   "ebong Madrid-er music storegulote-o khujun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_43",
+  "gold_string_values": [
+   "NY, NY",
+   "NYC",
+   "New York, NY",
+   "New York, New York",
+   "SF, CA",
+   "SF, California",
+   "San Francisco, CA",
+   "San Francisco, California",
+   "jazz",
+   "rock"
+  ],
+  "bl_question": "San Francisco, California ebong New York, New York-e agami mashe onushthito hobe emon rock o jazz concert khuje dite parben?",
+  "bl_shards": [
+   "ashonno rock concert khujun",
+   "jazz concert-o jog korun.",
+   "agami mashe onushthito event khujun.",
+   "San Francisco, California-te event khujun.",
+   "New York, New York-eo event dekhun."
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_44",
+  "gold_string_values": [
+   "Berlin",
+   "Classical",
+   "Paris",
+   "Parking",
+   "classical",
+   "next Friday"
+  ],
+  "bl_question": "agami shukrobar Berlin o Paris-er kachhakachhi onushthito shob classical concert khuje din, ar ami shudhu jegulote parking shubidha achhe segulote-i agroho.",
+  "bl_shards": [
+   "shob classical concert khujun",
+   "shudhu agami shukrobar onushthito concert dekhan",
+   "Berlin-er kachhakachhi concert-er opor monojog din",
+   "Paris-er kachhakachhi concert-o dekhun",
+   "shudhu parking shubidha achhe emon concert rakhun",
+   "shob falafol ekshathe ferot din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_46",
+  "gold_string_values": [
+   "Bulls",
+   "Lakers"
+  ],
+  "bl_question": "NBA-r 2018 ebong 2020 season-e Lakers o Bulls-er joyer shotokora har khuje ber korun.",
+  "bl_shards": [
+   "Lakers-er joyer shotokora har khuje ber korun",
+   "Bulls-er joyer shotokora har-o khujun",
+   "NBA-r 2018 season-er opor monojog din",
+   "NBA-r 2020 season-er falafol-o jog korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_49",
+  "gold_string_values": [
+   "RocketLeague"
+  ],
+  "bl_question": "RocketLeague team-er ID 3142 jukto kheloyarti 2017, 2018 ebong 2019 season-e shirsho scorer-er morjada orjon koreachhen kina jachai korun.",
+  "bl_shards": [
+   "ID 3142 jukto kheloyarer biboron dekhun",
+   "ullekh korun je kheloyarti RocketLeague team-e achhen",
+   "kheloyarti shirsho scorer-er morjada orjon koreachhen kina dekhun",
+   "2017 season-er shirsho scorer-er morjada ontorbhukto korun",
+   "2018 season-er shirsho scorer-er morjada ontorbhukto korun",
+   "2019 season-er shirsho scorer-er morjada ontorbhukto korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_53",
+  "gold_string_values": [
+   "Caesar Salad",
+   "Lasagne Bolognese"
+  ],
+  "bl_question": "4 jonoer jonno 'Lasagne Bolognese'-er ekti rannar recipe ebong 2 jonoer jonno 'Caesar Salad'-er arekti recipe bolun",
+  "bl_shards": [
+   "Lasagne Bolognese-er ekti recipe din",
+   "eta 4 jonoer jonno korun",
+   "echhara Caesar Salad-er ekti recipe-o din",
+   "Caesar Salad-er recipeti 2 jonoer jonno korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_54",
+  "gold_string_values": [
+   "Downtown",
+   "Uptown",
+   "chicken Caesar salad",
+   "downtown",
+   "large",
+   "pepperoni pizza",
+   "uptown"
+  ],
+  "bl_question": "ami Whole Foods-er downtown elaka theke ekti boro pepperoni pizza ebong ekti chicken Caesar salad order korte chai, ebong tarpor uptown elaka theke ekoi itemgulor arekti order.",
+  "bl_shards": [
+   "ekti boro pepperoni pizza order korun",
+   "order-e ekti chicken Caesar salad jog korun",
+   "ei orderti Whole Foods-er downtown elaka theke din",
+   "ekoi itemgulor arekti order jog korun",
+   "ditio orderti uptown elaka theke din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_56",
+  "gold_string_values": [
+   "03/10/2022",
+   "03/20/2022",
+   "04/05/2022",
+   "04/15/2022",
+   "2022-03-10",
+   "2022-03-20",
+   "2022-04-05",
+   "2022-04-15",
+   "Apr.15,2022",
+   "Apr.5,2022",
+   "Berlin, Germany",
+   "Mar.10,2022",
+   "Mar.20,2022",
+   "Paris, France",
+   "Queens Hotel",
+   "Royal Hotel"
+  ],
+  "bl_question": "Berlin, Germany-te 'Queens Hotel'-e 10 March, 2022 theke 20 March, 2022 porjonto ebong Paris, France-e 'Royal Hotel'-e 5 April, 2022 theke 15 April, 2022 porjonto hotel room khali achhe kina jachai korun.",
+  "bl_shards": [
+   "hotel room khali achhe kina jachai korun",
+   "shuruute Berlin, Germany-te 'Queens Hotel'-e jachai korun",
+   "Queens Hotel-e 10 March, 2022 theke 20 March, 2022 porjonto khali achhe kina dekhun",
+   "Paris, France-e 'Royal Hotel'-er jonno-o jachai jog korun",
+   "Royal Hotel-e 5 April, 2022 theke 15 April, 2022 porjonto khali achhe kina dekhun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_65",
+  "gold_string_values": [
+   "centimeter",
+   "cm"
+  ],
+  "bl_question": "charti britter mot poridhi koto, jekhane prothom britter byasardho 5cm, ditiyo britter byasardho 10cm, tritiyo britter byasardho 15cm ebong choturtho britter byasardho 20cm?",
+  "bl_shards": [
+   "charti britter mot poridhi koto?",
+   "prothom britter byasardho 5cm",
+   "ditiyo britter byasardho 10cm",
+   "tritiyo britter byasardho 15cm",
+   "choturtho britter byasardho 20cm"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_66",
+  "gold_string_values": [
+   "meters"
+  ],
+  "bl_question": "tinti britter mot khetrofol koto, jekhane prothom britter byasardho 5 meter, ditiyo britter byasardho 10 meter ebong tritiyo britter byasardho 15 meter, sobkichu meter-e mapa?",
+  "bl_shards": [
+   "tinti britter mot khetrofol koto?",
+   "prothom britter byasardho 5 meter",
+   "ditiyo britter byasardho 10 meter",
+   "tritiyo britter byasardho 15 meter",
+   "sob poriman meter-e"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_67",
+  "gold_string_values": [
+   "meters"
+  ],
+  "bl_question": "tumi ki duti britter khetrofol hisab kore dite parbe, jar ekti-r byasardho 5 meter ar onnoti-r byasardho 10 meter? tarpor duti khetrofol tulona kore bolo kon brittoti boro ebong kototuku boro.",
+  "bl_shards": [
+   "duti britter khetrofol hisab korun",
+   "prothom britter byasardho 5 meter",
+   "ditiyo britter byasardho 10 meter",
+   "duti britter khetrofol tulona korun",
+   "kon britter khetrofol boro ta ber korun",
+   "boro britter khetrofol chototi-r cheye kotota beshi ta hisab korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_68",
+  "gold_string_values": [
+   "meter",
+   "meters"
+  ],
+  "bl_question": "John ekta project-e kaj korche, jekhane take duti somkoni tribhujer khetrofol hisab korte hobe. prothom tribhujer bhumi 12 meter ar uchchota 15 meter. ditiyo tribhujer bhumi 18 meter ar uchchota 24 meter. se ei duti tribhujer mot khetrofol borgo meter-e jante chay. tumi ki take eta hisab korte sahajjo korte parbe?",
+  "bl_shards": [
+   "duti somkoni tribhujer khetrofol hisab korun",
+   "prothom tribhujer bhumi 12 meter",
+   "prothom tribhujer uchchota 15 meter",
+   "ditiyo tribhujer bhumi 18 meter",
+   "ditiyo tribhujer uchchota 24 meter",
+   "duti tribhujer mot khetrofol borgo meter-e hisab korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_70",
+  "gold_string_values": [
+   "meters"
+  ],
+  "bl_question": "charti britter sommilito poridhi koto, jekhane prothom britter byasardho 5m, ditiyo britter byasardho 10m, tritiyo britter byasardho 15m ebong choturtho britter byasardho 20m, ar ami output meter-e chai?",
+  "bl_shards": [
+   "charti britter sommilito poridhi koto?",
+   "prothom britter byasardho 5 meter",
+   "ditiyo britter byasardho 10 meter",
+   "tritiyo britter byasardho 15 meter",
+   "choturtho britter byasardho 20 meter",
+   "output meter-e din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_72",
+  "gold_string_values": [
+   "2x**2 + 3x - 1",
+   "lambda x: 2x**2 + 3x - 1",
+   "lambda x: x**3",
+   "simpson",
+   "trapezoid",
+   "x**3"
+  ],
+  "bl_question": "tumi ki 'x^3' function-er jonno x-er man 2 theke 5 porjonto sonkhyabhittik integration-er 'trapezoid' poddhotite bokrorekhar niche-r khetrofol hisab kore dite parbe, ar tarpor ekoi hisab 'simpson' poddhotite korbe? erpor '2x^2+3x-1' function-er jonno x-er man -1 theke 3 porjonto ei hisabgulo abar kore debe?",
+  "bl_shards": [
+   "bokrorekhar niche-r khetrofol hisab korun",
+   "'x^3' function-er jonno eti nirnoy korun",
+   "poriser hobe x=2 theke x=5-er moddhe",
+   "integration korte 'trapezoid' poddhoti byabohar korun",
+   "ekoi hisab 'Simpson' poddhoti byabohar koreo korun",
+   "'2x^2+3x-1' function-er jonno x=-1 theke x=3 porise duti poddhoti abar korun ebong charti hisabi ferot din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_79",
+  "gold_string_values": [
+   "dictionary"
+  ],
+  "bl_question": "4567 songkhyatir ebong 7890 songkhyatir moulik utpadoke bishleshon ki, jodi amra folafol 'dictionary' format-e ferot pete chai?",
+  "bl_shards": [
+   "moulik utpadoke bishleshon ber korun",
+   "4567 songkhyatir moulik utpadoke bishleshon diye shuru korun",
+   "echhara 7890 songkhyatir moulik utpadoke bishleshon-o ber korun",
+   "folafol 'dictionary' style-e ferot deoya nishchit korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_82",
+  "gold_string_values": [
+   "km/h"
+  ],
+  "bl_question": "ekdol cyclist dui diner cycle bhromoner poriklponna korche. prothom dine tara 5 ghontay 120 kilometer durotto otikrom korar poriklponna korechhe. ditiyo dine tara 6 ghontay 150 kilometer durotto otikrom korar poriklponna korechhe. tara protidiner gor beg km/h-e jante chay. 'calculate_velocity' function byabohar kore ki protidiner beg hisab kore dite parben?",
+  "bl_shards": [
+   "dui diner cycle bhromoner jonno hisab korun",
+   "prothom dine tara 5 ghontay 120 kilometer otikrom korechhe",
+   "ditiyo dine tara 6 ghontay 150 kilometer otikrom korechhe",
+   "protidiner gor beg km/h-e ber korun",
+   "ei hisaber jonno 'calculate_velocity' function byabohar korun",
+   "eti ekdol cyclist-er jonno"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_91",
+  "gold_string_values": [
+   "LA, CA",
+   "Los Angeles",
+   "Los Angeles, CA",
+   "SF, CA",
+   "San Francisco",
+   "San Francisco, CA",
+   "Seattle",
+   "Seattle, WA",
+   "WA"
+  ],
+  "bl_question": "Los Angeles, CA-er vegan restaurant-gulo khuje pete sahajjo korben, jegulo ontoto 22:00 porjonto khola thake, ebong tarpor San Francisco, CA o Seattle, WA-er jonno-o ekoi kaj korben?",
+  "bl_shards": [
+   "vegan restaurant khujun",
+   "age Los Angeles, CA-er restaurant-gulor opor monojog din",
+   "nishchit korun segulo ontoto raat 10ta porjonto khola thake",
+   "erpor San Francisco, CA-er restaurant dekhun",
+   "sobsheshe Seattle, WA-er option-gulo khujun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_92",
+  "gold_string_values": [
+   "LA",
+   "Los Angeles",
+   "Los Angeles, CA",
+   "Miami",
+   "NYC",
+   "New York City",
+   "mile",
+   "miles"
+  ],
+  "bl_question": "New York City theke Los Angeles ebong tarpor Los Angeles theke Miami porjonto mile-e sobcheye kom driving durotto koto, mone rakhben Miami theke New York City-te phire ashte hobe?",
+  "bl_shards": [
+   "mile-e sobcheye kom driving durotto koto?",
+   "New York City theke Los Angeles-er durotto dhorun",
+   "Los Angeles theke Miami-er durotto jog korun",
+   "Miami theke New York City-te pherar hisab-o oboshyoi dhorben"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_98",
+  "gold_string_values": [
+   "air",
+   "vacuum"
+  ],
+  "bl_question": "tumi ki shunyosthane thaka 2 coulomb-er ekti bindu adhan theke 0.5 meter durotto torit khetrer prabolyo hisab kore dite parbe? tarpor ekoi bindu adhan theke 1 meter ebong 2 meter durotto torit khetrer prabolyo-o ki hisab kore dite parbe? sobsheshe, ekoi bindu adhan theke 1 meter durotto torit khetrer prabolyo hisab koro, tobe ebar adhanti batashe achhe.",
+  "bl_shards": [
+   "torit khetrer prabolyo hisab korun",
+   "0.5 meter durotto diye shuru korun",
+   "bindu adhan 2 coulomb ebong eti shunyosthane obosthito",
+   "erpor 1 meter durotter jonno hisab korun",
+   "tarpor 2 meter durotter jonno hisab korun",
+   "sobsheshe adhanti batashe thakle 1 meter durotter jonno hisab korun",
+   "egulo sob eksathe korun jate amra mot prabolyo jante pari"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_99",
+  "gold_string_values": [
+   "condensation",
+   "freezing",
+   "melting",
+   "vaporization",
+   "water"
+  ],
+  "bl_question": "tumi ki amake dosha poribortoner jonno proyojoniyo shokti hisab korte sahajjo korte parbe? amar ekta bigyan porikkha achhe, jekhane ami prothome 0 degree Celsius tapmatray 500 gram boroph golachhi (golon), tarpor setake abar jomachhi (himayon). erpor 100 degree Celsius tapmatray ekoi vorer pani bashpibhuto korchhi ebong tarpor setake abar ghonibhuto kore torol obosthay phiriye anchhi. ei porikkhay ami je podarthati byabohar korchhi seta holo pani. tumi ki bolte parbe ei protiti dosha poriborton-e koto shokti lage ba nirgoto hoy?",
+  "bl_shards": [
+   "phase poriborton-er jonno proyojoniyo shokti ami kibhabe hisab korbo?",
+   "shurute 0 degree Celsius-e 500 gram boroph golate koto shokti lage ta hisab korun.",
+   "erpor 500 gram boroph abar jome kothin obosthay phirle koto shokti nirgoto hoy ta hisab korun.",
+   "tarpor 100 degree Celsius-e 500 gram pani bashpibhuto korte koto shokti lage ta hisab korun.",
+   "sobsheshe 500 gram pani abar torol obosthay ghonibhuto hole koto shokti nirgoto hoy ta hisab korun.",
+   "hisabgulo ei tothyer bhittite hobe je ei porikkhay byabohrito podarth holo pani.",
+   "sob hisab ekti uttore din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_105",
+  "gold_string_values": [
+   "air"
+  ],
+  "bl_question": "ami ekta bigyan porikkha korchhi, tar jonno tumi ki batasher sthir chape tap dharonkhomota hisab kore dite parbe? amar ekta patro achhe jar ayotan 2.5 m^3 ebong ami tapmatra 300 Kelvin-e dhore rakhte pari. ami porikkhata aro beshi tapmatra 350 Kelvin-e ebong tarpor kom ayotan 1.5 m^3-e abar korbo. ei sob porikkhay ami batash byabohar korchhi. tumi ki ei tinti alada obosthar jonno tap dharonkhomota janate parbe?",
+  "bl_shards": [
+   "batasher dhrubo chape tap dharonkhomota hisab korun",
+   "containerer ayotan 2.5 m^3",
+   "tapmatra 300 Kelvin-e bojay rakha hoy",
+   "echhara 350 Kelvin tapmatrar jonno-o hisab korun",
+   "tritiyobarer moto hisabti kom ayotan 1.5 m^3-er jonno abar korun",
+   "nirdharito tinti obosthar sobgulor jonno tap dharonkhomota din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_107",
+  "gold_string_values": [
+   "BRCA1",
+   "BRCA2",
+   "Homo sapiens",
+   "Pan troglodytes"
+  ],
+  "bl_question": "Homo sapiens ebong Pan troglodytes (shimpanji)-er BRCA1 o BRCA2 gene dara kodkrito protein sequence-gulo ki ki?",
+  "bl_shards": [
+   "protein sequence-gulo ki ki?",
+   "bishesh kore BRCA1 gene dara kodkrito sequence-gulo khujun",
+   "BRCA2 gene dara kodkrito sequence-o ontorbhukto korun",
+   "Homo sapiens (manush)-er sequence-er opor monojog din",
+   "echhara Pan troglodytes (shimpanji)-er sequence-o khujun",
+   "sob mil eksathe ekti uttore ferot din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_109",
+  "gold_string_values": [
+   "cytoplasm",
+   "mitochondria",
+   "nucleus"
+  ],
+  "bl_question": "nucleus, mitochondria ebong cytoplasm - ei koshiyo ongshgulote kon kon protein paoa jay, ebong protiti protein-er ekti songkhipto bornona-o ki dite parben?",
+  "bl_shards": [
+   "nucleus-e kon kon protein paoa jay?",
+   "mitochondria-y paoa protein-gulo somporke bolben?",
+   "cytoplasm-e paoa protein-gulo somporke bolben?",
+   "protiti protein-er ekti songkhipto bornona-o ki dite parben?"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_111",
+  "gold_string_values": [
+   "C12H22O11",
+   "C6H12O6",
+   "g/mol",
+   "grams/mole"
+  ],
+  "bl_question": "C6H12O6 (glucose) jougti-r anobik ojon 'grams/mole'-e koto, ebong ekoi ekoke C12H22O11 (sucrose) jougti-r anobik ojoner sathe eti kibhabe tulonio?",
+  "bl_shards": [
+   "C6H12O6 (glucose)-er anobik ojon koto?",
+   "uttorti 'grams/mole'-e din.",
+   "ami C12H22O11 (sucrose)-er anobik ojon-o jog korte chai.",
+   "sucrose-er anobik ojon-o jeno 'grams/mole'-e deoya hoy ta nishchit korun.",
+   "glucose-er anobik ojon sucrose-er tulonay kemon ta byakkha korun."
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_113",
+  "gold_string_values": [
+   "extra active",
+   "lightly active",
+   "moderately active",
+   "very active"
+  ],
+  "bl_question": "tumi ki niche-r boishishtyogulo dekhe charjon byaktir type 2 diabetes howar sombhabona onuman kore dite parbe: prothom byaktir ojon 180 pound, uchchota 70 inch, ebong tar jibonjatra 'lightly active'. ditiyo byaktir ojon 200 pound, uchchota 65 inch, ebong se 'very active'. tritiyo byaktir ojon 150 pound, uchchota 72 inch, ebong se 'moderately active'. choturtho byaktir ojon 220 pound, uchchota 68 inch, ebong se 'extra active'.",
+  "bl_shards": [
+   "type 2 diabetes-er sombhabona onuman korun",
+   "onumaner jonno charjon byaktir opor monojog din",
+   "ekjon byaktir tothyo ontorbhukto korun: 180 pound, 70 inch lomba, ebong 'lightly active' jibonjatra",
+   "arekjon byakti jog korun: 200 pound, 65 inch lomba, ebong 'very active'",
+   "150 pound, 72 inch lomba ebong 'moderately active'-o ontorbhukto korun",
+   "sobsheshe 220 pound, 68 inch lomba ebong 'extra active' jog korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_116",
+  "gold_string_values": [
+   "AA",
+   "Aa",
+   "aa"
+  ],
+  "bl_question": "ekta projapotir jonosonkhyay danar ronger prokot allele-er ghotomatra 0.7. tumi ki Hardy-Weinberg niti byabohar kore somojugmo prokot genotype (AA), osomojugmo genotype (Aa) ebong somojugmo procchonno genotype (aa)-er ghotomatra hisab kore dite parbe?",
+  "bl_shards": [
+   "projapotir ekti jonosonkhyay probhabi allele-er frequency 0.7",
+   "frequency hisab korte Hardy-Weinberg niti byabohar korun",
+   "somojugmo probhabi genotype (AA)-er frequency koto?",
+   "osomojugmo genotype (Aa)-er frequency nirnoy korun",
+   "somojugmo procchonno genotype (aa)-er frequency hisab korun",
+   "egulo sob eksathe ferot din jate tulona kora jay"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_117",
+  "gold_string_values": [
+   "2000",
+   "2010",
+   "China"
+  ],
+  "bl_question": "2000 ebong 2010 sale chiner jonoshonkhar ghonotto koto, jodi 2000 sale jonoshonkha 1.267 billion ebong 2010 sale 1.341 billion hoy ebong bhumir ayoton 9.597 million borgo kilometer-e oporibortito thake?",
+  "bl_shards": [
+   "Chiner jonoshonkhar ghonotto koto?",
+   "2000 saler jonno eti hisab korun",
+   "Mone rakhben, 2000 sale jonoshonkha chilo 1.267 billion",
+   "2010 saler jonno-o eti hisab korun",
+   "2010 sale jonoshonkha chilo 1.341 billion",
+   "Ei tothyo byabohar korun je bhumir ayoton 9.597 million borgo kilometer-e oporibortito chilo"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_118",
+  "gold_string_values": [
+   "Amazon rainforest",
+   "five_years",
+   "six_months",
+   "year"
+  ],
+  "bl_question": "Amazon bristibboner goto choy masher, goto bochhorer ebong goto pach bochhorer bristipater porisonkhyan ki?",
+  "bl_shards": [
+   "Bristipater porisonkhyan",
+   "Amazon bristibboner upor monoyog din",
+   "Goto choy masher data din",
+   "Echhara goto bochhorer data-o ontorbhukto korun",
+   "Er pashapashi goto pach bochhorer data-o din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_121",
+  "gold_string_values": [
+   "Galapagos Islands"
+  ],
+  "bl_question": "2015 sale Galapagos dwipopunje kocchoper jonoshonkha koto, ebong projatir tothyo-o ki dite parben? Erpor ek-i jayegar jonno 2020 saler ek-i tothyo-o ki bolte parben?",
+  "bl_shards": [
+   "Kocchoper jonoshonkha koto?",
+   "Bishesh bhabe Galapagos dwipopunjer jonoshonkha.",
+   "2015 saler data ki dite parben?",
+   "Projatir tothyo-o jog korun.",
+   "Ek-i data 2020 saler jonno ki dite parben?",
+   "Esob kichu ekti dashboard-e din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_122",
+  "gold_string_values": [
+   "EV",
+   "diesel",
+   "gas"
+  ],
+  "bl_question": "Ekti petrolchalito gari, ekti dieselchalito gari ebong ekti electric gari jodi protyekti bochhore 15,000 mile chalay, tahole petrol garir jonno default nissoron gunok, diesel garir jonno 2.7 ebong electric garir jonno 0 nissoron gunok byabohar korle barshik carbon nissoron koto hobe?",
+  "bl_shards": [
+   "Ekti petrol garir barshik carbon nissoron koto?",
+   "Dhore nin garitti bochhore 15,000 mile chalay",
+   "Petrol garir jonno default nissoron gunok byabohar korun",
+   "Ebar ekti diesel garir barshik carbon nissoron hisab korun",
+   "Diesel garir jonno 2.7 nissoron gunok byabohar korun",
+   "Sobshesh ekti electric garir barshik carbon nissoron hisab korun",
+   "Electric garir jonno 0 nissoron gunok byabohar korun",
+   "Egulo sob eksathe ferot din jate pashapashi tulona kora jay"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_126",
+  "gold_string_values": [
+   "African Elephant",
+   "Darwin",
+   "Lamarck"
+  ],
+  "bl_question": "Darwin model byabohar kore 5000 bochhorer somoykale African hatir projatir purbabhashito bibortoner har koto hobe, ebong tar bodole Lamarck model byabohar korle ei purbabhash kibhabe bodlabe?",
+  "bl_shards": [
+   "African hatir projatir purbabhashito bibortoner har koto?",
+   "5000 bochhorer somoykaler jonno purbabhash din",
+   "Purbabhasher jonno Darwin model byabohar korun",
+   "Byakkha korun ei purbabhash kibhabe bodlate pare",
+   "Lamarck model byabohar kore purbabhashti-o ontorbhukto korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_128",
+  "gold_string_values": [
+   "Celsius",
+   "Fahrenheit",
+   "LA",
+   "Los Angeles",
+   "Los Angeles, CA",
+   "NYC",
+   "New York",
+   "New York, NY"
+  ],
+  "bl_question": "Goto 7 dine New Yorker gor tapmatra Fahrenheit-e koto, ebong ek-i somoyer jonno Los Angeles-er Celsius-e gor tapmatrar sathe eti kibhabe tulonio?",
+  "bl_shards": [
+   "New Yorker gor tapmatra koto?",
+   "Somoyshima hishebe goto 7 din ullekh korun",
+   "Tapmatra Fahrenheit-e din",
+   "Los Angeles-er gor tapmatrar sathe tulona korun",
+   "Nishchit korun eti ek-i 7 diner somoykaler jonno",
+   "Los Angeles-er tapmatra Celsius-e din",
+   "Egulo eksathe din jate ekti ekok tapmatra dashboard paoya jay"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_134",
+  "gold_string_values": [
+   "metric"
+  ],
+  "bl_question": "Tumi ki amar jonno charjon byaktir Body Mass Index (BMI) hisab kore dite parbe? Prothom byaktir ojon 85 kilogram ebong uchchota 175 centimeter, ditiyo byaktir ojon 60 kilogram ebong uchchota 160 centimeter, tritiyo byaktir ojon 75 kilogram ebong uchchota 180 centimeter, ar chaturtho byaktir ojon 90 kilogram ebong uchchota 185 centimeter. Sob porimap metric poddhotite deoya.",
+  "bl_shards": [
+   "Body Mass Index (BMI) hisab korun",
+   "Eti charjon byaktir jonno",
+   "Prothom byaktir ojon 85 kilogram ebong uchchota 175 centimeter",
+   "Ditiyo byaktir ojon 60 kilogram ebong uchchota 160 centimeter",
+   "Tritiyo byaktir ojon 75 kilogram ebong uchchota 180 centimeter",
+   "Chaturtho byaktir ojon 90 kilogram ebong uchchota 185 centimeter"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_135",
+  "gold_string_values": [
+   "LA",
+   "Los Angeles",
+   "Los Angeles, CA",
+   "Miami",
+   "NYC",
+   "New York",
+   "New York, NY",
+   "kilometers"
+  ],
+  "bl_question": "Ami jodi New York theke jatra shuru kore Los Angeles jai, tarpor Los Angeles theke Miami jai ebong sobshesh Miami theke abar New York phire ashi, tahole mot duratto kilometer-e koto?",
+  "bl_shards": [
+   "Kilometer-e mot duratto koto?",
+   "Jatra shuru hobe New York theke",
+   "Tarpor Los Angeles jan",
+   "Erpor Los Angeles theke Miami jan",
+   "Sobshesh Miami theke abar New York phire ashun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_137",
+  "gold_string_values": [
+   "ascending",
+   "descending"
+  ],
+  "bl_question": "Apnar kachhe charti shonkhar talika achhe: [45, 12, 67, 21, 89], [34, 78, 12, 56, 90], [23, 45, 67, 89, 12] ebong [56, 78, 90, 12, 34]. Apni ki 'array_sort' function byabohar kore ei talikagulo arohi ebong orohi ubhoy kromey sajate parben?",
+  "bl_shards": [
+   "Shonkha sajate ami 'array_sort' function kibhabe byabohar korbo?",
+   "Prothom shonkhar talikati holo [45, 12, 67, 21, 89]",
+   "Ditiyo shonkhar talikati holo [34, 78, 12, 56, 90]",
+   "Tritiyo shonkhar talikati holo [23, 45, 67, 89, 12]",
+   "Chaturtho shonkhar talikati holo [56, 78, 90, 12, 34]",
+   "Egulo arohi kromey sajate ki amake sahajjo korte parben?",
+   "Ei chartir jonno orohi kromti-o jog korte parben?"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_139",
+  "gold_string_values": [
+   "Attendance",
+   "Job History",
+   "Payroll",
+   "Personal Info",
+   "Tech Solutions"
+  ],
+  "bl_question": "Apni ki 'employee.fetch_data' function byabohar kore 'Tech Solutions' namer companir unique ID 12345 shoho ekjon karmocharir 'Personal Info', 'Job History', 'Payroll' ebong 'Attendance' data fieldgulo ante parben? Erpor ek-i companir unique ID 67890 shoho arekjon karmocharir jonno ek-i prokriya ki abar korte parben?",
+  "bl_shards": [
+   "Koyekjon karmocharir tothyo khunje pete amake sahajjo korun",
+   "'Personal Info', 'Job History', 'Payroll' ebong 'Attendance' data fieldgulo anun",
+   "Unique ID 12345 shoho ekjon karmocharir data anun",
+   "'Tech Solutions' company theke ei data nin",
+   "ID 67890 shoho ekjon karmocharir jonno prokriyati punoraboritti korun",
+   "Ditiyo karmocharir jonno-o ek-i company 'Tech Solutions' byabohar korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_142",
+  "gold_string_values": [
+   "CustomerInfo",
+   "John",
+   "example@.com"
+  ],
+  "bl_question": "Apni ki 'update_user_info' function byabohar kore 'CustomerInfo' database-e user ID 12345 shoho ekjon grahoker nam ebong email jothakrome \"John\" ebong \"example@.com\"-e update korte parben, tarpor user ID 67890 shoho arekjon grahoker jonno-o ek-i prokriya kore tar nam o email-o ek-i mane poriborton korte parben?",
+  "bl_shards": [
+   "'update_user_info' functionti byabohar korun",
+   "'CustomerInfo' database-er moddhe kaj korun",
+   "User ID 12345 shoho grahoker nam 'John'-e update korun",
+   "User ID 12345 shoho grahoker email 'example@.com'-e update korun",
+   "User ID 67890-er jonno prokriyati punoraboritti korun",
+   "Tar nam o email-o 'John' ebong 'example@.com'-e poriborton korun",
+   "Sob operation eksathe ferot din jate ekbare chalano jay"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_149",
+  "gold_string_values": [
+   "Jupiter",
+   "Mars",
+   "Venus",
+   "miles"
+  ],
+  "bl_question": "Mohajagotik bostu Mongol o Shukrer moddhe ebong tarpor Mongol o Brihospotir moddhe maile duratto koto, jehetu 'calculate_distance' functione duti mohajagotik bostur nam ebong porimaper ekok proyojon hoy?",
+  "bl_shards": [
+   "Maile duratto koto?",
+   "Mongol o Shukrer moddhokar duratto diye shuru korun.",
+   "Erpor Mongol o Brihospotir moddhokar duratto hisab korun.",
+   "Esob ekbarei kore felun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_151",
+  "gold_string_values": [
+   "ft^2",
+   "in^2",
+   "m^2",
+   "square feet",
+   "square inches",
+   "square meters"
+  ],
+  "bl_question": "Tumi ki amake tinti alada tribhujer mot khetrofol hisab korte sahajjo korte parbe? Prothom tribhujer bhumi 15 meter ebong uchchota 20 meter. Ditiyo tribhujer bhumi 25 foot ebong uchchota 30 foot. Ar tritiyo tribhujer bhumi 35 inch ebong uchchota 40 inch. Ami protiti tribhujer khetrofol tar nijosho ekoke chai.",
+  "bl_shards": [
+   "Tinti tribhujer mot khetrofol hisab korte amake sahajjo korun",
+   "Prothom tribhujer bhumi 15 meter ebong uchchota 20 meter",
+   "Ditiyo tribhujer bhumi 25 foot ebong uchchota 30 foot",
+   "Tritiyo tribhujer bhumi 35 inch ebong uchchota 40 inch",
+   "Protiti tribhujer khetrofol tar nijo nijo ekoke hisab korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_153",
+  "gold_string_values": [
+   "dataset1",
+   "dataset2"
+  ],
+  "bl_question": "Apnake 'dataset1' ebong 'dataset2' namer duti bhinno dataset-e ekti Random Forest classifier train korar kaj deoya hoyechhe. Prothom runer jonno forester gachgulor sorboccho gobhirota 10 ebong gacher shonkha 100 set korte bola hoyechhe. Ditiyo runer jonno sorboccho gobhirota 20 ebong gacher shonkha 200 set korte bola hoyechhe. Ei kajti shompanno korte apni 'train_random_forest_classifier' functionti kibhabe chalabene?",
+  "bl_shards": [
+   "Amake ekti Random Forest classifier train korte hobe",
+   "Prothom runer jonno 'dataset1' byabohar korun",
+   "Prothom runer jonno gachgulor sorboccho gobhirota 10 ebong gacher shonkha 100 set korun",
+   "Ditiyo runer jonno 'dataset2' byabohar korun",
+   "Ditiyo runer jonno gachgulor sorboccho gobhirota 20 ebong gacher shonkha 200 set korun",
+   "Ei operationgulo korte ekadhik 'train_random_forest_classifier' function byabohar korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_154",
+  "gold_string_values": [
+   "metric"
+  ],
+  "bl_question": "Tumi ki charjon byaktir Body Mass Index (BMI) hisab kore dite parbe? Prothom byaktir ojon 75 kilogram ebong uchchota 180 centimeter, ditiyo byaktir ojon 60 kilogram ebong uchchota 165 centimeter, tritiyo byaktir ojon 80 kilogram ebong uchchota 175 centimeter, ar chaturtho byaktir ojon 90 kilogram ebong uchchota 185 centimeter. Onugroho kore sob hisabe metric poddhoti byabohar koro.",
+  "bl_shards": [
+   "BMI hisab korun",
+   "Eti charjon byaktir jonno",
+   "Prothom byaktir ojon 75 kg ebong uchchota 180 cm",
+   "Ditiyo byaktir ojon 60 kg ebong uchchota 165 cm",
+   "Tritiyo byaktir ojon 80 kg ebong uchchota 175 cm",
+   "Chaturtho byaktir ojon 90 kg ebong uchchota 185 cm",
+   "Ei hisabgulor jonno metric poddhoti byabohar korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_155",
+  "gold_string_values": [
+   "Age",
+   "Education",
+   "Income",
+   "Spending Score"
+  ],
+  "bl_question": "Apnake 'Age', 'Income', 'Education', 'Gender', 'Marital Status' ebong 'Spending Score' shoho bibhinno variable-shomriddho ekti dataset deoya hoyechhe. Apni onnanno variabler bhittite 'Spending Score' purbabhash korte chan. Apni ki 'run_linear_regression' function byabohar kore 'Age', 'Income' ebong 'Education'-ke predictor variable ebong 'Spending Score'-ke target variable dhore predictorgulor upor standardization proyog na kore ekti linear regression model toiri korte parben? Tarpor ki ek-i function abar chalate parben, kintu ebar predictorgulor upor standardization proyog kore?",
+  "bl_shards": [
+   "Amar kachhe bibhinno variable shoho ekti dataset achhe",
+   "Datasete 'Age', 'Income', 'Education', 'Gender', 'Marital Status' ebong 'Spending Score'-er moto variable achhe",
+   "Modelti toiri korte 'run_linear_regression' function byabohar korun",
+   "Modeler predictor variable hishebe 'Age', 'Income' ebong 'Education' byabohar korun",
+   "Modele 'Spending Score' target variable hobe",
+   "Prothome predictorgulor upor standardization proyog na kore modelti chalan, tarpor standardization proyog kore chalan"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_156",
+  "gold_string_values": [
+   "data_random_forest"
+  ],
+  "bl_question": "Tomake dataframe akare \"data_random_forest\" name ekta dataset deoya hoyeche ebong tumi ei datar opor ekta Random Forest model train korte chao. Tumi forest-e gachher songkha ebong gachgulor sorboccho govirota alada alada bhabe bodle porikkha korar siddhanto nile, jate dekhte paro ei parameter gulo modeler performance-e ki provab phele.\n\nProthome tumi 100ti gach ebong sorboccho govirota 10 diye ekta model train korle. Tarpor 200ti gach ebong sorboccho govirota 20 diye arekta model train korle. Erpor 300ti gach ebong sorboccho govirota 30 diye tritiyo ekta model train korle. Shoborshese 400ti gach ebong sorboccho govirota 40 diye chaturtho ekta model train korle.\n\nTumi ki ei alada alada parameter diye 'random_forest.train' function-ti charbar chaliye charti modeler performance tulona korte parbe?",
+  "bl_shards": [
+   "Ekti Random Forest model train korun",
+   "Dataframe akare deoya 'data_random_forest' datasetti byabohar korun",
+   "Forest-er jonno gachher songkha bodle bodle chesta korun",
+   "Gachher sorboccho govirota bodle dekhun",
+   "Ei nirdishto parameter diye charti model train korun: 100ti gach o govirota 10, tarpor 200ti gach o govirota 20, 300ti gach o govirota 30, ebong shoborshese 400ti gach o govirota 40",
+   "Charti modeler performance kivabe alada ta tulona korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_157",
+  "gold_string_values": [
+   "Chicago",
+   "LA",
+   "Los Angeles",
+   "Los Angeles, CA",
+   "Miami",
+   "NYC",
+   "New York",
+   "New York City",
+   "New York, NY"
+  ],
+  "bl_question": "Tumi ki 'predict_house_price' function byabohar kore charti alada barir anumanik dam tulona korte parbe? Prothom barita New York-e, ete 3ti bedroom, 2ti bathroom ebong khetrofol 1500 borgo fut. Ditiyo barita Los Angeles-e, 4ti bedroom, 3ti bathroom ebong khetrofol 2000 borgo fut. Tritiyo barita Chicago-te, 2ti bedroom, 1ti bathroom ebong khetrofol 1200 borgo fut. Chaturtho barita Miami-te, 3ti bedroom, 2ti bathroom ebong khetrofol 1800 borgo fut.",
+  "bl_shards": [
+   "'predict_house_price' function-ti byabohar korun",
+   "Charti barir anumanik dam tulona korun",
+   "Prothom barita New York-e, 3ti bedroom, 2ti bathroom ebong 1500 borgo fut",
+   "Ditiyo barita Los Angeles-e, 4ti bedroom, 3ti bathroom ebong 2000 borgo fut",
+   "Tritiyo barita Chicago-te, 2ti bedroom, 1ti bathroom ebong 1200 borgo fut",
+   "Chaturtho barita Miami-te, 3ti bedroom, 2ti bathroom ebong 1800 borgo fut",
+   "Ekti ekibhuto dashboard-er jonno egulo shob ekti response-e ferot din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_167",
+  "gold_string_values": [
+   "/user/home/datasets/finance.csv",
+   "age",
+   "credit_score",
+   "education",
+   "income"
+  ],
+  "bl_question": "Amra jodi \"/user/home/datasets/finance.csv\" thikanar datasetti byabohar kori, jekhane 'income', 'age' ebong 'education' shadhin cholok ebong 'credit_score' nirbhorshil cholok, ebong tarpor ekoi prokriya abar kori 'income', 'age' ebong 'credit_score' ke shadhin cholok o 'education' ke nirbhorshil cholok dhore, tahole regression modeler nirnoy sohoj (R squared) koto hobe?",
+  "bl_shards": [
+   "Ekti regression modeler R squared koto?",
+   "'/user/home/datasets/finance.csv' thikanar datasetti byabohar korun",
+   "Shadhin cholok hishebe 'income', 'age' ebong 'education' byabohar korun",
+   "'credit_score' ke nirbhorshil cholok dhorun",
+   "Shadhin cholok hishebe 'income', 'age' ebong 'credit_score' niye prokriyati abar korun",
+   "Ditiyobar 'education' ke nirbhorshil cholok dhorun ebong duto-r folafolei ferot din"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_175",
+  "gold_string_values": [
+   "AAPL",
+   "AMZN",
+   "MSFT"
+  ],
+  "bl_question": "Tumi ki onugroho kore amar binioyoggulor bhobishyot mulyo hisab kore dite parbe? Ami Apple Inc. (AAPL)-e $5000 binioyog korechi ebong agami 5 bochhore barshik 7% return asha korchi. Ami Microsoft Corporation (MSFT)-e-o $8000 binioyog korechi, jekhane porer 7 bochhore barshik prottashito return 6%. Shoborshese, ami Amazon.com, Inc. (AMZN)-e $10000 binioyog korechi, jekhane porer 10 bochhore barshik 8% return asha korchi.",
+  "bl_shards": [
+   "Amar binioyoggulor bhobishyot mulyo hisab korun",
+   "Apple Inc. (AAPL)-e binioyog kora $5000 dhorun, 5 bochhore barshik 7% returnshoho",
+   "Aro dhorun, Microsoft Corporation (MSFT)-e binioyog kora $8000, 7 bochhore barshik 6% returnshoho",
+   "Shoborshese, Amazon.com, Inc. (AMZN)-e binioyog kora $10000 dhorun, 10 bochhore barshik 8% returnshoho"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_177",
+  "gold_string_values": [
+   "gold",
+   "ounce",
+   "palladium",
+   "platinum",
+   "silver"
+  ],
+  "bl_question": "Shona, rupa, platinum ebong palladium-er bortoman proti ounce dam koto?",
+  "bl_shards": [
+   "Shonar bortoman proti ounce dam koto?",
+   "Ar rupar bortoman proti ounce dam koto?",
+   "Platinumer bortoman proti ounce damo ki bolte parben?",
+   "Shoborshese palladiumer bortoman proti ounce damo jog korun."
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_180",
+  "gold_string_values": [
+   "Apple",
+   "Close",
+   "High",
+   "Low",
+   "Microsoft",
+   "Open"
+  ],
+  "bl_question": "Gato 30 dine Microsoft ebong Apple-er stock price-er 'Open', 'Close', 'High' ebong 'Low' koto chilo?",
+  "bl_shards": [
+   "Microsoft ebong Apple-er stock price",
+   "Stock price-er 'Open' dekhan",
+   "Stock price-er 'Close'-o rakhun",
+   "Folafole stock price-er 'High' jog korun",
+   "Stock price-er 'Low' bhulben na",
+   "Folafol gato 30 diner moddhe simito rakhun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_186",
+  "gold_string_values": [
+   "Midwest",
+   "Midwest region",
+   "solar",
+   "wind"
+  ],
+  "bl_question": "Juktorashtrer moddhoposchim ounchole ami jodi 12 masher jonno souro shokti ebong 8 masher jonno bayu shoktite palte jai, tahole greenhouse gas nirgomone shombhabyo shashroy koto hobe?",
+  "bl_shards": [
+   "Greenhouse gas nirgomone shombhabyo shashroy koto?",
+   "12 masher jonno souro shoktite palte jawar hisab korun",
+   "8 masher jonno bayu shoktite palte jawaao jog korun",
+   "Bishesh bhabe Juktorashtrer moddhoposchim ouncholer opor focus korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_187",
+  "gold_string_values": [
+   "2023-05-03",
+   "2023-05-04",
+   "2023-05-05",
+   "NYC",
+   "New York City"
+  ],
+  "bl_question": "Aj, gotokal ebong poroshur jonno New York City-r bayur maner data ki, shathe PM2.5, PM10, ozoner matra ebong dushoner utshor moto atirikto data-shoho? Aj 5 May, 2023",
+  "bl_shards": [
+   "Amake bayur maner data dekhan",
+   "New York City-r opor focus korun",
+   "Aj, gotokal ebong poroshur data anun",
+   "PM2.5, PM10, ozoner matra ebong dushoner utshor jog korun",
+   "Mone rakhben aj 5 May, 2023"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_192",
+  "gold_string_values": [
+   "Artificial Intelligence",
+   "Climate Change",
+   "EU",
+   "Europe"
+  ],
+  "bl_question": "Apni ki \"jolobayu poriborton\" ebong \"kritrim buddhimotta\" bishoye shorboshesh khobor ante parben, protitir jonno 5ti kore article, ebong bishesh bhabe \"Europe\" ouncholer jonno?",
+  "bl_shards": [
+   "Jolobayu poriborton shomporke shorboshesh khobor anun",
+   "Kritrim buddhimotta shomporkeo shorboshesh khobor anun",
+   "Protiti bishoyer jonno folafol 5ti articlee simito rakhun",
+   "Khobor jeno bishesh bhabe Europe ouncholer hoy ta nishchit korun",
+   "Ei shobkichu ekti ek news feed-e ekotro korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_195",
+  "gold_string_values": [
+   "Inception",
+   "The Dark Knight"
+  ],
+  "bl_question": "Apni ki ekoi movie \"Inception\" ebong shathe \"The Dark Knight\" movietirio porichalok, obhinoyshilpi, puroshkar ityadi atirikto tothyo ene dite parben?",
+  "bl_shards": [
+   "'Inception' movir bistarito anun",
+   "Porichaloker bistarito jog korun",
+   "Cast shomporke tothyo jog korun",
+   "Puroshkar shomporke tothyo jog korun",
+   "'The Dark Knight' movir bistaritoo jog korun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_198",
+  "gold_string_values": [
+   "CA",
+   "California",
+   "Facebook",
+   "Google",
+   "San Mateo",
+   "Santa Clara"
+  ],
+  "bl_question": "Apni ki lawsuit_search function byabohar kore \"Santa Clara\" county theke \"Google\" sotta jorito shob mamla ber korte parben, ebong tarpor \"San Mateo\" countyr jonno \"Facebook\" sottar khetreo ekoi kaj korben, duto-i California rajje?",
+  "bl_shards": [
+   "lawsuit_search function-ti byabohar korun",
+   "Shurute 'Google' sotta jorito shob mamla khujun",
+   "Google-er search 'Santa Clara' countyr mamlay simito rakhun",
+   "Mamlagulo jeno California rajjer hoy ta nishchit korun",
+   "Tarpor 'Facebook' sotta jorito mamlao khujun",
+   "Facebook-er search 'San Mateo' countyte simito rakhun"
+  ]
+ },
+ {
+  "task_id": "sharded-BFCL/parallel_199",
+  "gold_string_values": [
+   "LA",
+   "London",
+   "Los Angeles",
+   "Los Angeles, CA",
+   "NYC",
+   "New York",
+   "New York City",
+   "New York, NY",
+   "Tokyo"
+  ],
+  "bl_question": "Folafole tapmatra o ardrota duto-i rakhte chaile New York, Los Angeles, London ebong Tokyo-te bortoman tapmatra o ardrota koto?",
+  "bl_shards": [
+   "Bortoman tapmatra koto?",
+   "Bortoman ardrataao jog korun",
+   "New Yorker jonno ei data anun",
+   "Folafole Los Angelesao rakhun",
+   "Query-te London jog korun",
+   "Shoborshese folafole Tokyoo rakhun"
+  ]
+ }
+]

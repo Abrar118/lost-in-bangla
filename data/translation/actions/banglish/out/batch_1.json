@@ -1,0 +1,714 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_0#question",
+  "bl": "Spotify-e Taylor Swift ebong Maroon 5 shilpidor gaan bajan, jothakrome 20 minute ebong 15 minute shomoy dhore."
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard1",
+  "bl": "cholo 35 minute-er ekta Spotify playlist banai"
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard2",
+  "bl": "Taylor Swift-er gaan bajan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard3",
+  "bl": "erpor Maroon 5-er gaan bajan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard4",
+  "bl": "Taylor Swift-er jonno play time 20 minute korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_0#shard5",
+  "bl": "tahole Maroon 5-er play time hobe 15 minute"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#question",
+  "bl": "5 Tesla choumbokkhetro, 2 borgo meter khetrofol ebong 4 second shomoyer poriborton-er jonno abishto torit chalok bol hisab korun, tarpor shomoyer poriborton 10 second dhore abar hisab korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard1",
+  "bl": "abishto torit chalok bol hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard2",
+  "bl": "5 Tesla choumbokkhetro bebohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard3",
+  "bl": "khetrofol dhorun 2 borgo meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard4",
+  "bl": "shuruute shomoyer poriborton 4 second dhore kaj korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_1#shard5",
+  "bl": "shomoyer poriborton 10 second dhore hisabti abar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#question",
+  "bl": "tama o aluminiumer apekkhik rodh bebohar kore 5 meter doirgho o 0.01 borgo meter prosthochhedher khetrofolbishishto ekti tarer rodh hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard1",
+  "bl": "ekti tarer rodh hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard2",
+  "bl": "tarti-r doirgho 5 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard3",
+  "bl": "er prosthochhedher khetrofol 0.01 borgo meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard4",
+  "bl": "hisabher jonno tamar apekkhik rodh bebohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_2#shard5",
+  "bl": "ebong aluminiumer apekkhik rodh bebohar koreo hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#question",
+  "bl": "6 fut lomba ebong 80 kg ojoner ekjon bektir body mass index hisab korun, ebong 5.6 fut lomba o 60 kg ojoner arekjon bektirao."
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard1",
+  "bl": "body mass index hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard2",
+  "bl": "prothom bekti 6 fut lomba"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard3",
+  "bl": "prothom bektir ojon 80 kg"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard4",
+  "bl": "ditio bekti 5.6 fut lomba"
+ },
+ {
+  "id": "sharded-BFCL/parallel_4#shard5",
+  "bl": "ditio bektir ojon 60 kg"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#question",
+  "bl": "Netflix-e 'Friends'-er ebong Hulu-te 'The Office' o 'Stranger Things'-er TV show-r talika o tader rating khuje ber korun ebong rating onujayi sajan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard1",
+  "bl": "TV show-r talika khuje ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard2",
+  "bl": "segulor rating-o jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard3",
+  "bl": "bisheshbhabe Netflix-e 'Friends' khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard4",
+  "bl": "Hulu-te 'The Office'-o khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard5",
+  "bl": "talikay Hulu-te thaka 'Stranger Things' jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_5#shard6",
+  "bl": "show-gulo rating onujayi sajan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#question",
+  "bl": "US Census Database theke New York City, NY ebong Los Angeles, CA-er jonoshonkha anun, ebong Alaska rajjo o juktorashtrer jonoshonkhar tothyo-o nin"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard1",
+  "bl": "New York City, NY-er jonoshonkha anun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard2",
+  "bl": "echhara Los Angeles, CA-er jonoshonkha-o nin"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard3",
+  "bl": "Alaska rajjer jonoshonkhar tothyo ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard4",
+  "bl": "puro juktorashtrer jonoshonkhar tothyo-o jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_8#shard5",
+  "bl": "nishchit korun je tothyo US Census Database theke neowa hoyeche ebong shobkichu ekti uttorei achhe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#question",
+  "bl": "standard deviation 10, namunar akar 50 ebong namunar gor 25 hole ekti namuna gorer jonno 95% confidence interval ki dite parben? Ar namunar akar 150 dhore ekoi hisabta-o ki kore deben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard1",
+  "bl": "ekti namuna gorer jonno 95% confidence interval hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard2",
+  "bl": "hisabher jonno standard deviation 10 dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard3",
+  "bl": "namunar gor 25"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard4",
+  "bl": "namunar akar 50"
+ },
+ {
+  "id": "sharded-BFCL/parallel_13#shard5",
+  "bl": "er bodole namunar akar 150 dhore hisabti-o jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#question",
+  "bl": "proti bochhor $1000 prodankari ekti binyoger bortoman mullo hisab korun, shuder har 5%, 10, 20 ebong 30 bochhorer jonno."
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard1",
+  "bl": "ekti binyoger bortoman mullo hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard2",
+  "bl": "binyogti proti bochhor $1000 prodan kore"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard3",
+  "bl": "shuder har 5%"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard4",
+  "bl": "10 bochhorer meyader jonno hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard5",
+  "bl": "20 bochhorer jonno-o hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard6",
+  "bl": "shoboshese 30 bochhorer jonno hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_14#shard7",
+  "bl": "ei shob poristhiti ekti dashboard-e ekshathe dekhan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#question",
+  "bl": "New York Stock Exchange-e Apple Inc., Google LLC. ebong Microsoft Corporation-er shorboshesh closing dam ebong lendener poriman anun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard1",
+  "bl": "shorboshesh closing dam anun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard2",
+  "bl": "shorboshesh lendener poriman-o jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard3",
+  "bl": "Apple Inc.-er tothyo din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard4",
+  "bl": "Google LLC.-o jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard5",
+  "bl": "Microsoft Corporation-ke bhulben na"
+ },
+ {
+  "id": "sharded-BFCL/parallel_17#shard6",
+  "bl": "nishchit korun eti New York Stock Exchange-er jonno"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#question",
+  "bl": "bochhore 5% shuder hare $1000 binyoger bhobishshot mullo 1, 5 ebong 10 bochhorer jonno hisab korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard1",
+  "bl": "ekti binyoger bhobishshot mullo hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard2",
+  "bl": "binyoger poriman $1000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard3",
+  "bl": "barshik shuder har 5% bebohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard4",
+  "bl": "1 bochhorer meyader jonno hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard5",
+  "bl": "echhara 5 bochhorer meyader jonno-o hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_18#shard6",
+  "bl": "10 bochhorer meyader jonno-o hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#question",
+  "bl": "HSBC theke $500,000 poriman home loan-er jonno, barshik ay $100,000 dhore, ebong Wells Fargo theke $700,000 porimaner jonno, barshik ay $120,000 dhore, amar loan-er jogyota ki jachai kore deben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard1",
+  "bl": "2ti banke amar loan-er jogyota jachai korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard2",
+  "bl": "prothom bankti holo HSBC"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard3",
+  "bl": "$500,000-er prothom home loan-er jonno jogyota jachai korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard4",
+  "bl": "prothom hisabher jonno barshik ay $100,000 dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard5",
+  "bl": "$700,000 loan-er jonno Wells Fargo-teo jachai korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_20#shard6",
+  "bl": "Wells Fargo-r khetre barshik ay $120,000 dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#question",
+  "bl": "onugroho kore California-te prodankari shami/striro masik mot ay $10,000 ebong prapok shami/striro masik mot ay $3,000 hole, agami 10 bochhor o 20 bochhorer jonno prodankari shami/stri-ke prapok shami/striro jonno koto khorposh dite hobe ta hisab korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard1",
+  "bl": "khorposher poriman hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard2",
+  "bl": "dhorun eti California rajjer jonno"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard3",
+  "bl": "prodankari shami/striro masik mot ay $10,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard4",
+  "bl": "prapok shami/striro masik mot ay $3,000"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard5",
+  "bl": "duti poristhitir jonno hisab korun: agami 10 bochhor ebong agami 20 bochhor"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard6",
+  "bl": "prodankari shami/stri koto poriman deben ta nirnoy korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_23#shard7",
+  "bl": "ei shobkichu ekshathe pashapashi dekhan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#question",
+  "bl": "2019 shale dayer kora 'Dara Inc' namer ekti company-r biruddhe shob mamlar talika din, ebong ekoi company-r biruddhe 2018 shale dayer kora mamlagulo-o talikabhukto korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard1",
+  "bl": "'Dara Inc' namer ekti company-r biruddhe shob mamlar talika din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard2",
+  "bl": "mamlagulo filter kore shudhu 2019 shale dayer koragulo rakhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard3",
+  "bl": "echhara 2018 shale dayer kora mamlagulo-o jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard4",
+  "bl": "nishchit korun 2018 shaler mamlagulor khetreo company 'Dara Inc'-i achhe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_25#shard5",
+  "bl": "ja ja mile jay shob ekshathe ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#question",
+  "bl": "Berkeley-r ashepashe 10 kilometer-er moddhe picnic table o public toilet achhe emon ekti prokriti songrokkhon elaka khuje din, ebong Tokyo-r ashepashe 5 kilometer-er moddhe khelar math o biking trail achhe emon ektio."
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard1",
+  "bl": "Berkeley-r ashepashe ekti prokriti songrokkhon elaka khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard2",
+  "bl": "nishchit korun songrokkhon elakati 10 kilometer-er moddhe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard3",
+  "bl": "jekhane picnic tables pawa jay emon songrokkhon elaka khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard4",
+  "bl": "nishchit korun songrokkhon elakatite public restrooms achhe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard5",
+  "bl": "Tokyo-r ashepashe 5 kilometer-er moddheo ekti khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_27#shard6",
+  "bl": "Tokyo-r kachher songrokkhon elakatite playgrounds o biking trails thakte hobe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#question",
+  "bl": "San Francisco theke Tokyo-te 3 May 2022 tarikhe ekti flight ebong Tokyo theke Sydney-te 18 May 2022 tarikhe arekti flight book korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard1",
+  "bl": "San Francisco theke Tokyo-te ekti flight book korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard2",
+  "bl": "ei flight-er jatrar tarikh 3 May, 2022 korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard3",
+  "bl": "Tokyo theke Sydney-te arekti flight jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_30#shard4",
+  "bl": "ditio flight-er jatrar tarikh 18 May, 2022 korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#question",
+  "bl": "1980 ebong 2016 shale juktorashtrer president ke chhilen, ar 1975 ebong 2011 shale vice president ke chhilen ta janan."
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard1",
+  "bl": "1980 shale juktorashtrer president ke chhilen?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard2",
+  "bl": "ar 2016 shale juktorashtrer president ke chhilen?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard3",
+  "bl": "1975 shale vice president ke chhilen?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard4",
+  "bl": "ar 2011 shale vice president ke chhilen?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_33#shard5",
+  "bl": "ei shobkichu ekshathe ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#question",
+  "bl": "Parossho Shomrajjo ebong Mourjo Shomrajjo ei prachin shomrajjogulor dhormiyo itihash o provabshoho bistarito tothyo anun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard1",
+  "bl": "prachin shomrajjogulor bistarito tothyo anun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard2",
+  "bl": "Parossho Shomrajjo shomporke tothyo jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard3",
+  "bl": "Mourjo Shomrajjo shomporke tothyo jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard4",
+  "bl": "tader dhormiyo itihash-o jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_35#shard5",
+  "bl": "thakle tader provabgulo-o bibechona korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#question",
+  "bl": "Washington D.C.-r Jatiyo Jadughor ebong Paris-er Louvre jadughorer kholar shomoy ebong praptoboshko o shishuder ticketer dam khuje din."
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard1",
+  "bl": "opening hours ki?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard2",
+  "bl": "bishesh kore Washington D.C.-r Jatiyo Jadughorer jonno"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard3",
+  "bl": "echhara Paris-er Louvre jadughorer jonno-o dekhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard4",
+  "bl": "praptoboshkoder ticketer dam-o khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_39#shard5",
+  "bl": "shishuder ticketer dam-o jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#question",
+  "bl": "Berlin ebong Madrid-er music storegulote Yamaha P125 pianor dam o stoke achhe kina janan."
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard1",
+  "bl": "ekti Yamaha P125 piano khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard2",
+  "bl": "pianotir dam dekhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard3",
+  "bl": "pianoti stoke achhe kina dekhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard4",
+  "bl": "Berlin-er music storegulote khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_42#shard5",
+  "bl": "ebong Madrid-er music storegulote-o khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#question",
+  "bl": "San Francisco, California ebong New York, New York-e agami mashe onushthito hobe emon rock o jazz concert khuje dite parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard1",
+  "bl": "ashonno rock concert khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard2",
+  "bl": "jazz concert-o jog korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard3",
+  "bl": "agami mashe onushthito event khujun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard4",
+  "bl": "San Francisco, California-te event khujun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_43#shard5",
+  "bl": "New York, New York-eo event dekhun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#question",
+  "bl": "agami shukrobar Berlin o Paris-er kachhakachhi onushthito shob classical concert khuje din, ar ami shudhu jegulote parking shubidha achhe segulote-i agroho."
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard1",
+  "bl": "shob classical concert khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard2",
+  "bl": "shudhu agami shukrobar onushthito concert dekhan"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard3",
+  "bl": "Berlin-er kachhakachhi concert-er opor monojog din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard4",
+  "bl": "Paris-er kachhakachhi concert-o dekhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard5",
+  "bl": "shudhu parking shubidha achhe emon concert rakhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_44#shard6",
+  "bl": "shob falafol ekshathe ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#question",
+  "bl": "NBA-r 2018 ebong 2020 season-e Lakers o Bulls-er joyer shotokora har khuje ber korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard1",
+  "bl": "Lakers-er joyer shotokora har khuje ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard2",
+  "bl": "Bulls-er joyer shotokora har-o khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard3",
+  "bl": "NBA-r 2018 season-er opor monojog din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_46#shard4",
+  "bl": "NBA-r 2020 season-er falafol-o jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#question",
+  "bl": "RocketLeague team-er ID 3142 jukto kheloyarti 2017, 2018 ebong 2019 season-e shirsho scorer-er morjada orjon koreachhen kina jachai korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard1",
+  "bl": "ID 3142 jukto kheloyarer biboron dekhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard2",
+  "bl": "ullekh korun je kheloyarti RocketLeague team-e achhen"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard3",
+  "bl": "kheloyarti shirsho scorer-er morjada orjon koreachhen kina dekhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard4",
+  "bl": "2017 season-er shirsho scorer-er morjada ontorbhukto korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard5",
+  "bl": "2018 season-er shirsho scorer-er morjada ontorbhukto korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_49#shard6",
+  "bl": "2019 season-er shirsho scorer-er morjada ontorbhukto korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#question",
+  "bl": "4 jonoer jonno 'Lasagne Bolognese'-er ekti rannar recipe ebong 2 jonoer jonno 'Caesar Salad'-er arekti recipe bolun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard1",
+  "bl": "Lasagne Bolognese-er ekti recipe din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard2",
+  "bl": "eta 4 jonoer jonno korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard3",
+  "bl": "echhara Caesar Salad-er ekti recipe-o din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_53#shard4",
+  "bl": "Caesar Salad-er recipeti 2 jonoer jonno korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#question",
+  "bl": "ami Whole Foods-er downtown elaka theke ekti boro pepperoni pizza ebong ekti chicken Caesar salad order korte chai, ebong tarpor uptown elaka theke ekoi itemgulor arekti order."
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard1",
+  "bl": "ekti boro pepperoni pizza order korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard2",
+  "bl": "order-e ekti chicken Caesar salad jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard3",
+  "bl": "ei orderti Whole Foods-er downtown elaka theke din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard4",
+  "bl": "ekoi itemgulor arekti order jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_54#shard5",
+  "bl": "ditio orderti uptown elaka theke din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#question",
+  "bl": "Berlin, Germany-te 'Queens Hotel'-e 10 March, 2022 theke 20 March, 2022 porjonto ebong Paris, France-e 'Royal Hotel'-e 5 April, 2022 theke 15 April, 2022 porjonto hotel room khali achhe kina jachai korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard1",
+  "bl": "hotel room khali achhe kina jachai korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard2",
+  "bl": "shuruute Berlin, Germany-te 'Queens Hotel'-e jachai korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard3",
+  "bl": "Queens Hotel-e 10 March, 2022 theke 20 March, 2022 porjonto khali achhe kina dekhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard4",
+  "bl": "Paris, France-e 'Royal Hotel'-er jonno-o jachai jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_56#shard5",
+  "bl": "Royal Hotel-e 5 April, 2022 theke 15 April, 2022 porjonto khali achhe kina dekhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#question",
+  "bl": "tumi ki math.hypot function bebohar kore mulbindu theke (3, 4) bindu porjonto vectorer Euclidean norm, orthat doirgho, hisab kore dite parbe? Tarpor ekoi function bebohar kore mulbindu theke (6, 8) bindu porjonto Euclidean norm-o hisab koro. Ar math.hypot function diye mulbindu theke (9, 12, 15) bindu porjonto Euclidean norm-o ki hisab kore dite parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard1",
+  "bl": "Euclidean norm hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard2",
+  "bl": "mulbindu theke bindu (3, 4) porjonto vectorer doirgho ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard3",
+  "bl": "hisabher jonno math.hypot function bebohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard4",
+  "bl": "erpor (6, 8) binduro jonno-o Euclidean norm hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard5",
+  "bl": "shoboshese (9, 12, 15) binduro jonno Euclidean norm hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_61#shard6",
+  "bl": "shob hisab ekbare ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#question",
+  "bl": "tumi ki amake duti dwighat shomikoroner mul ber kore dite parbe? Prothom shomikoronti 3x^2 + 4x + 2 = 0, jekhane 'a' holo x^2-er shohoj, 'b' holo x-er shohoj, ar 'c' holo dhrubok pod. Ditio shomikoronti 5x^2 - 7x + 3 = 0, jekhane 'a' holo x^2-er shohoj, 'b' holo x-er shohoj, ar 'c' holo dhrubok pod."
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard1",
+  "bl": "duti dwighat shomikoroner mul ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard2",
+  "bl": "prothom shomikoronti holo 3x^2 + 4x + 2 = 0"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard3",
+  "bl": "ditio shomikoronti holo 5x^2 - 7x + 3 = 0"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard4",
+  "bl": "ei shomikorongulote 'a' holo x^2-er shohoj"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard5",
+  "bl": "ei shomikorongulote 'b' holo x-er shohoj"
+ },
+ {
+  "id": "sharded-BFCL/parallel_62#shard6",
+  "bl": "ei shomikorongulote 'c' holo dhrubok pod"
+ }
+]

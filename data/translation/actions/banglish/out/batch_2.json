@@ -1,0 +1,726 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_63#question",
+  "bl": "tumi ki amake duti dighat somikoroner mul ber korte sahajjo korte parbe? prothom somikorone x borgo, x ebong dhrubok poder sohoj jothakrome 5, 6 ebong 1. ditiyo somikorone x borgo, x ebong dhrubok poder sohoj jothakrome 3, 2 ebong 1. tumi ki 'solve_quadratic_equation' function byabohar kore ei somikoronguloke somadhan korte parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard1",
+  "bl": "duti dighat somikoroner mul ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard2",
+  "bl": "prothom somikoroner x-er borgo, x ebong dhrubok poder sohoj jothakrome 5, 6 ebong 1"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard3",
+  "bl": "ditiyo somikoroner x-er borgo, x ebong dhrubok poder sohoj jothakrome 3, 2 ebong 1"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard4",
+  "bl": "ei duti somikoronoi somadhan korte 'solve_quadratic_equation' function-ti byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#question",
+  "bl": "charti britter mot poridhi koto, jekhane prothom britter byasardho 5cm, ditiyo britter byasardho 10cm, tritiyo britter byasardho 15cm ebong choturtho britter byasardho 20cm?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard1",
+  "bl": "charti britter mot poridhi koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard2",
+  "bl": "prothom britter byasardho 5cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard3",
+  "bl": "ditiyo britter byasardho 10cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard4",
+  "bl": "tritiyo britter byasardho 15cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard5",
+  "bl": "choturtho britter byasardho 20cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#question",
+  "bl": "tinti britter mot khetrofol koto, jekhane prothom britter byasardho 5 meter, ditiyo britter byasardho 10 meter ebong tritiyo britter byasardho 15 meter, sobkichu meter-e mapa?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard1",
+  "bl": "tinti britter mot khetrofol koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard2",
+  "bl": "prothom britter byasardho 5 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard3",
+  "bl": "ditiyo britter byasardho 10 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard4",
+  "bl": "tritiyo britter byasardho 15 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard5",
+  "bl": "sob poriman meter-e"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#question",
+  "bl": "tumi ki duti britter khetrofol hisab kore dite parbe, jar ekti-r byasardho 5 meter ar onnoti-r byasardho 10 meter? tarpor duti khetrofol tulona kore bolo kon brittoti boro ebong kototuku boro."
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard1",
+  "bl": "duti britter khetrofol hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard2",
+  "bl": "prothom britter byasardho 5 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard3",
+  "bl": "ditiyo britter byasardho 10 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard4",
+  "bl": "duti britter khetrofol tulona korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard5",
+  "bl": "kon britter khetrofol boro ta ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard6",
+  "bl": "boro britter khetrofol chototi-r cheye kotota beshi ta hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#question",
+  "bl": "John ekta project-e kaj korche, jekhane take duti somkoni tribhujer khetrofol hisab korte hobe. prothom tribhujer bhumi 12 meter ar uchchota 15 meter. ditiyo tribhujer bhumi 18 meter ar uchchota 24 meter. se ei duti tribhujer mot khetrofol borgo meter-e jante chay. tumi ki take eta hisab korte sahajjo korte parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard1",
+  "bl": "duti somkoni tribhujer khetrofol hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard2",
+  "bl": "prothom tribhujer bhumi 12 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard3",
+  "bl": "prothom tribhujer uchchota 15 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard4",
+  "bl": "ditiyo tribhujer bhumi 18 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard5",
+  "bl": "ditiyo tribhujer uchchota 24 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard6",
+  "bl": "duti tribhujer mot khetrofol borgo meter-e hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#question",
+  "bl": "John ekjon jyamitir shikkhok ebong se tar chhatrochhatrider jonno ekta quiz toiri korche. se board-e duti tribhuj enkechhe. prothom tribhujer bhumi 10 ekok ar uchchota 5 ekok. ditiyo tribhujer bhumi 8 ekok ar uchchota 6 ekok. John duti tribhujer mot khetrofol eksathe jante chay. tumi ki take eta hisab korte sahajjo korte parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard1",
+  "bl": "duti tribhujer mot khetrofol ekotre koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard2",
+  "bl": "prothom tribhujer bhumi 10 ekok"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard3",
+  "bl": "prothom tribhujer uchchota 5 ekok"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard4",
+  "bl": "ditiyo tribhujer bhumi 8 ekok"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard5",
+  "bl": "ditiyo tribhujer uchchota 6 ekok"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard6",
+  "bl": "John ekjon jyamitir shikkhok, jini tanr chhatrochhatrider jonno ekti quiz toiri korchen"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#question",
+  "bl": "charti britter sommilito poridhi koto, jekhane prothom britter byasardho 5m, ditiyo britter byasardho 10m, tritiyo britter byasardho 15m ebong choturtho britter byasardho 20m, ar ami output meter-e chai?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard1",
+  "bl": "charti britter sommilito poridhi koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard2",
+  "bl": "prothom britter byasardho 5 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard3",
+  "bl": "ditiyo britter byasardho 10 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard4",
+  "bl": "tritiyo britter byasardho 15 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard5",
+  "bl": "choturtho britter byasardho 20 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard6",
+  "bl": "output meter-e din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#question",
+  "bl": "tumi ki 'x^3' function-er jonno x-er man 2 theke 5 porjonto sonkhyabhittik integration-er 'trapezoid' poddhotite bokrorekhar niche-r khetrofol hisab kore dite parbe, ar tarpor ekoi hisab 'simpson' poddhotite korbe? erpor '2x^2+3x-1' function-er jonno x-er man -1 theke 3 porjonto ei hisabgulo abar kore debe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard1",
+  "bl": "bokrorekhar niche-r khetrofol hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard2",
+  "bl": "'x^3' function-er jonno eti nirnoy korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard3",
+  "bl": "poriser hobe x=2 theke x=5-er moddhe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard4",
+  "bl": "integration korte 'trapezoid' poddhoti byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard5",
+  "bl": "ekoi hisab 'Simpson' poddhoti byabohar koreo korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard6",
+  "bl": "'2x^2+3x-1' function-er jonno x=-1 theke x=3 porise duti poddhoti abar korun ebong charti hisabi ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#question",
+  "bl": "45, 100 ebong 150 songkhyagulor moulik utpadok ki ki?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard1",
+  "bl": "moulik utpadok ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard2",
+  "bl": "45-er moulik utpadok ki ki?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard3",
+  "bl": "ebar 100-er moulik utpadok ber korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard4",
+  "bl": "sobsheshe 150-er moulik utpadok nirnoy korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard5",
+  "bl": "egulo sob eksathe ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#question",
+  "bl": "songkhyar duti jora (45, 60) ebong (81, 27)-er gosagu koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard1",
+  "bl": "gosagu koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard2",
+  "bl": "gosagu hisab korar jonno songkhyar duti jora bibechona korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard3",
+  "bl": "prothom jora songkhya holo (45, 60)."
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard4",
+  "bl": "ditiyo jora songkhya holo (81, 27)."
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#question",
+  "bl": "tumi ki niche-r purnosonkhyar jorargulor gorishtho sadharon gunoniyok ber korte amake sahajjo korte parbe: (45, 60) ebong (81, 63)? hisabta korar jonno onugroho kore number_theory.gcd function byabohar koro."
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard1",
+  "bl": "gorishtho sadharon gunoniyok ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard2",
+  "bl": "purnosonkhyar jora (45, 60) diye shuru korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard3",
+  "bl": "jora (81, 63)-o jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard4",
+  "bl": "hisaber jonno oboshyoi number_theory.gcd function byabohar korben"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard5",
+  "bl": "bornona onujayi hisabti korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#question",
+  "bl": "4567 songkhyatir ebong 7890 songkhyatir moulik utpadoke bishleshon ki, jodi amra folafol 'dictionary' format-e ferot pete chai?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard1",
+  "bl": "moulik utpadoke bishleshon ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard2",
+  "bl": "4567 songkhyatir moulik utpadoke bishleshon diye shuru korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard3",
+  "bl": "echhara 7890 songkhyatir moulik utpadoke bishleshon-o ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard4",
+  "bl": "folafol 'dictionary' style-e ferot deoya nishchit korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#question",
+  "bl": "John ar Mary ekta khela khelche, jekhane tara prottyeke duti kore songkhya bechhe ney ebong tarpor nijeder bechhe neoya songkhyagulor gosagu hisab kore. John bechhe niyechhe 36 ar 48, ar Mary bechhe niyechhe 60 ar 96. tumi ki tader bechhe neoya songkhyagulor gosagu ber korte sahajjo korte parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard1",
+  "bl": "gosagu hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard2",
+  "bl": "John je songkhyagulo bechhechhe segulo diye shuru korun: 36 ebong 48"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard3",
+  "bl": "tarpor Mary je songkhyagulo bechhechhe tar gosagu hisab korun: 60 ebong 96"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard4",
+  "bl": "John o Mary-ke tader songkhyar gosagu khunje pete sahajjo korte folafolgulo ekotro korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#question",
+  "bl": "ekdol cyclist dui diner cycle bhromoner poriklponna korche. prothom dine tara 5 ghontay 120 kilometer durotto otikrom korar poriklponna korechhe. ditiyo dine tara 6 ghontay 150 kilometer durotto otikrom korar poriklponna korechhe. tara protidiner gor beg km/h-e jante chay. 'calculate_velocity' function byabohar kore ki protidiner beg hisab kore dite parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard1",
+  "bl": "dui diner cycle bhromoner jonno hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard2",
+  "bl": "prothom dine tara 5 ghontay 120 kilometer otikrom korechhe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard3",
+  "bl": "ditiyo dine tara 6 ghontay 150 kilometer otikrom korechhe"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard4",
+  "bl": "protidiner gor beg km/h-e ber korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard5",
+  "bl": "ei hisaber jonno 'calculate_velocity' function byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard6",
+  "bl": "eti ekdol cyclist-er jonno"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#question",
+  "bl": "kolpona koro tumi ekta shoja track-e duti racing gari dekhcho. prothom gari A sthir obostha theke shuru kore 10 second dhore 6 m/s² hare toron pay. ditiyo gari B 20 m/s prathomik beg niye shuru kore 15 second dhore 4 m/s² hare toron pay. 'calculate_final_velocity' function byabohar kore tumi ki gari A ebong gari B duto-i shesh beg ber korte parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard1",
+  "bl": "gari A ebong gari B-er shesh beg nirnoy korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard2",
+  "bl": "gari A shuruto sthir obosthay thake"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard3",
+  "bl": "gari A 10 second dhore 6 m/s² toron-e chole"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard4",
+  "bl": "gari B-er adi beg 20 m/s"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard5",
+  "bl": "gari B 15 second dhore 4 m/s² toron-e chole"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard6",
+  "bl": "hisaber jonno 'calculate_final_velocity' function byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#question",
+  "bl": "Los Angeles, CA-er vegan restaurant-gulo khuje pete sahajjo korben, jegulo ontoto 22:00 porjonto khola thake, ebong tarpor San Francisco, CA o Seattle, WA-er jonno-o ekoi kaj korben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard1",
+  "bl": "vegan restaurant khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard2",
+  "bl": "age Los Angeles, CA-er restaurant-gulor opor monojog din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard3",
+  "bl": "nishchit korun segulo ontoto raat 10ta porjonto khola thake"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard4",
+  "bl": "erpor San Francisco, CA-er restaurant dekhun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard5",
+  "bl": "sobsheshe Seattle, WA-er option-gulo khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#question",
+  "bl": "New York City theke Los Angeles ebong tarpor Los Angeles theke Miami porjonto mile-e sobcheye kom driving durotto koto, mone rakhben Miami theke New York City-te phire ashte hobe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard1",
+  "bl": "mile-e sobcheye kom driving durotto koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard2",
+  "bl": "New York City theke Los Angeles-er durotto dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard3",
+  "bl": "Los Angeles theke Miami-er durotto jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard4",
+  "bl": "Miami theke New York City-te pherar hisab-o oboshyoi dhorben"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#question",
+  "bl": "ekdol bigyani ekta porikkha korchen, jekhane ekta brittakar loop diye biddut probahito hochhe. ei porikkhar jonno tander duti alada setup achhe. prothom setup-e loop-er byasardho 0.5 meter ebong ete 10 ampere current probahito hochhe. ditiyo setup-e loop-er byasardho 1 meter ebong ete 15 ampere current probahito hochhe. tanra duti setup-ei loop-er kendre srishto choumbok khetro tulona korte chan. tanra dui khetrei choumbok bhedyota mukto sthaner motoi dhore niyechhen. tumi ki 'calculate_magnetic_field' function byabohar kore duti setup-er choumbok khetro hisab kore tander bole dite parbe kon setup-e shoktishali choumbok khetro toiri hoy?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard1",
+  "bl": "biddut probahobahi ekti brittakar loop-er choumbok khetro hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard2",
+  "bl": "prothom setup-er jonno byasardho 0.5 meter dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard3",
+  "bl": "prothom setup-e 10 ampere probah dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard4",
+  "bl": "ditiyo setup-er jonno byasardho 1 meter dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard5",
+  "bl": "ditiyo setup-e 15 ampere probah dhorun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard6",
+  "bl": "konti beshi shoktishali ta ber korte duti setup-er kendre choumbok khetro tulona korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#question",
+  "bl": "tumi ki shunyosthane thaka 2 coulomb-er ekti bindu adhan theke 0.5 meter durotto torit khetrer prabolyo hisab kore dite parbe? tarpor ekoi bindu adhan theke 1 meter ebong 2 meter durotto torit khetrer prabolyo-o ki hisab kore dite parbe? sobsheshe, ekoi bindu adhan theke 1 meter durotto torit khetrer prabolyo hisab koro, tobe ebar adhanti batashe achhe."
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard1",
+  "bl": "torit khetrer prabolyo hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard2",
+  "bl": "0.5 meter durotto diye shuru korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard3",
+  "bl": "bindu adhan 2 coulomb ebong eti shunyosthane obosthito"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard4",
+  "bl": "erpor 1 meter durotter jonno hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard5",
+  "bl": "tarpor 2 meter durotter jonno hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard6",
+  "bl": "sobsheshe adhanti batashe thakle 1 meter durotter jonno hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard7",
+  "bl": "egulo sob eksathe korun jate amra mot prabolyo jante pari"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#question",
+  "bl": "tumi ki amake dosha poribortoner jonno proyojoniyo shokti hisab korte sahajjo korte parbe? amar ekta bigyan porikkha achhe, jekhane ami prothome 0 degree Celsius tapmatray 500 gram boroph golachhi (golon), tarpor setake abar jomachhi (himayon). erpor 100 degree Celsius tapmatray ekoi vorer pani bashpibhuto korchhi ebong tarpor setake abar ghonibhuto kore torol obosthay phiriye anchhi. ei porikkhay ami je podarthati byabohar korchhi seta holo pani. tumi ki bolte parbe ei protiti dosha poriborton-e koto shokti lage ba nirgoto hoy?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard1",
+  "bl": "phase poriborton-er jonno proyojoniyo shokti ami kibhabe hisab korbo?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard2",
+  "bl": "shurute 0 degree Celsius-e 500 gram boroph golate koto shokti lage ta hisab korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard3",
+  "bl": "erpor 500 gram boroph abar jome kothin obosthay phirle koto shokti nirgoto hoy ta hisab korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard4",
+  "bl": "tarpor 100 degree Celsius-e 500 gram pani bashpibhuto korte koto shokti lage ta hisab korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard5",
+  "bl": "sobsheshe 500 gram pani abar torol obosthay ghonibhuto hole koto shokti nirgoto hoy ta hisab korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard6",
+  "bl": "hisabgulo ei tothyer bhittite hobe je ei porikkhay byabohrito podarth holo pani."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard7",
+  "bl": "sob hisab ekti uttore din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#question",
+  "bl": "apni ekti lab-e kaj korchen ebong apnar kachhe 2.5 atm gej chaper ekti seal kora container achhe. apni somudropristhe achhen jekhane bayumondolio chap 1 atm. kintu apnake containerti ekti uchcho-uchchotar sthane niye jete hobe jekhane bayumondolio chap 0.85 atm. somudropristhe ebong uchcho-uchchotar sthane containerti-r porom chap koto hobe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard1",
+  "bl": "somudropristhe containerti-r porom chap koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard2",
+  "bl": "containerti seal kora"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard3",
+  "bl": "containerti-r gej chap 2.5 atm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard4",
+  "bl": "somudropristhe bayumondolio chap 1 atm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard5",
+  "bl": "echhara ekti uchcho-uchchotar sthane containerti-r porom chap-o nirnoy korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard6",
+  "bl": "uchcho-uchchotar sthane bayumondolio chap 0.85 atm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard7",
+  "bl": "sob hisab pashapashi ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#question",
+  "bl": "ekjon roshayonbid A namer ekti nirdishto podarther 2 kg nomuna niye porikkha korchen. porikkhati shuru hoy podarthti-r prathomik tapmatra 25 degree Celsius-e thaka obosthay. erpor roshayonbid podarthtike churanto tapmatra 75 degree Celsius porjonto gorom koren. porikkhati 1 bayumondol chape kora hoy. roshayonbid ekoi podarth niye porikkhati abar koren, tobe ebar prathomik tapmatra 10 degree Celsius ebong churanto tapmatra 50 degree Celsius. ei nirdharito prathomik o churanto obosthay duti porikkhar khetrei podarthti-r entropy-r poriborton ki hisab kore dite parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard1",
+  "bl": "podarthti-r entropy-r poriborton hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard2",
+  "bl": "nomunati A namer ekti nirdishto podarther 2 kg poriman."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard3",
+  "bl": "porikkhati shuru hoy 25 degree Celsius prathomik tapmatray."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard4",
+  "bl": "etike 75 degree Celsius churanto tapmatra porjonto gorom kora hoy."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard5",
+  "bl": "porikkhati 1 bayumondol chape kora hoy."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard6",
+  "bl": "ekoi podarther jonno arekti hisab jog korun, tobe ebar prathomik tapmatra 10 degree Celsius ebong churanto tapmatra 50 degree Celsius."
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#question",
+  "bl": "ami ekta bigyan porikkha korchhi, tar jonno tumi ki batasher sthir chape tap dharonkhomota hisab kore dite parbe? amar ekta patro achhe jar ayotan 2.5 m^3 ebong ami tapmatra 300 Kelvin-e dhore rakhte pari. ami porikkhata aro beshi tapmatra 350 Kelvin-e ebong tarpor kom ayotan 1.5 m^3-e abar korbo. ei sob porikkhay ami batash byabohar korchhi. tumi ki ei tinti alada obosthar jonno tap dharonkhomota janate parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard1",
+  "bl": "batasher dhrubo chape tap dharonkhomota hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard2",
+  "bl": "containerer ayotan 2.5 m^3"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard3",
+  "bl": "tapmatra 300 Kelvin-e bojay rakha hoy"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard4",
+  "bl": "echhara 350 Kelvin tapmatrar jonno-o hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard5",
+  "bl": "tritiyobarer moto hisabti kom ayotan 1.5 m^3-er jonno abar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard6",
+  "bl": "nirdharito tinti obosthar sobgulor jonno tap dharonkhomota din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#question",
+  "bl": "Homo sapiens ebong Pan troglodytes (shimpanji)-er BRCA1 o BRCA2 gene dara kodkrito protein sequence-gulo ki ki?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard1",
+  "bl": "protein sequence-gulo ki ki?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard2",
+  "bl": "bishesh kore BRCA1 gene dara kodkrito sequence-gulo khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard3",
+  "bl": "BRCA2 gene dara kodkrito sequence-o ontorbhukto korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard4",
+  "bl": "Homo sapiens (manush)-er sequence-er opor monojog din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard5",
+  "bl": "echhara Pan troglodytes (shimpanji)-er sequence-o khujun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard6",
+  "bl": "sob mil eksathe ekti uttore ferot din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#question",
+  "bl": "nucleus, mitochondria ebong cytoplasm - ei koshiyo ongshgulote kon kon protein paoa jay, ebong protiti protein-er ekti songkhipto bornona-o ki dite parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard1",
+  "bl": "nucleus-e kon kon protein paoa jay?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard2",
+  "bl": "mitochondria-y paoa protein-gulo somporke bolben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard3",
+  "bl": "cytoplasm-e paoa protein-gulo somporke bolben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard4",
+  "bl": "protiti protein-er ekti songkhipto bornona-o ki dite parben?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#question",
+  "bl": "C6H12O6 (glucose) jougti-r anobik ojon 'grams/mole'-e koto, ebong ekoi ekoke C12H22O11 (sucrose) jougti-r anobik ojoner sathe eti kibhabe tulonio?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard1",
+  "bl": "C6H12O6 (glucose)-er anobik ojon koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard2",
+  "bl": "uttorti 'grams/mole'-e din."
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard3",
+  "bl": "ami C12H22O11 (sucrose)-er anobik ojon-o jog korte chai."
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard4",
+  "bl": "sucrose-er anobik ojon-o jeno 'grams/mole'-e deoya hoy ta nishchit korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard5",
+  "bl": "glucose-er anobik ojon sucrose-er tulonay kemon ta byakkha korun."
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#question",
+  "bl": "tumi ki niche-r boishishtyogulo dekhe charjon byaktir type 2 diabetes howar sombhabona onuman kore dite parbe: prothom byaktir ojon 180 pound, uchchota 70 inch, ebong tar jibonjatra 'lightly active'. ditiyo byaktir ojon 200 pound, uchchota 65 inch, ebong se 'very active'. tritiyo byaktir ojon 150 pound, uchchota 72 inch, ebong se 'moderately active'. choturtho byaktir ojon 220 pound, uchchota 68 inch, ebong se 'extra active'."
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard1",
+  "bl": "type 2 diabetes-er sombhabona onuman korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard2",
+  "bl": "onumaner jonno charjon byaktir opor monojog din"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard3",
+  "bl": "ekjon byaktir tothyo ontorbhukto korun: 180 pound, 70 inch lomba, ebong 'lightly active' jibonjatra"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard4",
+  "bl": "arekjon byakti jog korun: 200 pound, 65 inch lomba, ebong 'very active'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard5",
+  "bl": "150 pound, 72 inch lomba ebong 'moderately active'-o ontorbhukto korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard6",
+  "bl": "sobsheshe 220 pound, 68 inch lomba ebong 'extra active' jog korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#question",
+  "bl": "ekta projapotir jonosonkhyay danar ronger prokot allele-er ghotomatra 0.7. tumi ki Hardy-Weinberg niti byabohar kore somojugmo prokot genotype (AA), osomojugmo genotype (Aa) ebong somojugmo procchonno genotype (aa)-er ghotomatra hisab kore dite parbe?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard1",
+  "bl": "projapotir ekti jonosonkhyay probhabi allele-er frequency 0.7"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard2",
+  "bl": "frequency hisab korte Hardy-Weinberg niti byabohar korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard3",
+  "bl": "somojugmo probhabi genotype (AA)-er frequency koto?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard4",
+  "bl": "osomojugmo genotype (Aa)-er frequency nirnoy korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard5",
+  "bl": "somojugmo procchonno genotype (aa)-er frequency hisab korun"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard6",
+  "bl": "egulo sob eksathe ferot din jate tulona kora jay"
+ }
+]

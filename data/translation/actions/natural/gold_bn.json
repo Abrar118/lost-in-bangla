@@ -1,0 +1,450 @@
+{
+ "sharded-BFCL/parallel_2": {
+  "aluminum": [
+   "অ্যালুমিনিয়াম"
+  ],
+  "copper": [
+   "তামা"
+  ]
+ },
+ "sharded-BFCL/parallel_8": {
+  "USA": [
+   "যুক্তরাষ্ট্র"
+  ],
+  "United States": [
+   "যুক্তরাষ্ট্র"
+  ],
+  "United States of America": [
+   "যুক্তরাষ্ট্র"
+  ],
+  "state": [
+   "রাজ্য"
+  ]
+ },
+ "sharded-BFCL/parallel_17": {
+  "price": [
+   "দাম"
+  ],
+  "volume": [
+   "লেনদেনের পরিমাণ"
+  ]
+ },
+ "sharded-BFCL/parallel_27": {
+  "Picnic Tables": [
+   "পিকনিক টেবিল"
+  ],
+  "Public Restrooms": [
+   "পাবলিক টয়লেট"
+  ],
+  "Playgrounds": [
+   "খেলার মাঠ"
+  ],
+  "Biking Trails": [
+   "বাইকিং ট্রেইল"
+  ]
+ },
+ "sharded-BFCL/parallel_33": {
+  "president": [
+   "প্রেসিডেন্ট"
+  ],
+  "vice president": [
+   "ভাইস প্রেসিডেন্ট"
+  ]
+ },
+ "sharded-BFCL/parallel_35": {
+  "Persian Empire": [
+   "পারস্য সাম্রাজ্য"
+  ],
+  "Mauryan Empire": [
+   "মৌর্য সাম্রাজ্য"
+  ]
+ },
+ "sharded-BFCL/parallel_39": {
+  "Opening hours": [
+   "খোলার সময়"
+  ],
+  "Adult tickets": [
+   "প্রাপ্তবয়স্কদের টিকিট"
+  ],
+  "Child tickets": [
+   "শিশুদের টিকিট"
+  ]
+ },
+ "sharded-BFCL/parallel_42": {
+  "Yamaha P125 piano": [
+   "Yamaha P125 পিয়ানো"
+  ]
+ },
+ "sharded-BFCL/parallel_43": {
+  "jazz": [
+   "জ্যাজ"
+  ],
+  "rock": [
+   "রক"
+  ]
+ },
+ "sharded-BFCL/parallel_44": {
+  "Classical": [
+   "ক্লাসিক্যাল"
+  ],
+  "classical": [
+   "ক্লাসিক্যাল"
+  ],
+  "Parking": [
+   "পার্কিং"
+  ],
+  "next Friday": [
+   "আগামী শুক্রবার"
+  ]
+ },
+ "sharded-BFCL/parallel_54": {
+  "large": [
+   "বড়"
+  ],
+  "pepperoni pizza": [
+   "pepperoni পিজা"
+  ],
+  "chicken Caesar salad": [
+   "চিকেন Caesar সালাদ"
+  ]
+ },
+ "sharded-BFCL/parallel_66": {
+  "m": [
+   "মিটার"
+  ],
+  "meters": [
+   "মিটার"
+  ]
+ },
+ "sharded-BFCL/parallel_67": {
+  "m": [
+   "মিটার"
+  ],
+  "meters": [
+   "মিটার"
+  ]
+ },
+ "sharded-BFCL/parallel_68": {
+  "m": [
+   "মিটার"
+  ],
+  "meter": [
+   "মিটার"
+  ],
+  "meters": [
+   "মিটার"
+  ]
+ },
+ "sharded-BFCL/parallel_70": {
+  "m": [
+   "মিটার"
+  ],
+  "meters": [
+   "মিটার"
+  ]
+ },
+ "sharded-BFCL/parallel_92": {
+  "mile": [
+   "মাইল"
+  ],
+  "miles": [
+   "মাইল"
+  ]
+ },
+ "sharded-BFCL/parallel_98": {
+  "air": [
+   "বাতাস"
+  ],
+  "vacuum": [
+   "শূন্যস্থান"
+  ]
+ },
+ "sharded-BFCL/parallel_99": {
+  "condensation": [
+   "ঘনীভূত"
+  ],
+  "freezing": [
+   "হিমায়ন"
+  ],
+  "melting": [
+   "গলন"
+  ],
+  "vaporization": [
+   "বাষ্পীভূত"
+  ],
+  "water": [
+   "পানি"
+  ]
+ },
+ "sharded-BFCL/parallel_105": {
+  "air": [
+   "বাতাস"
+  ]
+ },
+ "sharded-BFCL/parallel_109": {
+  "cytoplasm": [
+   "সাইটোপ্লাজম"
+  ],
+  "mitochondria": [
+   "মাইটোকন্ড্রিয়া"
+  ],
+  "nucleus": [
+   "নিউক্লিয়াস"
+  ]
+ },
+ "sharded-BFCL/parallel_117": {
+  "China": [
+   "চীন"
+  ]
+ },
+ "sharded-BFCL/parallel_118": {
+  "Amazon rainforest": [
+   "আমাজন বৃষ্টিবন"
+  ],
+  "year": [
+   "বছর"
+  ]
+ },
+ "sharded-BFCL/parallel_121": {
+  "Galapagos Islands": [
+   "গালাপাগোস দ্বীপপুঞ্জ"
+  ]
+ },
+ "sharded-BFCL/parallel_122": {
+  "EV": [
+   "ইলেকট্রিক গাড়ি",
+   "ইলেকট্রিক"
+  ],
+  "gas": [
+   "পেট্রল",
+   "পেট্রল গাড়ি"
+  ],
+  "diesel": [
+   "ডিজেল",
+   "ডিজেল গাড়ি"
+  ]
+ },
+ "sharded-BFCL/parallel_126": {
+  "African Elephant": [
+   "আফ্রিকান হাতি"
+  ]
+ },
+ "sharded-BFCL/parallel_128": {
+  "Celsius": [
+   "সেলসিয়াস"
+  ],
+  "Fahrenheit": [
+   "ফারেনহাইট"
+  ],
+  "LA": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "Los Angeles": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "Los Angeles, CA": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "NYC": [
+   "নিউ ইয়র্ক"
+  ],
+  "New York": [
+   "নিউ ইয়র্ক"
+  ],
+  "New York, NY": [
+   "নিউ ইয়র্ক"
+  ]
+ },
+ "sharded-BFCL/parallel_134": {
+  "metric": [
+   "মেট্রিক"
+  ]
+ },
+ "sharded-BFCL/parallel_135": {
+  "LA": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "Los Angeles": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "Los Angeles, CA": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "Miami": [
+   "মিয়ামি"
+  ],
+  "NYC": [
+   "নিউ ইয়র্ক"
+  ],
+  "New York": [
+   "নিউ ইয়র্ক"
+  ],
+  "New York, NY": [
+   "নিউ ইয়র্ক"
+  ],
+  "kilometers": [
+   "কিলোমিটার"
+  ]
+ },
+ "sharded-BFCL/parallel_137": {
+  "ascending": [
+   "আরোহী"
+  ],
+  "descending": [
+   "অবরোহী"
+  ]
+ },
+ "sharded-BFCL/parallel_149": {
+  "Jupiter": [
+   "বৃহস্পতি"
+  ],
+  "Mars": [
+   "মঙ্গল"
+  ],
+  "Venus": [
+   "শুক্র"
+  ],
+  "miles": [
+   "মাইল"
+  ]
+ },
+ "sharded-BFCL/parallel_154": {
+  "metric": [
+   "মেট্রিক"
+  ]
+ },
+ "sharded-BFCL/parallel_157": {
+  "Chicago": [
+   "শিকাগো"
+  ],
+  "Miami": [
+   "মায়ামি"
+  ],
+  "LA": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "Los Angeles": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "Los Angeles, CA": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "NYC": [
+   "নিউ ইয়র্ক"
+  ],
+  "New York": [
+   "নিউ ইয়র্ক"
+  ],
+  "New York City": [
+   "নিউ ইয়র্ক"
+  ],
+  "New York, NY": [
+   "নিউ ইয়র্ক"
+  ]
+ },
+ "sharded-BFCL/parallel_177": {
+  "gold": [
+   "সোনা"
+  ],
+  "silver": [
+   "রুপা"
+  ],
+  "platinum": [
+   "প্ল্যাটিনাম"
+  ],
+  "palladium": [
+   "প্যালাডিয়াম"
+  ],
+  "ounce": [
+   "আউন্স"
+  ]
+ },
+ "sharded-BFCL/parallel_186": {
+  "Midwest": [
+   "মধ্যপশ্চিম"
+  ],
+  "Midwest region": [
+   "মধ্যপশ্চিম অঞ্চল"
+  ],
+  "solar": [
+   "সৌর"
+  ],
+  "wind": [
+   "বায়ু"
+  ]
+ },
+ "sharded-BFCL/parallel_187": {
+  "NYC": [
+   "নিউ ইয়র্ক সিটি"
+  ],
+  "New York City": [
+   "নিউ ইয়র্ক সিটি"
+  ]
+ },
+ "sharded-BFCL/parallel_192": {
+  "Artificial Intelligence": [
+   "কৃত্রিম বুদ্ধিমত্তা"
+  ],
+  "Climate Change": [
+   "জলবায়ু পরিবর্তন"
+  ],
+  "Europe": [
+   "ইউরোপ"
+  ]
+ },
+ "sharded-BFCL/parallel_198": {
+  "California": [
+   "ক্যালিফোর্নিয়া"
+  ],
+  "CA": [
+   "ক্যালিফোর্নিয়া"
+  ]
+ },
+ "sharded-BFCL/parallel_199": {
+  "LA": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "Los Angeles": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "Los Angeles, CA": [
+   "লস অ্যাঞ্জেলেস"
+  ],
+  "NYC": [
+   "নিউ ইয়র্ক"
+  ],
+  "New York": [
+   "নিউ ইয়র্ক"
+  ],
+  "New York City": [
+   "নিউ ইয়র্ক"
+  ],
+  "New York, NY": [
+   "নিউ ইয়র্ক"
+  ],
+  "London": [
+   "লন্ডন"
+  ],
+  "Tokyo": [
+   "টোকিও"
+  ]
+ },
+ "sharded-BFCL/parallel_30": {
+  "May 3rd 2022": [
+   "3 মে 2022",
+   "3 মে, 2022"
+  ],
+  "May 3rd, 2022": [
+   "3 মে, 2022",
+   "3 মে 2022"
+  ],
+  "May 18th 2022": [
+   "18 মে 2022",
+   "18 মে, 2022"
+  ],
+  "May 18th, 2022": [
+   "18 মে, 2022",
+   "18 মে 2022"
+  ]
+ }
+}

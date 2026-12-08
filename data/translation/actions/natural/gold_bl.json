@@ -1,0 +1,332 @@
+{
+ "sharded-BFCL/parallel_2": {
+  "aluminum": [
+   "aluminium",
+   "aluminiyam"
+  ],
+  "copper": [
+   "tama",
+   "tamba"
+  ]
+ },
+ "sharded-BFCL/parallel_8": {
+  "country": [
+   "desh",
+   "rashtro"
+  ],
+  "state": [
+   "rajjo",
+   "rajyo"
+  ],
+  "city": [
+   "shohor",
+   "sohor"
+  ],
+  "USA": [
+   "juktorashtro"
+  ],
+  "United States": [
+   "juktorashtro",
+   "jukto rashtro"
+  ],
+  "United States of America": [
+   "juktorashtro",
+   "jukto rashtro"
+  ]
+ },
+ "sharded-BFCL/parallel_17": {
+  "price": [
+   "dam",
+   "mulyo"
+  ],
+  "volume": [
+   "poriman",
+   "lendener poriman"
+  ]
+ },
+ "sharded-BFCL/parallel_35": {
+  "Mauryan Empire": [
+   "Mourjo Shomrajjo",
+   "Maurjo Shomrajjo"
+  ],
+  "Persian Empire": [
+   "Parossho Shomrajjo",
+   "Parashyo Shomrajjo"
+  ]
+ },
+ "sharded-BFCL/parallel_39": {
+  "Adult tickets": [
+   "praptoboshko ticket",
+   "boyoshko ticket"
+  ],
+  "Child tickets": [
+   "shishu ticket",
+   "shishuder ticket"
+  ],
+  "Opening hours": [
+   "kholar shomoy"
+  ]
+ },
+ "sharded-BFCL/parallel_44": {
+  "next Friday": [
+   "agami shukrobar",
+   "porer shukrobar"
+  ]
+ },
+ "sharded-BFCL/parallel_54": {
+  "large": [
+   "boro",
+   "bodo"
+  ]
+ },
+ "sharded-BFCL/parallel_65": {
+  "centimeter": [
+   "sentimitar",
+   "sentimeter"
+  ]
+ },
+ "sharded-BFCL/parallel_66": {
+  "meters": [
+   "meter",
+   "mitar"
+  ]
+ },
+ "sharded-BFCL/parallel_67": {
+  "meters": [
+   "meter",
+   "mitar"
+  ]
+ },
+ "sharded-BFCL/parallel_68": {
+  "meters": [
+   "meter",
+   "mitar"
+  ]
+ },
+ "sharded-BFCL/parallel_70": {
+  "meters": [
+   "meter",
+   "mitar"
+  ]
+ },
+ "sharded-BFCL/parallel_92": {
+  "miles": [
+   "mile",
+   "maile"
+  ]
+ },
+ "sharded-BFCL/parallel_98": {
+  "air": [
+   "batash",
+   "hawa"
+  ],
+  "vacuum": [
+   "shunyosthan",
+   "shunyo sthan"
+  ]
+ },
+ "sharded-BFCL/parallel_99": {
+  "condensation": [
+   "ghonibhuto",
+   "ghonibhobon"
+  ],
+  "freezing": [
+   "himayon",
+   "jome jaoya"
+  ],
+  "melting": [
+   "golon",
+   "gola"
+  ],
+  "vaporization": [
+   "bashpibhuto",
+   "bashpibhobon"
+  ],
+  "water": [
+   "pani",
+   "jol"
+  ]
+ },
+ "sharded-BFCL/parallel_105": {
+  "air": [
+   "batash",
+   "hawa"
+  ]
+ },
+ "sharded-BFCL/parallel_117": {
+  "China": [
+   "Chin",
+   "Cheen"
+  ]
+ },
+ "sharded-BFCL/parallel_118": {
+  "Amazon rainforest": [
+   "Amazon bristibbon",
+   "Amazon bristibon"
+  ],
+  "five_years": [
+   "pach bochhor",
+   "5 bochhor"
+  ],
+  "six_months": [
+   "choy mash",
+   "choy mas"
+  ],
+  "year": [
+   "bochhor",
+   "bochor"
+  ]
+ },
+ "sharded-BFCL/parallel_121": {
+  "Galapagos Islands": [
+   "Galapagos dwipopunj",
+   "Galapagos dwipopunje"
+  ]
+ },
+ "sharded-BFCL/parallel_122": {
+  "EV": [
+   "electric gari",
+   "bidyut gari"
+  ],
+  "gas": [
+   "petrol",
+   "gyas"
+  ]
+ },
+ "sharded-BFCL/parallel_126": {
+  "African Elephant": [
+   "African hati",
+   "Afrikan hati"
+  ]
+ },
+ "sharded-BFCL/parallel_135": {
+  "kilometers": [
+   "kilometer",
+   "kilomitar"
+  ]
+ },
+ "sharded-BFCL/parallel_137": {
+  "ascending": [
+   "arohi",
+   "arohi krom"
+  ],
+  "descending": [
+   "orohi",
+   "abarohi"
+  ]
+ },
+ "sharded-BFCL/parallel_149": {
+  "Jupiter": [
+   "Brihospoti",
+   "Brihaspoti"
+  ],
+  "Mars": [
+   "Mongol",
+   "Mongolgrah"
+  ],
+  "Venus": [
+   "Shukro",
+   "Shukra"
+  ],
+  "miles": [
+   "mile",
+   "maile"
+  ]
+ },
+ "sharded-BFCL/parallel_151": {
+  "ft^2": [
+   "borgo foot",
+   "borgo fut"
+  ],
+  "in^2": [
+   "borgo inch",
+   "borgo inchi"
+  ],
+  "m^2": [
+   "borgo meter",
+   "borgo mitar"
+  ],
+  "square feet": [
+   "borgo foot",
+   "borgo fut"
+  ],
+  "square inches": [
+   "borgo inch",
+   "borgo inchi"
+  ],
+  "square meters": [
+   "borgo meter",
+   "borgo mitar"
+  ]
+ },
+ "sharded-BFCL/parallel_177": {
+  "gold": [
+   "shona",
+   "sona"
+  ],
+  "silver": [
+   "rupa",
+   "rupo"
+  ]
+ },
+ "sharded-BFCL/parallel_186": {
+  "Midwest": [
+   "moddhoposchim",
+   "modhyo poschim"
+  ],
+  "Midwest region": [
+   "moddhoposchim ounchol",
+   "moddhoposchim"
+  ],
+  "solar": [
+   "souro",
+   "shouro"
+  ],
+  "wind": [
+   "bayu",
+   "batash"
+  ]
+ },
+ "sharded-BFCL/parallel_192": {
+  "Artificial Intelligence": [
+   "kritrim buddhimotta",
+   "kritrim buddhi"
+  ],
+  "Climate Change": [
+   "jolobayu poriborton",
+   "jolobayu paribartan"
+  ]
+ },
+ "sharded-BFCL/parallel_27": {
+  "Picnic Tables": [
+   "picnic table"
+  ],
+  "Public Restrooms": [
+   "public toilet"
+  ],
+  "Playgrounds": [
+   "khelar math"
+  ],
+  "Biking Trails": [
+   "biking trail"
+  ]
+ },
+ "sharded-BFCL/parallel_30": {
+  "May 3rd 2022": [
+   "3 May 2022",
+   "3 May, 2022"
+  ],
+  "May 3rd, 2022": [
+   "3 May, 2022",
+   "3 May 2022"
+  ],
+  "May 18th 2022": [
+   "18 May 2022",
+   "18 May, 2022"
+  ],
+  "May 18th, 2022": [
+   "18 May, 2022",
+   "18 May 2022"
+  ]
+ }
+}

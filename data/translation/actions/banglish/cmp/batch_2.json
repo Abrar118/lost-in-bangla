@@ -1,0 +1,12 @@
+[
+  {
+    "id": "#sharded-BFCL/parallel_105#shard5",
+    "problem": "'Like the third time' misreading: 'tritiyobarer moto' reads as 'as in the third time'; EN means repeat a third time with a lower volume",
+    "fix": "tritiyobar hisabti abar korun, ebar kom ayotan 1.5 m^3-er jonno"
+  },
+  {
+    "id": "#sharded-BFCL/parallel_105#shard4",
+    "problem": "Dropped 'higher' (higher temperature of 350 Kelvin)",
+    "fix": "echhara aro beshi tapmatra 350 Kelvin-er jonno-o hisab korun"
+  }
+]

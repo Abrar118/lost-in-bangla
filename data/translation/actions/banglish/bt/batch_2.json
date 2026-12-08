@@ -1,0 +1,726 @@
+[
+ {
+  "id": "sharded-BFCL/parallel_63#question",
+  "en_bt": "Can you help me find the roots of two quadratic equations? In the first equation the coefficients of x squared, x and the constant term are 5, 6 and 1 respectively. In the second equation the coefficients of x squared, x and the constant term are 3, 2 and 1 respectively. Can you solve these equations using the 'solve_quadratic_equation' function?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard1",
+  "en_bt": "Find the roots of two quadratic equations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard2",
+  "en_bt": "The coefficients of x squared, x and the constant term of the first equation are 5, 6 and 1 respectively"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard3",
+  "en_bt": "The coefficients of x squared, x and the constant term of the second equation are 3, 2 and 1 respectively"
+ },
+ {
+  "id": "sharded-BFCL/parallel_63#shard4",
+  "en_bt": "Use the 'solve_quadratic_equation' function to solve these two equations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#question",
+  "en_bt": "What is the total circumference of four circles, where the radius of the first circle is 5cm, the radius of the second circle is 10cm, the radius of the third circle is 15cm and the radius of the fourth circle is 20cm?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard1",
+  "en_bt": "What is the total circumference of four circles?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard2",
+  "en_bt": "The radius of the first circle is 5cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard3",
+  "en_bt": "The radius of the second circle is 10cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard4",
+  "en_bt": "The radius of the third circle is 15cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_65#shard5",
+  "en_bt": "The radius of the fourth circle is 20cm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#question",
+  "en_bt": "What is the total area of three circles, where the radius of the first circle is 5 meters, the radius of the second circle is 10 meters and the radius of the third circle is 15 meters, everything measured in meters?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard1",
+  "en_bt": "What is the total area of three circles?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard2",
+  "en_bt": "The radius of the first circle is 5 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard3",
+  "en_bt": "The radius of the second circle is 10 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard4",
+  "en_bt": "The radius of the third circle is 15 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_66#shard5",
+  "en_bt": "All quantities in meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#question",
+  "en_bt": "Can you calculate the area of two circles, one of which has a radius of 5 meters and the other a radius of 10 meters? Then compare the two areas and say which circle is bigger and by how much."
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard1",
+  "en_bt": "Calculate the area of two circles"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard2",
+  "en_bt": "The radius of the first circle is 5 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard3",
+  "en_bt": "The radius of the second circle is 10 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard4",
+  "en_bt": "Compare the area of the two circles"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard5",
+  "en_bt": "Find out which circle's area is bigger"
+ },
+ {
+  "id": "sharded-BFCL/parallel_67#shard6",
+  "en_bt": "Calculate by how much the area of the bigger circle is more than the smaller one"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#question",
+  "en_bt": "John is working on a project where he has to calculate the area of two right-angled triangles. The base of the first triangle is 12 meters and the height is 15 meters. The base of the second triangle is 18 meters and the height is 24 meters. He wants to know the total area of these two triangles in square meters. Can you help him calculate this?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard1",
+  "en_bt": "Calculate the area of two right-angled triangles"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard2",
+  "en_bt": "The base of the first triangle is 12 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard3",
+  "en_bt": "The height of the first triangle is 15 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard4",
+  "en_bt": "The base of the second triangle is 18 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard5",
+  "en_bt": "The height of the second triangle is 24 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_68#shard6",
+  "en_bt": "Calculate the total area of the two triangles in square meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#question",
+  "en_bt": "John is a geometry teacher and he is making a quiz for his students. He has drawn two triangles on the board. The base of the first triangle is 10 units and the height is 5 units. The base of the second triangle is 8 units and the height is 6 units. John wants to know the total area of the two triangles together. Can you help him calculate this?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard1",
+  "en_bt": "What is the total area of the two triangles together?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard2",
+  "en_bt": "The base of the first triangle is 10 units"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard3",
+  "en_bt": "The height of the first triangle is 5 units"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard4",
+  "en_bt": "The base of the second triangle is 8 units"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard5",
+  "en_bt": "The height of the second triangle is 6 units"
+ },
+ {
+  "id": "sharded-BFCL/parallel_69#shard6",
+  "en_bt": "John is a geometry teacher who is making a quiz for his students"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#question",
+  "en_bt": "What is the combined circumference of four circles, where the radius of the first circle is 5m, the radius of the second circle is 10m, the radius of the third circle is 15m and the radius of the fourth circle is 20m, and I want the output in meters?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard1",
+  "en_bt": "What is the combined circumference of four circles?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard2",
+  "en_bt": "The radius of the first circle is 5 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard3",
+  "en_bt": "The radius of the second circle is 10 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard4",
+  "en_bt": "The radius of the third circle is 15 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard5",
+  "en_bt": "The radius of the fourth circle is 20 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_70#shard6",
+  "en_bt": "Give the output in meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#question",
+  "en_bt": "Can you calculate the area under the curve for the function 'x^3' using the 'trapezoid' method of numerical integration for x values from 2 to 5, and then do the same calculation using the 'simpson' method? After that, will you redo these calculations for the function '2x^2+3x-1' for x values from -1 to 3?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard1",
+  "en_bt": "Calculate the area under the curve"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard2",
+  "en_bt": "Determine this for the function 'x^3'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard3",
+  "en_bt": "The range will be between x=2 and x=5"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard4",
+  "en_bt": "Use the 'trapezoid' method for the integration"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard5",
+  "en_bt": "Do the same calculation using the 'Simpson' method as well"
+ },
+ {
+  "id": "sharded-BFCL/parallel_72#shard6",
+  "en_bt": "For the function '2x^2+3x-1', redo the two methods over the range x=-1 to x=3 and return all four calculations"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#question",
+  "en_bt": "What are the prime factors of the numbers 45, 100 and 150?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard1",
+  "en_bt": "Find the prime factors"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard2",
+  "en_bt": "What are the prime factors of 45?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard3",
+  "en_bt": "Now find the prime factors of 100."
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard4",
+  "en_bt": "Finally, determine the prime factors of 150."
+ },
+ {
+  "id": "sharded-BFCL/parallel_75#shard5",
+  "en_bt": "Return all of these together"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#question",
+  "en_bt": "What is the GCD of the two pairs of numbers (45, 60) and (81, 27)?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard1",
+  "en_bt": "What is the GCD?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard2",
+  "en_bt": "Consider two pairs of numbers to calculate the GCD."
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard3",
+  "en_bt": "The first pair of numbers is (45, 60)."
+ },
+ {
+  "id": "sharded-BFCL/parallel_76#shard4",
+  "en_bt": "The second pair of numbers is (81, 27)."
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#question",
+  "en_bt": "Can you help me find the greatest common factor of the following pairs of integers: (45, 60) and (81, 63)? Please use the number_theory.gcd function to do the calculation."
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard1",
+  "en_bt": "Find the greatest common factor"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard2",
+  "en_bt": "Start with the pair of integers (45, 60)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard3",
+  "en_bt": "Add the pair (81, 63) too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard4",
+  "en_bt": "You must use the number_theory.gcd function for the calculation"
+ },
+ {
+  "id": "sharded-BFCL/parallel_78#shard5",
+  "en_bt": "Do the calculation according to the description"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#question",
+  "en_bt": "What is the prime factorization of the number 4567 and of the number 7890, if we want the result returned in 'dictionary' format?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard1",
+  "en_bt": "Find the prime factorization"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard2",
+  "en_bt": "Start with the prime factorization of the number 4567"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard3",
+  "en_bt": "Also find the prime factorization of the number 7890"
+ },
+ {
+  "id": "sharded-BFCL/parallel_79#shard4",
+  "en_bt": "Make sure the result is returned in 'dictionary' style"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#question",
+  "en_bt": "John and Mary are playing a game where each of them picks two numbers and then calculates the GCD of their own picked numbers. John has picked 36 and 48, and Mary has picked 60 and 96. Can you help find the GCD of the numbers they picked?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard1",
+  "en_bt": "Calculate the GCD"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard2",
+  "en_bt": "Start with the numbers John has picked: 36 and 48"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard3",
+  "en_bt": "Then calculate the GCD of the numbers Mary has picked: 60 and 96"
+ },
+ {
+  "id": "sharded-BFCL/parallel_80#shard4",
+  "en_bt": "Combine the results to help John and Mary find the GCD of their numbers"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#question",
+  "en_bt": "A group of cyclists is planning a two-day cycling trip. On the first day they have planned to cover a distance of 120 kilometers in 5 hours. On the second day they have planned to cover a distance of 150 kilometers in 6 hours. They want to know the average velocity of each day in km/h. Using the 'calculate_velocity' function, will you be able to calculate the velocity of each day?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard1",
+  "en_bt": "Calculate for a two-day cycling trip"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard2",
+  "en_bt": "On the first day they covered 120 kilometers in 5 hours"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard3",
+  "en_bt": "On the second day they covered 150 kilometers in 6 hours"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard4",
+  "en_bt": "Find the average velocity of each day in km/h"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard5",
+  "en_bt": "Use the 'calculate_velocity' function for this calculation"
+ },
+ {
+  "id": "sharded-BFCL/parallel_82#shard6",
+  "en_bt": "This is for a group of cyclists"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#question",
+  "en_bt": "Imagine you are watching two racing cars on a straight track. The first car A starts from a stationary state and accelerates at a rate of 6 m/s² for 10 seconds. The second car B starts with an initial velocity of 20 m/s and accelerates at a rate of 4 m/s² for 15 seconds. Using the 'calculate_final_velocity' function, will you be able to find the final velocity of both car A and car B?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard1",
+  "en_bt": "Determine the final velocity of car A and car B"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard2",
+  "en_bt": "Car A is initially in a stationary state"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard3",
+  "en_bt": "Car A moves at an acceleration of 6 m/s² for 10 seconds"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard4",
+  "en_bt": "The initial velocity of car B is 20 m/s"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard5",
+  "en_bt": "Car B moves at an acceleration of 4 m/s² for 15 seconds"
+ },
+ {
+  "id": "sharded-BFCL/parallel_87#shard6",
+  "en_bt": "Use the 'calculate_final_velocity' function for the calculation"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#question",
+  "en_bt": "Will you help find vegan restaurants in Los Angeles, CA that stay open at least until 22:00, and then do the same for San Francisco, CA and Seattle, WA too?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard1",
+  "en_bt": "Look for vegan restaurants"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard2",
+  "en_bt": "First focus on the restaurants of Los Angeles, CA"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard3",
+  "en_bt": "Make sure they stay open at least until 10 at night"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard4",
+  "en_bt": "After that, look at the restaurants of San Francisco, CA"
+ },
+ {
+  "id": "sharded-BFCL/parallel_91#shard5",
+  "en_bt": "Finally, look for the options in Seattle, WA"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#question",
+  "en_bt": "What is the minimum driving distance in miles from New York City to Los Angeles and then from Los Angeles to Miami, keep in mind that you have to come back from Miami to New York City?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard1",
+  "en_bt": "What is the minimum driving distance in miles?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard2",
+  "en_bt": "Take the distance from New York City to Los Angeles"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard3",
+  "en_bt": "Add the distance from Los Angeles to Miami"
+ },
+ {
+  "id": "sharded-BFCL/parallel_92#shard4",
+  "en_bt": "Be sure to also account for the return from Miami to New York City"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#question",
+  "en_bt": "A group of scientists is conducting an experiment in which electric current is flowing through a circular loop. They have two different setups for this experiment. In the first setup the radius of the loop is 0.5 meter and 10 amperes of current is flowing through it. In the second setup the radius of the loop is 1 meter and 15 amperes of current is flowing through it. They want to compare the magnetic field created at the center of the loop in both setups. They have taken the magnetic permeability in both cases to be the same as free space. Using the 'calculate_magnetic_field' function, can you calculate the magnetic field of the two setups and tell them in which setup a stronger magnetic field is created?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard1",
+  "en_bt": "Calculate the magnetic field of a circular loop carrying electric current"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard2",
+  "en_bt": "Assume a radius of 0.5 meter for the first setup"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard3",
+  "en_bt": "Assume a current of 10 amperes in the first setup"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard4",
+  "en_bt": "Assume a radius of 1 meter for the second setup"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard5",
+  "en_bt": "Assume a current of 15 amperes in the second setup"
+ },
+ {
+  "id": "sharded-BFCL/parallel_95#shard6",
+  "en_bt": "Compare the magnetic field at the center of the two setups to find out which is stronger"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#question",
+  "en_bt": "Can you calculate the electric field strength at a distance of 0.5 meter from a point charge of 2 coulombs located in free space? Then can you also calculate the electric field strength at distances of 1 meter and 2 meters from the same point charge? Finally, calculate the electric field strength at a distance of 1 meter from the same point charge, but this time the charge is in air."
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard1",
+  "en_bt": "Calculate the electric field strength"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard2",
+  "en_bt": "Start with a distance of 0.5 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard3",
+  "en_bt": "The point charge is 2 coulombs and it is located in free space"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard4",
+  "en_bt": "Then calculate for a distance of 1 meter"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard5",
+  "en_bt": "After that calculate for a distance of 2 meters"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard6",
+  "en_bt": "Finally, calculate for a distance of 1 meter if the charge is in air"
+ },
+ {
+  "id": "sharded-BFCL/parallel_98#shard7",
+  "en_bt": "Do all of these together so that we can know the total field strengths"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#question",
+  "en_bt": "Can you help me calculate the energy required for phase changes? I have a science experiment where I first melt (melting) 500 grams of ice at a temperature of 0 degrees Celsius, then freeze it again (freezing). After that I vaporize the same mass of water at a temperature of 100 degrees Celsius and then condense it and bring it back to the liquid state. The substance I am using in this experiment is water. Can you tell how much energy is needed or released in each of these phase changes?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard1",
+  "en_bt": "How do I calculate the energy required for phase changes?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard2",
+  "en_bt": "First calculate how much energy it takes to melt 500 grams of ice at 0 degrees Celsius."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard3",
+  "en_bt": "Then calculate how much energy is released when the 500 grams of ice freezes again and returns to the solid state."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard4",
+  "en_bt": "After that calculate how much energy it takes to vaporize 500 grams of water at 100 degrees Celsius."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard5",
+  "en_bt": "Finally calculate how much energy is released when 500 grams of water condenses again into the liquid state."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard6",
+  "en_bt": "The calculations should be based on the fact that the substance used in this experiment is water."
+ },
+ {
+  "id": "sharded-BFCL/parallel_99#shard7",
+  "en_bt": "Give all the calculations in one answer"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#question",
+  "en_bt": "You are working in a lab and you have a sealed container at a gauge pressure of 2.5 atm. You are at sea level where the atmospheric pressure is 1 atm. But you have to take the container to a high-altitude place where the atmospheric pressure is 0.85 atm. What will be the absolute pressure of the container at sea level and at the high-altitude place?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard1",
+  "en_bt": "What is the absolute pressure of the container at sea level?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard2",
+  "en_bt": "The container is sealed"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard3",
+  "en_bt": "The gauge pressure of the container is 2.5 atm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard4",
+  "en_bt": "The atmospheric pressure at sea level is 1 atm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard5",
+  "en_bt": "Also determine the absolute pressure of the container at a high-altitude place"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard6",
+  "en_bt": "The atmospheric pressure at the high-altitude place is 0.85 atm"
+ },
+ {
+  "id": "sharded-BFCL/parallel_102#shard7",
+  "en_bt": "Give all the calculations side by side"
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#question",
+  "en_bt": "A chemist is experimenting with a 2 kg sample of a specific substance named A. The experiment starts with the substance at an initial temperature of 25 degrees Celsius. Then the chemist heats the substance to a final temperature of 75 degrees Celsius. The experiment is done at 1 atmosphere pressure. The chemist repeats the experiment with the same substance, but this time the initial temperature is 10 degrees Celsius and the final temperature is 50 degrees Celsius. Can you calculate the change in entropy of the substance in both experiments at these specified initial and final states?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard1",
+  "en_bt": "Calculate the change in entropy of the substance"
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard2",
+  "en_bt": "The sample is a quantity of 2 kg of a specific substance named A."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard3",
+  "en_bt": "The experiment starts at an initial temperature of 25 degrees Celsius."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard4",
+  "en_bt": "It is heated up to a final temperature of 75 degrees Celsius."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard5",
+  "en_bt": "The experiment is done at 1 atmosphere pressure."
+ },
+ {
+  "id": "sharded-BFCL/parallel_103#shard6",
+  "en_bt": "Add another calculation for the same substance, but this time the initial temperature is 10 degrees Celsius and the final temperature is 50 degrees Celsius."
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#question",
+  "en_bt": "I am doing a science experiment, for which can you calculate the heat capacity at constant pressure of air? I have a container whose volume is 2.5 m^3 and I can hold the temperature at 300 Kelvin. I will do the experiment again at a higher temperature of 350 Kelvin and then at a smaller volume of 1.5 m^3. In all these experiments I am using air. Can you give the heat capacity for these three different states?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard1",
+  "en_bt": "Calculate the heat capacity at constant pressure of air"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard2",
+  "en_bt": "The volume of the container is 2.5 m^3"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard3",
+  "en_bt": "The temperature is kept at 300 Kelvin"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard4",
+  "en_bt": "Also calculate for a temperature of 350 Kelvin"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard5",
+  "en_bt": "Like the third time, do the calculation again for the smaller volume of 1.5 m^3"
+ },
+ {
+  "id": "sharded-BFCL/parallel_105#shard6",
+  "en_bt": "Give the heat capacity for all of the specified three states"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#question",
+  "en_bt": "What are the protein sequences encoded by the BRCA1 and BRCA2 genes of Homo sapiens and Pan troglodytes (chimpanzee)?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard1",
+  "en_bt": "What are the protein sequences?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard2",
+  "en_bt": "Specifically look for the sequences encoded by the BRCA1 gene"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard3",
+  "en_bt": "Include the sequences encoded by the BRCA2 gene too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard4",
+  "en_bt": "Focus on the sequences of Homo sapiens (human)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard5",
+  "en_bt": "Also look for the sequences of Pan troglodytes (chimpanzee)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_107#shard6",
+  "en_bt": "Return all matches together in one answer"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#question",
+  "en_bt": "Which proteins are found in these cellular parts: nucleus, mitochondria and cytoplasm, and will you also be able to give a brief description of each protein?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard1",
+  "en_bt": "Which proteins are found in the nucleus?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard2",
+  "en_bt": "Will you tell about the proteins found in the mitochondria?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard3",
+  "en_bt": "Will you tell about the proteins found in the cytoplasm?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_109#shard4",
+  "en_bt": "Will you also be able to give a brief description of each protein?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#question",
+  "en_bt": "What is the molecular weight of the compound C6H12O6 (glucose) in 'grams/mole', and how does it compare to the molecular weight of the compound C12H22O11 (sucrose) in the same unit?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard1",
+  "en_bt": "What is the molecular weight of C6H12O6 (glucose)?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard2",
+  "en_bt": "Give the answer in 'grams/mole'."
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard3",
+  "en_bt": "I want to add the molecular weight of C12H22O11 (sucrose) as well."
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard4",
+  "en_bt": "Make sure the molecular weight of sucrose is also given in 'grams/mole'."
+ },
+ {
+  "id": "sharded-BFCL/parallel_111#shard5",
+  "en_bt": "Explain how the molecular weight of glucose is in comparison with sucrose."
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#question",
+  "en_bt": "Can you estimate the likelihood of type 2 diabetes of four persons by looking at the following characteristics: the first person's weight is 180 pounds, height 70 inches, and his lifestyle is 'lightly active'. The second person's weight is 200 pounds, height 65 inches, and he is 'very active'. The third person's weight is 150 pounds, height 72 inches, and he is 'moderately active'. The fourth person's weight is 220 pounds, height 68 inches, and he is 'extra active'."
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard1",
+  "en_bt": "Estimate the likelihood of type 2 diabetes"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard2",
+  "en_bt": "Focus on four persons for the estimate"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard3",
+  "en_bt": "Include the information of one person: 180 pounds, 70 inches tall, and 'lightly active' lifestyle"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard4",
+  "en_bt": "Add another person: 200 pounds, 65 inches tall, and 'very active'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard5",
+  "en_bt": "Include 150 pounds, 72 inches tall and 'moderately active' too"
+ },
+ {
+  "id": "sharded-BFCL/parallel_113#shard6",
+  "en_bt": "Finally add 220 pounds, 68 inches tall and 'extra active'"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#question",
+  "en_bt": "In the population of a butterfly, the frequency of the dominant allele of wing color is 0.7. Using the Hardy-Weinberg principle, can you calculate the frequency of the homozygous dominant genotype (AA), the heterozygous genotype (Aa) and the homozygous recessive genotype (aa)?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard1",
+  "en_bt": "The frequency of the dominant allele in a butterfly population is 0.7"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard2",
+  "en_bt": "Use the Hardy-Weinberg principle to calculate the frequencies"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard3",
+  "en_bt": "What is the frequency of the homozygous dominant genotype (AA)?"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard4",
+  "en_bt": "Determine the frequency of the heterozygous genotype (Aa)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard5",
+  "en_bt": "Calculate the frequency of the homozygous recessive genotype (aa)"
+ },
+ {
+  "id": "sharded-BFCL/parallel_116#shard6",
+  "en_bt": "Return all of these together so that they can be compared"
+ }
+]
