@@ -10,6 +10,7 @@ import argparse
 import glob
 import json
 import os
+import re
 import shutil
 import sys
 import time
@@ -115,7 +116,7 @@ def model_list(files):
     return [(m, logged.get(m)) for m in names]
 
 
-def render():
+def render(level=0):      # 0 full tables, 1 one line per language, 2 one line per model (used when the window is too short)
     width = max(70, min(shutil.get_terminal_size((100, 30)).columns, 110))
     now = datetime.now(timezone.utc)
     files = sorted(glob.glob(str(Path(args.logs) / f"{args.phase}_*.jsonl")))
@@ -185,6 +186,19 @@ def render():
         if tag == "RUNNING":
             head += c(DIM, f"   {speed:.1f}/min · about {hm(eta)} left" if speed else "   warming up")
         out.append(head)
+        if level == 1:
+            for lang in args.languages:
+                segs = []
+                for st in args.settings:
+                    rs = [r for r in latest.values() if r["setting"] == st and r["lang"] == lang]
+                    want = args.problems * args.runs
+                    segs.append(f"{st.ljust(7)} {bar(len(rs) / want, 6)} {len(rs):>3}/{want:<3} {pct([r for r in rs if r['counts']], 'ours')}")
+                out.append(f"    {c(BOLD, lang.ljust(3))} " + "  ".join(segs))
+            out.append("")
+            continue
+        if level == 2:
+            out.append("")
+            continue
         out.append(c(DIM, f"    {'':<10} {'':<16} {'done':>9}   {'ours':>6}  {'upstream':>8}  {'cut':>4}  {'turns':>5}  {'tokens/reply':>12}"))
         for lang in args.languages:
             for st in args.settings:
@@ -213,8 +227,36 @@ def render():
     return out
 
 
-def draw(lines):
-    sys.stdout.write("\033[H" + "".join(l + "\033[K\n" for l in lines) + "\033[J")
+ANSI = re.compile(r"\033\[[0-9;?]*[A-Za-z]")
+
+
+def clip(line, width):
+    """Cut a line to the window width (ANSI colour codes do not count), so nothing wraps and scrolls the screen."""
+    out, seen, i = [], 0, 0
+    while i < len(line):
+        m = ANSI.match(line, i)
+        if m:
+            out.append(m.group())
+            i = m.end()
+        elif seen < width:
+            out.append(line[i])
+            seen += 1
+            i += 1
+        else:
+            i += 1
+    return "".join(out) + ("\033[0m" if COLOR else "")
+
+
+def draw():
+    size = shutil.get_terminal_size((100, 30))
+    lines = render()
+    if len(lines) > size.lines - 1:
+        lines = render(1)                              # too tall: one line per language
+    if len(lines) > size.lines - 1:
+        lines = render(2)                              # still too tall: one line per model
+    if len(lines) > size.lines - 1:
+        lines = lines[:size.lines - 2] + [c(DIM, " ... window too short, make it taller")]
+    sys.stdout.write("\033[H" + "".join(clip(l, size.columns - 1) + "\033[K\n" for l in lines).rstrip("\n") + "\033[J")
     sys.stdout.flush()
 
 
@@ -222,11 +264,11 @@ if args.once:
     print("\n".join(render()))
 else:
     try:
-        sys.stdout.write("\033[2J\033[?25l")           # clear once, hide the cursor; later frames redraw in place (no flicker)
+        sys.stdout.write("\033[?1049h\033[?7l\033[2J\033[?25l")   # own screen (no scroll-back trail), no line wrap, hide the cursor; frames redraw in place
         while True:
-            draw(render())
+            draw()
             time.sleep(args.every)
     except KeyboardInterrupt:
         pass
     finally:
-        sys.stdout.write("\033[?25h\n")
+        sys.stdout.write("\033[?25h\033[?7h\033[?1049l")
