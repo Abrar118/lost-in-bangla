@@ -61,12 +61,13 @@ Same rules as above: scripts only, from the logs, per model × language. Every c
     - With only 3–4 models, a link between tokens per word and a model's Δ can only be described, not tested. Say so.
 
 12. **Analysis 4: one overall test.** A check on Δ that gives every problem its own starting difficulty.
-    - Data: CONCAT and SHARDED conversations, both languages, one row per conversation, `correct_ours` as the outcome.
-    - Model, per tested model: conditional logistic regression (`statsmodels` `ConditionalLogit`), grouped by problem, with terms `bangla`, `sharded` and `bangla × sharded`. The `bangla × sharded` term is the overall test: above 0 means splitting hurts more in Bangla.
+    - Data: CONCAT and SHARDED conversations, both languages, one row per conversation. Outcome: right or wrong scored exactly as in the main table (same counting and scoring rules), so this test checks the same numbers as Δ.
+    - Model, per tested model: conditional logistic regression (`statsmodels` `ConditionalLogit`), grouped by problem, with terms `bangla`, `sharded` and `bangla × sharded`. The `bangla × sharded` term is the overall test: below 0 (odds ratio below 1) means splitting hurts more in Bangla, the same direction as Δ above 0. Odds = right answers per wrong answer.
     - Also one pooled fit over all kept models, grouped by (problem, model).
+    - Actions has two target languages: fit Bangla vs. English and Banglish vs. English separately, each with the same three terms.
     - Report the `bangla × sharded` term as an odds ratio, with a 95% range from resampling problems (10,000 times, fixed seed), not the model's own error bars, since runs of the same problem are not independent.
     - Problems that are all right or all wrong in every row carry no information and drop out. Report how many.
-    - Plain words for the summary: "a test that compares each problem only with itself, so easy and hard problems don't blur the result." If it disagrees with Δ (for example, a range above 0 here but Δ's range includes 0), report both and explain the difference.
+    - Plain words for the summary: "a test that compares each problem only with itself, so easy and hard problems don't blur the result." If it disagrees with Δ (for example, an odds-ratio range entirely below 1 here but Δ's range includes 0), report both and explain the difference.
     - Add `statsmodels` to `requirements.txt`, pinned.
 
 ## Outputs

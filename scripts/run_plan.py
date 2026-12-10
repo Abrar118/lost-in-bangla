@@ -1,5 +1,7 @@
 """Run a plan without anyone watching: for each tested model start its server, run the conversations, stop the server.
 Resumable: finished conversations are skipped, and a run that stops early is restarted (up to 3 times).
+Watchdog: if the tested server crashes (e.g. the Mac GPU runs out of memory), the simulator is unreachable for a minute, or no
+conversation finishes for 45 minutes, the run is stopped, the server restarted (or the simulator waited for) and the run resumed.
 
     python scripts/run_plan.py --phase pilot --set pilot --languages bn --settings full --runs 3
     python scripts/run_plan.py --phase pilot --set pilot --languages bn --settings full --runs 3 --dry-run   # only print the plan
@@ -120,6 +122,68 @@ def stop(p):
         pass
 
 
+STALL_S = 45 * 60      # no conversation finished for this long = stuck (longest healthy gap seen in the main and Actions runs: 23 min)
+MAX_RECOVERIES = 20    # per model and language
+
+
+def start_server(m, slots):
+    say(f"{m}: starting the server")
+    p = subprocess.Popen([sys.executable, "scripts/serve.py", m, "--slots", str(slots)], cwd=ROOT, stdout=open(ROOT / "results" / f"serve_{m}.log", "a"),
+                         stderr=subprocess.STDOUT, start_new_session=(os.name != "nt"))
+    for _ in range(60):
+        if up(CFG["endpoints"]["tested"], m):
+            return p
+        if p.poll() is not None:
+            break
+        time.sleep(5)
+    say(f"{m}: the server did not come up (see results/serve_{m}.log); stopping the plan")
+    stop(p)
+    sys.exit(1)
+
+
+def restart_server(p, m, slots):
+    stop(p)
+    time.sleep(8)      # let the GPU memory go back
+    return start_server(m, slots)
+
+
+def tested_ok(p, m):
+    return p.poll() is None and up(CFG["endpoints"]["tested"], m)
+
+
+def wait_for_simulator():
+    if up(CFG["endpoints"]["simulator"]):
+        return
+    say("the simulator is not reachable; waiting for it (checking every minute)")
+    while not up(CFG["endpoints"]["simulator"]):
+        time.sleep(60)
+    say("the simulator is back")
+
+
+def watch(run, srv, m):
+    """Wait for the runner to end. Returns None, or what went wrong: the tested server died (e.g. the Mac GPU ran out of memory),
+    the simulator could not be reached for a minute, or no conversation finished for STALL_S seconds."""
+    last_progress, bad_tested, bad_sim, start = 0, 0, 0, time.time()
+    while run.poll() is None:
+        time.sleep(10)
+        if time.time() - last_progress > 600:
+            write_progress()
+            last_progress = time.time()
+        if srv.poll() is not None:
+            return "the tested server stopped (crashed)"
+        bad_tested = 0 if up(CFG["endpoints"]["tested"], m) else bad_tested + 1
+        if bad_tested >= 6:
+            return "the tested server has not answered for a minute"
+        bad_sim = 0 if up(CFG["endpoints"]["simulator"]) else bad_sim + 1
+        if bad_sim >= 6:
+            return "the simulator has not answered for a minute"
+        log = log_path(m)
+        newest = max(start, log.stat().st_mtime if log.exists() else 0)
+        if time.time() - newest > STALL_S:
+            return f"no conversation finished for {STALL_S // 60} minutes"
+    return None
+
+
 run = None      # the running run_conversations.py, so the cleanup below can stop it too
 for sig in ("SIGTERM", "SIGHUP"):      # closing the terminal or 'kill' must clean up like Ctrl+C does
     if hasattr(signal, sig):
@@ -156,31 +220,31 @@ for m in args.models:
         say(f"{m}: nothing left, skipping")
         continue
     slots = CFG["tested_models"][m]["run_slots"]
-    say(f"{m}: starting the server")
-    srv = subprocess.Popen([sys.executable, "scripts/serve.py", m, "--slots", str(slots)], cwd=ROOT, stdout=open(ROOT / "results" / f"serve_{m}.log", "a"),
-                           stderr=subprocess.STDOUT, start_new_session=(os.name != "nt"))
+    srv = start_server(m, slots)
     try:
-        for _ in range(60):
-            if up(CFG["endpoints"]["tested"], m):
-                break
-            time.sleep(5)
-        else:
-            say(f"{m}: the server did not come up (see results/serve_{m}.log); stopping the plan")
-            sys.exit(1)
         for lang in args.languages:
-            prev = None
-            for attempt in range(1, 5):
+            prev, attempt, recoveries = None, 0, 0
+            while attempt < 4:
                 if left(m, lang) == 0 or left(m, lang) == prev:      # done, or the last try finished none (same seed, same failure)
                     break
+                wait_for_simulator()
+                if not tested_ok(srv, m):
+                    srv = restart_server(srv, m, slots)
                 prev = left(m, lang)
+                attempt += 1
                 say(f"{m} {lang}: {left(m, lang)} left" + (f", restart {attempt - 1} of 3" if attempt > 1 else ""))
                 run = subprocess.Popen(run_cmd(m, lang, slots), cwd=ROOT, stdout=open(ROOT / "results" / f"{args.phase}_{m}.out", "a"), stderr=subprocess.STDOUT)
-                last = 0
-                while run.poll() is None:
-                    time.sleep(30)
-                    if time.time() - last > 600:
-                        write_progress()
-                        last = time.time()
+                problem = watch(run, srv, m)
+                if problem:      # a server died, the simulator went away, or nothing finished for too long: fix it, try again (not counted)
+                    recoveries += 1
+                    say(f"{m} {lang}: {problem}; stopping this run and recovering ({recoveries} of {MAX_RECOVERIES})")
+                    run.kill()
+                    run.wait()
+                    if recoveries > MAX_RECOVERIES:
+                        say(f"{m} {lang}: too many recoveries; stopping the plan")
+                        sys.exit(1)
+                    srv = restart_server(srv, m, slots)
+                    prev, attempt = None, attempt - 1
             if left(m, lang) > 5:
                 say(f"{m} {lang}: {left(m, lang)} still left after the restarts; stopping the plan")
                 sys.exit(1)

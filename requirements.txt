@@ -10,3 +10,6 @@ sqlparse==0.6.1
 pymongo==4.20.1
 sacrebleu==2.6.0
 PyYAML==6.0.4
+statsmodels==0.15.0   # added 2026-12-10 for 04d analysis 4
+scipy==1.18.1
+matplotlib==3.11.2

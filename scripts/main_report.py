@@ -1,4 +1,4 @@
-"""04d tasks 1, 2, 3 and 5 from the main logs: P, A90, U per model x language x setting; L_EN, L_BN, Delta and the share of score lost, with 95% ranges.
+"""04d tasks 1, 2, 3, 5 and 6 (SNOWBALL, math, from results/logs/snowball_<model>.jsonl when present) from the main logs: P, A90, U per model x language x setting; L_EN, L_BN, Delta and the share of score lost, with 95% ranges.
 
     python scripts/main_report.py            # reads results/logs/main_<model>.jsonl, writes results/main_report.md
 Rules: one record per conversation (the last one without an error). A conversation whose only outcome is the tested
@@ -33,27 +33,7 @@ args.out = args.out or str(ROOT / "results" / ("actions_report.md" if ACT else "
 LANGS, SETTINGS = (("en", "bn", "bl") if ACT else ("en", "bn")), ("FULL", "CONCAT", "SHARDED")
 
 
-def context_full(r):
-    return "HTTP Error 400" in (r.get("error") or "")
-
-
-def final_records(recs):
-    """(counted records, context-full count, other-error count, flagged-twice count)."""
-    ok, full, other, tries = {}, {}, {}, defaultdict(int)
-    for r in recs:
-        k = conv_log.key_of(r)
-        tries[k] += bool(r.get("error"))
-        if not r.get("error"):
-            ok[k] = r
-        elif context_full(r):
-            full[k] = {**r, "correct_ours": False, "correct_upstream": False}
-        else:
-            other[k] = r
-    ok.update(full)        # context full is the outcome even if a later retry fitted (no retrying until it fits)
-    stuck = {k: {**r, "correct_ours": False, "correct_upstream": False} for k, r in other.items() if k not in ok and tries[k] >= 3}
-    ok.update(stuck)
-    kept = [r for r in ok.values() if conv_log.counts(r)]
-    return kept, len(full), len(stuck), len(set(other) - set(ok)), len(ok) - len(kept)
+from records import context_full, final_records  # noqa: E402
 
 
 if ACT:
@@ -216,5 +196,30 @@ if ACT:
         for l in LANGS:
             out.append(f"| {m} | {l} | " + " | ".join(f"{100 * np.mean(np.concatenate([v for (p, ll, st), v in strict_cells[m].items() if ll == l and st == s])):.1f}" for s in SETTINGS) + " |")
     out += delta_section(strict_cells, "### Delta under upstream's strict format")[0]
+if not ACT:      # 04d task 6: SNOWBALL's gain over SHARDED on the same 30 problems (logs: results/logs/snowball_<model>.jsonl)
+    out += ["", "## 8. SNOWBALL: gain over SHARDED on the same 30 problems (points, 95% range)", "",
+            "| Model | Language | Problems | P SHARDED | P SNOWBALL | Gain | 95% range |", "| --- | --- | --- | --- | --- | --- | --- |"]
+    pooled = defaultdict(list)
+    snow_models = [m for m in models if (Path(args.logs) / f"snowball_{m}.jsonl").exists()]
+    for m in snow_models:
+        recs = [json.loads(l) for l in open(Path(args.logs) / f"snowball_{m}.jsonl", encoding="utf-8") if l.strip()]
+        snow = scores(final_records(recs)[0])[0]
+        for lang in LANGS:
+            pp = {p: (100 * np.mean(v), 100 * np.mean(cells[m][(p, lang, "SHARDED")])) for (p, l, s), v in snow.items()
+                  if l == lang and s == "SNOWBALL" and (p, lang, "SHARDED") in cells[m]}
+            if len(pp) < 2:
+                out.append(f"| {m} | {lang} | {len(pp)} | not enough data yet | | | |")
+                continue
+            for p, v in pp.items():
+                pooled[(p, lang)].append(v)
+            A = np.array(list(pp.values()))
+            g, lo, hi, _ = boot(pp, lambda X: np.mean(X[:, 0] - X[:, 1]), rng)
+            out.append(f"| {m} | {lang} | {len(pp)} | {A[:, 1].mean():.1f} | {A[:, 0].mean():.1f} | {g:.1f} | {lo:.1f} to {hi:.1f} |")
+    for lang in LANGS:
+        full = {p: tuple(np.mean(v, axis=0)) for (p, l), v in pooled.items() if l == lang and len(v) == len(snow_models) == len(models)}
+        if len(full) > 1:
+            g, lo, hi, _ = boot(full, lambda X: np.mean(X[:, 0] - X[:, 1]), rng)
+            out.append(f"| all models (mean) | {lang} | {len(full)} | | | {g:.1f} | {lo:.1f} to {hi:.1f} |")
+    out += ["", "Gain = P(SNOWBALL) - P(SHARDED) on the same problems; SHARDED comes from the main runs. Range above 0 = repeating the earlier shards helps."]
 Path(args.out).write_text("\n".join(out) + "\n", encoding="utf-8")
 print("\n".join(out))
