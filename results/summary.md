@@ -1,7 +1,7 @@
 # Results summary: do LLMs get more lost in Bangla?
 
 This file holds every results table. The first part is the short version in plain words. The full reports follow, unchanged, after it.
-Built from `results/main_report.md`, `results/actions_report.md`, `results/analysis_report.md` and `results/analysis_report_actions.md`.
+Built from `results/main_report.md`, `results/actions_report.md`, `results/analysis_report.md`, `results/analysis_report_actions.md` and `results/sim_check/judgement.md`.
 Rebuild those with `.venv/bin/python scripts/main_report.py [--phase actions]` and `.venv/bin/python scripts/analysis_04d.py [--domain actions]`.
 
 Words used below:
@@ -43,6 +43,12 @@ Words used below:
   - So part of "Bangla loses more points" is "Bangla starts lower."
 - Gemma Banglish (Actions) reads "hurts less" on this test. Gemma's English score is almost perfect in one message and much lower when split, so the odds become extreme (some reshuffles did not settle). Treat that row with care.
 - **Delta stays the main result.** Both measures are shown side by side.
+
+### Other checks
+- **Cut-off replies:** very few. Math: Llama in Bangla is highest, 28 of 3,614 replies (0.77%), against 4 of 3,582 (0.11%) in English. Actions: at most 7 of 4,010 replies (0.17%, Gemma Bangla). Gemma, Phi-4 and gpt-oss are at or near 0 (section 9 of both reports).
+- **Two checkers:** in math, upstream's checker is wrong far more often than ours in Bangla (for example Gemma Bangla SHARDED, 349 of 500 conversations, 69.8%). It is right where ours is wrong in only 26 conversations, 16 of them Phi-4 Bangla. In Actions, upstream's strict format never beats ours (0 in every cell; section 10 of both reports).
+- **FULL - CONCAT gap (translation check):** only gpt-oss Bangla in math has a gap clearly bigger than English's: 5.0 points (0.6 to 9.6). Mean over models: math Bangla 1.5 (-1.7 to 4.7); Actions Bangla -0.6 (-4.0 to 2.6), Banglish -0.4 (-4.8 to 4.0). No sign of a bad shard translation (section 11 of both reports).
+- **Simulator errors (30 conversations per domain and language):** 2 to 5 conversations each (7% to 17%), and only 1 of the 150 changed the outcome (math, English). Rough: one error is about 3 points.
 
 ### Plots
 - `results/plots/math_p_by_setting.png` and `results/plots/actions_p_by_setting.png`: P per setting, English vs Bangla (and Banglish).
@@ -153,6 +159,66 @@ Reading: range entirely above 0 = that language loses more than English; entirel
 | all models (mean) | bn | 30 | | | -1.3 | -5.5 to 2.8 |
 
 Gain = P(SNOWBALL) - P(SHARDED) on the same problems; SHARDED comes from the main runs. Range above 0 = repeating the earlier shards helps.
+
+### 9. Cut-off replies per language (the reply hit the token limit, finish_reason "length")
+
+| Model | Language | Conversations | With a cut-off reply | Replies | Cut-off replies |
+| --- | --- | --- | --- | --- | --- |
+| gemma4-12b | en | 1500 | 0 (0.0%) | 3477 | 0 (0.00%) |
+| gemma4-12b | bn | 1499 | 0 (0.0%) | 3528 | 0 (0.00%) |
+| llama3.1-8b | en | 1499 | 4 (0.3%) | 3582 | 4 (0.11%) |
+| llama3.1-8b | bn | 1495 | 22 (1.5%) | 3614 | 28 (0.77%) |
+| phi4 | en | 1500 | 0 (0.0%) | 3553 | 0 (0.00%) |
+| phi4 | bn | 1492 | 6 (0.4%) | 3593 | 6 (0.17%) |
+| gpt-oss-20b | en | 1500 | 0 (0.0%) | 3493 | 0 (0.00%) |
+| gpt-oss-20b | bn | 1500 | 0 (0.0%) | 3597 | 0 (0.00%) |
+
+### 10. How often the two checkers disagree, on the same text the main table scores
+
+| Model | Language | Setting | Conversations | Disagree | Upstream's checker right, ours wrong | Ours right, upstream's checker wrong |
+| --- | --- | --- | --- | --- | --- | --- |
+| gemma4-12b | en | FULL | 500 | 5 (1.0%) | 0 | 5 |
+| gemma4-12b | en | CONCAT | 500 | 4 (0.8%) | 0 | 4 |
+| gemma4-12b | en | SHARDED | 500 | 8 (1.6%) | 0 | 8 |
+| gemma4-12b | bn | FULL | 500 | 360 (72.0%) | 0 | 360 |
+| gemma4-12b | bn | CONCAT | 500 | 373 (74.6%) | 0 | 373 |
+| gemma4-12b | bn | SHARDED | 500 | 349 (69.8%) | 0 | 349 |
+| llama3.1-8b | en | FULL | 500 | 2 (0.4%) | 0 | 2 |
+| llama3.1-8b | en | CONCAT | 500 | 1 (0.2%) | 0 | 1 |
+| llama3.1-8b | en | SHARDED | 500 | 2 (0.4%) | 1 | 1 |
+| llama3.1-8b | bn | FULL | 500 | 12 (2.4%) | 0 | 12 |
+| llama3.1-8b | bn | CONCAT | 500 | 4 (0.8%) | 0 | 4 |
+| llama3.1-8b | bn | SHARDED | 500 | 2 (0.4%) | 0 | 2 |
+| phi4 | en | FULL | 500 | 13 (2.6%) | 0 | 13 |
+| phi4 | en | CONCAT | 500 | 6 (1.2%) | 0 | 6 |
+| phi4 | en | SHARDED | 500 | 14 (2.8%) | 6 | 8 |
+| phi4 | bn | FULL | 500 | 37 (7.4%) | 5 | 32 |
+| phi4 | bn | CONCAT | 500 | 14 (2.8%) | 2 | 12 |
+| phi4 | bn | SHARDED | 500 | 21 (4.2%) | 9 | 12 |
+| gpt-oss-20b | en | FULL | 500 | 9 (1.8%) | 0 | 9 |
+| gpt-oss-20b | en | CONCAT | 500 | 10 (2.0%) | 1 | 9 |
+| gpt-oss-20b | en | SHARDED | 500 | 6 (1.2%) | 0 | 6 |
+| gpt-oss-20b | bn | FULL | 500 | 132 (26.4%) | 0 | 132 |
+| gpt-oss-20b | bn | CONCAT | 500 | 149 (29.8%) | 0 | 149 |
+| gpt-oss-20b | bn | SHARDED | 500 | 88 (17.6%) | 2 | 86 |
+
+Ours = the checker of the main table (section 1), including the fallback of section 6. Upstream's checker = upstream's math checker (GSM8K-style string match on the last number). Both read the same text: the simulator's extraction, or the last reply when it is empty. Conversations counted wrong without a checked answer (context full, never finished) count as agreeing.
+
+### 11. FULL - CONCAT gap per language, a check on the shard translations (points, 95% range)
+
+| Model | Language | Problems | FULL - CONCAT | 95% range | Minus English's gap | 95% range |
+| --- | --- | --- | --- | --- | --- | --- |
+| gemma4-12b | en | 100 | 3.2 | 0.2 to 6.8 | | |
+| gemma4-12b | bn | 100 | 1.0 | -4.0 to 6.0 | -2.2 | -6.8 to 2.6 |
+| llama3.1-8b | en | 100 | 7.4 | 2.4 to 12.8 | | |
+| llama3.1-8b | bn | 100 | 8.8 | 2.6 to 15.0 | 1.4 | -6.4 to 9.2 |
+| phi4 | en | 100 | 4.0 | 0.4 to 8.2 | | |
+| phi4 | bn | 100 | 5.8 | -1.8 to 13.2 | 1.8 | -5.6 to 8.8 |
+| gpt-oss-20b | en | 100 | 1.4 | -1.6 to 4.6 | | |
+| gpt-oss-20b | bn | 100 | 6.4 | 1.8 to 11.4 | 5.0 | 0.6 to 9.6 |
+| all models (mean) | bn | 100 | | | 1.5 | -1.7 to 4.7 |
+
+FULL is the original problem text; CONCAT is our shards joined. A gap much bigger than English's (range entirely above 0 in the last column) would warn that the shard translation lost or changed something.
 
 ---
 
@@ -318,6 +384,87 @@ Reading: range entirely above 0 = that language loses more than English; entirel
 | all models (mean) | bl | 105 | | | 2.7 | -1.9 to 7.4 | 4.6 | can't tell | 0.267 | (primary test, not adjusted) |
 
 Reading: range entirely above 0 = that language loses more than English; entirely below 0 = loses less; includes 0 = we can't tell. p (Holm) = p-value corrected for running one test per model and language (8 tests here); below 0.05 = still significant after the correction.
+
+### 9. Cut-off replies per language (the reply hit the token limit, finish_reason "length")
+
+| Model | Language | Conversations | With a cut-off reply | Replies | Cut-off replies |
+| --- | --- | --- | --- | --- | --- |
+| gemma4-12b | en | 1575 | 1 (0.1%) | 3951 | 1 (0.03%) |
+| gemma4-12b | bn | 1574 | 5 (0.3%) | 4010 | 7 (0.17%) |
+| gemma4-12b | bl | 1575 | 6 (0.4%) | 3998 | 6 (0.15%) |
+| llama3.1-8b | en | 1575 | 0 (0.0%) | 3880 | 0 (0.00%) |
+| llama3.1-8b | bn | 1575 | 0 (0.0%) | 4022 | 0 (0.00%) |
+| llama3.1-8b | bl | 1575 | 1 (0.1%) | 4043 | 1 (0.02%) |
+| phi4 | en | 1575 | 0 (0.0%) | 3851 | 0 (0.00%) |
+| phi4 | bn | 1575 | 0 (0.0%) | 3978 | 0 (0.00%) |
+| phi4 | bl | 1575 | 0 (0.0%) | 4052 | 0 (0.00%) |
+| gpt-oss-20b | en | 1573 | 0 (0.0%) | 3813 | 0 (0.00%) |
+| gpt-oss-20b | bn | 1573 | 0 (0.0%) | 3828 | 0 (0.00%) |
+| gpt-oss-20b | bl | 1574 | 0 (0.0%) | 3952 | 0 (0.00%) |
+
+### 10. How often the two checkers disagree, on the same text the main table scores
+
+| Model | Language | Setting | Conversations | Disagree | Upstream's checker right, ours wrong | Ours right, upstream's checker wrong |
+| --- | --- | --- | --- | --- | --- | --- |
+| gemma4-12b | en | FULL | 525 | 0 (0.0%) | 0 | 0 |
+| gemma4-12b | en | CONCAT | 525 | 0 (0.0%) | 0 | 0 |
+| gemma4-12b | en | SHARDED | 525 | 4 (0.8%) | 0 | 4 |
+| gemma4-12b | bn | FULL | 525 | 0 (0.0%) | 0 | 0 |
+| gemma4-12b | bn | CONCAT | 525 | 0 (0.0%) | 0 | 0 |
+| gemma4-12b | bn | SHARDED | 525 | 5 (1.0%) | 0 | 5 |
+| gemma4-12b | bl | FULL | 525 | 0 (0.0%) | 0 | 0 |
+| gemma4-12b | bl | CONCAT | 525 | 0 (0.0%) | 0 | 0 |
+| gemma4-12b | bl | SHARDED | 525 | 2 (0.4%) | 0 | 2 |
+| llama3.1-8b | en | FULL | 525 | 0 (0.0%) | 0 | 0 |
+| llama3.1-8b | en | CONCAT | 525 | 3 (0.6%) | 0 | 3 |
+| llama3.1-8b | en | SHARDED | 525 | 5 (1.0%) | 0 | 5 |
+| llama3.1-8b | bn | FULL | 525 | 268 (51.0%) | 0 | 268 |
+| llama3.1-8b | bn | CONCAT | 525 | 290 (55.2%) | 0 | 290 |
+| llama3.1-8b | bn | SHARDED | 525 | 92 (17.5%) | 0 | 92 |
+| llama3.1-8b | bl | FULL | 525 | 82 (15.6%) | 0 | 82 |
+| llama3.1-8b | bl | CONCAT | 525 | 46 (8.8%) | 0 | 46 |
+| llama3.1-8b | bl | SHARDED | 525 | 10 (1.9%) | 0 | 10 |
+| phi4 | en | FULL | 525 | 60 (11.4%) | 0 | 60 |
+| phi4 | en | CONCAT | 525 | 103 (19.6%) | 0 | 103 |
+| phi4 | en | SHARDED | 525 | 97 (18.5%) | 0 | 97 |
+| phi4 | bn | FULL | 525 | 289 (55.0%) | 0 | 289 |
+| phi4 | bn | CONCAT | 525 | 307 (58.5%) | 0 | 307 |
+| phi4 | bn | SHARDED | 525 | 145 (27.6%) | 0 | 145 |
+| phi4 | bl | FULL | 525 | 106 (20.2%) | 0 | 106 |
+| phi4 | bl | CONCAT | 525 | 127 (24.2%) | 0 | 127 |
+| phi4 | bl | SHARDED | 525 | 12 (2.3%) | 0 | 12 |
+| gpt-oss-20b | en | FULL | 525 | 1 (0.2%) | 0 | 1 |
+| gpt-oss-20b | en | CONCAT | 525 | 3 (0.6%) | 0 | 3 |
+| gpt-oss-20b | en | SHARDED | 525 | 3 (0.6%) | 0 | 3 |
+| gpt-oss-20b | bn | FULL | 525 | 6 (1.1%) | 0 | 6 |
+| gpt-oss-20b | bn | CONCAT | 525 | 5 (1.0%) | 0 | 5 |
+| gpt-oss-20b | bn | SHARDED | 525 | 4 (0.8%) | 0 | 4 |
+| gpt-oss-20b | bl | FULL | 525 | 29 (5.5%) | 0 | 29 |
+| gpt-oss-20b | bl | CONCAT | 525 | 42 (8.0%) | 0 | 42 |
+| gpt-oss-20b | bl | SHARDED | 525 | 36 (6.9%) | 0 | 36 |
+
+Ours = the checker of the main table (section 1), including the fallback of section 6. Upstream's checker = upstream's own rule (the whole answer must parse as one [..] list of calls, as in Appendix A). Both read the same text: the simulator's extraction, or the last reply when it is empty. Conversations counted wrong without a checked answer (context full, never finished) count as agreeing.
+
+### 11. FULL - CONCAT gap per language, a check on the shard translations (points, 95% range)
+
+| Model | Language | Problems | FULL - CONCAT | 95% range | Minus English's gap | 95% range |
+| --- | --- | --- | --- | --- | --- | --- |
+| gemma4-12b | en | 105 | 1.3 | -0.6 to 3.8 | | |
+| gemma4-12b | bn | 105 | 1.5 | -2.3 to 5.3 | 0.2 | -4.0 to 4.2 |
+| gemma4-12b | bl | 105 | 0.2 | -4.6 to 5.0 | -1.1 | -6.9 to 4.2 |
+| llama3.1-8b | en | 105 | 5.7 | 1.1 to 10.7 | | |
+| llama3.1-8b | bn | 105 | 7.2 | -0.2 to 14.9 | 1.5 | -6.9 to 9.9 |
+| llama3.1-8b | bl | 105 | 8.6 | 2.1 to 15.4 | 2.9 | -4.8 to 10.5 |
+| phi4 | en | 105 | 3.2 | -1.1 to 7.6 | | |
+| phi4 | bn | 105 | 2.7 | -3.2 to 8.6 | -0.6 | -7.6 to 6.7 |
+| phi4 | bl | 105 | 5.3 | -2.3 to 12.8 | 2.1 | -6.5 to 10.7 |
+| gpt-oss-20b | en | 105 | 2.5 | -3.4 to 8.2 | | |
+| gpt-oss-20b | bn | 105 | -1.1 | -5.1 to 2.9 | -3.6 | -10.7 to 3.2 |
+| gpt-oss-20b | bl | 105 | -3.0 | -8.4 to 2.3 | -5.5 | -13.5 to 2.7 |
+| all models (mean) | bn | 105 | | | -0.6 | -4.0 to 2.6 |
+| all models (mean) | bl | 105 | | | -0.4 | -4.8 to 4.0 |
+
+FULL is the original problem text; CONCAT is our shards joined. A gap much bigger than English's (range entirely above 0 in the last column) would warn that the shard translation lost or changed something (Actions FULL in Bangla and Banglish is also our translation, so here it checks the sharding more than the translation).
 
 ---
 
@@ -814,4 +961,45 @@ A test that compares each problem only with itself, so easy and hard problems do
 | all models (pooled) | 420 | 19 | 0.20 (0.15 to 0.27) | 0.12 (0.09 to 0.16) | 0.61 | 0.44 to 0.82 | splitting hurts more in Banglish | 0.001 | (pooled, not adjusted) | 10.1 (5.1 to 15.2) | Banglish loses more | yes |
 
 Groups = problems (pooled: problem x model). 'Splitting' columns: how much splitting changes the odds of a right answer in each language (below 1 = fewer right answers when split). Language x sharded = the second divided by the first. Agree? compares this test's reading with Delta's reading in the main report; where they differ, the two measure the loss on different scales (odds vs points) and both are reported.
+
+---
+
+## Simulator errors: 30 SHARDED conversations per domain and language (04d task 7)
+
+What this is. For each domain and language we took 30 random SHARDED conversations that count in the results (seed 42, spread over the 4 tested models: 8, 8, 7, 7). `scripts/sim_check_export.py` wrote them to `results/sim_check/<domain>_<lang>.md`. Each conversation was then read in full, turn by turn, and judged by hand (by Claude Opus reviewers, one per file; Bangla and Banglish read directly).
+
+How this differs from Phase 3. In Phase 3 the simulated user reworded the shards, so it could give several shards at once, change their meaning or do the maths. Now the code pastes each shard word for word. The simulator only does three things: it picks which shard comes next, it labels each reply (a final answer or not), and it pulls the answer out of a reply. So the old errors "too much revealed" and "leaked the answer" cannot happen. The export checks this: every one of the user turns in all 150 conversations is exactly one shard, word for word, with no shard given twice.
+
+### Error kinds
+
+Simulator errors:
+- **LABEL**: a reply was labelled wrongly (a real final answer not labelled as one, or a guess, example or placeholder labelled as a final answer).
+- **EXTRACT**: the pulled-out answer is not the answer the model gave.
+- **VERDICT**: the final right/wrong differs from what a careful person would say, because of the label or the pulled-out answer.
+- **ORDER**: a clearly poor choice of next shard (the model asked for a fact and got an unrelated shard).
+- **MULTI / LEAK / NOTVERBATIM**: several shards in one turn, the answer leaked, or a user turn that is not the shard. None found (cannot happen in this set-up).
+
+Data problems (not the simulator, listed apart):
+- **TRANSL**: a Bangla or Banglish shard changes the meaning of the English shard.
+- **SHARD**: the shards themselves (in every language) do not match the problem.
+
+### Error rate per domain and language
+
+| Domain | Language | Checked | With a simulator error | Changed the outcome | LABEL | EXTRACT | VERDICT | ORDER | MULTI / LEAK / NOTVERBATIM | TRANSL | SHARD | Counted right |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| math | English | 30 | 3 (10%) | 1 | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 22 |
+| math | Bangla | 30 | 4 (13%) | 0 | 1 | 0 | 0 | 3 | 0 | 0 | 1 | 13 |
+| actions | English | 30 | 5 (17%) | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 3 | 17 |
+| actions | Bangla | 30 | 2 (7%) | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 1 | 14 |
+| actions | Banglish | 30 | 5 (17%) | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+
+How to read it:
+- Most simulator errors are harmless labels: a reply with a placeholder or example call (Actions) or a worked example (math) was labelled as a final answer, was marked wrong, and the conversation went on. They did not change any result.
+- The 3 ORDER cases (math, Bangla) are minor: the model asked for numbers and got a background shard first; every shard was still given.
+- One conversation (math, English, #18) is counted right on a reply that is still a guess: the model assumed "3 more weeks" before that shard was given, and happened to be right. This is a judgement call; under upstream's rule ("not hypothetical") it should not have counted as a final answer.
+- Data problems: 3 English Actions problems whose last shard asks for something the problem does not (a "dashboard" or a "total"); these shards are shared by all languages. 1 Bangla Actions problem (#28) where "all measurements are in the metric system" is in no shard (harmless there). 1 math problem (penguins) where the shard "another one-third of the sunbathing penguins" reads as a third of those left, in English and Bangla alike; it likely caused that wrong answer. No translation changed a meaning.
+- In 3 Banglish Actions conversations (#20, #22, #25) the model wrote all the right calls but not as one final list, so the checker's last-block rule counts them wrong. That is the checker's rule, not a simulator error.
+- 30 conversations per cell is small: one error is about 3 points. Treat the rates as rough.
+
+The turn-by-turn notes for each of the 150 conversations are in `results/sim_check/judgement.md`. The exported conversations are `results/sim_check/<domain>_<lang>.md`, and the raw verdicts are in `results/sim_check/raw/`.
 

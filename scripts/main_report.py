@@ -41,14 +41,19 @@ if ACT:
     from our_checker import check_actions, parse_calls  # noqa: E402
     SAMPLE = {p["task_id"]: {k: p[k] for k in ("function", "reference_answer", "language", "test_category")}
               for p in json.load(open(ROOT / "data" / "final" / "actions.json", encoding="utf-8"))["problems"]}
-GOLD = {} if ACT else {p["task_id"]: to_number(gold_answer(p)) for p in json.load(open(ROOT / "data" / "final" / "main.json", encoding="utf-8"))["problems"]}
+MATH = {} if ACT else {p["task_id"]: p for p in json.load(open(ROOT / "data" / "final" / "main.json", encoding="utf-8"))["problems"]}
+GOLD = {k: to_number(gold_answer(p)) for k, p in MATH.items()}
+if not ACT:
+    sys.path.insert(0, str(ROOT / "upstream"))
+    from tasks.math.task_math import TaskMath  # noqa: E402
+    upstream_math = lambda text, pid: TaskMath.evaluator_function(None, text or "", MATH[pid]).get("score") == 1.0
 RATES = defaultdict(lambda: [0, 0, 0])   # (model, language) -> [conversations, empty final reply, no answer in the final reply]
 FB = defaultdict(lambda: [0, 0, 0])      # model -> [empty extractions, fallback found an answer, newly right]
 SLIP = defaultdict(lambda: [0, 0])       # (model, language) -> [calls not in upstream's [..] list format, right only because our checker read them]
 
 
 def correct(r):
-    """(right, right under upstream's strict format; Actions only). The simulator's extraction decides. If it returned nothing,
+    """(right, right under upstream's checker on the same text: Actions upstream's strict format; math upstream's evaluator). The simulator's extraction decides. If it returned nothing,
     read the final answer from the last reply (04d fallback, same rule in both domains, never the reasoning text).
     Actions are rescored here with the current checker (src/our_checker.py), not read from the log."""
     replies = [t["text"] for t in r["turns"] if t["role"] not in ("user", "system")]
@@ -69,16 +74,17 @@ def correct(r):
             FB[r["tested_model"]][2] += ok
         return ok, strict
     if not empty:
-        return bool(r["correct_ours"]), None
+        return bool(r["correct_ours"]), bool(r["correct_upstream"])      # math checkers unchanged since the run: logged verdicts on the extraction
     rate[2] += not (replies and fallback_answer(replies[-1]) is not None)
     FB[r["tested_model"]][0] += 1
     got = fallback_answer(replies[-1]) if replies else None
+    up = upstream_math(replies[-1], r["problem_id"]) if replies else False
     if got is None:
-        return False, None
+        return False, up
     FB[r["tested_model"]][1] += 1
     ok = got == GOLD[r["problem_id"]]
     FB[r["tested_model"]][2] += ok
-    return ok, None
+    return ok, up
 
 
 def scores(kept):
@@ -221,5 +227,48 @@ if not ACT:      # 04d task 6: SNOWBALL's gain over SHARDED on the same 30 probl
             g, lo, hi, _ = boot(full, lambda X: np.mean(X[:, 0] - X[:, 1]), rng)
             out.append(f"| all models (mean) | {lang} | {len(full)} | | | {g:.1f} | {lo:.1f} to {hi:.1f} |")
     out += ["", "Gain = P(SNOWBALL) - P(SHARDED) on the same problems; SHARDED comes from the main runs. Range above 0 = repeating the earlier shards helps."]
+# 04d task 8: other checks. Cut-offs and checker disagreement read the logged fields of the counted conversations
+# (errored ones, e.g. context full, are left out: they have no checked answer); the FULL - CONCAT gap uses the scores above.
+n9 = 9
+done = [r for m in models for r in final_records([json.loads(l) for l in open(Path(args.logs) / f"{args.phase}_{m}.jsonl", encoding="utf-8") if l.strip()])[0] if not r.get("error")]
+out += ["", f"## {n9}. Cut-off replies per language (the reply hit the token limit, finish_reason \"length\")", "",
+        "| Model | Language | Conversations | With a cut-off reply | Replies | Cut-off replies |", "| --- | --- | --- | --- | --- | --- |"]
+for m in models:
+    for l in LANGS:
+        rs = [r for r in done if r["tested_model"] == m and r["language"] == l]
+        fr = [[t.get("finish_reason") == "length" for t in r["turns"] if t["role"] not in ("user", "system")] for r in rs]
+        nrep, ncut = sum(map(len, fr)), sum(map(sum, fr))
+        out.append(f"| {m} | {l} | {len(rs)} | {sum(map(any, fr))} ({100 * sum(map(any, fr)) / max(1, len(rs)):.1f}%) | {nrep} | {ncut} ({100 * ncut / max(1, nrep):.2f}%) |")
+out += ["", f"## {n9 + 1}. How often the two checkers disagree, on the same text the main table scores", "",
+        "| Model | Language | Setting | Conversations | Disagree | Upstream's checker right, ours wrong | Ours right, upstream's checker wrong |", "| --- | --- | --- | --- | --- | --- | --- |"]
+for m in models:
+    for l in LANGS:
+        for s in SETTINGS:
+            pairs = [(o, u) for k in cells[m] if k[1:] == (l, s) for o, u in zip(cells[m][k], strict_cells[m][k])]
+            uo, ou = sum(u > o for o, u in pairs), sum(o > u for o, u in pairs)
+            out.append(f"| {m} | {l} | {s} | {len(pairs)} | {uo + ou} ({100 * (uo + ou) / max(1, len(pairs)):.1f}%) | {uo} | {ou} |")
+out += ["", "Ours = the checker of the main table (section 1), including the fallback of section 6. Upstream's checker = " + ("upstream's own rule (the whole answer must parse as one [..] list of calls, as in Appendix A)." if ACT else "upstream's math checker (GSM8K-style string match on the last number).") + " Both read the same text: the simulator's extraction, or the last reply when it is empty. Conversations counted wrong without a checked answer (context full, never finished) count as agreeing."]
+out += ["", f"## {n9 + 2}. FULL - CONCAT gap per language, a check on the shard translations (points, 95% range)", "",
+        "| Model | Language | Problems | FULL - CONCAT | 95% range | Minus English's gap | 95% range |", "| --- | --- | --- | --- | --- | --- | --- |"]
+pooled = defaultdict(list)
+for m in models:
+    cell = cells[m]
+    need = [(l, s) for l in LANGS for s in ("FULL", "CONCAT")]
+    pp = {p: tuple(100 * np.mean(cell[(p, l, s)]) for l, s in need) for p in {k[0] for k in cell} if all((p, l, s) in cell for l, s in need)}
+    if len(pp) < 2:
+        out.append(f"| {m} | | {len(pp)} | not enough data yet | | | |")
+        continue
+    for p, v in pp.items():
+        pooled[p].append(v)
+    for j, lang in enumerate(LANGS):
+        g, lo, hi, _ = boot(pp, lambda X, j=j: np.mean(X[:, 2 * j] - X[:, 2 * j + 1]), rng)
+        vs = "" if j == 0 else "| {:.1f} | {:.1f} to {:.1f} ".format(*boot(pp, lambda X, j=j: np.mean((X[:, 2 * j] - X[:, 2 * j + 1]) - (X[:, 0] - X[:, 1])), rng)[:3])
+        out.append(f"| {m} | {lang} | {len(pp)} | {g:.1f} | {lo:.1f} to {hi:.1f} " + (vs or "| | ") + "|")
+full = {p: tuple(np.mean(v, axis=0)) for p, v in pooled.items() if len(v) == len(models)}
+if len(full) > 1:
+    for j, lang in enumerate(LANGS[1:], 1):
+        d, lo, hi, _ = boot(full, lambda X, j=j: np.mean((X[:, 2 * j] - X[:, 2 * j + 1]) - (X[:, 0] - X[:, 1])), rng)
+        out.append(f"| all models (mean) | {lang} | {len(full)} | | | {d:.1f} | {lo:.1f} to {hi:.1f} |")
+out += ["", "FULL is the original problem text; CONCAT is our shards joined. A gap much bigger than English's (range entirely above 0 in the last column) would warn that the shard translation lost or changed something" + (" (Actions FULL in Bangla and Banglish is also our translation, so here it checks the sharding more than the translation)." if ACT else ".")]
 Path(args.out).write_text("\n".join(out) + "\n", encoding="utf-8")
 print("\n".join(out))
