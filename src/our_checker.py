@@ -23,6 +23,7 @@ def to_number(text):
 
 _BOXED = re.compile(r"\\boxed\{((?:[^{}]|\{[^{}]*\})*)\}")
 _MARK = re.compile(r"final answer|the answer is|answer\s*[:：]|\*\*answer|উত্তর", re.I)   # "উত্তর" = answer
+_CONCLUDE = re.compile(r"\b(?:therefore|thus|hence|so,|that is,|i\.e\.)|অতএব|সুতরাং|অর্থাৎ|এইভাবে|এভাবে|তাই,", re.I)   # therefore, so, that is, thus
 _BOLD = re.compile(r"\*\*([^*]*\d[^*]*)\*\*")
 _THIN = chr(0x2009) + chr(0x202F)
 
@@ -36,11 +37,13 @@ def _tidy(text):
 def fallback_answer(reply):
     """The final answer of a reply the simulator's extractor returned nothing for (04d, user 2026-12-04). Decided without the gold:
     the last \\boxed{} (its last number); else, if a marker ('Answer:', 'Final answer', 'The answer is', 'উত্তর') starts the last
-    300 characters or less, the first number in a bold piece after the marker, else the last number after it; else None (no answer)."""
+    300 characters or less, the first number in a bold piece after the marker, else the last number after it; else None (no answer).
+    A reply with no marker at all may close with a concluding word instead ('Therefore', 'So,', 'Thus', 'That is,', 'অতএব', 'সুতরাং',
+    'তাই,', 'এইভাবে', 'অর্থাৎ'): read the same way (2026-12-11; same words in English and Bangla, used only when no answer marker exists)."""
     boxed = _BOXED.findall(reply or "")
     if boxed:
         return to_number(_tidy(boxed[-1]))
-    marks = list(_MARK.finditer(reply or ""))
+    marks = list(_MARK.finditer(reply or "")) or list(_CONCLUDE.finditer(reply or ""))
     if not marks or len(reply) - marks[-1].start() > 300:
         return None
     tail = _tidy(reply[marks[-1].start():])
@@ -181,4 +184,11 @@ if __name__ == "__main__":  # self-test: python src/our_checker.py
              ("18 dollars", "19", False), ("", "5", False), ("no number", "5", False), ("-5", "5", False)]
     for ans, gold, want in cases:
         assert check_ours(ans, {"answer": f"x #### {gold}"}) == want, (ans, gold, want)
+    # fallback: a reply closing with a concluding word and no answer marker (main logs: Phi-4 Bangla '... অতএব, ... ৬০% ...')
+    fb = [("12/20 x 100 = 60%\n\nঅতএব, মোট ছাত্রছাত্রীর " + bn("60") + "% হিপ-হপ নৃত্যে ভর্তি।", 60),
+          ("400 / 4 = 100 pounds\n\nSo, David does 100 pounds of laundry.", 100),
+          ("Answer: **7**\n\nTherefore, 9 more steps.", 7),       # an answer marker still wins over a concluding word
+          ("If n = 1, time = 5 hours. Tell me n.", None)]          # no marker, no concluding word: still no answer
+    for reply, want in fb:
+        assert fallback_answer(reply) == want, (reply, want)
     print("our_checker.py: all checks passed")

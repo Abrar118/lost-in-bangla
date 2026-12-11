@@ -13,7 +13,7 @@ Words used below:
 ## The short version
 
 ### Main result (Delta)
-- **Math (100 problems):** across all four models, Delta is +3.6 points (range -0.5 to 7.7), so we can't tell. Per model, only Phi-4 clearly loses more in Bangla: +15.4 (6.2 to 24.6).
+- **Math (100 problems):** across all four models, Delta is +3.6 points (range -0.5 to 7.7), so we can't tell. Per model, only Phi-4 clearly loses more in Bangla: +15.2 (6.0 to 24.4).
 - **Actions (105 function-call problems):** splitting clearly hurts more in Bangla, by +11.0 points (7.0 to 15.0), and in Banglish, by +10.1 (5.1 to 15.2).
   - Bangla: clearly more for Llama (+13.7), Phi-4 (+11.4) and gpt-oss (+18.7).
   - Banglish: clearly more for Phi-4 (+13.1) and gpt-oss (+34.1).
@@ -46,8 +46,8 @@ Words used below:
 
 ### Other checks
 - **Cut-off replies:** very few. Math: Llama in Bangla is highest, 28 of 3,614 replies (0.77%), against 4 of 3,582 (0.11%) in English. Actions: at most 7 of 4,010 replies (0.17%, Gemma Bangla). Gemma, Phi-4 and gpt-oss are at or near 0 (section 9 of both reports).
-- **Two checkers:** in math, upstream's checker is wrong far more often than ours in Bangla (for example Gemma Bangla SHARDED, 349 of 500 conversations, 69.8%). It is right where ours is wrong in only 26 conversations, 16 of them Phi-4 Bangla. In Actions, upstream's strict format never beats ours (0 in every cell; section 10 of both reports).
-- **FULL - CONCAT gap (translation check):** only gpt-oss Bangla in math has a gap clearly bigger than English's: 5.0 points (0.6 to 9.6). Mean over models: math Bangla 1.5 (-1.7 to 4.7); Actions Bangla -0.6 (-4.0 to 2.6), Banglish -0.4 (-4.8 to 4.0). No sign of a bad shard translation (section 11 of both reports).
+- **Two checkers:** in math, upstream's checker is wrong far more often than ours in Bangla (for example Gemma Bangla SHARDED, 349 of 500 conversations, 69.8%). It is right where ours is wrong in only 14 conversations, 6 of them Phi-4 Bangla. In Actions, upstream's strict format never beats ours (0 in every cell; section 10 of both reports).
+- **FULL - CONCAT gap (translation check):** only gpt-oss Bangla in math has a gap clearly bigger than English's: 5.0 points (0.8 to 9.4). Mean over models: math Bangla 1.6 (-1.6 to 4.8); Actions Bangla -0.6 (-4.0 to 2.6), Banglish -0.4 (-4.8 to 4.0). No sign of a bad shard translation (section 11 of both reports).
 - **Simulator errors (30 conversations per domain and language):** 2 to 6 conversations each (7% to 20%, after a second review), and only 1 of the 150 changed the outcome (math, English). Rough: one error is about 3 points.
 
 ### Plots
@@ -72,22 +72,22 @@ Checker: ours, with the fallback for empty extractions (section 6). Includes the
 | gemma4-12b | bn | SHARDED | 100 | 500 | 76.8 | 90.6 | 27.6 |
 | llama3.1-8b | en | FULL | 100 | 500 | 83.8 | 97.4 | 32.0 |
 | llama3.1-8b | en | CONCAT | 100 | 500 | 76.4 | 95.2 | 39.0 |
-| llama3.1-8b | en | SHARDED | 100 | 500 | 50.6 | 75.0 | 49.8 |
+| llama3.1-8b | en | SHARDED | 100 | 500 | 50.8 | 75.6 | 50.4 |
 | llama3.1-8b | bn | FULL | 100 | 500 | 45.0 | 71.6 | 54.8 |
 | llama3.1-8b | bn | CONCAT | 100 | 500 | 36.2 | 63.0 | 49.0 |
 | llama3.1-8b | bn | SHARDED | 100 | 500 | 17.6 | 41.2 | 39.4 |
 | phi4 | en | FULL | 100 | 500 | 98.4 | 100.0 | 4.2 |
 | phi4 | en | CONCAT | 100 | 500 | 94.4 | 97.2 | 6.4 |
 | phi4 | en | SHARDED | 100 | 500 | 64.0 | 83.4 | 43.2 |
-| phi4 | bn | FULL | 100 | 500 | 79.2 | 92.2 | 27.8 |
-| phi4 | bn | CONCAT | 100 | 500 | 73.4 | 89.2 | 34.8 |
-| phi4 | bn | SHARDED | 100 | 500 | 27.6 | 53.0 | 47.0 |
+| phi4 | bn | FULL | 100 | 500 | 80.2 | 93.2 | 27.8 |
+| phi4 | bn | CONCAT | 100 | 500 | 73.8 | 89.2 | 33.6 |
+| phi4 | bn | SHARDED | 100 | 500 | 28.2 | 54.0 | 48.0 |
 | gpt-oss-20b | en | FULL | 100 | 500 | 96.4 | 99.6 | 6.6 |
 | gpt-oss-20b | en | CONCAT | 100 | 500 | 95.0 | 99.6 | 12.0 |
 | gpt-oss-20b | en | SHARDED | 100 | 500 | 76.8 | 90.0 | 29.2 |
-| gpt-oss-20b | bn | FULL | 100 | 500 | 96.4 | 99.6 | 8.4 |
-| gpt-oss-20b | bn | CONCAT | 100 | 500 | 90.0 | 95.2 | 12.8 |
-| gpt-oss-20b | bn | SHARDED | 100 | 500 | 66.6 | 85.6 | 40.6 |
+| gpt-oss-20b | bn | FULL | 100 | 500 | 96.6 | 99.6 | 7.8 |
+| gpt-oss-20b | bn | CONCAT | 100 | 500 | 90.2 | 95.2 | 12.2 |
+| gpt-oss-20b | bn | SHARDED | 100 | 500 | 66.8 | 85.6 | 40.2 |
 
 | Model | Counted conversations | Of which context full (counted wrong) | Of which never finished (counted wrong) | Left out: other errors | Left out: flagged twice |
 | --- | --- | --- | --- | --- | --- |
@@ -101,10 +101,10 @@ Checker: ours, with the fallback for empty extractions (section 6). Includes the
 | Model | Language | Problems (complete) | L_EN | L_LANG | Delta | 95% range | Half-width | Reading | p (raw) | p (Holm) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | gemma4-12b | bn | 100 | 9.0 | 10.2 | 1.2 | -5.2 to 7.6 | 6.4 | can't tell | 0.742 | 0.742 |
-| llama3.1-8b | bn | 100 | 25.8 | 18.6 | -7.2 | -15.8 to 1.4 | 8.6 | can't tell | 0.114 | 0.342 |
-| phi4 | bn | 100 | 30.4 | 45.8 | 15.4 | 6.2 to 24.6 | 9.2 | Bangla loses more | 0.001 | 0.004 |
-| gpt-oss-20b | bn | 100 | 18.2 | 23.4 | 5.2 | -2.0 to 12.2 | 7.1 | can't tell | 0.158 | 0.342 |
-| all models (mean) | bn | 100 | | | 3.6 | -0.5 to 7.7 | 4.1 | can't tell | 0.085 | (primary test, not adjusted) |
+| llama3.1-8b | bn | 100 | 25.6 | 18.6 | -7.0 | -15.6 to 1.6 | 8.6 | can't tell | 0.121 | 0.364 |
+| phi4 | bn | 100 | 30.4 | 45.6 | 15.2 | 6.0 to 24.4 | 9.2 | Bangla loses more | 0.001 | 0.006 |
+| gpt-oss-20b | bn | 100 | 18.2 | 23.4 | 5.2 | -2.2 to 12.4 | 7.3 | can't tell | 0.168 | 0.364 |
+| all models (mean) | bn | 100 | | | 3.6 | -0.5 to 7.7 | 4.1 | can't tell | 0.084 | (primary test, not adjusted) |
 
 Reading: range entirely above 0 = that language loses more than English; entirely below 0 = loses less; includes 0 = we can't tell. p (Holm) = p-value corrected for running one test per model and language (4 tests here); below 0.05 = still significant after the correction.
 
@@ -114,21 +114,21 @@ Reading: range entirely above 0 = that language loses more than English; entirel
 | --- | --- | --- | --- |
 | gemma4-12b | en | 9.4% | 3.5 to 15.1 |
 | gemma4-12b | bn | 11.7% | 4.7 to 18.7 |
-| llama3.1-8b | en | 33.8% | 25.8 to 41.6 |
+| llama3.1-8b | en | 33.5% | 25.6 to 41.3 |
 | llama3.1-8b | bn | 51.4% | 37.7 to 62.7 |
 | phi4 | en | 32.2% | 24.6 to 39.7 |
-| phi4 | bn | 62.4% | 54.8 to 69.7 |
+| phi4 | bn | 61.8% | 54.1 to 69.1 |
 | gpt-oss-20b | en | 19.2% | 13.3 to 25.4 |
-| gpt-oss-20b | bn | 26.0% | 18.7 to 33.3 |
+| gpt-oss-20b | bn | 25.9% | 18.6 to 33.3 |
 
 ### 6. Checker fallback (empty extractions read from the last reply)
 
 | Model | Empty extractions | Fallback found an answer | Of those, right |
 | --- | --- | --- | --- |
 | gemma4-12b | 22 | 11 | 9 |
-| llama3.1-8b | 52 | 0 | 0 |
-| phi4 | 101 | 3 | 3 |
-| gpt-oss-20b | 116 | 69 | 62 |
+| llama3.1-8b | 52 | 8 | 1 |
+| phi4 | 101 | 20 | 13 |
+| gpt-oss-20b | 116 | 75 | 65 |
 
 ### 7. Replies without an answer, per language (all counted as wrong answers; not parsing errors, checked on gpt-oss 2026-12-08)
 
@@ -136,12 +136,12 @@ Reading: range entirely above 0 = that language loses more than English; entirel
 | --- | --- | --- | --- | --- |
 | gemma4-12b | en | 1500 | 0.0% | 0.3% |
 | gemma4-12b | bn | 1499 | 0.0% | 0.4% |
-| llama3.1-8b | en | 1499 | 0.0% | 2.1% |
-| llama3.1-8b | bn | 1495 | 0.0% | 1.3% |
-| phi4 | en | 1500 | 0.0% | 2.5% |
-| phi4 | bn | 1492 | 0.0% | 4.1% |
+| llama3.1-8b | en | 1499 | 0.0% | 1.7% |
+| llama3.1-8b | bn | 1495 | 0.0% | 1.2% |
+| phi4 | en | 1500 | 0.0% | 2.4% |
+| phi4 | bn | 1492 | 0.0% | 3.0% |
 | gpt-oss-20b | en | 1500 | 0.0% | 1.5% |
-| gpt-oss-20b | bn | 1500 | 0.0% | 1.7% |
+| gpt-oss-20b | bn | 1500 | 0.0% | 1.3% |
 
 ### 8. SNOWBALL: gain over SHARDED on the same 30 problems (points, 95% range)
 
@@ -150,13 +150,13 @@ Reading: range entirely above 0 = that language loses more than English; entirel
 | gemma4-12b | en | 30 | 92.0 | 96.0 | 4.0 | 0.0 to 8.7 |
 | gemma4-12b | bn | 30 | 84.7 | 88.7 | 4.0 | 0.0 to 8.7 |
 | llama3.1-8b | en | 30 | 52.0 | 69.3 | 17.3 | 4.0 to 29.3 |
-| llama3.1-8b | bn | 30 | 15.3 | 15.3 | 0.0 | -7.3 to 7.3 |
-| phi4 | en | 30 | 64.7 | 78.7 | 14.0 | 5.3 to 22.7 |
-| phi4 | bn | 30 | 32.7 | 42.7 | 10.0 | -0.7 to 20.7 |
-| gpt-oss-20b | en | 30 | 87.3 | 94.0 | 6.7 | 0.7 to 12.7 |
-| gpt-oss-20b | bn | 30 | 80.0 | 60.7 | -19.3 | -30.7 to -8.7 |
-| all models (mean) | en | 30 | | | 10.5 | 6.2 to 14.7 |
-| all models (mean) | bn | 30 | | | -1.3 | -5.5 to 2.8 |
+| llama3.1-8b | bn | 30 | 15.3 | 16.0 | 0.7 | -6.7 to 8.7 |
+| phi4 | en | 30 | 64.7 | 79.3 | 14.7 | 6.0 to 23.3 |
+| phi4 | bn | 30 | 33.3 | 42.7 | 9.3 | -1.3 to 20.7 |
+| gpt-oss-20b | en | 30 | 87.3 | 94.7 | 7.3 | 2.7 to 12.7 |
+| gpt-oss-20b | bn | 30 | 80.0 | 61.3 | -18.7 | -30.0 to -8.0 |
+| all models (mean) | en | 30 | | | 10.8 | 6.5 to 15.0 |
+| all models (mean) | bn | 30 | | | -1.2 | -5.3 to 3.2 |
 
 Gain = P(SNOWBALL) - P(SHARDED) on the same problems; SHARDED comes from the main runs. Range above 0 = repeating the earlier shards helps.
 
@@ -185,22 +185,22 @@ Gain = P(SNOWBALL) - P(SHARDED) on the same problems; SHARDED comes from the mai
 | gemma4-12b | bn | SHARDED | 500 | 349 (69.8%) | 0 | 349 |
 | llama3.1-8b | en | FULL | 500 | 2 (0.4%) | 0 | 2 |
 | llama3.1-8b | en | CONCAT | 500 | 1 (0.2%) | 0 | 1 |
-| llama3.1-8b | en | SHARDED | 500 | 2 (0.4%) | 1 | 1 |
+| llama3.1-8b | en | SHARDED | 500 | 1 (0.2%) | 0 | 1 |
 | llama3.1-8b | bn | FULL | 500 | 12 (2.4%) | 0 | 12 |
 | llama3.1-8b | bn | CONCAT | 500 | 4 (0.8%) | 0 | 4 |
 | llama3.1-8b | bn | SHARDED | 500 | 2 (0.4%) | 0 | 2 |
 | phi4 | en | FULL | 500 | 13 (2.6%) | 0 | 13 |
 | phi4 | en | CONCAT | 500 | 6 (1.2%) | 0 | 6 |
 | phi4 | en | SHARDED | 500 | 14 (2.8%) | 6 | 8 |
-| phi4 | bn | FULL | 500 | 37 (7.4%) | 5 | 32 |
-| phi4 | bn | CONCAT | 500 | 14 (2.8%) | 2 | 12 |
-| phi4 | bn | SHARDED | 500 | 21 (4.2%) | 9 | 12 |
+| phi4 | bn | FULL | 500 | 32 (6.4%) | 0 | 32 |
+| phi4 | bn | CONCAT | 500 | 12 (2.4%) | 0 | 12 |
+| phi4 | bn | SHARDED | 500 | 18 (3.6%) | 6 | 12 |
 | gpt-oss-20b | en | FULL | 500 | 9 (1.8%) | 0 | 9 |
 | gpt-oss-20b | en | CONCAT | 500 | 10 (2.0%) | 1 | 9 |
 | gpt-oss-20b | en | SHARDED | 500 | 6 (1.2%) | 0 | 6 |
-| gpt-oss-20b | bn | FULL | 500 | 132 (26.4%) | 0 | 132 |
-| gpt-oss-20b | bn | CONCAT | 500 | 149 (29.8%) | 0 | 149 |
-| gpt-oss-20b | bn | SHARDED | 500 | 88 (17.6%) | 2 | 86 |
+| gpt-oss-20b | bn | FULL | 500 | 133 (26.6%) | 0 | 133 |
+| gpt-oss-20b | bn | CONCAT | 500 | 150 (30.0%) | 0 | 150 |
+| gpt-oss-20b | bn | SHARDED | 500 | 87 (17.4%) | 1 | 86 |
 
 Ours = the checker of the main table (section 1), including the fallback of section 6. Upstream's checker = upstream's math checker (GSM8K-style string match on the last number). Both read the same text: the simulator's extraction, or the last reply when it is empty. Conversations counted wrong without a checked answer (context full, never finished) count as agreeing.
 
@@ -213,10 +213,10 @@ Ours = the checker of the main table (section 1), including the fallback of sect
 | llama3.1-8b | en | 100 | 7.4 | 2.4 to 12.8 | | |
 | llama3.1-8b | bn | 100 | 8.8 | 2.6 to 15.0 | 1.4 | -6.4 to 9.2 |
 | phi4 | en | 100 | 4.0 | 0.4 to 8.2 | | |
-| phi4 | bn | 100 | 5.8 | -1.8 to 13.2 | 1.8 | -5.6 to 8.8 |
+| phi4 | bn | 100 | 6.4 | -0.8 to 13.8 | 2.4 | -4.8 to 9.4 |
 | gpt-oss-20b | en | 100 | 1.4 | -1.6 to 4.6 | | |
-| gpt-oss-20b | bn | 100 | 6.4 | 1.8 to 11.4 | 5.0 | 0.6 to 9.6 |
-| all models (mean) | bn | 100 | | | 1.5 | -1.7 to 4.7 |
+| gpt-oss-20b | bn | 100 | 6.4 | 1.8 to 11.4 | 5.0 | 0.8 to 9.4 |
+| all models (mean) | bn | 100 | | | 1.6 | -1.6 to 4.8 |
 
 FULL is the original problem text; CONCAT is our shards joined. A gap much bigger than English's (range entirely above 0 in the last column) would warn that the shard translation lost or changed something.
 
@@ -513,19 +513,19 @@ One row per measure and model. Shares are of conversations, except sticking (of 
 | Sticking: a wrong attempt repeated on the next attempt | all models (pooled) | 7.9% | 9.2% | +1.3 | -1.2 to +3.7 | can't tell | 2027 / 3083 |
 | Final answer right, when it answered early | gemma4-12b | 83.1% | 72.7% | -10.4 | -17.6 to -3.5 | lower in Bangla | 332 / 352 |
 | Final answer right, when it answered early | llama3.1-8b | 48.0% | 17.0% | -31.0 | -38.8 to -23.3 | lower in Bangla | 375 / 448 |
-| Final answer right, when it answered early | phi4 | 61.3% | 25.6% | -35.7 | -43.8 to -27.0 | lower in Bangla | 323 / 379 |
-| Final answer right, when it answered early | gpt-oss-20b | 74.7% | 59.8% | -14.8 | -22.9 to -6.9 | lower in Bangla | 367 / 346 |
-| Final answer right, when it answered early | all models (pooled) | 66.4% | 41.7% | -24.7 | -28.9 to -20.3 | lower in Bangla | 1397 / 1525 |
+| Final answer right, when it answered early | phi4 | 61.3% | 25.9% | -35.4 | -43.6 to -26.9 | lower in Bangla | 323 / 379 |
+| Final answer right, when it answered early | gpt-oss-20b | 74.7% | 60.1% | -14.5 | -22.7 to -6.5 | lower in Bangla | 367 / 346 |
+| Final answer right, when it answered early | all models (pooled) | 66.4% | 41.8% | -24.6 | -28.9 to -20.2 | lower in Bangla | 1397 / 1525 |
 | Final answer right, when it waited for every shard | gemma4-12b | 98.1% | 87.7% | -10.5 | -19.2 to -3.5 | lower in Bangla | 162 / 146 |
 | Final answer right, when it waited for every shard | llama3.1-8b | 78.5% | 36.4% | -42.1 | -62.6 to -20.7 | lower in Bangla | 93 / 33 |
 | Final answer right, when it waited for every shard | phi4 | 85.3% | 57.7% | -27.6 | -41.4 to -13.9 | lower in Bangla | 143 / 71 |
 | Final answer right, when it waited for every shard | gpt-oss-20b | 89.3% | 88.7% | -0.7 | -8.1 to +6.7 | can't tell | 122 / 141 |
 | Final answer right, when it waited for every shard | all models (pooled) | 89.0% | 78.3% | -10.8 | -16.4 to -5.2 | lower in Bangla | 520 / 391 |
 | Where failures come from: failures with an early answer | gemma4-12b | 86.2% | 82.8% | -3.4 | -17.2 to +10.1 | can't tell | 65 / 116 |
-| Where failures come from: failures with an early answer | llama3.1-8b | 78.9% | 90.3% | +11.3 | +5.2 to +17.6 | higher in Bangla | 247 / 412 |
-| Where failures come from: failures with an early answer | phi4 | 69.4% | 77.9% | +8.5 | -1.0 to +18.3 | can't tell | 180 / 362 |
-| Where failures come from: failures with an early answer | gpt-oss-20b | 80.2% | 83.2% | +3.1 | -5.4 to +12.9 | can't tell | 116 / 167 |
-| Where failures come from: failures with an early answer | all models (pooled) | 77.1% | 84.1% | +7.0 | +2.7 to +11.5 | higher in Bangla | 608 / 1057 |
+| Where failures come from: failures with an early answer | llama3.1-8b | 79.3% | 90.3% | +11.0 | +4.9 to +17.4 | higher in Bangla | 246 / 412 |
+| Where failures come from: failures with an early answer | phi4 | 69.4% | 78.3% | +8.8 | -0.6 to +18.6 | can't tell | 180 / 359 |
+| Where failures come from: failures with an early answer | gpt-oss-20b | 80.2% | 83.1% | +3.0 | -5.5 to +12.9 | can't tell | 116 / 166 |
+| Where failures come from: failures with an early answer | all models (pooled) | 77.3% | 84.2% | +7.0 | +2.8 to +11.5 | higher in Bangla | 607 / 1053 |
 | Visible tokens per reply | gemma4-12b | 361 | 376 | +15 | -2 to +31 | can't tell | 500 / 500 |
 | Visible tokens per reply | llama3.1-8b | 411 | 850 | +439 | +356 to +523 | higher in Bangla | 500 / 500 |
 | Visible tokens per reply | phi4 | 337 | 1378 | +1040 | +991 to +1090 | higher in Bangla | 500 / 500 |
@@ -569,9 +569,9 @@ Drifted reply = labelled English or mixed. Below: SHARDED accuracy with and with
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | gemma4-12b | Bangla | - | 0 | 76.8% | 500 | no drifted conversations | |
 | llama3.1-8b | Bangla | 8.4% | 107 | 20.1% | 393 | -11.7 | -19.2 to -3.8 |
-| phi4 | Bangla | 36.4% | 11 | 27.4% | 489 | +9.0 | -19.2 to +40.6 |
-| gpt-oss-20b | Bangla | 21.4% | 14 | 67.9% | 486 | -46.5 | -67.4 to -20.8 |
-| mean of the models with drift (3) | Bangla | | 132 | | 1868 | -16.4 | -29.5 to -1.6 |
+| phi4 | Bangla | 36.4% | 11 | 28.0% | 489 | +8.3 | -19.9 to +40.0 |
+| gpt-oss-20b | Bangla | 21.4% | 14 | 68.1% | 486 | -46.7 | -67.6 to -21.0 |
+| mean of the models with drift (3) | Bangla | | 132 | | 1868 | -16.7 | -29.8 to -1.8 |
 
 #### Hand check of the labels
 
@@ -628,7 +628,7 @@ Spearman rank correlation across problems between the problem's (other language 
 | gemma4-12b | Bangla | 100 | -0.15 | -0.32 to +0.03 | no clear link |
 | llama3.1-8b | Bangla | 100 | -0.13 | -0.32 to +0.08 | no clear link |
 | phi4 | Bangla | 100 | +0.12 | -0.08 to +0.31 | no clear link |
-| gpt-oss-20b | Bangla | 100 | +0.08 | -0.12 to +0.28 | no clear link |
+| gpt-oss-20b | Bangla | 100 | +0.08 | -0.12 to +0.27 | no clear link |
 | all models (pooled) | Bangla | 100 | -0.11 | -0.30 to +0.09 | no clear link |
 
 #### Model level (described, not tested)
@@ -638,8 +638,8 @@ With only 4 models, a link between tokenisation and a model's Delta can only be 
 | Model | Language | Tokens per word | Same text vs English | Delta (points) |
 | --- | --- | --- | --- | --- |
 | gemma4-12b | Bangla | 1.87 (English 1.36) | 1.25x | +1.2 |
-| llama3.1-8b | Bangla | 7.08 (English 1.32) | 4.88x | -7.2 |
-| phi4 | Bangla | 7.09 (English 1.32) | 4.89x | +15.4 |
+| llama3.1-8b | Bangla | 7.08 (English 1.32) | 4.88x | -7.0 |
+| phi4 | Bangla | 7.09 (English 1.32) | 4.89x | +15.2 |
 | gpt-oss-20b | Bangla | 2.38 (English 1.31) | 1.66x | +5.2 |
 
 ### Analysis 4: one overall test (conditional logistic regression)
@@ -651,10 +651,10 @@ A test that compares each problem only with itself, so easy and hard problems do
 | Model | Groups | Dropped (all right or all wrong) | Splitting, English (odds ratio) | Splitting, Bangla (odds ratio) | Language x sharded (odds ratio) | 95% range | Reading | p (raw) | p (Holm) | Delta (main report) | Delta reading | Agree? |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | gemma4-12b | 100 | 45 | 0.19 (0.04 to 0.55) | 0.35 (0.17 to 0.64) | 1.80 | 0.66 to 8.26 (21 of 10000 resamples did not converge) | can't tell | 0.256 | 1.000 | 1.2 (-5.2 to 7.6) | can't tell | yes |
-| llama3.1-8b | 100 | 0 | 0.23 (0.15 to 0.32) | 0.30 (0.20 to 0.46) | 1.33 | 0.80 to 2.24 | can't tell | 0.276 | 1.000 | -7.2 (-15.8 to 1.4) | can't tell | yes |
-| phi4 | 100 | 2 | 0.06 (0.02 to 0.14) | 0.07 (0.04 to 0.12) | 1.13 | 0.53 to 3.27 | can't tell | 0.729 | 1.000 | 15.4 (6.2 to 24.6) | Bangla loses more | no: both shown, see note |
-| gpt-oss-20b | 100 | 28 | 0.10 (0.05 to 0.18) | 0.12 (0.05 to 0.23) | 1.19 | 0.53 to 2.61 | can't tell | 0.676 | 1.000 | 5.2 (-2.0 to 12.2) | can't tell | yes |
-| all models (pooled) | 400 | 75 | 0.13 (0.08 to 0.21) | 0.18 (0.13 to 0.24) | 1.35 | 0.93 to 1.99 | can't tell | 0.111 | (pooled, not adjusted) | 3.6 (-0.5 to 7.7) | can't tell | yes |
+| llama3.1-8b | 100 | 0 | 0.23 (0.16 to 0.33) | 0.30 (0.20 to 0.46) | 1.32 | 0.79 to 2.21 | can't tell | 0.290 | 1.000 | -7.0 (-15.6 to 1.6) | can't tell | yes |
+| phi4 | 100 | 2 | 0.06 (0.02 to 0.14) | 0.07 (0.04 to 0.12) | 1.15 | 0.53 to 3.30 | can't tell | 0.714 | 1.000 | 15.2 (6.0 to 24.4) | Bangla loses more | no: both shown, see note |
+| gpt-oss-20b | 100 | 28 | 0.10 (0.05 to 0.18) | 0.12 (0.05 to 0.23) | 1.18 | 0.51 to 2.62 | can't tell | 0.703 | 1.000 | 5.2 (-2.2 to 12.4) | can't tell | yes |
+| all models (pooled) | 400 | 75 | 0.13 (0.08 to 0.21) | 0.18 (0.13 to 0.24) | 1.35 | 0.93 to 2.00 | can't tell | 0.110 | (pooled, not adjusted) | 3.6 (-0.5 to 7.7) | can't tell | yes |
 
 Groups = problems (pooled: problem x model). 'Splitting' columns: how much splitting changes the odds of a right answer in each language (below 1 = fewer right answers when split). Language x sharded = the second divided by the first. Agree? compares this test's reading with Delta's reading in the main report; where they differ, the two measure the loss on different scales (odds vs points) and both are reported.
 

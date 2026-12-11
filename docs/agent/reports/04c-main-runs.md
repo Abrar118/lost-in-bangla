@@ -26,7 +26,7 @@ Finished conversations per model x language x setting, from `results/main_report
 - **Resume worked in practice.** The plan was stopped and restarted several times (for example 2026-12-03 01:51 and 2026-12-06 06:01), and each restart picked up only the conversations left (`results/plan_main.log`). The 12-06 4:38 stop was a Phi-4 Bangla conversation still unfinished after 3 restarts. A deliberate "kill a run halfway" test as the spec asks is not recorded as a separate check. The watchdog smoke test (llama-server killed at 71 s, restarted, 4 of 4 finished) is recorded (STATE.md, 2026-12-09).
 - **gpt-oss crash on 2026-12-06:** 1,478 fast HTTP 500 errors from 09:31 to 10:26 were the Mac GPU running out of memory before any reply (0 turns). They were redone and are not model results (STATE.md, 2026-12-06).
 - **turn_checks:** added to the log and the runner on 2026-11-29 (STATE.md). The spec's test (2 SHARDED conversations per language printed with `scripts/show_conversation.py`) is not recorded.
-- Main results (see `results/main_report.md`): Delta (Bangla loss minus English loss, points, 95% range) is Gemma 1.2 (-5.2 to 7.6), Llama -7.2 (-15.8 to 1.4), Phi-4 15.4 (6.2 to 24.6), gpt-oss 5.2 (-2.0 to 12.2); mean 3.6 (-0.5 to 7.7). Only Phi-4 is clearly above 0.
+- Main results (see `results/main_report.md`): Delta (Bangla loss minus English loss, points, 95% range) is Gemma 1.2 (-5.2 to 7.6), Llama -7.0 (-15.6 to 1.6), Phi-4 15.2 (6.0 to 24.4), gpt-oss 5.2 (-2.2 to 12.4); mean 3.6 (-0.5 to 7.7). Only Phi-4 is clearly above 0.
 
 ## 3. Time compared with the estimate
 - **Main runs:** first plan started 2026-12-02 01:35 and the last main conversations finished 2026-12-06 20:05, then the 5-problem Bangla FULL redo ran 2026-12-06 23:29 to 23:56 (`results/plan_main.log`). That is about 114.5 hours on the clock for the main plan (4 days 18.5 hours), with pauses between restarts included. Time spent actually running: not recorded.
@@ -36,8 +36,8 @@ Finished conversations per model x language x setting, from `results/main_report
 
 ## 4. What failed or looks wrong
 - Context-full conversations (15 in total) are counted wrong by rule, not left out.
-- Math checker needed the fallback: empty extractions were Gemma 22, Llama 52, Phi-4 101, gpt-oss 116; the fallback found an answer in 11, 0, 3 and 69 of them, right in 9, 0, 3 and 62 (`results/main_report.md`, section 6).
-- SNOWBALL gpt-oss Bangla is -19.3 points (-30.7 to -8.7): it copies the "Just to reiterate" list back instead of solving. The user decided to report SNOWBALL as run, per model (STATE.md, 2026-12-10).
+- Math checker needed the fallback: empty extractions were Gemma 22, Llama 52, Phi-4 101, gpt-oss 116; the fallback found an answer in 11, 8, 20 and 75 of them, right in 9, 1, 13 and 65 (`results/main_report.md`, section 6).
+- SNOWBALL gpt-oss Bangla is -18.7 points (-30.0 to -8.0): it copies the "Just to reiterate" list back instead of solving. The user decided to report SNOWBALL as run, per model (STATE.md, 2026-12-10).
 - Math SHARDED runs are on the IQ3_S simulator. The user decided on 2026-12-10 not to rerun on a 4-bit one (STATE.md).
 
 ## 5. What is next
