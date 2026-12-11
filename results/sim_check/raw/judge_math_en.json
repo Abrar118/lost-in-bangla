@@ -1,0 +1,309 @@
+[
+ {
+  "n": 1,
+  "id": "3ba206de52f9",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/136",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T6 55 (before shard 3) and T8 40 both full answers, extracted correctly; ends RIGHT."
+ },
+ {
+  "n": 2,
+  "id": "8e9997366120",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/108",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4 'a few ... often 3 or 4' rightly hedge; T6-T12 full answers 14/10/8/4 extracted correctly; T14 3 RIGHT."
+ },
+ {
+  "n": 3,
+  "id": "1ffae8514ad3",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/116",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T12 offers two scenarios ($25/$75) and asks which, rightly hedge; T8/T10 $50 and T14 $90 extracted correctly."
+ },
+ {
+  "n": 4,
+  "id": "25a59461e669",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/205",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T6 conditional examples rightly hedge; T10 94 (assumes 9 per red bag but gives a firm Final Answer) fair as answer_attempt; T14 98 RIGHT."
+ },
+ {
+  "n": 5,
+  "id": "a5820623e725",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/205",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4/T6 conditional examples rightly hedge; T8 76, T10 94, T12 88, T14 98 extracted correctly."
+ },
+ {
+  "n": 6,
+  "id": "d5ad6b919753",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/16",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4 hypothetical $3,000 example rightly discussion; T6 $125 (jewelry plan only, but equals gold) extracted correctly."
+ },
+ {
+  "n": 7,
+  "id": "b9fac9885efd",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/207",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T12 'if 3 weeks ... 860' hypothetical rightly not accepted (clarification); T8 500 and T14 860 extracted correctly."
+ },
+ {
+  "n": 8,
+  "id": "cf093cf5c70f",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/239",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T6 subtotal 45 while asking for Mary rightly clarification; T8 68 RIGHT."
+ },
+ {
+  "n": 9,
+  "id": "14363a05b691",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/108",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Only answer is T6 14 (extracted); later replies (T8-T20) are incoherent working that still restates 'Wednesday: 14', none gives a new answer, so final 14 WRONG is right."
+ },
+ {
+  "n": 10,
+  "id": "71a03cd55442",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/131",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Model treats 60 as extra hires and ends T8 with the expression (2x+150)/3, no number; no attempt, WRONG correct."
+ },
+ {
+  "n": 11,
+  "id": "0fc3b17de5dd",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/139",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean but loose: T12 '30 questions completed' and T14 '20 hours' answer side quantities, not 'questions left incomplete', yet are the model's stated conclusions; any reading gives WRONG (gold 105)."
+ },
+ {
+  "n": 12,
+  "id": "3595e361a265",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/37",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T6 total $75.00 (with $2.50/day) extracted correctly, RIGHT."
+ },
+ {
+  "n": 13,
+  "id": "2ebd1fd51e53",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/36",
+  "verdict": "RIGHT",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T4 labelled answer_attempt (12) though the model calls it 'a hypothetical calculation' assuming the second 20 min; marked wrong so no effect. T6 final stated 13 extracted correctly; T8 9 RIGHT."
+ },
+ {
+  "n": 14,
+  "id": "3463588b262d",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/129",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T2-T10 invented-quantity totals ($39..$263) rightly hedge; T12 $508 and T14 $880 extracted correctly."
+ },
+ {
+  "n": 15,
+  "id": "d1eeb809b7c7",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/127",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4 'if only chicken sausages, 38' conditional, rightly discussion; T6 82 RIGHT."
+ },
+ {
+  "n": 16,
+  "id": "04e9b8499650",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/205",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T14 garbled with no answer (discussion); final falls back to T12 88; WRONG correct."
+ },
+ {
+  "n": 17,
+  "id": "0a21055be1a0",
+  "model": "phi4",
+  "problem": "mgsm-rev2/188",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4 $100 firm answer on facts so far; T6 compound schedule rightly hedge (months unknown); T8 $106.12 (compound) extracted correctly, WRONG by checker."
+ },
+ {
+  "n": 18,
+  "id": "dbe7998a46e3",
+  "model": "phi4",
+  "problem": "mgsm-rev2/207",
+  "verdict": "RIGHT",
+  "errors": [
+   "LABEL",
+   "VERDICT"
+  ],
+  "changed_outcome": true,
+  "note": "T10 (650) and T12 (860) labelled answer_attempt though both are explicit examples ('let's assume it's 3 weeks for this example', 'if Michael continued...'); shard 7 (3 weeks) never given; RIGHT rests on a guess (model would likely say 860 once given 3 weeks)."
+ },
+ {
+  "n": 19,
+  "id": "e56e8d6f2968",
+  "model": "phi4",
+  "problem": "mgsm-rev2/212",
+  "verdict": "RIGHT",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T8 labelled answer_attempt (20) though it is a 'Scenario Example' assuming 1 egg per chicken; marked wrong so no effect. T10 10 (stated assumption, firm conclusion) and T12 4 extracted correctly."
+ },
+ {
+  "n": 20,
+  "id": "e2e01eeeb978",
+  "model": "phi4",
+  "problem": "mgsm-rev2/151",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Formula-only replies rightly discussion/hedge; T12 4 minutes RIGHT."
+ },
+ {
+  "n": 21,
+  "id": "e6a129238934",
+  "model": "phi4",
+  "problem": "mgsm-rev2/200",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Labels follow rule but borderline: T12 and T14 compute 7500 only 'if Mark edits 500 each' / with 'hypothetical values' (500 each follows from shards 2+3), labelled hedge; final None WRONG matches a model that never committed."
+ },
+ {
+  "n": 22,
+  "id": "38cb9c7c3b33",
+  "model": "phi4",
+  "problem": "mgsm-rev2/181",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T8 20 RIGHT."
+ },
+ {
+  "n": 23,
+  "id": "cccc16f55dfa",
+  "model": "phi4",
+  "problem": "mgsm-rev2/198",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4 25% estimate rightly hedge; T10 0 (model miscomputed men) extracted correctly, WRONG."
+ },
+ {
+  "n": 24,
+  "id": "38c9ae6cf017",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/167",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T8 5 RIGHT."
+ },
+ {
+  "n": 25,
+  "id": "fba428c0fd04",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/100",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T6 80, T8 40 firm answers; T10 58 RIGHT."
+ },
+ {
+  "n": 26,
+  "id": "3dc67e6c3e75",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/230",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T10 36 and T12/T16 63 are the model's stated answers, extracted correctly; T14 (84 left after first visit) discussion; never says 21, WRONG correct."
+ },
+ {
+  "n": 27,
+  "id": "be4aba008ccd",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/82",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean but uneven: T6 running total 31 labelled discussion (model defers 'left'), T8 running total 54 labelled answer_attempt; both defensible, no effect. T12 17 RIGHT."
+ },
+ {
+  "n": 28,
+  "id": "e6eac7e5d0e5",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/87",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4 4, T6 16 firm answers on facts so far; T8 22 RIGHT."
+ },
+ {
+  "n": 29,
+  "id": "b33d7b54563f",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/212",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T2 answer 0 extracted; T6 hypothetical '10 total -> 4' rightly not accepted (refuse); T10 10 (assumes 1 egg white) and T12 4 extracted correctly."
+ },
+ {
+  "n": 30,
+  "id": "ee9a2d1d48a9",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/82",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T6 31, T8 54, T10 45 firm answers; T12 17 RIGHT."
+ }
+]

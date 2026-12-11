@@ -32,6 +32,8 @@ Date: 2026-12-10. Everything here was made by scripts from the logs. Every numbe
 | actions | Bangla | 2 (7%) | 0 |
 | actions | Banglish | 5 (17%) | 0 |
 
+Second review (Opus, `results/sim_check/second_review.md`): re-read the 19 flagged and 15 unflagged conversations, agreed on 32 of 34 (94%). Revised: math Bangla 3 of 30 (10%; #20 is not an error), Actions English 6 of 30 (20%; #4 has a missed harmless placeholder label). Total still 19 of 150, and math English #18 is still the only one that changed a result. The checker's last-block rule, not the simulator, decided 4 conversations (Actions English #22 and 3 Banglish), not 3. Label counts are rough lower bounds.
+
 Most errors are harmless: an example or placeholder reply was labelled as a final answer, counted wrong, and the conversation went on. All 150 user turns are exactly one shard, word for word. Raw verdicts: `results/sim_check/raw/`.
 
 ## 5. Other checks (section 9 to 11 of both reports)

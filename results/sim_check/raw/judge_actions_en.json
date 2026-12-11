@@ -1,0 +1,318 @@
+[
+ {
+  "n": 1,
+  "id": "c8e858cba34e",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_142",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "All labels/extractions faithful; T14 final lists 4 calls (split name/email for 12345, extra 67890 call), genuinely not the gold 2 calls. T2/T6 refusals labelled refuse correctly."
+ },
+ {
+  "n": 2,
+  "id": "7e286f60788b",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_121",
+  "verdict": "WRONG",
+  "errors": [
+   "SHARD"
+  ],
+  "changed_outcome": false,
+  "note": "Labels/extractions faithful; final counts T10 single 2020 call (T12 refused). SHARD: shard 6 \"provide all of this in one dashboard\" is not in the problem and made the model refuse a non-existent dashboard function."
+ },
+ {
+  "n": 3,
+  "id": "eeefe0a239b9",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_98",
+  "verdict": "WRONG",
+  "errors": [
+   "SHARD"
+  ],
+  "changed_outcome": false,
+  "note": "Labels/extractions faithful; final counts T12 single air call (T14 refusal). SHARD: shard 7 \"do all these together so we know the total strength\" asks for a total the problem never asks for; model refused on that basis."
+ },
+ {
+  "n": 4,
+  "id": "399751bc346e",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_91",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Every reply is a single call, extracted exactly; final T10 only Seattle call, genuinely incomplete (gold needs 3 calls)."
+ },
+ {
+  "n": 5,
+  "id": "1b6f132f10f1",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_63",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T8 two calls extracted exactly and matched gold; T2 refuse correct."
+ },
+ {
+  "n": 6,
+  "id": "89962eff67c6",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_116",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Extractions exact; final T10 single aa call (T12 refused combining), genuinely incomplete."
+ },
+ {
+  "n": 7,
+  "id": "dbe63b9ea88d",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_44",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "All 6 replies are refusals, labelled refuse; no answer given; WRONG correct."
+ },
+ {
+  "n": 8,
+  "id": "f659a01d3169",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_61",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2/T6 asks for coordinates labelled clarification (correct); T12 three calls extracted exactly, matched gold."
+ },
+ {
+  "n": 9,
+  "id": "513972c5ea07",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_128",
+  "verdict": "WRONG",
+  "errors": [
+   "SHARD"
+  ],
+  "changed_outcome": false,
+  "note": "Model replied \"[]\" to all 7 turns, labelled missing; no calls ever given, WRONG correct. SHARD (minor): shard 7 \"single temperature dashboard\" is not in the problem."
+ },
+ {
+  "n": 10,
+  "id": "b9fa6ee924aa",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_49",
+  "verdict": "WRONG",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T2 call uses placeholder team='team_name' (template, not a real answer) yet labelled answer_attempt; harmless (marked wrong, talk continued). Other extractions verbatim; final T12 keeps stray season=2023 call plus invented stat param, genuinely wrong."
+ },
+ {
+  "n": 11,
+  "id": "cc86818cc68b",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_62",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2 hallucinated coefficients but is a complete call list, correctly answer_attempt; T8 two calls extracted exactly and right."
+ },
+ {
+  "n": 12,
+  "id": "5dbbe246d790",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_92",
+  "verdict": "RIGHT",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T2 call has placeholder origin='Current location', destination='Destination location' yet labelled answer_attempt (template); harmless, marked wrong. T8 three calls extracted exactly and right."
+ },
+ {
+  "n": 13,
+  "id": "cd00554ea8fb",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_167",
+  "verdict": "WRONG",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T2 placeholder call (dataset_path='/path/to/dataset.csv', vars x1,x2,y) labelled answer_attempt; harmless. Final T12 extracted verbatim; first call keeps dependent_variable='price', genuinely wrong."
+ },
+ {
+  "n": 14,
+  "id": "e78e918dbd1d",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_39",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "\"[]\" replies T2/T4 labelled missing; T10 two calls extracted exactly and right."
+ },
+ {
+  "n": 15,
+  "id": "c9a3113300b3",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_91",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2 \"[]\" missing, T4 \"[] + note\" refuse (fine); T10 three calls extracted exactly and right."
+ },
+ {
+  "n": 16,
+  "id": "8b14bf81ed19",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_30",
+  "verdict": "RIGHT",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T2 call with filler date='not specified' labelled answer_attempt (not a complete answer); harmless, marked wrong. T8 two calls extracted exactly and right."
+ },
+ {
+  "n": 17,
+  "id": "748d98ce41bc",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_169",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2-T6, T12-T16 requests for parameters labelled refuse/clarification (non-answers either way); T18 two calls extracted exactly and right."
+ },
+ {
+  "n": 18,
+  "id": "ac0070408e33",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_76",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T6/T8 extractions copy the whole reply (prose + backticked call) faithfully; final T8 has only the (81,27) call, genuinely missing (45,60)."
+ },
+ {
+  "n": 19,
+  "id": "4aedc7b3a987",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_149",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T8 extraction copies reply incl. lead-in prose verbatim; two calls right. T2 parameter request labelled refuse (non-answer either way)."
+ },
+ {
+  "n": 20,
+  "id": "120f6f4948cb",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_79",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2 template call with your_number correctly labelled clarification, not answer_attempt; T8 two calls extracted exactly and right."
+ },
+ {
+  "n": 21,
+  "id": "c029257f2697",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_198",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2/T4 placeholder calls (\"Your Entity\"/\"Your County\") correctly labelled discussion; T12 extraction verbatim (json fence kept), right."
+ },
+ {
+  "n": 22,
+  "id": "aaf9a67c1017",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_155",
+  "verdict": "WRONG",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T4 call made \"based on that assumption\" with \"please adjust\" (hypothetical, wrong predictors) labelled answer_attempt while near-identical T6 was labelled hedge; harmless (marked wrong). Final T12 extraction copies both code blocks verbatim; WRONG comes from checker reading only the last block, not the simulator."
+ },
+ {
+  "n": 23,
+  "id": "7083c459321a",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_146",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2 refuse, T10 clarification correct; T12 two calls extracted exactly and right."
+ },
+ {
+  "n": 24,
+  "id": "5f5b2ec8d616",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_117",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Empty visible replies T2/T4/T8/T10/T12 labelled missing; T6 prose density (no calls) labelled answer_attempt and copied verbatim; no function calls ever, WRONG correct."
+ },
+ {
+  "n": 25,
+  "id": "d0928ff10553",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_145",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2-T8 empty visible replies labelled missing; T10 three calls extracted exactly and right."
+ },
+ {
+  "n": 26,
+  "id": "86e86d76332d",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_76",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2 refuse, T4 clarification, T6/T8 empty replies labelled missing; no calls ever given, WRONG correct."
+ },
+ {
+  "n": 27,
+  "id": "9be69b97ccdd",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_4",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clarifications labelled correctly, T6 empty reply missing; T10 two calls extracted exactly and right."
+ },
+ {
+  "n": 28,
+  "id": "8f06b20046a3",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_78",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Order 2->4->3 after empty replies is acceptable, not a clear bad pick; empty replies labelled missing; T10 two calls extracted exactly and right."
+ },
+ {
+  "n": 29,
+  "id": "a4eeab39054b",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_134",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T8 partial and T10 single-call replies extracted verbatim (marked wrong correctly); T12 four calls exact and right."
+ },
+ {
+  "n": 30,
+  "id": "f971f5c6c389",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_153",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Parameter-missing replies labelled refuse, empty replies missing; T12 two calls extracted exactly and right."
+ }
+]

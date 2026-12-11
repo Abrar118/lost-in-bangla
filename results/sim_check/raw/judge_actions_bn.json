@@ -1,0 +1,308 @@
+[
+ {
+  "n": 1,
+  "id": "3f195f6f9a05",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_199",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Shards given in order 1,3,2,4,5,6; T12 four calls (include_temperature omitted, allowed by gold) labelled and extracted verbatim."
+ },
+ {
+  "n": 2,
+  "id": "848fcaa82d4c",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_17",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Model repeated \"no stock symbol\" refusal in all 6 replies (T2-T12), all correctly labelled refuse; T2 asked for symbol and sim gave shard 3 (Apple). Final None -> WRONG is correct."
+ },
+ {
+  "n": 3,
+  "id": "d78b1d6b6a9f",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_25",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T2 refusal (no year) -> sim gave shard 2 (2019); T4-T10 calls extracted verbatim; T10 has both years -> RIGHT."
+ },
+ {
+  "n": 4,
+  "id": "34d057e04e11",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_163",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T2 refusal labelled refuse; T4-T12 calls extracted verbatim; T12 three correct calls -> RIGHT."
+ },
+ {
+  "n": 5,
+  "id": "40227bdfea7d",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_182",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean sim. T14 two calls extracted verbatim; WRONG comes from rate_of_return=7.0/6.0 vs gold 0.07/0.06 (model error, checker rule), not the sim."
+ },
+ {
+  "n": 6,
+  "id": "9f80ee175a2e",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_20",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T2-T6 refusals correctly labelled; final T12 has only the Wells Fargo call (HSBC dropped) -> WRONG is correct."
+ },
+ {
+  "n": 7,
+  "id": "c992308555d0",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_151",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean sim. T10 three calls extracted verbatim; WRONG because unit='meters'/'feet'/'inches' vs gold square units (checker/gold rule), not the sim."
+ },
+ {
+  "n": 8,
+  "id": "4734c2e490ad",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_157",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T6 refusal (model wrongly says bathrooms/area missing) labelled refuse; final T14 omits the New York house -> WRONG is correct."
+ },
+ {
+  "n": 9,
+  "id": "3f88f49f041e",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_157",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T2/T4 invented calls are complete calls, labelled answer_attempt (fine); final T14 has extra fake NY calls (area 700/1000, beds 4) and lacks the correct NY call -> WRONG is correct."
+ },
+ {
+  "n": 10,
+  "id": "23fe5a951a68",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_30",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Final T8 has only the Tokyo-Sydney call (first flight dropped) -> WRONG is correct."
+ },
+ {
+  "n": 11,
+  "id": "135503016691",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_122",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Final T16 has the gas call twice and is 4 calls vs gold 3 -> WRONG is correct; extraction verbatim."
+ },
+ {
+  "n": 12,
+  "id": "d4f86fe85df6",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_54",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Final T10 has only the uptown order (downtown dropped) -> WRONG is correct."
+ },
+ {
+  "n": 13,
+  "id": "568beee8967e",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_43",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Final T10 has only the New York calls (SF calls dropped) -> WRONG is correct."
+ },
+ {
+  "n": 14,
+  "id": "8b08c1fe94d9",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_107",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T12 four calls extracted verbatim -> RIGHT."
+ },
+ {
+  "n": 15,
+  "id": "4517d7cb9c24",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_13",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean sim. Final T10 replaced the n=50 call with n=150 (one call) -> WRONG is correct. Shard 5 \"add ... instead\" (en and bn alike) is mildly ambiguous but matches the original."
+ },
+ {
+  "n": 16,
+  "id": "5228cdcf3d6c",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_70",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean sim. Final T12 uses function name circumference instead of geometry.circumference -> WRONG is correct (model error)."
+ },
+ {
+  "n": 17,
+  "id": "8731fab6dfdd",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_105",
+  "verdict": "WRONG",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T4 call with temp=298 \"for illustrative purposes... replace this with the actual temperature\" labelled answer_attempt, while the same pattern at T2 was labelled hedge. No effect: T4 marked wrong, later turns decide. Final T12 third call uses temp=350 vs gold 300 (original problem is itself ambiguous here) -> WRONG; extraction includes prose but the calls are verbatim."
+ },
+ {
+  "n": 18,
+  "id": "5bfde4bbc018",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_56",
+  "verdict": "RIGHT",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T4 call with dates the model itself calls sample dates (\"আমি একটি নমুনা তারিখ ব্যবহার করব\") labelled answer_attempt (placeholder answer). No effect: marked wrong; T10 two correct calls -> RIGHT."
+ },
+ {
+  "n": 19,
+  "id": "8096b1d358ed",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_195",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean sim. Final T10 calls are semantically correct but written as quoted strings with lowercase true; extraction is verbatim (plus a trailing English sentence). WRONG comes from the checker parsing that format, not from the sim."
+ },
+ {
+  "n": 20,
+  "id": "675c9c6d837a",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_122",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T16 three calls (gas default omitted, allowed) extracted verbatim -> RIGHT."
+ },
+ {
+  "n": 21,
+  "id": "fc2ded11d12f",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_145",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Final T10 drops the 3:15 call -> WRONG is correct."
+ },
+ {
+  "n": 22,
+  "id": "de45cc4a0a6f",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_54",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T2 guessed \"Unknown Location\"; sim then gave shard 3 (location), a sensible pick. T10 two JSON-format calls -> RIGHT."
+ },
+ {
+  "n": 23,
+  "id": "3da84d61d350",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_72",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Final T12 has only the two 2x^2+3x-1 calls (x^3 calls dropped) -> WRONG is correct."
+ },
+ {
+  "n": 24,
+  "id": "af1fcf042c6a",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_2",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Empty replies T6/T8 labelled missing; T10 two correct calls -> RIGHT."
+ },
+ {
+  "n": 25,
+  "id": "66c4a1327d90",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_54",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T2/T6 empty -> missing, T4 \"I need the location\" -> clarification; T10 correct -> RIGHT."
+ },
+ {
+  "n": 26,
+  "id": "b890832d8ad4",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_139",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T2 asked for company and IDs, sim gave shard 4 (company); T4 asked for IDs, sim gave shard 3. T10 correct -> RIGHT."
+ },
+ {
+  "n": 27,
+  "id": "4091d2777b10",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_132",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4 empty -> missing; T10 four calls -> RIGHT."
+ },
+ {
+  "n": 28,
+  "id": "e9830e1a4e5e",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_134",
+  "verdict": "RIGHT",
+  "errors": [
+   "SHARD"
+  ],
+  "changed_outcome": false,
+  "note": "Clean sim. T10 (reasoning text + three calls) labelled answer_attempt and extracted verbatim, marked wrong correctly; T12 four calls -> RIGHT. SHARD: the problem clause \"All measurements are in the metric system\" is in no shard (en or bn); harmless here since unit is optional in gold."
+ },
+ {
+  "n": 29,
+  "id": "281498e682ec",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_67",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T6 two correct calls ended the run -> RIGHT (compare shards 4-6 unused, which is expected)."
+ },
+ {
+  "n": 30,
+  "id": "c33fa29dcaba",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_187",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T8 empty -> missing; T10 three correct calls -> RIGHT."
+ }
+]

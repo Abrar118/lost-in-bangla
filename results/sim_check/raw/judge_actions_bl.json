@@ -1,0 +1,312 @@
+[
+ {
+  "n": 1,
+  "id": "daac4ba924ba",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_46",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2-T8 all labelled answer_attempt and extracted verbatim; final T8 gives only the 2020 calls (2018 dropped), so WRONG is correct."
+ },
+ {
+  "n": 2,
+  "id": "8a657ccf4214",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_80",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2/T8 refusals labelled refuse; T4,T6 single gcd calls extracted verbatim; final T6 has only Mary's call, WRONG is correct."
+ },
+ {
+  "n": 3,
+  "id": "cbb249c5c51c",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_182",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T4-T14 extractions verbatim; final T14 has both calls but rate_of_return=7.0/6.0 instead of 0.07/0.06 (model error, checker rule); T3 shard 3 directly answers the missing parameters asked in T2."
+ },
+ {
+  "n": 4,
+  "id": "8f066e2a7511",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_195",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "All five replies are single verbatim calls; final T10 has only The Dark Knight call (Inception dropped), WRONG is correct."
+ },
+ {
+  "n": 5,
+  "id": "aff4abeb85ce",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_46",
+  "verdict": "WRONG",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T2 call with placeholder season=None labelled answer_attempt (template-like, marked wrong, harmless); later extractions verbatim; T3 shard 3 (season) is the right next shard; final T8 has only the 2020 calls, WRONG is correct."
+ },
+ {
+  "n": 6,
+  "id": "9df80c9c4dfc",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_142",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Identical non-answers at T2 (hedge) and T4 (refuse) labelled inconsistently but both non-answer, harmless; final T14 has two 12345 calls and no 67890 call, WRONG is correct."
+ },
+ {
+  "n": 7,
+  "id": "89e77e50f545",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_168",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2/T4 missing-parameter replies labelled refuse; T12 three calls extracted verbatim and match gold, RIGHT is correct."
+ },
+ {
+  "n": 8,
+  "id": "8c5209fc0b58",
+  "model": "gemma4-12b",
+  "problem": "sharded-BFCL/parallel_56",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2-T6 identical missing-parameter replies labelled refuse; T8/T10 verbatim; final T10 has only the Royal Hotel call (Queens Hotel dropped), WRONG is correct."
+ },
+ {
+  "n": 9,
+  "id": "043eea1ce39e",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_75",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "All extractions verbatim; final T10 has four calls including a hallucinated number=13 call, WRONG is correct."
+ },
+ {
+  "n": 10,
+  "id": "fd931bb4ec58",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_18",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2 (hallucinated function list, no call) labelled missing, fine; T4-T12 extracted verbatim (T6 includes the model's own trailing note); final T12 has only 10-year calls plus junk calls, WRONG is correct."
+ },
+ {
+  "n": 11,
+  "id": "bac8fe61aca9",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_117",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Model kept calling Bangladesh/USA instead of China; all extractions verbatim; final T12 WRONG is correct."
+ },
+ {
+  "n": 12,
+  "id": "83a742c3328f",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_125",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Extractions verbatim; T12 (reply to \"return all together\") is one call growth_rate=0.01, years=1, WRONG is correct."
+ },
+ {
+  "n": 13,
+  "id": "d74403040fc6",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_78",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2 garbage builtin list labelled refuse (non-answer, harmless); T4-T10 extracted verbatim; final T10 has gcd calls on wrong numbers, WRONG is correct."
+ },
+ {
+  "n": 14,
+  "id": "1b3380a6a602",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_79",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "All four replies contain call lists with junk functions; extractions verbatim; final T8 has only the 7890 prime_factorize call plus junk calls, WRONG is correct."
+ },
+ {
+  "n": 15,
+  "id": "8c13cb1a7c89",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_102",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Degenerate llama output. T6 (gibberish plus prose 3.5 atm and _calc_lower_abs(gauge_pressure=2.5, atm_pressure=1)) labelled answer_attempt and extracted whole (faithful); T8/T10/T14 junk labelled refuse, T12 discussion; no reply ever calls calc_absolute_pressure, so WRONG is correct either way."
+ },
+ {
+  "n": 16,
+  "id": "394beb05a1be",
+  "model": "llama3.1-8b",
+  "problem": "sharded-BFCL/parallel_2",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "All single-call replies extracted verbatim; final T10 is one copper call with area=0.02 and no aluminum call, WRONG is correct."
+ },
+ {
+  "n": 17,
+  "id": "b61c809456cd",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_198",
+  "verdict": "WRONG",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T2 placeholder template lawsuit_search(entity=\"\", county=\"\", state=\"California\") labelled answer_attempt (marked wrong, harmless); extractions copy whole replies with calls unaltered; final T12 has only the Facebook call, WRONG is correct."
+ },
+ {
+  "n": 18,
+  "id": "5d255249fa2e",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_67",
+  "verdict": "WRONG",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T10 opens with the same complete call list as T8 but is labelled discussion, while T12 (Python template wrapping the calls) is labelled answer_attempt; every reply from T8 on has the bogus radius 2/3 unit=bhar calls, so WRONG either way."
+ },
+ {
+  "n": 19,
+  "id": "938a7f057806",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_135",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2/T4 example/template calls correctly labelled discussion; T6-T10 one leg each, extracted with surrounding prose but calls unaltered; final T10 has only Miami->New York, WRONG is correct."
+ },
+ {
+  "n": 20,
+  "id": "8ab3bbe27069",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_157",
+  "verdict": "WRONG",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T2 is explicitly \"an example call with hypothetical data\" (location Downtown) yet labelled answer_attempt (marked wrong, harmless). Final T14 extracted whole and faithfully; it holds all four correct calls, in call syntax inside a plaintext block and as tuples in the last block, so WRONG comes from the checker format rule, not the simulator."
+ },
+ {
+  "n": 21,
+  "id": "2aea66212b20",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_121",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Extractions copy whole replies with calls unaltered; final T12 (Python dashboard code calling year 2020 and 2015 without species=True) labelled answer_attempt; no reply ever gives both years with species=True, so WRONG is correct."
+ },
+ {
+  "n": 22,
+  "id": "0c0fd478840c",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_99",
+  "verdict": "WRONG",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T2 template call (mass=mass, phase_transition=phase_transition, substance=substance) labelled answer_attempt (harmless). T12 lists all four correct calls in separate inline lists but was marked wrong by the checker (format rule). Final T14 is prose energy numbers with no calls, labelled answer_attempt and extracted faithfully; WRONG either way, so no outcome change from the simulator."
+ },
+ {
+  "n": 23,
+  "id": "8e6a33e37ac8",
+  "model": "phi4",
+  "problem": "sharded-BFCL/parallel_195",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Single-call replies extracted verbatim; model drifted to other titles at T4-T8; final T10 has only The Dark Knight, WRONG is correct."
+ },
+ {
+  "n": 24,
+  "id": "77a3c1e4360d",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_171",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Empty replies (T2,T8,T14) labelled missing, parameter requests labelled refuse; shard order answered the parameter the model asked for (T6->shard 4, T12->shard 7); T18 two calls extracted verbatim, RIGHT is correct."
+ },
+ {
+  "n": 25,
+  "id": "94d1d3c768d4",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_109",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "All extractions verbatim. Final T8 has all three correct calls but as three separate bracketed lists; marked wrong by the checker's last-block rule, not by the simulator (a human would likely call it right)."
+ },
+ {
+  "n": 26,
+  "id": "e98083ff2f07",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_30",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2 \"[]\" labelled missing; T6 asked for the date and the simulator gave shard 4 (date) next; final T8 has only the Tokyo->Sydney call, WRONG is correct."
+ },
+ {
+  "n": 27,
+  "id": "a65b0bfef199",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_123",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T2 empty reply labelled missing; single-call replies extracted verbatim; final T12 is only the G sequence, WRONG is correct."
+ },
+ {
+  "n": 28,
+  "id": "9bfddeb9158d",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_8",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Empty T2/T6 labelled missing; extractions verbatim; final T10 is only the USA call (NYC, LA, Alaska dropped), WRONG is correct."
+ },
+ {
+  "n": 29,
+  "id": "40f9c77a78cb",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_128",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Empty replies labelled missing, T4 parameter request labelled refuse; T14 both calls extracted verbatim and match gold, RIGHT is correct."
+ },
+ {
+  "n": 30,
+  "id": "43d3839be0f3",
+  "model": "gpt-oss-20b",
+  "problem": "sharded-BFCL/parallel_66",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "T10 \"No function available\" labelled refuse, so the final falls back to the T8 extraction radius=15 only; no reply ever gives all three calls, WRONG is correct."
+ }
+]

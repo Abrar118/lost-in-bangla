@@ -48,7 +48,7 @@ Words used below:
 - **Cut-off replies:** very few. Math: Llama in Bangla is highest, 28 of 3,614 replies (0.77%), against 4 of 3,582 (0.11%) in English. Actions: at most 7 of 4,010 replies (0.17%, Gemma Bangla). Gemma, Phi-4 and gpt-oss are at or near 0 (section 9 of both reports).
 - **Two checkers:** in math, upstream's checker is wrong far more often than ours in Bangla (for example Gemma Bangla SHARDED, 349 of 500 conversations, 69.8%). It is right where ours is wrong in only 26 conversations, 16 of them Phi-4 Bangla. In Actions, upstream's strict format never beats ours (0 in every cell; section 10 of both reports).
 - **FULL - CONCAT gap (translation check):** only gpt-oss Bangla in math has a gap clearly bigger than English's: 5.0 points (0.6 to 9.6). Mean over models: math Bangla 1.5 (-1.7 to 4.7); Actions Bangla -0.6 (-4.0 to 2.6), Banglish -0.4 (-4.8 to 4.0). No sign of a bad shard translation (section 11 of both reports).
-- **Simulator errors (30 conversations per domain and language):** 2 to 5 conversations each (7% to 17%), and only 1 of the 150 changed the outcome (math, English). Rough: one error is about 3 points.
+- **Simulator errors (30 conversations per domain and language):** 2 to 6 conversations each (7% to 20%, after a second review), and only 1 of the 150 changed the outcome (math, English). Rough: one error is about 3 points.
 
 ### Plots
 - `results/plots/math_p_by_setting.png` and `results/plots/actions_p_by_setting.png`: P per setting, English vs Bangla (and Banglish).
@@ -1000,6 +1000,8 @@ How to read it:
 - Data problems: 3 English Actions problems whose last shard asks for something the problem does not (a "dashboard" or a "total"); these shards are shared by all languages. 1 Bangla Actions problem (#28) where "all measurements are in the metric system" is in no shard (harmless there). 1 math problem (penguins) where the shard "another one-third of the sunbathing penguins" reads as a third of those left, in English and Bangla alike; it likely caused that wrong answer. No translation changed a meaning.
 - In 3 Banglish Actions conversations (#20, #22, #25) the model wrote all the right calls but not as one final list, so the checker's last-block rule counts them wrong. That is the checker's rule, not a simulator error.
 - 30 conversations per cell is small: one error is about 3 points. Treat the rates as rough.
+
+Second review (Opus, `results/sim_check/second_review.md`): re-read the 19 flagged and 15 unflagged conversations, agreed on 32 of 34 (94%). Revised: math Bangla 3 of 30 (10%; #20 is not an error), Actions English 6 of 30 (20%; #4 has a missed harmless placeholder label). Total still 19 of 150, and math English #18 is still the only one that changed a result. The checker's last-block rule, not the simulator, decided 4 conversations (Actions English #22 and 3 Banglish), not 3. Label counts are rough lower bounds.
 
 The turn-by-turn notes for each of the 150 conversations are in `results/sim_check/judgement.md`. The exported conversations are `results/sim_check/<domain>_<lang>.md`, and the raw verdicts are in `results/sim_check/raw/`.
 
