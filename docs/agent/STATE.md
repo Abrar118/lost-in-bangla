@@ -31,6 +31,7 @@ Each agent reads this first and updates it before stopping. Only facts and file 
 - Gemma 4 12B writes thinking text by default (returned as `reasoning_content`).
 
 ## Measured on Windows (Phase 1)
+- **Changed 2026-12-23, after the runs:** `G:\Agents\llama-cpp\` is now llama.cpp build 13643 (commit 9fe57f753), and the Windows model files moved to `E:\LLMs\` (checksums verified; `configs/config.yaml` updated). The notes below and the finished runs used build 11039 and the old paths; Check the same day: 10 simulator-style calls through `src/model_local.generate` on builds 11039 and 13643 gave the same content (2 differed only in JSON spacing; each build repeated itself exactly). Not tested on long conversations. Use b11039 if a rerun must match exactly.
 - llama.cpp on Windows: `G:\Agents\llama-cpp\llama-server.exe` is version 0.4.1-dev, build 11039 (commit 542348a35). The Mac build is 12359. Every flag in `serve.py` was accepted.
 - Simulator Qwen3.8-27B IQ3_S, context 16,384, all layers on the GPU, `--cache-ram 0`: GPU memory in use 13,319 MiB of 16,311 MiB (`nvidia-smi`; 939 MiB was in use before loading). Fits.
 - Thinking off works on Qwen3.8-27B: with `chat_template_kwargs: {enable_thinking: false}` the reply had no `reasoning_content`; without it the reply had thinking text. One short test, not the full smoke test.
