@@ -9,6 +9,7 @@ and whole FULL / CONCAT / SHARDED conversations run through the runner with fake
 import copy
 import hashlib
 import json
+import os
 import sys
 import tempfile
 import time
@@ -67,6 +68,10 @@ for bad in ("DROP TABLE country", "DELETE FROM country", "", "not sql"):
 sp.TIMEOUT, t0 = 2, time.time()
 assert score("SELECT count(*) FROM city a, city b, city c, city d", asia) == 0.0 and time.time() - t0 < 30
 sp.TIMEOUT = 60
+with tempfile.TemporaryDirectory() as tmp:      # a model's SQL must not create files anywhere
+    one = str(next((folder / asia["db_id"]).glob("*.sqlite")))
+    for bad in (f"ATTACH '{tmp}/a.db' AS e", f"VACUUM INTO '{tmp}/b.db'"):
+        assert sp.asyncio.run(sp.exec_on_db(one, bad))[0] == "exception" and not os.listdir(tmp), bad
 assert snap() == before, "a query changed the test databases"
 
 # ---- code scoring

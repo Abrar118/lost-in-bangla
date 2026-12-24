@@ -120,6 +120,9 @@ def replace_cur_year(query: str) -> str:
     )
 
 
+READ_ONLY = {sqlite3.SQLITE_SELECT, sqlite3.SQLITE_READ, sqlite3.SQLITE_FUNCTION, sqlite3.SQLITE_RECURSIVE}
+
+
 # get the database cursor for a sqlite database path
 def get_cursor_from_path(sqlite_path: str):
     try:
@@ -128,6 +131,9 @@ def get_cursor_from_path(sqlite_path: str):
         # OUR EDIT: read-only (a model's DROP or DELETE must not change the test data), and a query is stopped after TIMEOUT
         # seconds: asyncio.wait_for below cannot interrupt sqlite, so a runaway query would have blocked forever
         connection = sqlite3.connect(f"file:{os.path.abspath(sqlite_path)}?mode=ro", uri=True)
+        # OUR EDIT: mode=ro protects this file only; ATTACH and VACUUM INTO could still create other files. Allow reading only.
+        connection.set_authorizer(lambda action, *_: sqlite3.SQLITE_OK if action in READ_ONLY else sqlite3.SQLITE_DENY)
+        connection.setlimit(sqlite3.SQLITE_LIMIT_LENGTH, 1_000_000)  # no single value over 1 MB
         deadline = time.monotonic() + TIMEOUT
         connection.set_progress_handler(lambda: time.monotonic() > deadline, 100_000)
     except Exception as e:

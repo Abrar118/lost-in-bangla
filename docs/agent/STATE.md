@@ -177,3 +177,4 @@ _(date, decision, who approved)_
 - 2026-12-24 12:05, user: Phi-4 (slowest) is left out of the first database run and STILL HAS TO BE RUN later. Qwen may be replaced if it proves weak.
 - 2026-12-24 12:15: user chose the full 5 runs for the first database run, five models (no Phi-4). Qwen code test at 8192 stopped by the user after 6 of 24 chats: 1 still cut at 8192, no right answer longer than 4096 tokens. Limit for Qwen code (4096 or 8192) to be settled before the code run. Test log: code_limit8192_qwen3.5-9b.jsonl (not results).
 - 2026-12-24 12:32, user: Qwen code limit back to 4096, so all models have the same limit on code. This replaces decision (4) of 11:45.
+- 2026-12-24 12:37, user: simulator context 24576 (not 32768; 32K may not fit in 16 GB). KV cache is f16 (default, never set). Finished runs used 16384. SQL scorer now allows only reads (authorizer + 1 MB value limit); 953 pilot database answers rescored the same.
