@@ -1,0 +1,642 @@
+[
+ {
+  "id": "mgsm-rev2/141#question",
+  "bl": "Bharay upolobdho 20ti garir moddhe, 12ti automatic gari, 4ti manual gari, o bakigulo semi-automatic gari. Koto shotangsho gari semi-automatic?"
+ },
+ {
+  "id": "mgsm-rev2/141#shard1",
+  "bl": "Koto shotangsho gari semi-automatic?"
+ },
+ {
+  "id": "mgsm-rev2/141#shard2",
+  "bl": "Bhara deyar jonno 20ta gari ache"
+ },
+ {
+  "id": "mgsm-rev2/141#shard3",
+  "bl": "Er moddhe 12ta automatic"
+ },
+ {
+  "id": "mgsm-rev2/141#shard4",
+  "bl": "Er moddhe 4ta manual gari"
+ },
+ {
+  "id": "mgsm-rev2/141#shard5",
+  "bl": "Baki garigulo semi-automatic"
+ },
+ {
+  "id": "mgsm-rev2/142#question",
+  "bl": "Ekti mouchake 700ti moumachhi ache. Shishu moumachhir tulonay kormi moumachhir shonkhya dwigun, ebong rani moumachhir tulonay dwigun shishu moumachhi ache. Koti kormi moumachhi ache?"
+ },
+ {
+  "id": "mgsm-rev2/142#shard1",
+  "bl": "Mouchake kormi moumachhir shonkhya"
+ },
+ {
+  "id": "mgsm-rev2/142#shard2",
+  "bl": "Kormi moumachhi ache bachcha moumachhir dwigun"
+ },
+ {
+  "id": "mgsm-rev2/142#shard3",
+  "bl": "Bachcha moumachhi ache rani moumachhir dwigun"
+ },
+ {
+  "id": "mgsm-rev2/142#shard4",
+  "bl": "Mouchake 700ta moumachhi ache"
+ },
+ {
+  "id": "mgsm-rev2/144#question",
+  "bl": "John 2 dollar diye dudh, 3 dollar diye dim, 3 dollar diye light bulb, 3 dollar diye cup, o 4 dollar diye arsholar fnad kinechhen. Jegulo khaddo shamogri noy segulor opor jodi 10% kor thake, tobe ekotre shob jinisher mullo koto hoyechhilo?"
+ },
+ {
+  "id": "mgsm-rev2/144#shard1",
+  "bl": "John mot koto khoroch korechhe?"
+ },
+ {
+  "id": "mgsm-rev2/144#shard2",
+  "bl": "John $2 diye dudh kinechhe."
+ },
+ {
+  "id": "mgsm-rev2/144#shard3",
+  "bl": "Se $3 diye dimo kinechhe."
+ },
+ {
+  "id": "mgsm-rev2/144#shard4",
+  "bl": "Se bulber jonno $3 khoroch korechhe."
+ },
+ {
+  "id": "mgsm-rev2/144#shard5",
+  "bl": "Se cup kinechhe, jegulor dam chhilo $3."
+ },
+ {
+  "id": "mgsm-rev2/144#shard6",
+  "bl": "Telapokar fnader jonno tar $4 khoroch hoyechhe."
+ },
+ {
+  "id": "mgsm-rev2/144#shard7",
+  "bl": "Bhule jeyo na, khabar chhara shob jinisher opor 10% kor ache."
+ },
+ {
+  "id": "mgsm-rev2/145#question",
+  "bl": "Kim tar nijer housekeeping byabsha shuru korechhe ebong tar clientder theke se koto labh korbe ta gonona korchhe. Tar itimodhye 3 jon client royechhe, kintu se aro 5 jon shombhabbo clienter shathe kotha bolchhe ebong tader tar gononar antorbhukto korar jonno jothesto attobishshashi. Protiti clienter barir poriskar korar jonno 2 botol bleach ebong ek pack kapor lagbe. Protiti bleacher botoler dam 2 dollar ebong protiti kapor packer dam 5 dollar. Egulei tar ekmatro khoroch. Se gonona kore je tar proti shoptahe mot ay hobe 92 dollar. Labh holo mot ay ebong mot khorocher moddhe parthokko, tahole Kim proti shoptahe koto dollar labh korbe?"
+ },
+ {
+  "id": "mgsm-rev2/145#shard1",
+  "bl": "Dollare Kimer shaptahik labh (khoroch bade je ay thake)"
+ },
+ {
+  "id": "mgsm-rev2/145#shard2",
+  "bl": "Kimer asha, proti shoptahe mot $92 ay hobe"
+ },
+ {
+  "id": "mgsm-rev2/145#shard3",
+  "bl": "Kimer khoroch shudhu bleach ar kapore"
+ },
+ {
+  "id": "mgsm-rev2/145#shard4",
+  "bl": "Kimer eri moddhe 3 jon grahok ache"
+ },
+ {
+  "id": "mgsm-rev2/145#shard5",
+  "bl": "Kim aro 5 jon shombhabbo grahoker shongge kotha bolchhe ar tadero hishabe dhorar moto bhorosha pachchhe"
+ },
+ {
+  "id": "mgsm-rev2/145#shard6",
+  "bl": "Protijon grahoker bari poriskar korte Kimer 2 botol bleach lage"
+ },
+ {
+  "id": "mgsm-rev2/145#shard7",
+  "bl": "Protijon grahoker bari poriskar korte Kimer ek packet kapor lage"
+ },
+ {
+  "id": "mgsm-rev2/145#shard8",
+  "bl": "Proti botol bleacher dam $2"
+ },
+ {
+  "id": "mgsm-rev2/145#shard9",
+  "bl": "Proti packet kaporer dam $5"
+ },
+ {
+  "id": "mgsm-rev2/145#shard10",
+  "bl": "Kim shobe barighor poriskar korar nijer byabsha shuru korechhe"
+ },
+ {
+  "id": "mgsm-rev2/146#question",
+  "bl": "Johner 10 hectarer ekti anarosher khet ache. Proti hectare 100ti anarosh hoyechhe. Proti 3 mashe John anarosh tolen. John ekbochhorer moddhe kotoguli anarosh tolen?"
+ },
+ {
+  "id": "mgsm-rev2/146#shard1",
+  "bl": "Ek bochhorer moddhe John koyta anarosh tulte parbe"
+ },
+ {
+  "id": "mgsm-rev2/146#shard2",
+  "bl": "John proti 3 mashe tar anarosh tulte pare"
+ },
+ {
+  "id": "mgsm-rev2/146#shard3",
+  "bl": "Proti hectare 100ta anarosh ache"
+ },
+ {
+  "id": "mgsm-rev2/146#shard4",
+  "bl": "Johner 10 hectarer ekta anarosher khet ache"
+ },
+ {
+  "id": "mgsm-rev2/149#question",
+  "bl": "Brittany o tar ma jadughore gechhe. Prapto boyoshkoder probeshmullo $12 o shishuder $10. Brittanyr ma cashierke 1jon shishu o 1jon prapto boyoshker ticketer jonno orth den. Jodi tini $8 ferot peye thaken, tobe tini koto dollar cashierke diyechhilen?"
+ },
+ {
+  "id": "mgsm-rev2/149#shard1",
+  "bl": "Brittanyr ma cashierke koto dollar diyechhilo"
+ },
+ {
+  "id": "mgsm-rev2/149#shard2",
+  "bl": "Brittanyr ma $8 ferot peyechhilo"
+ },
+ {
+  "id": "mgsm-rev2/149#shard3",
+  "bl": "Brittanyr ma boroder 1ta ticketer dam cashierke diyechhilo"
+ },
+ {
+  "id": "mgsm-rev2/149#shard4",
+  "bl": "Brittanyr ma bachchader 1ta ticketer dam cashierke diyechhilo"
+ },
+ {
+  "id": "mgsm-rev2/149#shard5",
+  "bl": "Jadughore dhukte boroder $12 lage"
+ },
+ {
+  "id": "mgsm-rev2/149#shard6",
+  "bl": "Jadughore dhukte bachchader $10 lage"
+ },
+ {
+  "id": "mgsm-rev2/149#shard7",
+  "bl": "Brittany ar tar ma jadughore jay"
+ },
+ {
+  "id": "mgsm-rev2/151#question",
+  "bl": "Steve o Tim thik korechhe bidyaloy theke ke shobcheye druto bari firte parbe ta dekhbe. Steve Timer theke aro dure thake, tai tar bike chalanor onumoti ache. Steve bidyaloy theke 3 mile dure thake ebong se proti minute 440 feet gotite bike chalate pare. Tim bidyaloy theke 2 mile dure thake. Jodi Tim tar skateboard proti minute 264 feet gotite chalate pare, tobe porajito jon protijogita shesh korar age bijoyike tar barite kotokkhon opekkha korte hobe?"
+ },
+ {
+  "id": "mgsm-rev2/151#shard1",
+  "bl": "Here jaoa jon dour shesh korar age jite jaoa jon basay kotokkhon opekkha kore"
+ },
+ {
+  "id": "mgsm-rev2/151#shard2",
+  "bl": "Steve school theke 3 mile dure thake"
+ },
+ {
+  "id": "mgsm-rev2/151#shard3",
+  "bl": "Steve minute 440 feet cycle chalate pare"
+ },
+ {
+  "id": "mgsm-rev2/151#shard4",
+  "bl": "Tim school theke 2 mile dure thake"
+ },
+ {
+  "id": "mgsm-rev2/151#shard5",
+  "bl": "Tim minute 264 feet skateboard chalate pare"
+ },
+ {
+  "id": "mgsm-rev2/151#shard6",
+  "bl": "School theke ke age basay pouchhay, seta dekhte Steve ar Tim protijogita kore"
+ },
+ {
+  "id": "mgsm-rev2/151#shard7",
+  "bl": "Timer cheye Steve school theke beshi dure thake bole Steveke cycle chalate deoya hoy"
+ },
+ {
+  "id": "mgsm-rev2/157#question",
+  "bl": "Chiriakhanar rokkhok chiriakhanar shokol bandor projatir praniderke khabar khawan. Proti 2 mashe sthaniyo ekti khamar theke tini kolar order den. Jodi proti mashe bandorder 200ti kola, gorillader 400ti kola ebong baboonder 100ti kolar proyojon hoy, 2 mash chalar jonno tanke kotoguli kolar order dite hobe?"
+ },
+ {
+  "id": "mgsm-rev2/157#shard1",
+  "bl": "2 mash chalar jonno chiriakhanar dekhashonar lokke kotogulo kola order korte hobe"
+ },
+ {
+  "id": "mgsm-rev2/157#shard2",
+  "bl": "Bandorgulor proti mashe 200ta kola lage"
+ },
+ {
+  "id": "mgsm-rev2/157#shard3",
+  "bl": "Gorillagulor proti mashe 400ta kola lage"
+ },
+ {
+  "id": "mgsm-rev2/157#shard4",
+  "bl": "Baboongulor proti mashe 100ta kola lage"
+ },
+ {
+  "id": "mgsm-rev2/157#shard5",
+  "bl": "Chiriakhanar dekhashonar lok proti 2 mashe shob kola order kore"
+ },
+ {
+  "id": "mgsm-rev2/157#shard6",
+  "bl": "Chiriakhanar dekhashonar lok elakar ekta khamar theke kolagulo order kore"
+ },
+ {
+  "id": "mgsm-rev2/157#shard7",
+  "bl": "Chiriakhanar dekhashonar lok chiriakhanar shob bonomanushke khawyay"
+ },
+ {
+  "id": "mgsm-rev2/159#question",
+  "bl": "Raphael bidyaloyer kichhu jinish kinte giyechhilen? Tini 4ti kolom kinechhilen jegulor protitir dam $1.5, 2ti notebook jegulor protitir dam $4, ebong ek ream bond kagoj kinechhilen jar dam $20 chhilo. Shobkichur jonno Raphaeler koto khoroch hoyechhilo?"
+ },
+ {
+  "id": "mgsm-rev2/159#shard1",
+  "bl": "Raphael schooler jinishpotre koto khoroch korechhe, hishab korte amake shahajjo koro"
+ },
+ {
+  "id": "mgsm-rev2/159#shard2",
+  "bl": "Raphael schooler jinishpotro kinte giyechhilo"
+ },
+ {
+  "id": "mgsm-rev2/159#shard3",
+  "bl": "Se 4ta kolom kinechhilo"
+ },
+ {
+  "id": "mgsm-rev2/159#shard4",
+  "bl": "Protita kolomer dam chhilo $1.5"
+ },
+ {
+  "id": "mgsm-rev2/159#shard5",
+  "bl": "Se 2ta khatao niyechhilo"
+ },
+ {
+  "id": "mgsm-rev2/159#shard6",
+  "bl": "Protita khatar dam chhilo $4"
+ },
+ {
+  "id": "mgsm-rev2/159#shard7",
+  "bl": "Se emonki ek ream bond kagojo kinechhilo"
+ },
+ {
+  "id": "mgsm-rev2/159#shard8",
+  "bl": "Ar oi ream bond kagojer dam chhilo $20"
+ },
+ {
+  "id": "mgsm-rev2/160#question",
+  "bl": "Finn pukure 11ti byangachike shnatar katte dekhchhilo. Hothat se dekhlo ekti shapla patar niche theke 6ti byangachi lukiye thaka obostha theke beriye elo, tarpor se dekhlo tader moddhe 2ti ekti pathorer niche lukiye gelo. Finn ekhon pukure koyti byangachi dekhte pachchhe?"
+ },
+ {
+  "id": "mgsm-rev2/160#shard1",
+  "bl": "Finn ekhon pukure kotoguli byangachi dekhte pachchhe"
+ },
+ {
+  "id": "mgsm-rev2/160#shard2",
+  "bl": "Shurute Finn pukure 11ta byangachike shnatar katte dekhchhe"
+ },
+ {
+  "id": "mgsm-rev2/160#shard3",
+  "bl": "Finn hothat dekhe 6ta byangachi shaplar patar nicher aral theke beriye ashe"
+ },
+ {
+  "id": "mgsm-rev2/160#shard4",
+  "bl": "Tarpor Finn dekhe byangachigulor moddhe 2ta ekta pathorer niche lukiye jay"
+ },
+ {
+  "id": "mgsm-rev2/167#question",
+  "bl": "Sandrar protibeshi tader meyeke dekhashona korar jonno tanke protyekbar 9ti dimer ekti jhuri den. Ekti Spanish flan bananor jonno, tar 3ti dimer proyojon hoy. Tar bidyaloyer chnada shongroho korar jonno Sandrake jodi 15ti Spanish flan bananor dayitto deoya hoy, tahole Sandrake kotobar bachchar dekhashonar kaj korte hobe?"
+ },
+ {
+  "id": "mgsm-rev2/167#shard1",
+  "bl": "Sandrake kotobar bachchar dekhashona korte hobe"
+ },
+ {
+  "id": "mgsm-rev2/167#shard2",
+  "bl": "Sandra jotobar protibeshir meyer dekhashona kore, tatobar protibeshi take ekta jhurite 9ta dim dey"
+ },
+ {
+  "id": "mgsm-rev2/167#shard3",
+  "bl": "Protita Spanish flaner jonno Sandrar 3ta dim lage"
+ },
+ {
+  "id": "mgsm-rev2/167#shard4",
+  "bl": "Sandrake 15ta Spanish flan banate hobe"
+ },
+ {
+  "id": "mgsm-rev2/167#shard5",
+  "bl": "Spanish flangulo Sandrar schooler taka tolar onushthaner jonno"
+ },
+ {
+  "id": "mgsm-rev2/168#question",
+  "bl": "Seth Brooker theke boyoshe dwigun boro. 2 bochhore, tader boyosher shomoshti hobe 28. Sether boyosh koto?"
+ },
+ {
+  "id": "mgsm-rev2/168#shard1",
+  "bl": "Sether ekhonkar boyosh"
+ },
+ {
+  "id": "mgsm-rev2/168#shard2",
+  "bl": "Sether boyosh Brooker boyosher dwigun"
+ },
+ {
+  "id": "mgsm-rev2/168#shard3",
+  "bl": "2 bochhor por Seth ar Brooker boyosh jog korle 28 hobe"
+ },
+ {
+  "id": "mgsm-rev2/171#question",
+  "bl": "Marching band notun uniformer order korechhe. Protiti uniformer shathe ekti kore tupi ache jar dam $25, ekti jacket ache jar dam tupitir tingun, ebong tupi o jacketer gor dam holo panter damer shoman. Proti uniformer mot dam koto?"
+ },
+ {
+  "id": "mgsm-rev2/171#shard1",
+  "bl": "Marching bander protita uniformer mot dam"
+ },
+ {
+  "id": "mgsm-rev2/171#shard2",
+  "bl": "Protita uniformer shongge $25 damer ekta tupi thake"
+ },
+ {
+  "id": "mgsm-rev2/171#shard3",
+  "bl": "Protita uniformer jacketer dam tar tupir damer tin gun"
+ },
+ {
+  "id": "mgsm-rev2/171#shard4",
+  "bl": "Protita uniformer panter dam tar tupi ar jacketer damer gor"
+ },
+ {
+  "id": "mgsm-rev2/171#shard5",
+  "bl": "Marching band notun uniform order korchhe"
+ },
+ {
+  "id": "mgsm-rev2/173#question",
+  "bl": "Caboose-e charti pakhi ache. Sally Two Granny Reder theke tin bochhorer boro. Granny Reder boyosh Sally Four-er dwigun. Sally Four-er boyosh jodi Sally Thirtytwo-er shoman hoy, ebong Sally Thirtytwo-er boyosh 8 bochhor hoy, tahole charti pakhir mot boyosh koto?"
+ },
+ {
+  "id": "mgsm-rev2/173#shard1",
+  "bl": "Charta pakhir mot boyosh, bochhorer hishabe"
+ },
+ {
+  "id": "mgsm-rev2/173#shard2",
+  "bl": "Sally Thirtytwo-er boyosh 8 bochhor"
+ },
+ {
+  "id": "mgsm-rev2/173#shard3",
+  "bl": "Sally Four ar Sally Thirtytwo-er boyosh shoman"
+ },
+ {
+  "id": "mgsm-rev2/173#shard4",
+  "bl": "Granny Reder boyosh Sally Four-er boyosher dwigun"
+ },
+ {
+  "id": "mgsm-rev2/173#shard5",
+  "bl": "Sally Two Granny Reder cheye tin bochhorer boro"
+ },
+ {
+  "id": "mgsm-rev2/173#shard6",
+  "bl": "Charta pakhi Caboose-e ache"
+ },
+ {
+  "id": "mgsm-rev2/176#question",
+  "bl": "Juan o tanr bhai Carlos lemonade bikroy korchhen. Proti gallon toiri korte tander lebur jonno $3 o chinir jonno $2 khoroch hoy. Tanra proti glass $0.50 dore bikroy koren ebong proti gallone 20 glass kore pan. Jodi tanra $25 labh koren, tahole lebur jonno tander koto khoroch hoyechhilo?"
+ },
+ {
+  "id": "mgsm-rev2/176#shard1",
+  "bl": "Juan ar Carlos lebu kinte koto khoroch korechhilo"
+ },
+ {
+  "id": "mgsm-rev2/176#shard2",
+  "bl": "Juan ar Carloser $25 labh hoyechhilo"
+ },
+ {
+  "id": "mgsm-rev2/176#shard3",
+  "bl": "Juan ar Carlos proti gallon lebur shorbot banate lebur jonno $3 khoroch kore"
+ },
+ {
+  "id": "mgsm-rev2/176#shard4",
+  "bl": "Juan ar Carloser proti gallon lebur shorbot banate chinir khoroch $2"
+ },
+ {
+  "id": "mgsm-rev2/176#shard5",
+  "bl": "Juan ar Carlos proti glass lebur shorbot $0.50 dame bikri kore"
+ },
+ {
+  "id": "mgsm-rev2/176#shard6",
+  "bl": "Juan ar Carlos proti gallon lebur shorbot theke 20 glass pay"
+ },
+ {
+  "id": "mgsm-rev2/176#shard7",
+  "bl": "Juan ar Carlos lebur shorbot bikri korchhe"
+ },
+ {
+  "id": "mgsm-rev2/176#shard8",
+  "bl": "Carlos Juaner bhai"
+ },
+ {
+  "id": "mgsm-rev2/177#question",
+  "bl": "Ek dour protijogitay 240 jon Asiander moddhe, 80 jon Japanese, o baki Chinese chhilo. Chinese dole chheleder shonkhya jodi 60 jon hoy, tobe Chinese dole kotojon meye chhilo?"
+ },
+ {
+  "id": "mgsm-rev2/177#shard1",
+  "bl": "Chiner dole meyer shonkhya"
+ },
+ {
+  "id": "mgsm-rev2/177#shard2",
+  "bl": "Chiner dole 60 jon chhele chhilo"
+ },
+ {
+  "id": "mgsm-rev2/177#shard3",
+  "bl": "Doure Asiar 240 jon ongsho niyechhilo"
+ },
+ {
+  "id": "mgsm-rev2/177#shard4",
+  "bl": "Asiar ongshogrohonkarider moddhe 80 jon japani chhilo"
+ },
+ {
+  "id": "mgsm-rev2/177#shard5",
+  "bl": "Asiar ongshogrohonkarider moddhe jara japani chhilo na, tara china chhilo"
+ },
+ {
+  "id": "mgsm-rev2/179#question",
+  "bl": "Ranir kachhe Monicer tulonay doshti beshi kankra ache, Monicer kachhe Boer tulonay 4ti kom kankra ache. Boer kachhe jodi 40ti kankra thake, tobe eksathe tinjoner kachhe mot koto shonkhyak kankra ache hishab korun."
+ },
+ {
+  "id": "mgsm-rev2/179#shard1",
+  "bl": "Rani, Monic ar Boer kachhe mot kotoguli kankra ache?"
+ },
+ {
+  "id": "mgsm-rev2/179#shard2",
+  "bl": "Monicer cheye Ranir kachhe 10ta kankra beshi ache."
+ },
+ {
+  "id": "mgsm-rev2/179#shard3",
+  "bl": "Boer cheye Monicer kachhe 4ta kankra kom ache."
+ },
+ {
+  "id": "mgsm-rev2/179#shard4",
+  "bl": "Shurute Boer kachhe 40ta kankra ache."
+ },
+ {
+  "id": "mgsm-rev2/181#question",
+  "bl": "Sarai-er bidyaloye dujon prarthi class representative pode protidwondditta korchhen. Bijoyi jodi 3/4 ongsho vote pan ebong je chhatrora classe vote diyechhilen tander mot shonkhya 80 jon hole, porajito koto shonkhyak vote peyechhen hishab korun."
+ },
+ {
+  "id": "mgsm-rev2/181#shard1",
+  "bl": "Here jaoa prarthi joto vote peyechhilo"
+ },
+ {
+  "id": "mgsm-rev2/181#shard2",
+  "bl": "Je jitechhe se mot voter 3/4 peyechhe"
+ },
+ {
+  "id": "mgsm-rev2/181#shard3",
+  "bl": "Classer 80 jon shikkharthi vote diyechhe"
+ },
+ {
+  "id": "mgsm-rev2/181#shard4",
+  "bl": "Sarair schoole classer protinidhi howar jonno duijon prarthi dnariyechhe"
+ },
+ {
+  "id": "mgsm-rev2/182#question",
+  "bl": "Morer phool bikreta Sandra, delivery order shompurno na korar jonno Freder opor khubi oshontushto. Sandrar shada carnationer theke lal golaper chargun order korechhilen. Tini 200ti golapi calla lilir ordero diyechhilen, jar shonkhya shada carnationer panchgun chhilo. Jodi bikel 5tar moddhe hariye jaoa lal golapgulo delivery korte na pare tahole Sandra shoborahkari bodlanor humki diyechhen. Sandrar byabsha bojay rakhar jonno, Fredke bikel 5tar moddhe kotoguli lal golap obosshoi delivery korte hobe?"
+ },
+ {
+  "id": "mgsm-rev2/182#shard1",
+  "bl": "Sandrake kreta hishebe dhore rakhte bikel 5tar moddhe Fredke jotogulo lal golap pouchhe dite hobe"
+ },
+ {
+  "id": "mgsm-rev2/182#shard2",
+  "bl": "Sandra shada carnationer char gun lal golap order korechhilo"
+ },
+ {
+  "id": "mgsm-rev2/182#shard3",
+  "bl": "Sandrar order kora golapi calla lilir shonkhya shada carnationer panch gun chhilo"
+ },
+ {
+  "id": "mgsm-rev2/182#shard4",
+  "bl": "Sandra 200ta golapi calla lily order korechhilo"
+ },
+ {
+  "id": "mgsm-rev2/182#shard5",
+  "bl": "Sandra humki diyechhilo, je lal golapgulo baki ache segulo bikel 5tar moddhe pouchhe na dile se shoborahkari bodlabe"
+ },
+ {
+  "id": "mgsm-rev2/182#shard6",
+  "bl": "Fred pura orderta pouchhe deyni bole Sandra khubi birokto"
+ },
+ {
+  "id": "mgsm-rev2/182#shard7",
+  "bl": "Sandra morer opashher phool bikreta"
+ },
+ {
+  "id": "mgsm-rev2/183#question",
+  "bl": "Jean Marker theke dui bochhorer boro. Dui bochhor age Marker boyosh Janer boyosher ordheker theke 5 bochhor beshi chhilo. Janer boyosh jodi 30 bochhor hoy Jeaner boyosh koto?"
+ },
+ {
+  "id": "mgsm-rev2/183#shard1",
+  "bl": "Jeaner boyosh"
+ },
+ {
+  "id": "mgsm-rev2/183#shard2",
+  "bl": "Jean Marker cheye dui bochhorer boro"
+ },
+ {
+  "id": "mgsm-rev2/183#shard3",
+  "bl": "Dui bochhor age Marker boyosh Janer boyosher ordheker cheye 5 bochhor beshi chhilo"
+ },
+ {
+  "id": "mgsm-rev2/183#shard4",
+  "bl": "Janer boyosh 30"
+ },
+ {
+  "id": "mgsm-rev2/184#question",
+  "bl": "Duti track team eke oporer biruddhe ekti 4 by 400 meter relayte protidwondditta korchhen; jekhane ekti protijogitay protyek protijogi doler char jon kore shodosho ache jara protyeke 400 meter, athoba ekti pake, ekti standard tracker charpashe douron. Duti doler moddhe ekti shobdike khub bhalo ebong tader protyek shodosho jothajothbhabe 55 seconde 400 meter dourben. Onno dolti shobdike kom bhalo; tader prothom runner 60 seconde tader 400 meter dourben tarpor poroborti runner purboborti runner theke 3 second druto dourben. Ei tothyo onushare, druttoro dolti koto seconder byobdhane jitben?"
+ },
+ {
+  "id": "mgsm-rev2/184#shard1",
+  "bl": "Druttoro relay dolti koto seconder byobdhane jete"
+ },
+ {
+  "id": "mgsm-rev2/184#shard2",
+  "bl": "Besh bharshamyopurno daltar protyek dourbid nijer 400 meterer ongshota thik 55 seconde douray"
+ },
+ {
+  "id": "mgsm-rev2/184#shard3",
+  "bl": "Kom bharshamyopurno daltar prothom dourbid nijer 400 meterer ongshota 60 seconde douray"
+ },
+ {
+  "id": "mgsm-rev2/184#shard4",
+  "bl": "Kom bharshamyopurno daltar porer protyek dourbid tar ager dourbider cheye 3 second kom shomoy ney"
+ },
+ {
+  "id": "mgsm-rev2/184#shard5",
+  "bl": "Protita relay dole charjon dourbid ache"
+ },
+ {
+  "id": "mgsm-rev2/184#shard6",
+  "bl": "Relay doler protyek dourbid 400 meter douray"
+ },
+ {
+  "id": "mgsm-rev2/184#shard7",
+  "bl": "Eta 4 by 400 meter relay"
+ },
+ {
+  "id": "mgsm-rev2/184#shard8",
+  "bl": "Tracker duita dol relayte eke oporer shongge dourachchhe"
+ },
+ {
+  "id": "mgsm-rev2/184#shard9",
+  "bl": "Relayer protita ongshe niyommafik maper tracke ek chokkor"
+ },
+ {
+  "id": "mgsm-rev2/187#question",
+  "bl": "Russell ekti poshyader dokane kaj koren ebong rodentder moddhe khor bitoron koren. Shoman dole bhag kore indurgulike 3ti khanchay rakha ache ebong protyekti indurke 6 tukro kore khor deoya hoy. 10ti khanchay ekokbhabe hamstergulike rakha ache ebong protyek hamsterke 5 tukro kore khor deoya hoy. Shekhane ekti khorgosher bashao ache jekhane khorgoshgulir moddhe 20 tukro khor bitoron kora hoy. Dokaner ar onno kothao khor byabohar kora hoy na. 160ti khorer tukro jodi rodentder moddhe bitoron kora hoy, tobe proti khanchay kotoguli kore indur ache?"
+ },
+ {
+  "id": "mgsm-rev2/187#shard1",
+  "bl": "Proti khanchay indurer shonkhya"
+ },
+ {
+  "id": "mgsm-rev2/187#shard2",
+  "bl": "Russell je posha pranir dokane kaj kore, shekhane chhoto indurjatiyo pranigulor moddhe 160 tukro khor biliye dey"
+ },
+ {
+  "id": "mgsm-rev2/187#shard3",
+  "bl": "Protita indur 6 tukro khor pay"
+ },
+ {
+  "id": "mgsm-rev2/187#shard4",
+  "bl": "Indurgulike 3ta khanchay rakha hoy"
+ },
+ {
+  "id": "mgsm-rev2/187#shard5",
+  "bl": "Indurer shob khanchay shoman shonkhyak indur ache"
+ },
+ {
+  "id": "mgsm-rev2/187#shard6",
+  "bl": "Protita hamster 5 tukro khor pay"
+ },
+ {
+  "id": "mgsm-rev2/187#shard7",
+  "bl": "Hamsterer 10ta khancha ache"
+ },
+ {
+  "id": "mgsm-rev2/187#shard8",
+  "bl": "Hamstergulike alada alada rakha hoy"
+ },
+ {
+  "id": "mgsm-rev2/187#shard9",
+  "bl": "Ghera jaygay thaka khorgoshgulo 20 tukro khor pay"
+ },
+ {
+  "id": "mgsm-rev2/187#shard10",
+  "bl": "Dokaner ar kothao khor byabohar kora hoy na"
+ },
+ {
+  "id": "mgsm-rev2/188#question",
+  "bl": "Mandy, Benedict-er kachhe $100 rini. Tara shommoto hoyechhe je prathomik orther upor moshik 2% shud hobe. Jodi Mandy 3 mash pore ta porishodh korte shokkhom hoy, tahole take Benedict-ke koto dollar dite hobe?"
+ },
+ {
+  "id": "mgsm-rev2/188#shard1",
+  "bl": "Mandyr Benedictke koto deoya uchit"
+ },
+ {
+  "id": "mgsm-rev2/188#shard2",
+  "bl": "Benedict Mandyr kachhe $100 pabe"
+ },
+ {
+  "id": "mgsm-rev2/188#shard3",
+  "bl": "Mandy ar Benedict shurur takar upor mashe 2% shude raji hoyechhilo"
+ },
+ {
+  "id": "mgsm-rev2/188#shard4",
+  "bl": "Mandy 3 mash por rin shodh korte perechhilo"
+ }
+]

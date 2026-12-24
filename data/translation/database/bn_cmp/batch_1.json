@@ -1,0 +1,32 @@
+[
+ {
+  "id": "sharded-spider-val-123-medium#shard1",
+  "problem": "Adds 'cars': English says only 'manufacturing countries', not car-making countries.",
+  "fix": "ম্যানুফ্যাকচারিং দেশগুলোর লিস্ট"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard3",
+  "problem": "'teachers' is dropped.",
+  "fix": "যে শিক্ষকদের বয়স 33 তাদেরও ধরো"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard4",
+  "problem": "'teachers' is dropped.",
+  "fix": "যে শিক্ষকদের বয়স 32 তাদের দিকে ফোকাস করো"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard3",
+  "problem": "'students' is dropped.",
+  "fix": "ঠিক আছে, চলো বিড়ালের দিকে ফোকাস করি, আর যেসব শিক্ষার্থীর একটাও নেই তাদের ধরি"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard3",
+  "problem": "'student' is dropped.",
+  "fix": "যেসব শিক্ষার্থীর পোষা প্রাণী আছে তাদের প্রত্যেকের পোষা প্রাণীর সংখ্যা বের করো"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard4",
+  "problem": "The object 'conductors' reads as a possessive, so it is unclear what should be considered.",
+  "fix": "শুধু আগের কন্ডাক্টিংয়ের কাজের ভিত্তিতে কন্ডাক্টরদের বিবেচনা করো"
+ }
+]

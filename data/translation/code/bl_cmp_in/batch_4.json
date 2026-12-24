@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "sharded-livecodebench/2881#question",
+  "en": "Given an array of strings words and a character separator, split each string in words by separator.\nReturn an array of strings containing the new strings formed after the splits, excluding empty strings.\nNotes\n\nseparator is used to determine where the split should occur, but it is not included as part of the resulting strings.\nA split may result in more than two strings.\nThe resulting strings must maintain the same order as they were initially given.\n\n \nExample 1:\n\nInput: words = [\"one.two.three\",\"four.five\",\"six\"], separator = \".\"\nOutput: [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"]\nExplanation: In this example we split as follows:\n\n\"one.two.three\" splits into \"one\", \"two\", \"three\"\n\"four.five\" splits into \"four\", \"five\"\n\"six\" splits into \"six\" \n\nHence, the resulting array is [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"].\nExample 2:\n\nInput: words = [\"$easy$\",\"$problem$\"], separator = \"$\"\nOutput: [\"easy\",\"problem\"]\nExplanation: In this example we split as follows: \n\n\"$easy$\" splits into \"easy\" (excluding empty strings)\n\"$problem$\" splits into \"problem\" (excluding empty strings)\n\nHence, the resulting array is [\"easy\",\"problem\"].\n\nExample 3:\n\nInput: words = [\"|||\"], separator = \"|\"\nOutput: []\nExplanation: In this example the resulting split of \"|||\" will contain only empty strings, so we return an empty array []. \n \nConstraints:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 20\ncharacters in words[i] are either lowercase English letters or characters from the string \".,|$#@\" (excluding the quotes)\nseparator is a character from the string \".,|$#@\" (excluding the quotes)",
+  "keep": [
+   "\".,|$#@\"",
+   "1 <= words.length <= 100",
+   "1 <= words[i].length <= 20",
+   "[\"easy\",\"problem\"]",
+   "[\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"]",
+   "[]",
+   "words = [\"$easy$\",\"$problem$\"], separator = \"$\"",
+   "words = [\"one.two.three\",\"four.five\",\"six\"], separator = \".\"",
+   "words = [\"|||\"], separator = \"|\""
+  ],
+  "bl": "String-er ekti array words ebong ekti character separator dewa achhe. words-er protiti string-ke separator diye bhag koro.\nBhag korar por je notun string-gulo toiri hoy, shegulor ekti string array return koro, tobe khali string baad diye.\nNote\n\nseparator diye bojha jay kothay bhag hobe, kintu folafoler string-gulor ongsho hisebe eti thake na.\nEkta bhager fole duiyer beshi string-o toiri hote pare.\nFolafoler string-gulor krom oboshshoi age jebhabe dewa chhilo shebhabei thakte hobe.\n\n \nUdahoron 1:\n\nInput: words = [\"one.two.three\",\"four.five\",\"six\"], separator = \".\"\nOutput: [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"]\nByakhya: Ei udahorone amra ebhabe bhag kori:\n\n\"one.two.three\" bhag hoye hoy \"one\", \"two\", \"three\"\n\"four.five\" bhag hoye hoy \"four\", \"five\"\n\"six\" bhag hoye hoy \"six\" \n\nOtoeb folafol array-ti holo [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"].\nUdahoron 2:\n\nInput: words = [\"$easy$\",\"$problem$\"], separator = \"$\"\nOutput: [\"easy\",\"problem\"]\nByakhya: Ei udahorone amra ebhabe bhag kori: \n\n\"$easy$\" bhag hoye hoy \"easy\" (khali string baad diye)\n\"$problem$\" bhag hoye hoy \"problem\" (khali string baad diye)\n\nOtoeb folafol array-ti holo [\"easy\",\"problem\"].\n\nUdahoron 3:\n\nInput: words = [\"|||\"], separator = \"|\"\nOutput: []\nByakhya: Ei udahorone \"|||\" bhag korle shudhu khali string paowa jay, tai amra ekti khali array [] return kori. \n \nShimaboddhota:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 20\nwords[i]-er character-gulo hoy ingreji chhoto hater okkhor, noyto \".,|$#@\" string-er character (quotation chihno baade)\nseparator holo \".,|$#@\" string-er ekti character (quotation chihno baade)",
+  "en_bt": "An array of strings words and a character separator are given. Split each string of words by separator.\nReturn a string array of the new strings formed after splitting, but excluding empty strings.\nNote\n\nseparator indicates where the split will happen, but it is not kept as part of the resulting strings.\nOne split may produce more than two strings.\nThe resulting strings must keep the same order in which they were originally given.\n\n \nExample 1:\n\nInput: words = [\"one.two.three\",\"four.five\",\"six\"], separator = \".\"\nOutput: [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"]\nExplanation: In this example we split as follows:\n\n\"one.two.three\" splits into \"one\", \"two\", \"three\"\n\"four.five\" splits into \"four\", \"five\"\n\"six\" splits into \"six\" \n\nTherefore the resulting array is [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"].\nExample 2:\n\nInput: words = [\"$easy$\",\"$problem$\"], separator = \"$\"\nOutput: [\"easy\",\"problem\"]\nExplanation: In this example we split as follows: \n\n\"$easy$\" splits into \"easy\" (excluding empty strings)\n\"$problem$\" splits into \"problem\" (excluding empty strings)\n\nTherefore the resulting array is [\"easy\",\"problem\"].\n\nExample 3:\n\nInput: words = [\"|||\"], separator = \"|\"\nOutput: []\nExplanation: In this example splitting \"|||\" gives only empty strings, so we return an empty array []. \n \nConstraints:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 20\nThe characters in words[i] are either lowercase English letters or characters of the string \".,|$#@\" (excluding the quotation marks)\nseparator is a character of the string \".,|$#@\" (excluding the quotation marks)"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard1",
+  "en": "split strings in array by a separator?",
+  "keep": [],
+  "bl": "Array-er string-guloke ekta separator diye bhag korbo kibhabe?",
+  "en_bt": "How do I split the strings of an array by a separator?"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard2",
+  "en": "need to exclude any empty strings from the result",
+  "keep": [],
+  "bl": "Folafol theke khali string baad dite hobe",
+  "en_bt": "Empty strings have to be removed from the result"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard3",
+  "en": "don't include the separator in the result strings",
+  "keep": [],
+  "bl": "separator-ta folafoler string-gulote rakha jabe na",
+  "en_bt": "The separator must not be kept in the resulting strings"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard4",
+  "en": "splitting can create more than two parts",
+  "keep": [],
+  "bl": "Bhag korle duiyer beshi ongsho-o hote pare",
+  "en_bt": "Splitting can also give more than two parts"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard5",
+  "en": "keep the same order as the original strings",
+  "keep": [],
+  "bl": "Mul string-gulor je krom, shetai bojay rakhte hobe",
+  "en_bt": "The order of the original strings is what must be preserved"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard6",
+  "en": "array can be of up to 100 strings",
+  "keep": [],
+  "bl": "Array-te shorboccho 100ta string thakte pare",
+  "en_bt": "The array can have at most 100 strings"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard7",
+  "en": "each string is up to 20 characters long",
+  "keep": [],
+  "bl": "Protita string shorboccho 20 character lomba",
+  "en_bt": "Each string is at most 20 characters long"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard8",
+  "en": "strings have lowercase letters or special chars like .,|$#@",
+  "keep": [],
+  "bl": "String-gulote chhoto hater okkhor ba .,|$#@ er moto bishesh character thake",
+  "en_bt": "The strings contain lowercase letters or special characters like .,|$#@"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard9",
+  "en": "separator is one of these: .,|$#@",
+  "keep": [],
+  "bl": "separator egulor jekono ekta: .,|$#@",
+  "en_bt": "The separator is any one of these: .,|$#@"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard10",
+  "en": "an example is splitting '|||', which gives empty results",
+  "keep": [
+   "'|||'"
+  ],
+  "bl": "Ekta udahoron holo '|||' bhag kora, jar folafol khali ashe",
+  "en_bt": "One example is splitting '|||', whose result comes out empty"
+ },
+ {
+  "id": "sharded-livecodebench/2882#question",
+  "en": "Given two positive integers n and x.\nReturn the number of ways n can be expressed as the sum of the x^th power of unique positive integers, in other words, the number of sets of unique integers [n_1, n_2, ..., n_k] where n = n_1^x + n_2^x + ... + n_k^x.\nSince the result can be very large, return it modulo 10^9 + 7.\nFor example, if n = 160 and x = 3, one way to express n is n = 2^3 + 3^3 + 5^3.\n \nExample 1:\n\nInput: n = 10, x = 2\nOutput: 1\nExplanation: We can express n as the following: n = 3^2 + 1^2 = 10.\nIt can be shown that it is the only way to express 10 as the sum of the 2^nd power of unique integers.\n\nExample 2:\n\nInput: n = 4, x = 1\nOutput: 2\nExplanation: We can express n in the following ways:\n- n = 4^1 = 4.\n- n = 3^1 + 1^1 = 4.\n\n \nConstraints:\n\n1 <= n <= 300\n1 <= x <= 5",
+  "keep": [
+   "- n = 3^1 + 1^1 = 4.",
+   "- n = 4^1 = 4.",
+   "1 <= n <= 300",
+   "1 <= x <= 5",
+   "[n_1, n_2, ..., n_k]",
+   "n = 10, x = 2",
+   "n = 4, x = 1"
+  ],
+  "bl": "Duti dhonatmok integer n ebong x dewa achhe.\nn-ke koto upaye ononno dhonatmok integer-gulor x-tomo ghater jogfol hisebe prokash kora jay, tar shonkha return koro; orthat ononno integer-er kotogulo set [n_1, n_2, ..., n_k] achhe jekhane n = n_1^x + n_2^x + ... + n_k^x.\nFolafol onek boro hote pare bole etike 10^9 + 7 diye modulo kore return koro.\nJemon, n = 160 ebong x = 3 hole n-ke prokash korar ekti upay holo n = 2^3 + 3^3 + 5^3.\n \nUdahoron 1:\n\nInput: n = 10, x = 2\nOutput: 1\nByakhya: Amra n-ke ebhabe prokash korte pari: n = 3^2 + 1^2 = 10.\nDekhano jay je ononno integer-gulor 2-tomo ghater jogfol hisebe 10 prokash korar etai ekmatro upay.\n\nUdahoron 2:\n\nInput: n = 4, x = 1\nOutput: 2\nByakhya: Amra n-ke ei upaygulote prokash korte pari:\n- n = 4^1 = 4.\n- n = 3^1 + 1^1 = 4.\n\n \nShimaboddhota:\n\n1 <= n <= 300\n1 <= x <= 5",
+  "en_bt": "Two positive integers n and x are given.\nReturn the number of ways n can be expressed as the sum of the x-th powers of unique positive integers; that is, how many sets of unique integers [n_1, n_2, ..., n_k] there are where n = n_1^x + n_2^x + ... + n_k^x.\nSince the result can be very large, return it modulo 10^9 + 7.\nFor example, if n = 160 and x = 3, one way to express n is n = 2^3 + 3^3 + 5^3.\n \nExample 1:\n\nInput: n = 10, x = 2\nOutput: 1\nExplanation: We can express n as: n = 3^2 + 1^2 = 10.\nIt can be shown that this is the only way to express 10 as the sum of the 2nd powers of unique integers.\n\nExample 2:\n\nInput: n = 4, x = 1\nOutput: 2\nExplanation: We can express n in these ways:\n- n = 4^1 = 4.\n- n = 3^1 + 1^1 = 4.\n\n \nConstraints:\n\n1 <= n <= 300\n1 <= x <= 5"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard1",
+  "en": "ways to express n as sum of unique powers?",
+  "keep": [],
+  "bl": "n-ke ononno shonkhar ghater jogfol hisebe koto upaye lekha jay?",
+  "en_bt": "In how many ways can n be written as a sum of powers of unique numbers?"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard2",
+  "en": "don't forget to mod the result by 10^9 + 7 because the outcome may be very large",
+  "keep": [],
+  "bl": "Folafolke 10^9 + 7 diye mod korte bhulo na, karon output onek boro hote pare",
+  "en_bt": "Don't forget to mod the result by 10^9 + 7, because the output can be very large"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard3",
+  "en": "I'm starting with two integers, n and x",
+  "keep": [],
+  "bl": "Amar kachhe shurute duto integer achhe, n ar x",
+  "en_bt": "At the start I have two integers, n and x"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard4",
+  "en": "n is the target number, x is the number of power ",
+  "keep": [],
+  "bl": "n holo target shonkha, x holo ghater man ",
+  "en_bt": "n is the target number, x is the value of the power "
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard5",
+  "en": "like, for n=10 and x=2, there’s exactly 1 way: 3^2 + 1^2",
+  "keep": [],
+  "bl": "Jemon, n=10 ar x=2 hole thik 1ta upay achhe: 3^2 + 1^2",
+  "en_bt": "For example, if n=10 and x=2 there is exactly 1 way: 3^2 + 1^2"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard6",
+  "en": "n is between 1 and 300",
+  "keep": [],
+  "bl": "n er man 1 theke 300 er moddhe",
+  "en_bt": "The value of n is between 1 and 300"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard7",
+  "en": "x will range from 1 to 5",
+  "keep": [],
+  "bl": "x er man 1 theke 5 porjonto hobe",
+  "en_bt": "The value of x will be from 1 to 5"
+ },
+ {
+  "id": "sharded-livecodebench/2883#question",
+  "en": "Given a binary string s, partition the string into one or more substrings such that each substring is beautiful.\nA string is beautiful if:\n\nIt doesn't contain leading zeros.\nIt's the binary representation of a number that is a power of 5.\n\nReturn the minimum number of substrings in such partition. If it is impossible to partition the string s into beautiful substrings, return -1.\nA substring is a contiguous sequence of characters in a string.\n \nExample 1:\n\nInput: s = \"1011\"\nOutput: 2\nExplanation: We can paritition the given string into [\"101\", \"1\"].\n- The string \"101\" does not contain leading zeros and is the binary representation of integer 5^1 = 5.\n- The string \"1\" does not contain leading zeros and is the binary representation of integer 5^0 = 1.\nIt can be shown that 2 is the minimum number of beautiful substrings that s can be partitioned into.\n\nExample 2:\n\nInput: s = \"111\"\nOutput: 3\nExplanation: We can paritition the given string into [\"1\", \"1\", \"1\"].\n- The string \"1\" does not contain leading zeros and is the binary representation of integer 5^0 = 1.\nIt can be shown that 3 is the minimum number of beautiful substrings that s can be partitioned into.\n\nExample 3:\n\nInput: s = \"0\"\nOutput: -1\nExplanation: We can not partition the given string into beautiful substrings.\n\n \nConstraints:\n\n1 <= s.length <= 15\ns[i] is either '0' or '1'.",
+  "keep": [
+   "'0'",
+   "'1'",
+   "-1",
+   "1 <= s.length <= 15",
+   "2",
+   "3",
+   "[\"1\", \"1\", \"1\"]",
+   "[\"101\", \"1\"]",
+   "s = \"0\"",
+   "s = \"1011\"",
+   "s = \"111\"",
+   "s[i]"
+  ],
+  "bl": "Ekti binary string s dewa achhe. String-tike ek ba ekadhik substring-e emonbhabe bhag koro jate protiti substring shundor (beautiful) hoy.\nEkti string shundor (beautiful) hobe jodi:\n\nEte shurute kono shunyo (leading zero) na thake.\nEti emon ekti shonkhar binary rup, je shonkha 5-er kono ghat.\n\nEmon bhage substring-er shorbonimno shonkha return koro. String s-ke shundor substring-e bhag kora oshombhob hole -1 return koro.\nSubstring holo string-er character-gulor ekti dharabahik onukrom.\n \nUdahoron 1:\n\nInput: s = \"1011\"\nOutput: 2\nByakhya: Amra string-tike [\"101\", \"1\"] ebhabe bhag korte pari.\n- \"101\" string-e shurute kono shunyo nei ebong eti integer 5^1 = 5-er binary rup.\n- \"1\" string-e shurute kono shunyo nei ebong eti integer 5^0 = 1-er binary rup.\nDekhano jay je s-ke bhag kore shorbonimno 2ti shundor substring paowa jay.\n\nUdahoron 2:\n\nInput: s = \"111\"\nOutput: 3\nByakhya: Amra string-tike [\"1\", \"1\", \"1\"] ebhabe bhag korte pari.\n- \"1\" string-e shurute kono shunyo nei ebong eti integer 5^0 = 1-er binary rup.\nDekhano jay je s-ke bhag kore shorbonimno 3ti shundor substring paowa jay.\n\nUdahoron 3:\n\nInput: s = \"0\"\nOutput: -1\nByakhya: Amra string-tike shundor substring-e bhag korte pari na.\n\n \nShimaboddhota:\n\n1 <= s.length <= 15\ns[i] hoy '0' noyto '1'.",
+  "en_bt": "A binary string s is given. Split the string into one or more substrings such that each substring is beautiful.\nA string is beautiful if:\n\nIt has no zero at the start (leading zero).\nIt is the binary form of a number that is some power of 5.\n\nReturn the minimum number of substrings in such a split. If it is impossible to split the string s into beautiful substrings, return -1.\nA substring is a contiguous sequence of characters of a string.\n \nExample 1:\n\nInput: s = \"1011\"\nOutput: 2\nExplanation: We can split the string as [\"101\", \"1\"].\n- The string \"101\" has no leading zero and it is the binary form of the integer 5^1 = 5.\n- The string \"1\" has no leading zero and it is the binary form of the integer 5^0 = 1.\nIt can be shown that splitting s gives a minimum of 2 beautiful substrings.\n\nExample 2:\n\nInput: s = \"111\"\nOutput: 3\nExplanation: We can split the string as [\"1\", \"1\", \"1\"].\n- The string \"1\" has no leading zero and it is the binary form of the integer 5^0 = 1.\nIt can be shown that splitting s gives a minimum of 3 beautiful substrings.\n\nExample 3:\n\nInput: s = \"0\"\nOutput: -1\nExplanation: We cannot split the string into beautiful substrings.\n\n \nConstraints:\n\n1 <= s.length <= 15\ns[i] is either '0' or '1'."
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard1",
+  "en": "what's the fewest cuts for beautiful binary parts?",
+  "keep": [],
+  "bl": "Shundor binary ongsho banate shobcheye kom koyta cut lagbe?",
+  "en_bt": "What is the fewest cuts needed to make beautiful binary parts?"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard2",
+  "en": "a substring is beautiful if it has no leading zeros and is a binary form of a power of 5",
+  "keep": [],
+  "bl": "Ekta substring shundor hobe jodi tar shurute kono shunyo na thake ar sheta 5-er kono ghater binary rup hoy",
+  "en_bt": "A substring is beautiful if it has no zero at the start and it is the binary form of some power of 5"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard3",
+  "en": "I have to split the whole binary string into such beautiful parts",
+  "keep": [],
+  "bl": "Puro binary string-take emon shundor ongshe bhag korte hobe",
+  "en_bt": "The whole binary string has to be split into such beautiful parts"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard4",
+  "en": "if I can't do it, should just return -1",
+  "keep": [],
+  "bl": "Na parle shudhu -1 return korte hobe",
+  "en_bt": "If it can't be done, just return -1"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard5",
+  "en": "for example, '1011' splits into ['101', '1']",
+  "keep": [
+   "'1011'",
+   "['101', '1']"
+  ],
+  "bl": "Jemon, '1011' bhag hoye hoy ['101', '1']",
+  "en_bt": "For example, '1011' splits into ['101', '1']"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard6",
+  "en": "'0' can't be split into beautiful substrings at all",
+  "keep": [
+   "'0'"
+  ],
+  "bl": "'0' ke shundor substring-e ekdomi bhag kora jay na",
+  "en_bt": "'0' cannot be split into beautiful substrings at all"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard7",
+  "en": "the string can be up to 15 characters long",
+  "keep": [],
+  "bl": "String-ta shorboccho 15 character lomba hote pare",
+  "en_bt": "The string can be at most 15 characters long"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard8",
+  "en": "every character in the string is either a '0' or '1'",
+  "keep": [
+   "'0'",
+   "'1'"
+  ],
+  "bl": "String-er protita character hoy '0' noyto '1'",
+  "en_bt": "Each character of the string is either '0' or '1'"
+ },
+ {
+  "id": "sharded-livecodebench/2886#question",
+  "en": "Your laptop keyboard is faulty, and whenever you type a character 'i' on it, it reverses the string that you have written. Typing other characters works as expected.\nYou are given a 0-indexed string s, and you type each character of s using your faulty keyboard.\nReturn the final string that will be present on your laptop screen.\n \nExample 1:\n\nInput: s = \"string\"\nOutput: \"rtsng\"\nExplanation: \nAfter typing first character, the text on the screen is \"s\".\nAfter the second character, the text is \"st\". \nAfter the third character, the text is \"str\".\nSince the fourth character is an 'i', the text gets reversed and becomes \"rts\".\nAfter the fifth character, the text is \"rtsn\". \nAfter the sixth character, the text is \"rtsng\". \nTherefore, we return \"rtsng\".\n\nExample 2:\n\nInput: s = \"poiinter\"\nOutput: \"ponter\"\nExplanation: \nAfter the first character, the text on the screen is \"p\".\nAfter the second character, the text is \"po\". \nSince the third character you type is an 'i', the text gets reversed and becomes \"op\". \nSince the fourth character you type is an 'i', the text gets reversed and becomes \"po\".\nAfter the fifth character, the text is \"pon\".\nAfter the sixth character, the text is \"pont\". \nAfter the seventh character, the text is \"ponte\". \nAfter the eighth character, the text is \"ponter\". \nTherefore, we return \"ponter\".\n \nConstraints:\n\n1 <= s.length <= 100\ns consists of lowercase English letters.\ns[0] != 'i'",
+  "keep": [
+   "\"op\"",
+   "\"p\"",
+   "\"po\"",
+   "\"pon\"",
+   "\"pont\"",
+   "\"ponte\"",
+   "\"ponter\"",
+   "\"rts\"",
+   "\"rtsn\"",
+   "\"rtsng\"",
+   "\"s\"",
+   "\"st\"",
+   "\"str\"",
+   "'i'",
+   "1 <= s.length <= 100",
+   "s = \"poiinter\"",
+   "s = \"string\"",
+   "s[0]"
+  ],
+  "bl": "Tomar laptop-er keyboard noshto. Ete 'i' character type korlei ekhon porjonto ja likhechho shei string-ta ulte jay. Onno character thikthak type hoy.\nTomake ekti 0-indexed string s dewa achhe, ebong tumi s-er protiti character oi noshto keyboard diye type koro.\nSheshe tomar laptop-er screen-e je string-ta thakbe sheta return koro.\n \nUdahoron 1:\n\nInput: s = \"string\"\nOutput: \"rtsng\"\nByakhya: \nProthom character type korar por screen-e lekha thake \"s\".\nDitiyo character-er por lekha hoy \"st\". \nTritiyo character-er por lekha hoy \"str\".\nChoturtho character-ti 'i' howay lekha-ta ulte giye hoy \"rts\".\nPonchom character-er por lekha hoy \"rtsn\". \nShoshtho character-er por lekha hoy \"rtsng\". \nOtoeb amra \"rtsng\" return kori.\n\nUdahoron 2:\n\nInput: s = \"poiinter\"\nOutput: \"ponter\"\nByakhya: \nProthom character-er por screen-e lekha thake \"p\".\nDitiyo character-er por lekha hoy \"po\". \nTritiyo character-ti 'i' howay lekha-ta ulte giye hoy \"op\". \nChoturtho character-tio 'i' howay lekha-ta ulte giye hoy \"po\".\nPonchom character-er por lekha hoy \"pon\".\nShoshtho character-er por lekha hoy \"pont\". \nShoptom character-er por lekha hoy \"ponte\". \nOshtom character-er por lekha hoy \"ponter\". \nOtoeb amra \"ponter\" return kori.\n \nShimaboddhota:\n\n1 <= s.length <= 100\ns ingreji chhoto hater okkhor diye gothito.\ns[0] != 'i'",
+  "en_bt": "Your laptop's keyboard is broken. As soon as you type the character 'i' on it, the string you have written so far gets reversed. Other characters type correctly.\nYou are given a 0-indexed string s, and you type each character of s with that broken keyboard.\nReturn the string that will be on your laptop's screen at the end.\n \nExample 1:\n\nInput: s = \"string\"\nOutput: \"rtsng\"\nExplanation: \nAfter typing the first character the screen shows \"s\".\nAfter the second character it shows \"st\". \nAfter the third character it shows \"str\".\nSince the fourth character is 'i', the text reverses to \"rts\".\nAfter the fifth character it shows \"rtsn\". \nAfter the sixth character it shows \"rtsng\". \nTherefore we return \"rtsng\".\n\nExample 2:\n\nInput: s = \"poiinter\"\nOutput: \"ponter\"\nExplanation: \nAfter the first character the screen shows \"p\".\nAfter the second character it shows \"po\". \nSince the third character is 'i', the text reverses to \"op\". \nSince the fourth character is also 'i', the text reverses to \"po\".\nAfter the fifth character it shows \"pon\".\nAfter the sixth character it shows \"pont\". \nAfter the seventh character it shows \"ponte\". \nAfter the eighth character it shows \"ponter\". \nTherefore we return \"ponter\".\n \nConstraints:\n\n1 <= s.length <= 100\ns consists of lowercase English letters.\ns[0] != 'i'"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard1",
+  "en": "what's the final string if you type out with the faulty keyboard?",
+  "keep": [],
+  "bl": "Noshto keyboard diye type korle sheshe string-ta ki darabe?",
+  "en_bt": "If I type with a broken keyboard, what will the string end up as?"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard2",
+  "en": "when I hit 'i', the string gets flipped around",
+  "keep": [
+   "'i'"
+  ],
+  "bl": "'i' chaple string-ta ulte jay",
+  "en_bt": "Pressing 'i' reverses the string"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard3",
+  "en": "I gotta type each character of this string with my glitchy keyboard",
+  "keep": [],
+  "bl": "Amar glitchy keyboard diye ei string-er protita character type korte hobe",
+  "en_bt": "Each character of this string has to be typed with my glitchy keyboard"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard4",
+  "en": "all characters except 'i' type normally",
+  "keep": [
+   "'i'"
+  ],
+  "bl": "'i' chhara baki shob character thikthak type hoy",
+  "en_bt": "All characters other than 'i' type correctly"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard5",
+  "en": "string length is between 1 and 100",
+  "keep": [],
+  "bl": "String-er doirghyo 1 theke 100 er moddhe",
+  "en_bt": "The length of the string is between 1 and 100"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard6",
+  "en": "the string's all lowercase English letters",
+  "keep": [],
+  "bl": "String-ta purotai ingreji chhoto hater okkhorer",
+  "en_bt": "The string is entirely lowercase English letters"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard7",
+  "en": "the string doesn't start with 'i'",
+  "keep": [
+   "'i'"
+  ],
+  "bl": "String-ta 'i' diye shuru hoy na",
+  "en_bt": "The string does not start with 'i'"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard8",
+  "en": "example: 'string' ends up as 'rtsng'",
+  "keep": [
+   "'rtsng'",
+   "'string'"
+  ],
+  "bl": "Udahoron: 'string' sheshe hoye jay 'rtsng'",
+  "en_bt": "Example: 'string' ends up as 'rtsng'"
+ },
+ {
+  "id": "sharded-livecodebench/2887#question",
+  "en": "Given a 0-indexed string s, permute s to get a new string t such that:\n\nAll consonants remain in their original places. More formally, if there is an index i with 0 <= i < s.length such that s[i] is a consonant, then t[i] = s[i].\nThe vowels must be sorted in the nondecreasing order of their ASCII values. More formally, for pairs of indices i, j with 0 <= i < j < s.length such that s[i] and s[j] are vowels, then t[i] must not have a higher ASCII value than t[j].\n\nReturn the resulting string.\nThe vowels are 'a', 'e', 'i', 'o', and 'u', and they can appear in lowercase or uppercase. Consonants comprise all letters that are not vowels.\n \nExample 1:\n\nInput: s = \"lEetcOde\"\nOutput: \"lEOtcede\"\nExplanation: 'E', 'O', and 'e' are the vowels in s; 'l', 't', 'c', and 'd' are all consonants. The vowels are sorted according to their ASCII values, and the consonants remain in the same places.\n\nExample 2:\n\nInput: s = \"lYmpH\"\nOutput: \"lYmpH\"\nExplanation: There are no vowels in s (all characters in s are consonants), so we return \"lYmpH\".\n\n \nConstraints:\n\n1 <= s.length <= 10^5\ns consists only of letters of the English alphabet in uppercase and lowercase.",
+  "keep": [
+   "\"lEOtcede\"",
+   "'E'",
+   "'O'",
+   "'a'",
+   "'c'",
+   "'d'",
+   "'e'",
+   "'i'",
+   "'l'",
+   "'o'",
+   "'t'",
+   "'u'",
+   "1 <= s.length <= 10^5",
+   "s = \"lEetcOde\"",
+   "s = \"lYmpH\"",
+   "s[i]",
+   "s[j]",
+   "t[i]",
+   "t[j]"
+  ],
+  "bl": "Ekti 0-indexed string s dewa achhe. s-ke permute kore ekti notun string t banao, jate:\n\nShob banjonborno (consonant) nijeder ager jaygatei thake. Aro nirdishto kore bolle, jodi 0 <= i < s.length emon kono index i thake jekhane s[i] ekti banjonborno, tahole t[i] = s[i].\nShorbornogulo (vowel) tader ASCII man onujayi oborohi noy emon krome (nondecreasing order) shajano thakte hobe. Aro nirdishto kore bolle, 0 <= i < j < s.length emon jekono index jora i, j-er jonno, jodi s[i] ebong s[j] dutoi shorborno hoy, tahole t[i]-er ASCII man t[j]-er cheye beshi howa cholbe na.\n\nFolafol string-ti return koro.\nShorborno holo 'a', 'e', 'i', 'o' ebong 'u', egulo chhoto hater ba boro hater dutoi hote pare. Shorborno noy emon shob okkhor-i banjonborno.\n \nUdahoron 1:\n\nInput: s = \"lEetcOde\"\nOutput: \"lEOtcede\"\nByakhya: 'E', 'O' ebong 'e' holo s-er shorborno; 'l', 't', 'c' ebong 'd' shobi banjonborno. Shorbornoguloke ASCII man onujayi shajano hoyechhe, ar banjonbornogulo eki jaygay achhe.\n\nUdahoron 2:\n\nInput: s = \"lYmpH\"\nOutput: \"lYmpH\"\nByakhya: s-e kono shorborno nei (s-er shob character-i banjonborno), tai amra \"lYmpH\" return kori.\n\n \nShimaboddhota:\n\n1 <= s.length <= 10^5\ns shudhu ingreji bornomalar chhoto hater o boro hater okkhor diye gothito.",
+  "en_bt": "A 0-indexed string s is given. Permute s to make a new string t, such that:\n\nAll consonants stay in their own previous places. More specifically, if there is an index i with 0 <= i < s.length where s[i] is a consonant, then t[i] = s[i].\nThe vowels must be arranged in nondecreasing order of their ASCII values. More specifically, for any index pair i, j with 0 <= i < j < s.length, if both s[i] and s[j] are vowels, then the ASCII value of t[i] must not be greater than that of t[j].\n\nReturn the resulting string.\nThe vowels are 'a', 'e', 'i', 'o' and 'u', and they can be either lowercase or uppercase. All letters that are not vowels are consonants.\n \nExample 1:\n\nInput: s = \"lEetcOde\"\nOutput: \"lEOtcede\"\nExplanation: 'E', 'O' and 'e' are the vowels of s; 'l', 't', 'c' and 'd' are all consonants. The vowels have been arranged by ASCII value, and the consonants are in the same places.\n\nExample 2:\n\nInput: s = \"lYmpH\"\nOutput: \"lYmpH\"\nExplanation: There are no vowels in s (all characters of s are consonants), so we return \"lYmpH\".\n\n \nConstraints:\n\n1 <= s.length <= 10^5\ns consists only of lowercase and uppercase letters of the English alphabet."
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard1",
+  "en": "sort vowels by ASCII in a string?",
+  "keep": [],
+  "bl": "String-er shorbornoguloke ASCII onujayi shajabo kibhabe?",
+  "en_bt": "How do I sort the vowels of a string by ASCII?"
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard2",
+  "en": "leave all consonants where they are",
+  "keep": [],
+  "bl": "Shob banjonborno jekhane achhe shekhanei thakbe",
+  "en_bt": "All consonants will stay right where they are"
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard3",
+  "en": "you're rearranging s to form another string t",
+  "keep": [],
+  "bl": "Tumi s-ke notun kore shajiye arekta string t banachchho",
+  "en_bt": "You are rearranging s to make another string t"
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard4",
+  "en": "vowels include a, e, i, o, u in any case",
+  "keep": [],
+  "bl": "Shorborno mane a, e, i, o, u, chhoto hater hok ba boro hater",
+  "en_bt": "Vowels means a, e, i, o, u, whether lowercase or uppercase"
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard5",
+  "en": "string is up to 100,000 letters, only alphabetic",
+  "keep": [],
+  "bl": "String-ta shorboccho 100,000 okkhorer, shudhu bornomalar okkhor",
+  "en_bt": "The string is at most 100,000 letters, only letters of the alphabet"
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard6",
+  "en": "check example: 'lEetcOde' becomes 'lEOtcede'",
+  "keep": [
+   "'lEOtcede'",
+   "'lEetcOde'"
+  ],
+  "bl": "Udahoron-ta dekho: 'lEetcOde' hoye jay 'lEOtcede'",
+  "en_bt": "Look at the example: 'lEetcOde' becomes 'lEOtcede'"
+ },
+ {
+  "id": "sharded-livecodebench/2888#question",
+  "en": "An element x of an integer array arr of length m is dominant if freq(x) * 2 > m, where freq(x) is the number of occurrences of x in arr. Note that this definition implies that arr can have at most one dominant element.\nYou are given a 0-indexed integer array nums of length n with one dominant element.\nYou can split nums at an index i into two arrays nums[0, ..., i] and nums[i + 1, ..., n - 1], but the split is only valid if:\n\n0 <= i < n - 1\nnums[0, ..., i], and nums[i + 1, ..., n - 1] have the same dominant element.\n\nHere, nums[i, ..., j] denotes the subarray of nums starting at index i and ending at index j, both ends being inclusive. Particularly, if j < i then nums[i, ..., j] denotes an empty subarray.\nReturn the minimum index of a valid split. If no valid split exists, return -1.\n \nExample 1:\n\nInput: nums = [1,2,2,2]\nOutput: 2\nExplanation: We can split the array at index 2 to obtain arrays [1,2,2] and [2]. \nIn array [1,2,2], element 2 is dominant since it occurs twice in the array and 2 * 2 > 3. \nIn array [2], element 2 is dominant since it occurs once in the array and 1 * 2 > 1.\nBoth [1,2,2] and [2] have the same dominant element as nums, so this is a valid split. \nIt can be shown that index 2 is the minimum index of a valid split. \nExample 2:\n\nInput: nums = [2,1,3,1,1,1,7,1,2,1]\nOutput: 4\nExplanation: We can split the array at index 4 to obtain arrays [2,1,3,1,1] and [1,7,1,2,1].\nIn array [2,1,3,1,1], element 1 is dominant since it occurs thrice in the array and 3 * 2 > 5.\nIn array [1,7,1,2,1], element 1 is dominant since it occurs thrice in the array and 3 * 2 > 5.\nBoth [2,1,3,1,1] and [1,7,1,2,1] have the same dominant element as nums, so this is a valid split.\nIt can be shown that index 4 is the minimum index of a valid split.\nExample 3:\n\nInput: nums = [3,3,3,3,7,2,2]\nOutput: -1\nExplanation: It can be shown that there is no valid split.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\nnums has exactly one dominant element.",
+  "keep": [
+   "-1",
+   "0 <= i < n - 1",
+   "1 <= nums.length <= 10^5",
+   "1 <= nums[i] <= 10^9",
+   "4",
+   "[0, ..., i]",
+   "[1,2,2]",
+   "[1,7,1,2,1]",
+   "[2,1,3,1,1]",
+   "[2]",
+   "[i + 1, ..., n - 1]",
+   "nums = [1,2,2,2]",
+   "nums = [2,1,3,1,1,1,7,1,2,1]",
+   "nums = [3,3,3,3,7,2,2]"
+  ],
+  "bl": "Doirghyo m-er ekti integer array arr-er ekti element x prodhan (dominant) hobe jodi freq(x) * 2 > m hoy, jekhane freq(x) holo arr-e x kotobar achhe tar shonkha. Kheyal koro, ei shonggya theke bojha jay arr-e shorboccho ekti prodhan element thakte pare.\nTomake doirghyo n-er ekti 0-indexed integer array nums dewa achhe, jate ekti prodhan element achhe.\nTumi nums-ke index i-te bhenge duti array nums[0, ..., i] ebong nums[i + 1, ..., n - 1] banate paro, kintu bhag-ti boidho hobe shudhu jodi:\n\n0 <= i < n - 1\nnums[0, ..., i] ebong nums[i + 1, ..., n - 1]-er prodhan element eki hoy.\n\nEkhane nums[i, ..., j] diye bojhano hoyechhe nums-er shei subarray ja index i theke shuru hoye index j-te shesh hoy, dui pranto-i ontorbhukto. Bishesh kore, j < i hole nums[i, ..., j] ekti khali subarray.\nEkti boidho bhager shorbonimno index return koro. Kono boidho bhag na thakle -1 return koro.\n \nUdahoron 1:\n\nInput: nums = [1,2,2,2]\nOutput: 2\nByakhya: Amra array-tike index 2-te bhenge [1,2,2] ebong [2] array duti pai. \n[1,2,2] array-te 2 prodhan element, karon eti array-te duibar achhe ebong 2 * 2 > 3. \n[2] array-te 2 prodhan element, karon eti array-te ekbar achhe ebong 1 * 2 > 1. \n[1,2,2] ebong [2] dutor-i prodhan element nums-er motoi, tai eti ekti boidho bhag. \nDekhano jay je index 2-i boidho bhager shorbonimno index. \nUdahoron 2:\n\nInput: nums = [2,1,3,1,1,1,7,1,2,1]\nOutput: 4\nByakhya: Amra array-tike index 4-e bhenge [2,1,3,1,1] ebong [1,7,1,2,1] array duti pai.\n[2,1,3,1,1] array-te 1 prodhan element, karon eti array-te tinbar achhe ebong 3 * 2 > 5.\n[1,7,1,2,1] array-te 1 prodhan element, karon eti array-te tinbar achhe ebong 3 * 2 > 5.\n[2,1,3,1,1] ebong [1,7,1,2,1] dutor-i prodhan element nums-er motoi, tai eti ekti boidho bhag.\nDekhano jay je index 4-i boidho bhager shorbonimno index.\nUdahoron 3:\n\nInput: nums = [3,3,3,3,7,2,2]\nOutput: -1\nByakhya: Dekhano jay je kono boidho bhag nei.\n\n \nShimaboddhota:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\nnums-e thik ekti prodhan element achhe.",
+  "en_bt": "An element x of an integer array arr of length m is dominant if freq(x) * 2 > m, where freq(x) is the number of times x appears in arr. Note that this definition implies that arr can have at most one dominant element.\nYou are given a 0-indexed integer array nums of length n that has one dominant element.\nYou can break nums at index i into two arrays nums[0, ..., i] and nums[i + 1, ..., n - 1], but the split is valid only if:\n\n0 <= i < n - 1\nnums[0, ..., i] and nums[i + 1, ..., n - 1] have the same dominant element.\n\nHere nums[i, ..., j] denotes the subarray of nums that starts at index i and ends at index j, both ends included. In particular, if j < i then nums[i, ..., j] is an empty subarray.\nReturn the minimum index of a valid split. If there is no valid split, return -1.\n \nExample 1:\n\nInput: nums = [1,2,2,2]\nOutput: 2\nExplanation: We break the array at index 2 to get the two arrays [1,2,2] and [2]. \nIn the array [1,2,2], 2 is the dominant element, because it appears twice in the array and 2 * 2 > 3. \nIn the array [2], 2 is the dominant element, because it appears once in the array and 1 * 2 > 1. \nThe dominant element of both [1,2,2] and [2] is the same as that of nums, so this is a valid split. \nIt can be shown that index 2 is the minimum index of a valid split. \nExample 2:\n\nInput: nums = [2,1,3,1,1,1,7,1,2,1]\nOutput: 4\nExplanation: We break the array at index 4 to get the two arrays [2,1,3,1,1] and [1,7,1,2,1].\nIn the array [2,1,3,1,1], 1 is the dominant element, because it appears three times in the array and 3 * 2 > 5.\nIn the array [1,7,1,2,1], 1 is the dominant element, because it appears three times in the array and 3 * 2 > 5.\nThe dominant element of both [2,1,3,1,1] and [1,7,1,2,1] is the same as that of nums, so this is a valid split.\nIt can be shown that index 4 is the minimum index of a valid split.\nExample 3:\n\nInput: nums = [3,3,3,3,7,2,2]\nOutput: -1\nExplanation: It can be shown that there is no valid split.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\nnums has exactly one dominant element."
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard1",
+  "en": "find smallest valid split index or return -1",
+  "keep": [],
+  "bl": "Shobcheye chhoto boidho split index ber korte hobe, na pele -1 return korte hobe",
+  "en_bt": "The smallest valid split index has to be found; if none is found, return -1"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard2",
+  "en": "to split nums, both parts must share the dominant element",
+  "keep": [],
+  "bl": "nums bhag korte hole dui ongsher-i prodhan element ek hote hobe",
+  "en_bt": "To split nums, the dominant element of both parts must be the same"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard3",
+  "en": "a dominant element means it appears more than half the time in an array",
+  "keep": [],
+  "bl": "Prodhan element mane jeta array-te ordheker beshi shomoy thake",
+  "en_bt": "Dominant element means the one that is in the array more than half the time"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard4",
+  "en": "I got an array nums with exactly one dominant element to start with",
+  "keep": [],
+  "bl": "Shurute amar kachhe ekta array nums achhe, jate thik ekta prodhan element achhe",
+  "en_bt": "At the start I have an array nums that has exactly one dominant element"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard5",
+  "en": "no need to look for more than one dominant element in nums",
+  "keep": [],
+  "bl": "nums-e ekadhik prodhan element khonjar dorkar nei",
+  "en_bt": "There is no need to look for more than one dominant element in nums"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard6",
+  "en": "nums can be pretty big, up to 100,000 elements",
+  "keep": [],
+  "bl": "nums besh boro hote pare, 100,000 element porjonto",
+  "en_bt": "nums can be quite large, up to 100,000 elements"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard7",
+  "en": "each number in nums can be as large as a billion",
+  "keep": [],
+  "bl": "nums-er protita shonkha ek billion porjonto boro hote pare",
+  "en_bt": "Each number in nums can be as large as one billion"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard8",
+  "en": "example case: splitting [1,2,2,2] at index 2 is valid with 2 as dominant",
+  "keep": [
+   "[1,2,2,2]"
+  ],
+  "bl": "Ekta case: [1,2,2,2] ke index 2-te bhag kora boidho, ar 2 holo prodhan element",
+  "en_bt": "One case: splitting [1,2,2,2] at index 2 is valid, and 2 is the dominant element"
+ },
+ {
+  "id": "sharded-livecodebench/2891#question",
+  "en": "You are given a 0-indexed array nums and a non-negative integer k.\nIn one operation, you can do the following:\n\nChoose an index i that hasn't been chosen before from the range [0, nums.length - 1].\nReplace nums[i] with any integer from the range [nums[i] - k, nums[i] + k].\n\nThe beauty of the array is the length of the longest subsequence consisting of equal elements.\nReturn the maximum possible beauty of the array nums after applying the operation any number of times.\nNote that you can apply the operation to each index only once.\nA subsequence of an array is a new array generated from the original array by deleting some elements (possibly none) without changing the order of the remaining elements.\n \nExample 1:\n\nInput: nums = [4,6,1,2], k = 2\nOutput: 3\nExplanation: In this example, we apply the following operations:\n- Choose index 1, replace it with 4 (from range [4,8]), nums = [4,4,1,2].\n- Choose index 3, replace it with 4 (from range [0,4]), nums = [4,4,1,4].\nAfter the applied operations, the beauty of the array nums is 3 (subsequence consisting of indices 0, 1, and 3).\nIt can be proven that 3 is the maximum possible length we can achieve.\n\nExample 2:\n\nInput: nums = [1,1,1,1], k = 10\nOutput: 4\nExplanation: In this example we don't have to apply any operations.\nThe beauty of the array nums is 4 (whole array).\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n0 <= nums[i], k <= 10^5",
+  "keep": [
+   "0 <= nums[i], k <= 10^5",
+   "1 <= nums.length <= 10^5",
+   "3",
+   "[0, nums.length - 1]",
+   "[0,4]",
+   "[4,4,1,2]",
+   "[4,4,1,4]",
+   "[4,8]",
+   "nums = [1,1,1,1], k = 10",
+   "nums = [4,6,1,2], k = 2"
+  ],
+  "bl": "Tomake ekti 0-indexed array nums ebong ekti orinatmok integer k dewa achhe.\nEk operation-e tumi nicher kaj-ti korte paro:\n\n[0, nums.length - 1] range theke emon ekti index i bechhe nao ja age bachha hoyni.\nnums[i]-ke [nums[i] - k, nums[i] + k] range-er jekono integer diye protisthapon koro.\n\nArray-er shoundorjo (beauty) holo shoman element diye gothito shobcheye lomba subsequence-er doirghyo.\nOperation-ti jotobar khushi proyog korar por array nums-er shorboccho shombhabbo shoundorjo return koro.\nKheyal koro, tumi protiti index-e operation-ti shudhu ekbar-i proyog korte parbe.\nKono array-er subsequence holo mul array theke kichhu element (na-o hote pare) muchhe, baki element-gulor krom na bodle toiri kora notun array.\n \nUdahoron 1:\n\nInput: nums = [4,6,1,2], k = 2\nOutput: 3\nByakhya: Ei udahorone amra nicher operation-gulo proyog kori:\n- Index 1 bechhe ni, etike 4 diye protisthapon kori ([4,8] range theke), nums = [4,4,1,2].\n- Index 3 bechhe ni, etike 4 diye protisthapon kori ([0,4] range theke), nums = [4,4,1,4].\nOperation-gulo proyoger por array nums-er shoundorjo holo 3 (subsequence-ti index 0, 1 ebong 3 diye gothito).\nProman kora jay je 3-i amader paowa shorboccho shombhabbo doirghyo.\n\nUdahoron 2:\n\nInput: nums = [1,1,1,1], k = 10\nOutput: 4\nByakhya: Ei udahorone amader kono operation proyog korte hoy na.\nArray nums-er shoundorjo holo 4 (puro array).\n\n \nShimaboddhota:\n\n1 <= nums.length <= 10^5\n0 <= nums[i], k <= 10^5",
+  "en_bt": "You are given a 0-indexed array nums and a non-negative integer k.\nIn one operation you can do the following:\n\nChoose an index i from the range [0, nums.length - 1] that has not been chosen before.\nReplace nums[i] with any integer in the range [nums[i] - k, nums[i] + k].\n\nThe beauty of the array is the length of the longest subsequence made of equal elements.\nReturn the maximum possible beauty of the array nums after applying the operation as many times as you like.\nNote that you can apply the operation only once on each index.\nA subsequence of an array is a new array made by deleting some elements (possibly none) from the original array without changing the order of the remaining elements.\n \nExample 1:\n\nInput: nums = [4,6,1,2], k = 2\nOutput: 3\nExplanation: In this example we apply the following operations:\n- Choose index 1, replace it with 4 (from the range [4,8]), nums = [4,4,1,2].\n- Choose index 3, replace it with 4 (from the range [0,4]), nums = [4,4,1,4].\nAfter applying the operations the beauty of the array nums is 3 (the subsequence made of indices 0, 1 and 3).\nIt can be proved that 3 is the maximum possible length we can get.\n\nExample 2:\n\nInput: nums = [1,1,1,1], k = 10\nOutput: 4\nExplanation: In this example we don't have to apply any operation.\nThe beauty of the array nums is 4 (the whole array).\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n0 <= nums[i], k <= 10^5"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard1",
+  "en": "How can I get the maximum beauty of the array by doing some operations?",
+  "keep": [],
+  "bl": "Kichhu operation kore array-er shorboccho shoundorjo kibhabe pabo?",
+  "en_bt": "How do I get the maximum beauty of an array by doing some operations?"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard2",
+  "en": "beauty means the length of the longest same number sequence I can make",
+  "keep": [],
+  "bl": "Shoundorjo mane ami je shobcheye lomba shoman-shonkhar sequence banate pari tar doirghyo",
+  "en_bt": "Beauty means the length of the longest equal-number sequence I can make"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard3",
+  "en": "I can replace any one number with anything between plus/minus k in one operation",
+  "keep": [],
+  "bl": "Ek operation-e jekono ekta shonkhake tar plus/minus k er moddhe jekono kichhu diye bodlate pari",
+  "en_bt": "In one operation I can change any one number to anything within plus/minus k of it"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard4",
+  "en": "let's say i can only pick each number in the array once for changing",
+  "keep": [],
+  "bl": "Dhoro, array-er protita shonkha ami bodlanor jonno shudhu ekbar-i bachhte parbo",
+  "en_bt": "Suppose I can choose each number of the array for changing only once"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard5",
+  "en": "starting array is labeled from 0 and there's a non-negative integer k",
+  "keep": [],
+  "bl": "Shurur array-ta 0 theke index kora, ar ekta orinatmok integer k achhe",
+  "en_bt": "The starting array is indexed from 0, and there is a non-negative integer k"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard6",
+  "en": "array length is between 1 and 100,000 ",
+  "keep": [],
+  "bl": "Array-er doirghyo 1 theke 100,000 er moddhe ",
+  "en_bt": "The length of the array is between 1 and 100,000 "
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard7",
+  "en": "numbers in the array and k can be up to 100,000",
+  "keep": [],
+  "bl": "Array-er shonkhagulo ar k shorboccho 100,000 porjonto hote pare",
+  "en_bt": "The numbers of the array and k can be at most up to 100,000"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard8",
+  "en": "a subsequence is made by picking some numbers in order without rearranging",
+  "keep": [],
+  "bl": "Subsequence banano hoy notun kore na shajiye, krom thik rekhe kichhu shonkha bechhe niye",
+  "en_bt": "A subsequence is made by picking some numbers while keeping the order, without rearranging"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard9",
+  "en": "example: with nums [4,6,1,2] and k 2, the best I can get is beauty of 3",
+  "keep": [
+   "[4,6,1,2]"
+  ],
+  "bl": "Udahoron: nums [4,6,1,2] ar k 2 hole, shobcheye bhalo ja pai sheta holo shoundorjo 3",
+  "en_bt": "Example: if nums is [4,6,1,2] and k is 2, the best I get is beauty 3"
+ },
+ {
+  "id": "sharded-livecodebench/2892#question",
+  "en": "You are given an integer array nums. We consider an array good if it is a permutation of an array base[n].\nbase[n] = [1, 2, ..., n - 1, n, n] (in other words, it is an array of length n + 1 which contains 1 to n - 1 exactly once, plus two occurrences of n). For example, base[1] = [1, 1] and base[3] = [1, 2, 3, 3].\nReturn true if the given array is good, otherwise return false.\nNote: A permutation of integers represents an arrangement of these numbers.\n \nExample 1:\n\nInput: nums = [2, 1, 3]\nOutput: false\nExplanation: Since the maximum element of the array is 3, the only candidate n for which this array could be a permutation of base[n], is n = 3. However, base[3] has four elements but array nums has three. Therefore, it can not be a permutation of base[3] = [1, 2, 3, 3]. So the answer is false.\n\nExample 2:\n\nInput: nums = [1, 3, 3, 2]\nOutput: true\nExplanation: Since the maximum element of the array is 3, the only candidate n for which this array could be a permutation of base[n], is n = 3. It can be seen that nums is a permutation of base[3] = [1, 2, 3, 3] (by swapping the second and fourth elements in nums, we reach base[3]). Therefore, the answer is true.\nExample 3:\n\nInput: nums = [1, 1]\nOutput: true\nExplanation: Since the maximum element of the array is 1, the only candidate n for which this array could be a permutation of base[n], is n = 1. It can be seen that nums is a permutation of base[1] = [1, 1]. Therefore, the answer is true.\nExample 4:\n\nInput: nums = [3, 4, 4, 1, 2, 1]\nOutput: false\nExplanation: Since the maximum element of the array is 4, the only candidate n for which this array could be a permutation of base[n], is n = 4. However, base[4] has five elements but array nums has six. Therefore, it can not be a permutation of base[4] = [1, 2, 3, 4, 4]. So the answer is false.\n\n \nConstraints:\n\n1 <= nums.length <= 100\n1 <= num[i] <= 200",
+  "keep": [
+   "1 <= num[i] <= 200",
+   "1 <= nums.length <= 100",
+   "[1, 2, ..., n - 1, n, n]",
+   "[1, 2, 3, 3]",
+   "[1, 2, 3, 4, 4]",
+   "base[1]",
+   "base[3]",
+   "base[4]",
+   "base[n]",
+   "false",
+   "nums = [1, 1]",
+   "nums = [1, 3, 3, 2]",
+   "nums = [2, 1, 3]",
+   "nums = [3, 4, 4, 1, 2, 1]",
+   "true"
+  ],
+  "bl": "Tomake ekti integer array nums dewa achhe. Amra ekti array-ke bhalo (good) boli jodi sheti array base[n]-er ekti permutation hoy.\nbase[n] = [1, 2, ..., n - 1, n, n] (orthat eti doirghyo n + 1-er ekti array, jate 1 theke n - 1 thik ekbar kore achhe, ebong n achhe duibar). Jemon, base[1] = [1, 1] ebong base[3] = [1, 2, 3, 3].\nDewa array-ti bhalo hole true, noile false return koro.\nNote: Integer-er permutation bolte ei shonkhagulor ekti shajano rup bojhay.\n \nUdahoron 1:\n\nInput: nums = [2, 1, 3]\nOutput: false\nByakhya: Array-er shorboccho element 3 howay ei array-ti base[n]-er permutation hote pare emon ekmatro shombhabbo n holo n = 3. Kintu base[3]-e charti element achhe, ar array nums-e achhe tinti. Tai eti base[3] = [1, 2, 3, 3]-er permutation hote pare na. Otoeb uttor false.\n\nUdahoron 2:\n\nInput: nums = [1, 3, 3, 2]\nOutput: true\nByakhya: Array-er shorboccho element 3 howay ei array-ti base[n]-er permutation hote pare emon ekmatro shombhabbo n holo n = 3. Dekha jay nums holo base[3] = [1, 2, 3, 3]-er permutation (nums-er ditiyo o choturtho element odolbodol korle amra base[3] pai). Otoeb uttor true.\nUdahoron 3:\n\nInput: nums = [1, 1]\nOutput: true\nByakhya: Array-er shorboccho element 1 howay ei array-ti base[n]-er permutation hote pare emon ekmatro shombhabbo n holo n = 1. Dekha jay nums holo base[1] = [1, 1]-er permutation. Otoeb uttor true.\nUdahoron 4:\n\nInput: nums = [3, 4, 4, 1, 2, 1]\nOutput: false\nByakhya: Array-er shorboccho element 4 howay ei array-ti base[n]-er permutation hote pare emon ekmatro shombhabbo n holo n = 4. Kintu base[4]-e panchti element achhe, ar array nums-e achhe chhoyti. Tai eti base[4] = [1, 2, 3, 4, 4]-er permutation hote pare na. Otoeb uttor false.\n\n \nShimaboddhota:\n\n1 <= nums.length <= 100\n1 <= num[i] <= 200",
+  "en_bt": "You are given an integer array nums. We call an array good if the array is a permutation of an array base[n].\nbase[n] = [1, 2, ..., n - 1, n, n] (that is, it is an array of length n + 1 that contains 1 to n - 1 exactly once each, and n twice). For example, base[1] = [1, 1] and base[3] = [1, 2, 3, 3].\nReturn true if the given array is good, otherwise false.\nNote: A permutation of integers means an arrangement of these numbers.\n \nExample 1:\n\nInput: nums = [2, 1, 3]\nOutput: false\nExplanation: Since the maximum element of the array is 3, the only possible n for which this array could be a permutation of base[n] is n = 3. But base[3] has four elements, and the array nums has three. So it cannot be a permutation of base[3] = [1, 2, 3, 3]. Therefore the answer is false.\n\nExample 2:\n\nInput: nums = [1, 3, 3, 2]\nOutput: true\nExplanation: Since the maximum element of the array is 3, the only possible n for which this array could be a permutation of base[n] is n = 3. It can be seen that nums is a permutation of base[3] = [1, 2, 3, 3] (swapping the second and fourth elements of nums gives base[3]). Therefore the answer is true.\nExample 3:\n\nInput: nums = [1, 1]\nOutput: true\nExplanation: Since the maximum element of the array is 1, the only possible n for which this array could be a permutation of base[n] is n = 1. It can be seen that nums is a permutation of base[1] = [1, 1]. Therefore the answer is true.\nExample 4:\n\nInput: nums = [3, 4, 4, 1, 2, 1]\nOutput: false\nExplanation: Since the maximum element of the array is 4, the only possible n for which this array could be a permutation of base[n] is n = 4. But base[4] has five elements, and the array nums has six. So it cannot be a permutation of base[4] = [1, 2, 3, 4, 4]. Therefore the answer is false.\n\n \nConstraints:\n\n1 <= nums.length <= 100\n1 <= num[i] <= 200"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard1",
+  "en": "check if my array is \"good\"",
+  "keep": [
+   "\"good\""
+  ],
+  "bl": "Amar array-ta \"good\" ki na check koro",
+  "en_bt": "Check whether my array is \"good\" or not"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard2",
+  "en": "an array is called good if it's a permutation of base[n]",
+  "keep": [
+   "base[n]"
+  ],
+  "bl": "Ekta array-ke good bola hoy jodi sheta base[n] er permutation hoy",
+  "en_bt": "An array is called good if it is a permutation of base[n]"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard3",
+  "en": "base[n] looks like [1, 2, ..., n-1, n, n], meaning 1 to n-1 once, and n twice",
+  "keep": [
+   "[1, 2, ..., n-1, n, n]",
+   "base[n]"
+  ],
+  "bl": "base[n] dekhte [1, 2, ..., n-1, n, n] er moto, mane 1 theke n-1 ekbar kore, ar n duibar",
+  "en_bt": "base[n] looks like [1, 2, ..., n-1, n, n], meaning 1 to n-1 once each, and n twice"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard4",
+  "en": "the input is an integer array nums",
+  "keep": [],
+  "bl": "Input holo ekta integer array nums",
+  "en_bt": "The input is an integer array nums"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard5",
+  "en": "example: [1, 3, 3, 2] is a good array",
+  "keep": [
+   "[1, 3, 3, 2]"
+  ],
+  "bl": "Udahoron: [1, 3, 3, 2] ekta good array",
+  "en_bt": "Example: [1, 3, 3, 2] is a good array"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard6",
+  "en": "array length is between 1 and 100",
+  "keep": [],
+  "bl": "Array-er doirghyo 1 theke 100 er moddhe",
+  "en_bt": "The length of the array is between 1 and 100"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard7",
+  "en": "each element in the array is between 1 and 200",
+  "keep": [],
+  "bl": "Array-er protita element 1 theke 200 er moddhe",
+  "en_bt": "Each element of the array is between 1 and 200"
+ },
+ {
+  "id": "sharded-livecodebench/2893#question",
+  "en": "You are given a 0-indexed integer array nums and a positive integer x.\nYou are initially at position 0 in the array and you can visit other positions according to the following rules:\n\nIf you are currently in position i, then you can move to any position j such that i < j.\nFor each position i that you visit, you get a score of nums[i].\nIf you move from a position i to a position j and the parities of nums[i] and nums[j] differ, then you lose a score of x.\n\nReturn the maximum total score you can get.\nNote that initially you have nums[0] points.\n \nExample 1:\n\nInput: nums = [2,3,6,1,9,2], x = 5\nOutput: 13\nExplanation: We can visit the following positions in the array: 0 -> 2 -> 3 -> 4.\nThe corresponding values are 2, 6, 1 and 9. Since the integers 6 and 1 have different parities, the move 2 -> 3 will make you lose a score of x = 5.\nThe total score will be: 2 + 6 + 1 + 9 - 5 = 13.\n\nExample 2:\n\nInput: nums = [2,4,6,8], x = 3\nOutput: 20\nExplanation: All the integers in the array have the same parities, so we can visit all of them without losing any score.\nThe total score is: 2 + 4 + 6 + 8 = 20.\n\n \nConstraints:\n\n2 <= nums.length <= 10^5\n1 <= nums[i], x <= 10^6",
+  "keep": [
+   "1 <= nums[i], x <= 10^6",
+   "13",
+   "2 <= nums.length <= 10^5",
+   "20",
+   "nums = [2,3,6,1,9,2], x = 5",
+   "nums = [2,4,6,8], x = 3",
+   "nums[0]",
+   "nums[j]"
+  ],
+  "bl": "Tomake ekti 0-indexed integer array nums ebong ekti dhonatmok integer x dewa achhe.\nTumi shurute array-er position 0-te achho ebong nicher niyom onujayi onno position-e jete paro:\n\nTumi ekhon position i-te thakle, i < j emon jekono position j-te jete paro.\nTumi je position i-te jao, shekhan theke nums[i] score pao.\nTumi position i theke position j-te gele, jodi nums[i] ebong nums[j]-er jor-bijor (parity) alada hoy, tahole tumi x score harao.\n\nTumi shorboccho joto mot score pete paro sheta return koro.\nKheyal koro, shurutei tomar nums[0] point achhe.\n \nUdahoron 1:\n\nInput: nums = [2,3,6,1,9,2], x = 5\nOutput: 13\nByakhya: Amra array-er nicher position-gulote jete pari: 0 -> 2 -> 3 -> 4.\nShongslishto man-gulo holo 2, 6, 1 ebong 9. Integer 6 o 1-er parity alada howay 2 -> 3 chal-tite tumi x = 5 score harabe.\nMot score hobe: 2 + 6 + 1 + 9 - 5 = 13.\n\nUdahoron 2:\n\nInput: nums = [2,4,6,8], x = 3\nOutput: 20\nByakhya: Array-er shob integer-er parity eki, tai amra kono score na hariye shobgulote jete pari.\nMot score holo: 2 + 4 + 6 + 8 = 20.\n\n \nShimaboddhota:\n\n2 <= nums.length <= 10^5\n1 <= nums[i], x <= 10^6",
+  "en_bt": "You are given a 0-indexed integer array nums and a positive integer x.\nYou are initially at position 0 of the array and you can move to other positions according to the following rules:\n\nIf you are currently at position i, you can move to any position j such that i < j.\nFor the position i that you move to, you get nums[i] score from there.\nIf you move from position i to position j, and the parity (even-odd) of nums[i] and nums[j] is different, then you lose x score.\n\nReturn the maximum total score you can get.\nNote that you have nums[0] points at the very start.\n \nExample 1:\n\nInput: nums = [2,3,6,1,9,2], x = 5\nOutput: 13\nExplanation: We can move to the following positions of the array: 0 -> 2 -> 3 -> 4.\nThe corresponding values are 2, 6, 1 and 9. Since the parity of the integers 6 and 1 is different, you will lose x = 5 score on the move 2 -> 3.\nThe total score will be: 2 + 6 + 1 + 9 - 5 = 13.\n\nExample 2:\n\nInput: nums = [2,4,6,8], x = 3\nOutput: 20\nExplanation: All integers of the array have the same parity, so we can move to all of them without losing any score.\nThe total score is: 2 + 4 + 6 + 8 = 20.\n\n \nConstraints:\n\n2 <= nums.length <= 10^5\n1 <= nums[i], x <= 10^6"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard1",
+  "en": "what's the max score I can get by moving through the array?",
+  "keep": [],
+  "bl": "Array-er moddho diye egiye giye shorboccho koto score pete pari?",
+  "en_bt": "What is the maximum score I can get by moving forward through the array?"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard2",
+  "en": "start at index 0 and go anywhere to your right; get points from each the value at that index ",
+  "keep": [],
+  "bl": "Index 0 theke shuru kore dandiker jekono jaygay jete paro; protita index-er man theke point pabe ",
+  "en_bt": "Starting from index 0 you can go anywhere to the right; you will get points from the value of each index "
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard3",
+  "en": "you lose x points if your next visited value differ in even/odd parity from where you were",
+  "keep": [],
+  "bl": "Tomar porer je mane jabe shetar jor-bijor agertar theke alada hole x point harabe",
+  "en_bt": "If the parity of the next value you go to differs from the previous one, you lose x points"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard4",
+  "en": "I got an array of numbers and a positive integer x for subtracting points",
+  "keep": [],
+  "bl": "Amar kachhe ekta shonkhar array achhe ar point katar jonno ekta dhonatmok integer x",
+  "en_bt": "I have an array of numbers and a positive integer x for deducting points"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard5",
+  "en": "your score starts with the value at nums[0]",
+  "keep": [
+   "nums[0]"
+  ],
+  "bl": "Tomar score shuru hoy nums[0] er man diye",
+  "en_bt": "Your score starts with the value of nums[0]"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard6",
+  "en": "for example, with nums = [2,3,6,1,9,2] and x = 5, max score is 13",
+  "keep": [
+   "[2,3,6,1,9,2]"
+  ],
+  "bl": "Jemon, nums = [2,3,6,1,9,2] ar x = 5 hole, shorboccho score 13",
+  "en_bt": "For example, if nums = [2,3,6,1,9,2] and x = 5, the maximum score is 13"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard7",
+  "en": "array length ranges from 2 to 100,000",
+  "keep": [],
+  "bl": "Array-er doirghyo 2 theke 100,000 porjonto hoy",
+  "en_bt": "The length of the array is from 2 up to 100,000"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard8",
+  "en": "values in nums and value of x can be up to a million",
+  "keep": [],
+  "bl": "nums er man-gulo ar x er man ek million porjonto hote pare",
+  "en_bt": "The values of nums and the value of x can be up to one million"
+ },
+ {
+  "id": "sharded-livecodebench/2916#question",
+  "en": "You are given an array nums of length n and an integer m. You need to determine if it is possible to split the array into n non-empty arrays by performing a series of steps.\nIn each step, you can select an existing array (which may be the result of previous steps) with a length of at least two and split it into two subarrays, if, for each resulting subarray, at least one of the following holds:\n\nThe length of the subarray is one, or\nThe sum of elements of the subarray is greater than or equal to m.\n\nReturn true if you can split the given array into n arrays, otherwise return false.\nNote: A subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [2, 2, 1], m = 4\nOutput: true\nExplanation: We can split the array into [2, 2] and [1] in the first step. Then, in the second step, we can split [2, 2] into [2] and [2]. As a result, the answer is true.\nExample 2:\n\nInput: nums = [2, 1, 3], m = 5 \nOutput: false\nExplanation: We can try splitting the array in two different ways: the first way is to have [2, 1] and [3], and the second way is to have [2] and [1, 3]. However, both of these ways are not valid. So, the answer is false.\nExample 3:\n\nInput: nums = [2, 3, 3, 2, 3], m = 6\nOutput: true\nExplanation: We can split the array into [2, 3, 3, 2] and [3] in the first step. Then, in the second step, we can split [2, 3, 3, 2] into [2, 3, 3] and [2]. Then, in the third step, we can split [2, 3, 3] into [2] and [3, 3]. And in the last step we can split [3, 3] into [3] and [3]. As a result, the answer is true.\n\n \nConstraints:\n\n1 <= n == nums.length <= 100\n1 <= nums[i] <= 100\n1 <= m <= 200",
+  "keep": [
+   "1 <= m <= 200",
+   "1 <= n == nums.length <= 100",
+   "1 <= nums[i] <= 100",
+   "[1, 3]",
+   "[1]",
+   "[2, 1]",
+   "[2, 2]",
+   "[2, 3, 3, 2]",
+   "[2, 3, 3]",
+   "[2]",
+   "[3, 3]",
+   "[3]",
+   "false",
+   "nums = [2, 1, 3], m = 5",
+   "nums = [2, 2, 1], m = 4",
+   "nums = [2, 3, 3, 2, 3], m = 6",
+   "true"
+  ],
+  "bl": "Tomake doirghyo n-er ekti array nums ebong ekti integer m dewa achhe. Koyekti dhap chaliye array-tike n-ti khali noy emon array-te bhag kora shombhob ki na tomake ta nirnoy korte hobe.\nProtiti dhape tumi kompokkhe dui doirghyer ekti bidyoman array (jeta ager kono dhaper fol-o hote pare) bechhe niye shetike duti subarray-te bhag korte paro, jodi fole paowa protiti subarray-r jonno nicher ontoto ekti shotyo hoy:\n\nSubarray-r doirghyo ek, othoba\nSubarray-r element-gulor jogfol m-er cheye boro ba shoman.\n\nDewa array-tike n-ti array-te bhag kora gele true, noile false return koro.\nNote: Subarray holo array-er bhetorer element-gulor ekti dharabahik khali noy onukrom.\n \nUdahoron 1:\n\nInput: nums = [2, 2, 1], m = 4\nOutput: true\nByakhya: Prothom dhape amra array-tike [2, 2] ebong [1]-e bhag korte pari. Tarpor ditiyo dhape [2, 2]-ke [2] ebong [2]-e bhag korte pari. Fole uttor true.\nUdahoron 2:\n\nInput: nums = [2, 1, 3], m = 5 \nOutput: false\nByakhya: Amra array-tike dubhabe bhag korar cheshta korte pari: prothom upaye [2, 1] ebong [3] pai, ar ditiyo upaye [2] ebong [1, 3] pai. Kintu ei duti upayer konotii boidho noy. Otoeb uttor false.\nUdahoron 3:\n\nInput: nums = [2, 3, 3, 2, 3], m = 6\nOutput: true\nByakhya: Prothom dhape amra array-tike [2, 3, 3, 2] ebong [3]-e bhag korte pari. Tarpor ditiyo dhape [2, 3, 3, 2]-ke [2, 3, 3] ebong [2]-e bhag korte pari. Tarpor tritiyo dhape [2, 3, 3]-ke [2] ebong [3, 3]-e bhag korte pari. Ar shesh dhape [3, 3]-ke [3] ebong [3]-e bhag korte pari. Fole uttor true.\n\n \nShimaboddhota:\n\n1 <= n == nums.length <= 100\n1 <= nums[i] <= 100\n1 <= m <= 200",
+  "en_bt": "You are given an array nums of length n and an integer m. You have to determine whether it is possible to split the array into n non-empty arrays by performing some steps.\nIn each step you can choose an existing array of length at least two (which may be the result of an earlier step) and split it into two subarrays, if for each resulting subarray at least one of the following is true:\n\nThe length of the subarray is one, or\nThe sum of the elements of the subarray is greater than or equal to m.\n\nReturn true if the given array can be split into n arrays, otherwise false.\nNote: A subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [2, 2, 1], m = 4\nOutput: true\nExplanation: In the first step we can split the array into [2, 2] and [1]. Then in the second step we can split [2, 2] into [2] and [2]. So the answer is true.\nExample 2:\n\nInput: nums = [2, 1, 3], m = 5 \nOutput: false\nExplanation: We can try to split the array in two ways: the first way gives [2, 1] and [3], and the second way gives [2] and [1, 3]. But neither of these two ways is valid. Therefore the answer is false.\nExample 3:\n\nInput: nums = [2, 3, 3, 2, 3], m = 6\nOutput: true\nExplanation: In the first step we can split the array into [2, 3, 3, 2] and [3]. Then in the second step we can split [2, 3, 3, 2] into [2, 3, 3] and [2]. Then in the third step we can split [2, 3, 3] into [2] and [3, 3]. And in the last step we can split [3, 3] into [3] and [3]. So the answer is true.\n\n \nConstraints:\n\n1 <= n == nums.length <= 100\n1 <= nums[i] <= 100\n1 <= m <= 200"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard1",
+  "en": "can I split the array into n arrays?",
+  "keep": [],
+  "bl": "Ami ki array-take n-ta array-te bhag korte parbo?",
+  "en_bt": "Will I be able to split the array into n arrays?"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard2",
+  "en": "I can split an array into two as long as it has at least two elements",
+  "keep": [],
+  "bl": "Ekta array-te ontoto duto element thakle ami shetake dui bhag korte pari",
+  "en_bt": "If an array has at least two elements, I can split it in two"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard3",
+  "en": "each new part from a split needs to be either one element long or have a sum at least m",
+  "keep": [],
+  "bl": "Bhag korar por protita notun ongsher hoy ek element lomba hote hobe, noyto jogfol ontoto m hote hobe",
+  "en_bt": "After splitting, each new part must either be one element long, or its sum must be at least m"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard4",
+  "en": "I've got an array named nums of length n and a number m to work with",
+  "keep": [],
+  "bl": "Amar kachhe n doirghyer nums namer ekta array ar kaj korar jonno ekta shonkha m achhe",
+  "en_bt": "I have an array named nums of length n and a number m to work with"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard5",
+  "en": "you need to continue splitting following the rule and see if you can end up with n arrays",
+  "keep": [],
+  "bl": "Niyom mene bhag korte thakte hobe ar dekhte hobe sheshe n-ta array paowa jay ki na",
+  "en_bt": "You have to keep splitting following the rules and see whether you get n arrays at the end"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard6",
+  "en": "the array's length n is between 1 and 100",
+  "keep": [],
+  "bl": "Array-er doirghyo n 1 theke 100 er moddhe",
+  "en_bt": "The length n of the array is between 1 and 100"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard7",
+  "en": "every element in nums is between 1 and 100",
+  "keep": [],
+  "bl": "nums er protita element 1 theke 100 er moddhe",
+  "en_bt": "Each element of nums is between 1 and 100"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard8",
+  "en": "the number m is between 1 and 200",
+  "keep": [],
+  "bl": "Shonkha m 1 theke 200 er moddhe",
+  "en_bt": "The number m is between 1 and 200"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard9",
+  "en": "for example, splitting [2, 2, 1] with m as 4 is possible",
+  "keep": [
+   "[2, 2, 1]"
+  ],
+  "bl": "Jemon, m 4 hole [2, 2, 1] ke bhag kora shombhob",
+  "en_bt": "For example, if m is 4 it is possible to split [2, 2, 1]"
+ },
+ {
+  "id": "sharded-livecodebench/2917#question",
+  "en": "Given a 0-indexed integer array nums of length n and an integer target, return the number of pairs (i, j) where 0 <= i < j < n and nums[i] + nums[j] < target.\n \nExample 1:\n\nInput: nums = [-1,1,2,3,1], target = 2\nOutput: 3\nExplanation: There are 3 pairs of indices that satisfy the conditions in the statement:\n- (0, 1) since 0 < 1 and nums[0] + nums[1] = 0 < target\n- (0, 2) since 0 < 2 and nums[0] + nums[2] = 1 < target \n- (0, 4) since 0 < 4 and nums[0] + nums[4] = 0 < target\nNote that (0, 3) is not counted since nums[0] + nums[3] is not strictly less than the target.\n\nExample 2:\n\nInput: nums = [-6,2,5,-2,-7,-1,3], target = -2\nOutput: 10\nExplanation: There are 10 pairs of indices that satisfy the conditions in the statement:\n- (0, 1) since 0 < 1 and nums[0] + nums[1] = -4 < target\n- (0, 3) since 0 < 3 and nums[0] + nums[3] = -8 < target\n- (0, 4) since 0 < 4 and nums[0] + nums[4] = -13 < target\n- (0, 5) since 0 < 5 and nums[0] + nums[5] = -7 < target\n- (0, 6) since 0 < 6 and nums[0] + nums[6] = -3 < target\n- (1, 4) since 1 < 4 and nums[1] + nums[4] = -5 < target\n- (3, 4) since 3 < 4 and nums[3] + nums[4] = -9 < target\n- (3, 5) since 3 < 5 and nums[3] + nums[5] = -3 < target\n- (4, 5) since 4 < 5 and nums[4] + nums[5] = -8 < target\n- (4, 6) since 4 < 6 and nums[4] + nums[6] = -4 < target\n\n \nConstraints:\n\n1 <= nums.length == n <= 50\n-50 <= nums[i], target <= 50",
+  "keep": [
+   "-50 <= nums[i], target <= 50",
+   "1 <= nums.length == n <= 50",
+   "10",
+   "nums = [-1,1,2,3,1], target = 2",
+   "nums = [-6,2,5,-2,-7,-1,3], target = -2",
+   "nums[0]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[4]",
+   "nums[5]",
+   "nums[6]",
+   "nums[j]"
+  ],
+  "bl": "Doirghyo n-er ekti 0-indexed integer array nums ebong ekti integer target dewa achhe. Emon jora (i, j)-er shonkha return koro jekhane 0 <= i < j < n ebong nums[i] + nums[j] < target.\n \nUdahoron 1:\n\nInput: nums = [-1,1,2,3,1], target = 2\nOutput: 3\nByakhya: Bibritir shorto puron kore emon 3ti index jora achhe:\n- (0, 1) karon 0 < 1 ebong nums[0] + nums[1] = 0 < target\n- (0, 2) karon 0 < 2 ebong nums[0] + nums[2] = 1 < target \n- (0, 4) karon 0 < 4 ebong nums[0] + nums[4] = 0 < target\nKheyal koro, (0, 3) gona hoyni, karon nums[0] + nums[3] target-er cheye kothorbhabe chhoto noy.\n\nUdahoron 2:\n\nInput: nums = [-6,2,5,-2,-7,-1,3], target = -2\nOutput: 10\nByakhya: Bibritir shorto puron kore emon 10ti index jora achhe:\n- (0, 1) karon 0 < 1 ebong nums[0] + nums[1] = -4 < target\n- (0, 3) karon 0 < 3 ebong nums[0] + nums[3] = -8 < target\n- (0, 4) karon 0 < 4 ebong nums[0] + nums[4] = -13 < target\n- (0, 5) karon 0 < 5 ebong nums[0] + nums[5] = -7 < target\n- (0, 6) karon 0 < 6 ebong nums[0] + nums[6] = -3 < target\n- (1, 4) karon 1 < 4 ebong nums[1] + nums[4] = -5 < target\n- (3, 4) karon 3 < 4 ebong nums[3] + nums[4] = -9 < target\n- (3, 5) karon 3 < 5 ebong nums[3] + nums[5] = -3 < target\n- (4, 5) karon 4 < 5 ebong nums[4] + nums[5] = -8 < target\n- (4, 6) karon 4 < 6 ebong nums[4] + nums[6] = -4 < target\n\n \nShimaboddhota:\n\n1 <= nums.length == n <= 50\n-50 <= nums[i], target <= 50",
+  "en_bt": "A 0-indexed integer array nums of length n and an integer target are given. Return the number of pairs (i, j) where 0 <= i < j < n and nums[i] + nums[j] < target.\n \nExample 1:\n\nInput: nums = [-1,1,2,3,1], target = 2\nOutput: 3\nExplanation: There are 3 index pairs that satisfy the condition of the statement:\n- (0, 1) because 0 < 1 and nums[0] + nums[1] = 0 < target\n- (0, 2) because 0 < 2 and nums[0] + nums[2] = 1 < target \n- (0, 4) because 0 < 4 and nums[0] + nums[4] = 0 < target\nNote that (0, 3) is not counted, because nums[0] + nums[3] is not strictly less than target.\n\nExample 2:\n\nInput: nums = [-6,2,5,-2,-7,-1,3], target = -2\nOutput: 10\nExplanation: There are 10 index pairs that satisfy the condition of the statement:\n- (0, 1) because 0 < 1 and nums[0] + nums[1] = -4 < target\n- (0, 3) because 0 < 3 and nums[0] + nums[3] = -8 < target\n- (0, 4) because 0 < 4 and nums[0] + nums[4] = -13 < target\n- (0, 5) because 0 < 5 and nums[0] + nums[5] = -7 < target\n- (0, 6) because 0 < 6 and nums[0] + nums[6] = -3 < target\n- (1, 4) because 1 < 4 and nums[1] + nums[4] = -5 < target\n- (3, 4) because 3 < 4 and nums[3] + nums[4] = -9 < target\n- (3, 5) because 3 < 5 and nums[3] + nums[5] = -3 < target\n- (4, 5) because 4 < 5 and nums[4] + nums[5] = -8 < target\n- (4, 6) because 4 < 6 and nums[4] + nums[6] = -4 < target\n\n \nConstraints:\n\n1 <= nums.length == n <= 50\n-50 <= nums[i], target <= 50"
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard1",
+  "en": "how many pairs have a sum less than the target?",
+  "keep": [],
+  "bl": "Koyta jorar jogfol target er cheye chhoto?",
+  "en_bt": "How many pairs have a sum smaller than target?"
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard2",
+  "en": "I've got a zero-indexed array and a target number to work with",
+  "keep": [],
+  "bl": "Amar kachhe ekta zero-indexed array ar ekta target shonkha achhe",
+  "en_bt": "I have a zero-indexed array and a target number"
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard3",
+  "en": "the array can be from 1 to 50 elements long",
+  "keep": [],
+  "bl": "Array-ta 1 theke 50 element lomba hote pare",
+  "en_bt": "The array can be from 1 to 50 elements long"
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard4",
+  "en": "the numbers in the array and the target can be between -50 and 50",
+  "keep": [],
+  "bl": "Array-er shonkhagulo ar target -50 theke 50 er moddhe hote pare",
+  "en_bt": "The numbers of the array and target can be between -50 and 50"
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard5",
+  "en": "example: with nums [-1, 1, 2, 3, 1] and target 2, the result is 3",
+  "keep": [
+   "[-1, 1, 2, 3, 1]"
+  ],
+  "bl": "Udahoron: nums [-1, 1, 2, 3, 1] ar target 2 hole, folafol 3",
+  "en_bt": "Example: if nums is [-1, 1, 2, 3, 1] and target is 2, the result is 3"
+ },
+ {
+  "id": "sharded-livecodebench/2920#question",
+  "en": "You are given a 0-indexed array nums containing n integers.\nAt each second, you perform the following operation on the array:\n\nFor every index i in the range [0, n - 1], replace nums[i] with either nums[i], nums[(i - 1 + n) % n], or nums[(i + 1) % n].\n\nNote that all the elements get replaced simultaneously.\nReturn the minimum number of seconds needed to make all elements in the array nums equal.\n \nExample 1:\n\nInput: nums = [1,2,1,2]\nOutput: 1\nExplanation: We can equalize the array in 1 second in the following way:\n- At 1^st second, replace values at each index with [nums[3],nums[1],nums[3],nums[3]]. After replacement, nums = [2,2,2,2].\nIt can be proven that 1 second is the minimum amount of seconds needed for equalizing the array.\n\nExample 2:\n\nInput: nums = [2,1,3,3,2]\nOutput: 2\nExplanation: We can equalize the array in 2 seconds in the following way:\n- At 1^st second, replace values at each index with [nums[0],nums[2],nums[2],nums[2],nums[3]]. After replacement, nums = [2,3,3,3,3].\n- At 2^nd second, replace values at each index with [nums[1],nums[1],nums[2],nums[3],nums[4]]. After replacement, nums = [3,3,3,3,3].\nIt can be proven that 2 seconds is the minimum amount of seconds needed for equalizing the array.\n\nExample 3:\n\nInput: nums = [5,5,5,5]\nOutput: 0\nExplanation: We don't need to perform any operations as all elements in the initial array are the same.\n\n \nConstraints:\n\n1 <= n == nums.length <= 10^5\n1 <= nums[i] <= 10^9",
+  "keep": [
+   "1 <= n == nums.length <= 10^5",
+   "1 <= nums[i] <= 10^9",
+   "[(i + 1) % n]",
+   "[(i - 1 + n) % n]",
+   "[0, n - 1]",
+   "[2,2,2,2]",
+   "[2,3,3,3,3]",
+   "[3,3,3,3,3]",
+   "nums = [1,2,1,2]",
+   "nums = [2,1,3,3,2]",
+   "nums = [5,5,5,5]",
+   "nums[0]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[4]"
+  ],
+  "bl": "Tomake n-ti integer shombolito ekti 0-indexed array nums dewa achhe.\nProti second-e tumi array-tir opor nicher operation chalao:\n\n[0, n - 1] range-er protiti index i-er jonno nums[i]-ke protisthapon koro nums[i], nums[(i - 1 + n) % n] othoba nums[(i + 1) % n]-er jekono ekti diye.\n\nKheyal koro, shob element eki shomoye protisthapito hoy.\nArray nums-er shob element shoman korte shorbonimno koto second lagbe ta return koro.\n \nUdahoron 1:\n\nInput: nums = [1,2,1,2]\nOutput: 1\nByakhya: Amra 1 second-e array-tike ebhabe shoman korte pari:\n- 1^st second-e protiti index-er man [nums[3],nums[1],nums[3],nums[3]] diye protisthapon kori. Protisthaponer por nums = [2,2,2,2].\nProman kora jay je array-tike shoman korte shorbonimno 1 second lage.\n\nUdahoron 2:\n\nInput: nums = [2,1,3,3,2]\nOutput: 2\nByakhya: Amra 2 second-e array-tike ebhabe shoman korte pari:\n- 1^st second-e protiti index-er man [nums[0],nums[2],nums[2],nums[2],nums[3]] diye protisthapon kori. Protisthaponer por nums = [2,3,3,3,3].\n- 2^nd second-e protiti index-er man [nums[1],nums[1],nums[2],nums[3],nums[4]] diye protisthapon kori. Protisthaponer por nums = [3,3,3,3,3].\nProman kora jay je array-tike shoman korte shorbonimno 2 second lage.\n\nUdahoron 3:\n\nInput: nums = [5,5,5,5]\nOutput: 0\nByakhya: Prathomik array-r shob element eki, tai amader kono operation chalate hoy na.\n\n \nShimaboddhota:\n\n1 <= n == nums.length <= 10^5\n1 <= nums[i] <= 10^9",
+  "en_bt": "You are given a 0-indexed array nums containing n integers.\nEvery second you perform the following operation on the array:\n\nFor each index i in the range [0, n - 1], replace nums[i] with any one of nums[i], nums[(i - 1 + n) % n] or nums[(i + 1) % n].\n\nNote that all elements are replaced at the same time.\nReturn the minimum number of seconds needed to make all elements of the array nums equal.\n \nExample 1:\n\nInput: nums = [1,2,1,2]\nOutput: 1\nExplanation: We can make the array equal in 1 second as follows:\n- In the 1^st second, replace the values of each index with [nums[3],nums[1],nums[3],nums[3]]. After the replacement nums = [2,2,2,2].\nIt can be proved that at least 1 second is needed to make the array equal.\n\nExample 2:\n\nInput: nums = [2,1,3,3,2]\nOutput: 2\nExplanation: We can make the array equal in 2 seconds as follows:\n- In the 1^st second, replace the values of each index with [nums[0],nums[2],nums[2],nums[2],nums[3]]. After the replacement nums = [2,3,3,3,3].\n- In the 2^nd second, replace the values of each index with [nums[1],nums[1],nums[2],nums[3],nums[4]]. After the replacement nums = [3,3,3,3,3].\nIt can be proved that at least 2 seconds are needed to make the array equal.\n\nExample 3:\n\nInput: nums = [5,5,5,5]\nOutput: 0\nExplanation: All elements of the initial array are equal, so we don't have to perform any operation.\n\n \nConstraints:\n\n1 <= n == nums.length <= 10^5\n1 <= nums[i] <= 10^9"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard1",
+  "en": "how fast can all array items be the same?",
+  "keep": [],
+  "bl": "Array-er shob item koto druto eki kora jay?",
+  "en_bt": "How fast can all items of the array be made the same?"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard2",
+  "en": "each second, I can swap each number to itself, the one before it, or the one after it in the array",
+  "keep": [],
+  "bl": "Proti second-e ami array-er protita shonkhake tar nijer, tar agertar ba tar porertar man diye bodle nite pari",
+  "en_bt": "Every second I can change each number of the array to its own, its previous one's or its next one's value"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard3",
+  "en": "swapping happens at the same time, not one by one",
+  "keep": [],
+  "bl": "Odolbodolgulo eki shomoye hoy, ekta ekta kore na",
+  "en_bt": "The changes happen at the same time, not one by one"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard4",
+  "en": "working with a 0-indexed integer array",
+  "keep": [],
+  "bl": "Ekta 0-indexed integer array niye kaj korchhi",
+  "en_bt": "I am working with a 0-indexed integer array"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard5",
+  "en": "array size is up to 100k and numbers go up to a billion",
+  "keep": [],
+  "bl": "Array-er size 100k porjonto ar shonkhagulo ek billion porjonto hoy",
+  "en_bt": "The size of the array is up to 100k and the numbers are up to one billion"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard6",
+  "en": "for example, [1,2,1,2] can be all equal in 1 second",
+  "keep": [
+   "[1,2,1,2]"
+  ],
+  "bl": "Jemon, [1,2,1,2] 1 second-e shob shoman hoye jete pare",
+  "en_bt": "For example, [1,2,1,2] can all become equal in 1 second"
+ },
+ {
+  "id": "sharded-livecodebench/2954#question",
+  "en": "You are given an integer array nums and two positive integers m and k.\nReturn the maximum sum out of all almost unique subarrays of length k of nums. If no such subarray exists, return 0.\nA subarray of nums is almost unique if it contains at least m distinct elements.\nA subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [2,6,7,3,1,7], m = 3, k = 4\nOutput: 18\nExplanation: There are 3 almost unique subarrays of size k = 4. These subarrays are [2, 6, 7, 3], [6, 7, 3, 1], and [7, 3, 1, 7]. Among these subarrays, the one with the maximum sum is [2, 6, 7, 3] which has a sum of 18.\n\nExample 2:\n\nInput: nums = [5,9,9,2,4,5,4], m = 1, k = 3\nOutput: 23\nExplanation: There are 5 almost unique subarrays of size k. These subarrays are [5, 9, 9], [9, 9, 2], [9, 2, 4], [2, 4, 5], and [4, 5, 4]. Among these subarrays, the one with the maximum sum is [5, 9, 9] which has a sum of 23.\n\nExample 3:\n\nInput: nums = [1,2,1,2,1,2,1], m = 3, k = 3\nOutput: 0\nExplanation: There are no subarrays of size k = 3 that contain at least m = 3 distinct elements in the given array [1,2,1,2,1,2,1]. Therefore, no almost unique subarrays exist, and the maximum sum is 0.\n\n \nConstraints:\n\n1 <= nums.length <= 2 * 10^4\n1 <= m <= k <= nums.length\n1 <= nums[i] <= 10^9",
+  "keep": [
+   "1 <= m <= k <= nums.length",
+   "1 <= nums.length <= 2 * 10^4",
+   "1 <= nums[i] <= 10^9",
+   "18",
+   "23",
+   "[2, 4, 5]",
+   "[2, 6, 7, 3]",
+   "[4, 5, 4]",
+   "[5, 9, 9]",
+   "[6, 7, 3, 1]",
+   "[7, 3, 1, 7]",
+   "[9, 2, 4]",
+   "[9, 9, 2]",
+   "nums = [1,2,1,2,1,2,1], m = 3, k = 3",
+   "nums = [2,6,7,3,1,7], m = 3, k = 4",
+   "nums = [5,9,9,2,4,5,4], m = 1, k = 3"
+  ],
+  "bl": "Tomake ekti integer array nums ebong duti dhonatmok integer m o k dewa achhe.\nnums-er doirghyo k-er shobgulo pray-ononno (almost unique) subarray-r moddhe shorboccho jogfol return koro. Emon kono subarray na thakle 0 return koro.\nnums-er ekti subarray pray-ononno hobe jodi tate ontoto m-ti alada element thake.\nSubarray holo array-er bhetorer element-gulor ekti dharabahik khali noy onukrom.\n \nUdahoron 1:\n\nInput: nums = [2,6,7,3,1,7], m = 3, k = 4\nOutput: 18\nByakhya: k = 4 size-er 3ti pray-ononno subarray achhe. Shegulo holo [2, 6, 7, 3], [6, 7, 3, 1] ebong [7, 3, 1, 7]. Ei subarray-gulor moddhe shorboccho jogfol paowa jay [2, 6, 7, 3]-te, jar jogfol 18.\n\nUdahoron 2:\n\nInput: nums = [5,9,9,2,4,5,4], m = 1, k = 3\nOutput: 23\nByakhya: Size k-er 5ti pray-ononno subarray achhe. Shegulo holo [5, 9, 9], [9, 9, 2], [9, 2, 4], [2, 4, 5] ebong [4, 5, 4]. Ei subarray-gulor moddhe shorboccho jogfol paowa jay [5, 9, 9]-e, jar jogfol 23.\n\nUdahoron 3:\n\nInput: nums = [1,2,1,2,1,2,1], m = 3, k = 3\nOutput: 0\nByakhya: Dewa array [1,2,1,2,1,2,1]-e size k = 3-er emon kono subarray nei jate ontoto m = 3-ti alada element achhe. Tai kono pray-ononno subarray nei, ebong shorboccho jogfol 0.\n\n \nShimaboddhota:\n\n1 <= nums.length <= 2 * 10^4\n1 <= m <= k <= nums.length\n1 <= nums[i] <= 10^9",
+  "en_bt": "You are given an integer array nums and two positive integers m and k.\nReturn the maximum sum among all almost unique subarrays of nums of length k. If there is no such subarray, return 0.\nA subarray of nums is almost unique if it has at least m different elements.\nA subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [2,6,7,3,1,7], m = 3, k = 4\nOutput: 18\nExplanation: There are 3 almost unique subarrays of size k = 4. They are [2, 6, 7, 3], [6, 7, 3, 1] and [7, 3, 1, 7]. Among these subarrays the maximum sum is found in [2, 6, 7, 3], whose sum is 18.\n\nExample 2:\n\nInput: nums = [5,9,9,2,4,5,4], m = 1, k = 3\nOutput: 23\nExplanation: There are 5 almost unique subarrays of size k. They are [5, 9, 9], [9, 9, 2], [9, 2, 4], [2, 4, 5] and [4, 5, 4]. Among these subarrays the maximum sum is found in [5, 9, 9], whose sum is 23.\n\nExample 3:\n\nInput: nums = [1,2,1,2,1,2,1], m = 3, k = 3\nOutput: 0\nExplanation: In the given array [1,2,1,2,1,2,1] there is no subarray of size k = 3 that has at least m = 3 different elements. So there is no almost unique subarray, and the maximum sum is 0.\n\n \nConstraints:\n\n1 <= nums.length <= 2 * 10^4\n1 <= m <= k <= nums.length\n1 <= nums[i] <= 10^9"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard1",
+  "en": "I need max sum of almost unique slices of an array",
+  "keep": [],
+  "bl": "Ekta array-er almost unique slice-gulor shorboccho jogfol lagbe",
+  "en_bt": "I need the maximum sum of the almost unique slices of an array"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard2",
+  "en": "a subarray is 'almost unique' if it has at least m different numbers",
+  "keep": [
+   "'almost unique'"
+  ],
+  "bl": "Ekta subarray 'almost unique' hoy jodi tate ontoto m-ta alada shonkha thake",
+  "en_bt": "A subarray is 'almost unique' if it has at least m different numbers"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard3",
+  "en": "each subarray has to be of length k",
+  "keep": [],
+  "bl": "Protita subarray-r doirghyo k hote hobe",
+  "en_bt": "The length of each subarray must be k"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard4",
+  "en": "if there isn’t a valid subarray at all, just return 0",
+  "keep": [],
+  "bl": "Jodi kono boidho subarray ekebarei na thake, shudhu 0 return koro",
+  "en_bt": "If there is no valid subarray at all, just return 0"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard5",
+  "en": "we're dealing with an integer array and two numbers, m for the uniqueness criterion and k for the subarray length",
+  "keep": [],
+  "bl": "Amra ekta integer array ar duto shonkha niye kaj korchhi, m holo ononnotar shorter jonno ar k holo subarray-r doirghyer jonno",
+  "en_bt": "We are working with an integer array and two numbers; m is for the uniqueness condition and k is for the length of the subarray"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard6",
+  "en": "array length can be up to 20,000",
+  "keep": [],
+  "bl": "Array-er doirghyo 20,000 porjonto hote pare",
+  "en_bt": "The length of the array can be up to 20,000"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard7",
+  "en": "m and k are positive and m is no more than k",
+  "keep": [],
+  "bl": "m ar k dhonatmok, ar m er man k er cheye beshi noy",
+  "en_bt": "m and k are positive, and the value of m is not more than k"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard8",
+  "en": "each number in the array is between 1 and a billion",
+  "keep": [],
+  "bl": "Array-er protita shonkha 1 theke ek billion-er moddhe",
+  "en_bt": "Each number of the array is between 1 and one billion"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard9",
+  "en": "example: with nums = [1,2,1,2,1,2,1], m = 3, k = 3, no valid subarray exists, so the output is 0",
+  "keep": [
+   "[1,2,1,2,1,2,1]"
+  ],
+  "bl": "Jemon, nums = [1,2,1,2,1,2,1], m = 3, k = 3 hole kono boidho subarray nei, tai output 0",
+  "en_bt": "For example, if nums = [1,2,1,2,1,2,1], m = 3, k = 3 there is no valid subarray, so the output is 0"
+ },
+ {
+  "id": "sharded-livecodebench/2955#question",
+  "en": "Initially, you have a bank account balance of 100 dollars.\nYou are given an integer purchaseAmount representing the amount you will spend on a purchase in dollars.\nAt the store where you will make the purchase, the purchase amount is rounded to the nearest multiple of 10. In other words, you pay a non-negative amount, roundedAmount, such that roundedAmount is a multiple of 10 and abs(roundedAmount - purchaseAmount) is minimized.\nIf there is more than one nearest multiple of 10, the largest multiple is chosen.\nReturn an integer denoting your account balance after making a purchase worth purchaseAmount dollars from the store.\nNote: 0 is considered to be a multiple of 10 in this problem.\n \nExample 1:\n\nInput: purchaseAmount = 9\nOutput: 90\nExplanation: In this example, the nearest multiple of 10 to 9 is 10. Hence, your account balance becomes 100 - 10 = 90.\n\nExample 2:\n\nInput: purchaseAmount = 15\nOutput: 80\nExplanation: In this example, there are two nearest multiples of 10 to 15: 10 and 20. So, the larger multiple, 20, is chosen.\nHence, your account balance becomes 100 - 20 = 80.\n\n \nConstraints:\n\n0 <= purchaseAmount <= 100",
+  "keep": [
+   "0 <= purchaseAmount <= 100",
+   "80",
+   "90",
+   "purchaseAmount = 15",
+   "purchaseAmount = 9",
+   "roundedAmount"
+  ],
+  "bl": "Shurute tomar bank account-e 100 dollar balance achhe.\nTomake ekti integer purchaseAmount dewa achhe, ja ekti kenakatay tumi dollar-e koto khoroch korbe ta bojhay.\nJe dokan theke tumi kinchho, shekhane kenakatar onko-ke 10-er nikototomo gunitoke round kora hoy. Orthat tumi ekti orinatmok onko roundedAmount dao, jekhane roundedAmount 10-er gunitok ebong abs(roundedAmount - purchaseAmount) shobcheye kom.\n10-er nikototomo gunitok ekadhik thakle shobcheye boro gunitok-ti bechhe newa hoy.\nDokan theke purchaseAmount dollar-er kenakata korar por tomar account-er balance koto, shei integer-ti return koro.\nNote: Ei shomossay 0-ke 10-er gunitok dhora hoy.\n \nUdahoron 1:\n\nInput: purchaseAmount = 9\nOutput: 90\nByakhya: Ei udahorone 9-er nikototomo 10-er gunitok holo 10. Otoeb tomar account-er balance hoy 100 - 10 = 90.\n\nUdahoron 2:\n\nInput: purchaseAmount = 15\nOutput: 80\nByakhya: Ei udahorone 15-er nikototomo 10-er gunitok duti: 10 ebong 20. Tai boro gunitok 20-ti bechhe newa hoy.\nOtoeb tomar account-er balance hoy 100 - 20 = 80.\n\n \nShimaboddhota:\n\n0 <= purchaseAmount <= 100",
+  "en_bt": "At the start your bank account has a balance of 100 dollars.\nYou are given an integer purchaseAmount, which denotes how many dollars you will spend on a purchase.\nAt the store you are buying from, the purchase amount is rounded to the nearest multiple of 10. That is, you pay a non-negative amount roundedAmount, where roundedAmount is a multiple of 10 and abs(roundedAmount - purchaseAmount) is the smallest.\nIf there is more than one nearest multiple of 10, the largest multiple is chosen.\nReturn the integer that is your account balance after making a purchase of purchaseAmount dollars from the store.\nNote: In this problem 0 is considered a multiple of 10.\n \nExample 1:\n\nInput: purchaseAmount = 9\nOutput: 90\nExplanation: In this example the nearest multiple of 10 to 9 is 10. Therefore your account balance is 100 - 10 = 90.\n\nExample 2:\n\nInput: purchaseAmount = 15\nOutput: 80\nExplanation: In this example there are two nearest multiples of 10 to 15: 10 and 20. So the larger multiple 20 is chosen.\nTherefore your account balance is 100 - 20 = 80.\n\n \nConstraints:\n\n0 <= purchaseAmount <= 100"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard1",
+  "en": "bank balance left after a purchase?",
+  "keep": [],
+  "bl": "Ekta kenakatar por bank-e koto balance thakbe?",
+  "en_bt": "How much balance will be in the bank after a purchase?"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard2",
+  "en": "the thing is, the store rounds the purchase amount to the nearest multiple of 10",
+  "keep": [],
+  "bl": "Ashole dokan-ta kenakatar onko-ke 10 er nikototomo gunitoke round kore",
+  "en_bt": "Actually the store rounds the purchase amount to the nearest multiple of 10"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard3",
+  "en": "if there's a tie in rounding, the bigger multiple of 10 is chosen",
+  "keep": [],
+  "bl": "Rounding-e tie hole 10 er boro gunitok-ta bechhe newa hoy",
+  "en_bt": "If there is a tie in rounding, the larger multiple of 10 is chosen"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard4",
+  "en": "starting balance is 100 bucks",
+  "keep": [],
+  "bl": "Shurur balance 100 dollar",
+  "en_bt": "The starting balance is 100 dollars"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard5",
+  "en": "you also get a number showing how much you're spending",
+  "keep": [],
+  "bl": "Tumi koto khoroch korchho sheta dekhano ekta shonkha-o tomake dewa hoy",
+  "en_bt": "You are also given a number showing how much you are spending"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard6",
+  "en": "the purchase amount will be between 0 and 100",
+  "keep": [],
+  "bl": "Kenakatar onko 0 theke 100 er moddhe hobe",
+  "en_bt": "The purchase amount will be between 0 and 100"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard7",
+  "en": "for instance, if you're spending 15, the output is 80",
+  "keep": [],
+  "bl": "Jemon, tumi 15 khoroch korle output 80",
+  "en_bt": "For example, if you spend 15 the output is 80"
+ },
+ {
+  "id": "sharded-livecodebench/2977#question",
+  "en": "Given an array of strings words and a string s, determine if s is an acronym of words.\nThe string s is considered an acronym of words if it can be formed by concatenating the first character of each string in words in order. For example, \"ab\" can be formed from [\"apple\", \"banana\"], but it can't be formed from [\"bear\", \"aardvark\"].\nReturn true if s is an acronym of words, and false otherwise. \n \nExample 1:\n\nInput: words = [\"alice\",\"bob\",\"charlie\"], s = \"abc\"\nOutput: true\nExplanation: The first character in the words \"alice\", \"bob\", and \"charlie\" are 'a', 'b', and 'c', respectively. Hence, s = \"abc\" is the acronym. \n\nExample 2:\n\nInput: words = [\"an\",\"apple\"], s = \"a\"\nOutput: false\nExplanation: The first character in the words \"an\" and \"apple\" are 'a' and 'a', respectively. \nThe acronym formed by concatenating these characters is \"aa\". \nHence, s = \"a\" is not the acronym.\n\nExample 3:\n\nInput: words = [\"never\",\"gonna\",\"give\",\"up\",\"on\",\"you\"], s = \"ngguoy\"\nOutput: true\nExplanation: By concatenating the first character of the words in the array, we get the string \"ngguoy\". \nHence, s = \"ngguoy\" is the acronym.\n\n \nConstraints:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 10\n1 <= s.length <= 100\nwords[i] and s consist of lowercase English letters.",
+  "keep": [
+   "\"aa\"",
+   "\"aardvark\"",
+   "\"ab\"",
+   "\"banana\"",
+   "\"bear\"",
+   "'a'",
+   "'b'",
+   "'c'",
+   "1 <= s.length <= 100",
+   "1 <= words.length <= 100",
+   "1 <= words[i].length <= 10",
+   "false",
+   "true",
+   "words = [\"alice\",\"bob\",\"charlie\"], s = \"abc\"",
+   "words = [\"an\",\"apple\"], s = \"a\"",
+   "words = [\"never\",\"gonna\",\"give\",\"up\",\"on\",\"you\"], s = \"ngguoy\""
+  ],
+  "bl": "String-er ekti array words ebong ekti string s dewa achhe. s ki words-er acronym (acronym), ta nirnoy koro.\nString s-ke words-er acronym dhora hobe jodi words-er protiti string-er prothom character kromanushare jora lagiye eti toiri kora jay. Jemon, [\"apple\", \"banana\"] theke \"ab\" toiri kora jay, kintu [\"bear\", \"aardvark\"] theke toiri kora jay na.\ns jodi words-er acronym hoy tahole true, noile false return koro. \n \nUdahoron 1:\n\nInput: words = [\"alice\",\"bob\",\"charlie\"], s = \"abc\"\nOutput: true\nByakhya: \"alice\", \"bob\" ebong \"charlie\" shobdogulor prothom character jothakrome 'a', 'b' ebong 'c'. Otoeb s = \"abc\" holo acronym. \n\nUdahoron 2:\n\nInput: words = [\"an\",\"apple\"], s = \"a\"\nOutput: false\nByakhya: \"an\" ebong \"apple\" shobdo dutir prothom character jothakrome 'a' ebong 'a'. \nEi character-gulo jora lagale je acronym paowa jay sheti \"aa\". \nOtoeb s = \"a\" acronym noy.\n\nUdahoron 3:\n\nInput: words = [\"never\",\"gonna\",\"give\",\"up\",\"on\",\"you\"], s = \"ngguoy\"\nOutput: true\nByakhya: Array-er shobdogulor prothom character jora lagale amra \"ngguoy\" string-ti pai. \nOtoeb s = \"ngguoy\" holo acronym.\n\n \nShimaboddhota:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 10\n1 <= s.length <= 100\nwords[i] ebong s ingreji chhoto hater okkhor diye gothito.",
+  "en_bt": "An array of strings words and a string s are given. Determine whether s is an acronym of words.\nThe string s is considered an acronym of words if it can be formed by joining the first character of each string in words in order. For example, \"ab\" can be formed from [\"apple\", \"banana\"], but it cannot be formed from [\"bear\", \"aardvark\"].\nReturn true if s is an acronym of words, otherwise false. \n \nExample 1:\n\nInput: words = [\"alice\",\"bob\",\"charlie\"], s = \"abc\"\nOutput: true\nExplanation: The first characters of the words \"alice\", \"bob\" and \"charlie\" are 'a', 'b' and 'c' respectively. Therefore s = \"abc\" is the acronym. \n\nExample 2:\n\nInput: words = [\"an\",\"apple\"], s = \"a\"\nOutput: false\nExplanation: The first characters of the two words \"an\" and \"apple\" are 'a' and 'a' respectively. \nThe acronym obtained by joining these characters is \"aa\". \nTherefore s = \"a\" is not the acronym.\n\nExample 3:\n\nInput: words = [\"never\",\"gonna\",\"give\",\"up\",\"on\",\"you\"], s = \"ngguoy\"\nOutput: true\nExplanation: By joining the first characters of the words in the array we get the string \"ngguoy\". \nTherefore s = \"ngguoy\" is the acronym.\n\n \nConstraints:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 10\n1 <= s.length <= 100\nwords[i] and s consist of lowercase English letters."
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard1",
+  "en": "can I form a specific acronym given words?",
+  "keep": [],
+  "bl": "words theke ki ekta nirdishto acronym banano jay?",
+  "en_bt": "Can a particular acronym be made from words?"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard2",
+  "en": "the acronym should match up with the first letter of each string in words, lined up in order",
+  "keep": [],
+  "bl": "Acronym-ta words-er protita string-er prothom okkhorer sathe kromanushare milte hobe",
+  "en_bt": "The acronym must match in order with the first letter of each string in words"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard3",
+  "en": "Return true if it is possible, false if not",
+  "keep": [],
+  "bl": "Shombhob hole true return koro, na hole false",
+  "en_bt": "Return true if it is possible, otherwise false"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard4",
+  "en": "I have the list of words and the target acronym s to make",
+  "keep": [],
+  "bl": "Amar kachhe shobder list ar bananor jonno target acronym s achhe",
+  "en_bt": "I have a list of words and a target acronym s to make"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard5",
+  "en": "words can have up to 100 strings",
+  "keep": [],
+  "bl": "words-e shorboccho 100ta string thakte pare",
+  "en_bt": "words can have at most 100 strings"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard6",
+  "en": "each word in words can be up to 10 letters long",
+  "keep": [],
+  "bl": "words-er protita shobdo shorboccho 10 okkhor lomba hote pare",
+  "en_bt": "Each word in words can be at most 10 letters long"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard7",
+  "en": "s can be up to 100 letters long",
+  "keep": [],
+  "bl": "s shorboccho 100 okkhor lomba hote pare",
+  "en_bt": "s can be at most 100 letters long"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard8",
+  "en": "let's assume both words and s are all lowercase letters",
+  "keep": [],
+  "bl": "Dhore nao words ar s dutoi puropuri chhoto hater okkhorer",
+  "en_bt": "Assume both words and s are entirely lowercase letters"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard9",
+  "en": "like, if words are ['alice', 'bob', 'charlie'], and s is 'abc', it should return true",
+  "keep": [
+   "'abc'",
+   "'alice'",
+   "'bob'",
+   "'charlie'"
+  ],
+  "bl": "Jemon, words jodi ['alice', 'bob', 'charlie'] hoy, ar s jodi 'abc' hoy, tahole true return kora uchit",
+  "en_bt": "For example, if words is ['alice', 'bob', 'charlie'] and s is 'abc', then it should return true"
+ },
+ {
+  "id": "sharded-livecodebench/2979#question",
+  "en": "You are given an integer n representing the number of houses on a number line, numbered from 0 to n - 1.\nAdditionally, you are given a 2D integer array offers where offers[i] = [start_i, end_i, gold_i], indicating that i^th buyer wants to buy all the houses from start_i to end_i for gold_i amount of gold.\nAs a salesman, your goal is to maximize your earnings by strategically selecting and selling houses to buyers.\nReturn the maximum amount of gold you can earn.\nNote that different buyers can't buy the same house, and some houses may remain unsold.\n \nExample 1:\n\nInput: n = 5, offers = [[0,0,1],[0,2,2],[1,3,2]]\nOutput: 3\nExplanation: There are 5 houses numbered from 0 to 4 and there are 3 purchase offers.\nWe sell houses in the range [0,0] to 1^st buyer for 1 gold and houses in the range [1,3] to 3^rd buyer for 2 golds.\nIt can be proven that 3 is the maximum amount of gold we can achieve.\n\nExample 2:\n\nInput: n = 5, offers = [[0,0,1],[0,2,10],[1,3,2]]\nOutput: 10\nExplanation: There are 5 houses numbered from 0 to 4 and there are 3 purchase offers.\nWe sell houses in the range [0,2] to 2^nd buyer for 10 golds.\nIt can be proven that 10 is the maximum amount of gold we can achieve.\n\n \nConstraints:\n\n1 <= n <= 10^5\n1 <= offers.length <= 10^5\noffers[i].length == 3\n0 <= start_i <= end_i <= n - 1\n1 <= gold_i <= 10^3",
+  "keep": [
+   "0 <= start_i <= end_i <= n - 1",
+   "1 <= gold_i <= 10^3",
+   "1 <= n <= 10^5",
+   "1 <= offers.length <= 10^5",
+   "[0,0]",
+   "[0,2]",
+   "[1,3]",
+   "n = 5, offers = [[0,0,1],[0,2,10],[1,3,2]]",
+   "n = 5, offers = [[0,0,1],[0,2,2],[1,3,2]]",
+   "offers[i]"
+  ],
+  "bl": "Tomake ekti integer n dewa achhe, ja ekti shonkharekhar opor barir shonkha bojhay, barigulor nombor 0 theke n - 1 porjonto.\nEchhara tomake ekti 2D integer array offers dewa achhe, jekhane offers[i] = [start_i, end_i, gold_i] bojhay je i^th kreta start_i theke end_i porjonto shobgulo bari gold_i poriman shonar binimoye kinte chay.\nEkjon bikreta hisebe tomar lokkho holo koushole kretader kachhe bari bechhe bikri kore tomar ay shorboccho kora.\nTumi shorboccho koto shona ay korte paro ta return koro.\nKheyal koro, bhinno bhinno kreta eki bari kinte parbe na, ebong kichhu bari obikrito-o theke jete pare.\n \nUdahoron 1:\n\nInput: n = 5, offers = [[0,0,1],[0,2,2],[1,3,2]]\nOutput: 3\nByakhya: 0 theke 4 nomborer 5ti bari achhe ebong 3ti kenar offer achhe.\nAmra [0,0] range-er barigulo 1^st kretar kachhe 1 shonay ebong [1,3] range-er barigulo 3^rd kretar kachhe 2 shonay bikri kori.\nProman kora jay je 3-i amader paowa shorboccho shonar poriman.\n\nUdahoron 2:\n\nInput: n = 5, offers = [[0,0,1],[0,2,10],[1,3,2]]\nOutput: 10\nByakhya: 0 theke 4 nomborer 5ti bari achhe ebong 3ti kenar offer achhe.\nAmra [0,2] range-er barigulo 2^nd kretar kachhe 10 shonay bikri kori.\nProman kora jay je 10-i amader paowa shorboccho shonar poriman.\n\n \nShimaboddhota:\n\n1 <= n <= 10^5\n1 <= offers.length <= 10^5\noffers[i].length == 3\n0 <= start_i <= end_i <= n - 1\n1 <= gold_i <= 10^3",
+  "en_bt": "You are given an integer n, which denotes the number of houses on a number line, the houses being numbered from 0 to n - 1.\nIn addition you are given a 2D integer array offers, where offers[i] = [start_i, end_i, gold_i] denotes that the i^th buyer wants to buy all houses from start_i to end_i in exchange for gold_i amount of gold.\nAs a seller, your goal is to maximize your income by strategically choosing and selling houses to buyers.\nReturn the maximum gold you can earn.\nNote that different buyers cannot buy the same house, and some houses may also remain unsold.\n \nExample 1:\n\nInput: n = 5, offers = [[0,0,1],[0,2,2],[1,3,2]]\nOutput: 3\nExplanation: There are 5 houses numbered 0 to 4 and there are 3 purchase offers.\nWe sell the houses in the range [0,0] to the 1^st buyer for 1 gold and the houses in the range [1,3] to the 3^rd buyer for 2 gold.\nIt can be proved that 3 is the maximum amount of gold we can get.\n\nExample 2:\n\nInput: n = 5, offers = [[0,0,1],[0,2,10],[1,3,2]]\nOutput: 10\nExplanation: There are 5 houses numbered 0 to 4 and there are 3 purchase offers.\nWe sell the houses in the range [0,2] to the 2^nd buyer for 10 gold.\nIt can be proved that 10 is the maximum amount of gold we can get.\n\n \nConstraints:\n\n1 <= n <= 10^5\n1 <= offers.length <= 10^5\noffers[i].length == 3\n0 <= start_i <= end_i <= n - 1\n1 <= gold_i <= 10^3"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard1",
+  "en": "how much gold can I make from house offers?",
+  "keep": [],
+  "bl": "Barir offer theke koto shona kamate pari?",
+  "en_bt": "How much gold can I earn from the house offers?"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard2",
+  "en": "I need to figure out the best way to sell the houses to make the most gold",
+  "keep": [],
+  "bl": "Shobcheye beshi shona pete barigulo kibhabe bikri kora shobcheye bhalo, sheta ber korte hobe",
+  "en_bt": "You have to find out what is the best way to sell the houses to get the most gold"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard3",
+  "en": "offers array gives the range of houses each buyer wants (low, high) and how much gold they'd offer",
+  "keep": [],
+  "bl": "offers array-te dewa thake protita kreta kon range-er bari chay (low, high) ar koto shona offer kore",
+  "en_bt": "The offers array gives which range of houses (low, high) each buyer wants and how much gold they offer"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard4",
+  "en": "buyers can't share houses, so no overlapping sales to the same house",
+  "keep": [],
+  "bl": "Kretara bari bhagabhagi korte parbe na, mane eki bari ekadhik kretar kachhe bikri kora jabe na",
+  "en_bt": "Buyers cannot share houses, meaning the same house cannot be sold to more than one buyer"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard5",
+  "en": "we have n houses lined up, numbered from 0 to n-1",
+  "keep": [],
+  "bl": "Amader n-ta bari shari kore achhe, nombor 0 theke n-1",
+  "en_bt": "We have n houses in a row, numbered 0 to n-1"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard6",
+  "en": "for example given 5 houses and the offers are [[0,0,1],[0,2,2],[1,3,2]], I can get 3 as the max profit",
+  "keep": [
+   "[0,0,1]",
+   "[0,2,2]",
+   "[1,3,2]"
+  ],
+  "bl": "Jemon, 5ta bari ar offer-gulo [[0,0,1],[0,2,2],[1,3,2]] hole, ami shorboccho labh hisebe 3 pete pari",
+  "en_bt": "For example, with 5 houses and the offers [[0,0,1],[0,2,2],[1,3,2]], I can get 3 as the maximum profit"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard7",
+  "en": "there could be up to 100,000 houses and offers",
+  "keep": [],
+  "bl": "Bari ar offer 100,000 porjonto hote pare",
+  "en_bt": "Houses and offers can be up to 100,000"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard8",
+  "en": "each offer is a triplet of numbers (low, high, gold)",
+  "keep": [],
+  "bl": "Protita offer tinta shonkhar ekta triplet (low, high, gold)",
+  "en_bt": "Each offer is a triplet of three numbers (low, high, gold)"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard9",
+  "en": "offer ranges fit within the house numbers",
+  "keep": [],
+  "bl": "Offer-er range-gulo barir nomborer moddhei thake",
+  "en_bt": "The ranges of the offers are within the house numbers"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard10",
+  "en": "each offer gives between 1 and 1000 gold",
+  "keep": [],
+  "bl": "Protita offer-e 1 theke 1000 shona dewa hoy",
+  "en_bt": "Each offer gives 1 to 1000 gold"
+ },
+ {
+  "id": "sharded-livecodebench/2998#question",
+  "en": "You are given two positive integers low and high.\nAn integer x consisting of 2 * n digits is symmetric if the sum of the first n digits of x is equal to the sum of the last n digits of x. Numbers with an odd number of digits are never symmetric.\nReturn the number of symmetric integers in the range [low, high].\n \nExample 1:\n\nInput: low = 1, high = 100\nOutput: 9\nExplanation: There are 9 symmetric integers between 1 and 100: 11, 22, 33, 44, 55, 66, 77, 88, and 99.\n\nExample 2:\n\nInput: low = 1200, high = 1230\nOutput: 4\nExplanation: There are 4 symmetric integers between 1200 and 1230: 1203, 1212, 1221, and 1230.\n\n \nConstraints:\n\n1 <= low <= high <= 10^4",
+  "keep": [
+   "1 <= low <= high <= 10^4",
+   "9",
+   "low = 1, high = 100",
+   "low = 1200, high = 1230"
+  ],
+  "bl": "Duti dhonatmok integer low ebong high dewa achhe.\n2 * n shonkhok digit niye gothito ekti integer x protishom (symmetric) hobe jodi x-er prothom n-ti digit-er jogfol shesh n-ti digit-er jogfoler shoman hoy. Bijor shonkhok digit-er shonkha kokhonoi protishom noy.\n[low, high] range-e protishom integer-er shonkha return koro.\n \nUdahoron 1:\n\nInput: low = 1, high = 100\nOutput: 9\nByakhya: 1 theke 100-er moddhe 9ti protishom integer achhe: 11, 22, 33, 44, 55, 66, 77, 88 ebong 99.\n\nUdahoron 2:\n\nInput: low = 1200, high = 1230\nOutput: 4\nByakhya: 1200 theke 1230-er moddhe 4ti protishom integer achhe: 1203, 1212, 1221 ebong 1230.\n\n \nShimaboddhota:\n\n1 <= low <= high <= 10^4",
+  "en_bt": "Two positive integers low and high are given.\nAn integer x consisting of 2 * n digits is symmetric if the sum of the first n digits of x equals the sum of the last n digits. A number with an odd number of digits is never symmetric.\nReturn the number of symmetric integers in the range [low, high].\n \nExample 1:\n\nInput: low = 1, high = 100\nOutput: 9\nExplanation: There are 9 symmetric integers between 1 and 100: 11, 22, 33, 44, 55, 66, 77, 88 and 99.\n\nExample 2:\n\nInput: low = 1200, high = 1230\nOutput: 4\nExplanation: There are 4 symmetric integers between 1200 and 1230: 1203, 1212, 1221 and 1230.\n\n \nConstraints:\n\n1 <= low <= high <= 10^4"
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard1",
+  "en": "count the number of symmetric numbers in a range",
+  "keep": [],
+  "bl": "Ekta range-er moddhe protishom shonkha gunte hobe",
+  "en_bt": "Symmetric numbers within a range have to be counted"
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard2",
+  "en": "a number is symmetric if the sum of its first half of digits equals the sum of the last half",
+  "keep": [],
+  "bl": "Ekta shonkha protishom hoy jodi tar prothom ordhek digit-er jogfol shesh ordheker jogfoler shoman hoy",
+  "en_bt": "A number is symmetric if the sum of its first half of digits equals the sum of the last half"
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard3",
+  "en": "symmetric numbers have to have an even number of digits ",
+  "keep": [],
+  "bl": "Protishom shonkhar digit shonkha jor hote hobe ",
+  "en_bt": "The digit count of a symmetric number must be even "
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard4",
+  "en": "I'm given a range with two positive numbers to look for the symmetric numbers",
+  "keep": [],
+  "bl": "Amake duto dhonatmok shonkhar ekta range dewa hoyechhe, er moddhe protishom shonkha khujte hobe",
+  "en_bt": "I have been given a range of two positive numbers, and symmetric numbers have to be found within it"
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard5",
+  "en": "the values for low and high are between 1 and 10,000",
+  "keep": [],
+  "bl": "low ar high er man 1 theke 10,000 er moddhe",
+  "en_bt": "The values of low and high are between 1 and 10,000"
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard6",
+  "en": "example: between 1 and 100, there are 9 symmetric numbers",
+  "keep": [],
+  "bl": "Udahoron: 1 theke 100 er moddhe 9ta protishom shonkha achhe",
+  "en_bt": "Example: there are 9 symmetric numbers between 1 and 100"
+ },
+ {
+  "id": "sharded-livecodebench/3000#question",
+  "en": "You are given a 0-indexed integer array nums and an integer x.\nFind the minimum absolute difference between two elements in the array that are at least x indices apart.\nIn other words, find two indices i and j such that abs(i - j) >= x and abs(nums[i] - nums[j]) is minimized.\nReturn an integer denoting the minimum absolute difference between two elements that are at least x indices apart.\n \nExample 1:\n\nInput: nums = [4,3,2,4], x = 2\nOutput: 0\nExplanation: We can select nums[0] = 4 and nums[3] = 4. \nThey are at least 2 indices apart, and their absolute difference is the minimum, 0. \nIt can be shown that 0 is the optimal answer.\n\nExample 2:\n\nInput: nums = [5,3,2,10,15], x = 1\nOutput: 1\nExplanation: We can select nums[1] = 3 and nums[2] = 2.\nThey are at least 1 index apart, and their absolute difference is the minimum, 1.\nIt can be shown that 1 is the optimal answer.\n\nExample 3:\n\nInput: nums = [1,2,3,4], x = 3\nOutput: 3\nExplanation: We can select nums[0] = 1 and nums[3] = 4.\nThey are at least 3 indices apart, and their absolute difference is the minimum, 3.\nIt can be shown that 3 is the optimal answer.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\n0 <= x < nums.length",
+  "keep": [
+   "0 <= x < nums.length",
+   "1 <= nums.length <= 10^5",
+   "1 <= nums[i] <= 10^9",
+   "nums = [1,2,3,4], x = 3",
+   "nums = [4,3,2,4], x = 2",
+   "nums = [5,3,2,10,15], x = 1",
+   "nums[0]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[j]"
+  ],
+  "bl": "Tomake ekti 0-indexed integer array nums ebong ekti integer x dewa achhe.\nArray-er emon duti element-er moddhe shorbonimno porom parthokko (absolute difference) ber koro jader index ontoto x bebodhane achhe.\nOnno kothay, emon duti index i ebong j ber koro jate abs(i - j) >= x ebong abs(nums[i] - nums[j]) shobcheye chhoto hoy.\nOntoto x index dure thaka duti element-er shorbonimno porom parthokko koto, shei integer-ti return koro.\n \nUdahoron 1:\n\nInput: nums = [4,3,2,4], x = 2\nOutput: 0\nByakhya: Amra nums[0] = 4 ebong nums[3] = 4 bechhe nite pari. \nEra ontoto 2 index dure achhe, ebong eder porom parthokko shorbonimno, orthat 0. \nDekhano jay je 0-i shorbottom uttor.\n\nUdahoron 2:\n\nInput: nums = [5,3,2,10,15], x = 1\nOutput: 1\nByakhya: Amra nums[1] = 3 ebong nums[2] = 2 bechhe nite pari.\nEra ontoto 1 index dure achhe, ebong eder porom parthokko shorbonimno, orthat 1.\nDekhano jay je 1-i shorbottom uttor.\n\nUdahoron 3:\n\nInput: nums = [1,2,3,4], x = 3\nOutput: 3\nByakhya: Amra nums[0] = 1 ebong nums[3] = 4 bechhe nite pari.\nEra ontoto 3 index dure achhe, ebong eder porom parthokko shorbonimno, orthat 3.\nDekhano jay je 3-i shorbottom uttor.\n\n \nShimaboddhota:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\n0 <= x < nums.length",
+  "en_bt": "You are given a 0-indexed integer array nums and an integer x.\nFind the minimum absolute difference between two elements of the array whose indices are at least x apart.\nIn other words, find two indices i and j such that abs(i - j) >= x and abs(nums[i] - nums[j]) is the smallest.\nReturn the integer that is the minimum absolute difference of two elements that are at least x indices apart.\n \nExample 1:\n\nInput: nums = [4,3,2,4], x = 2\nOutput: 0\nExplanation: We can choose nums[0] = 4 and nums[3] = 4. \nThey are at least 2 indices apart, and their absolute difference is the minimum, that is 0. \nIt can be shown that 0 is the best answer.\n\nExample 2:\n\nInput: nums = [5,3,2,10,15], x = 1\nOutput: 1\nExplanation: We can choose nums[1] = 3 and nums[2] = 2.\nThey are at least 1 index apart, and their absolute difference is the minimum, that is 1.\nIt can be shown that 1 is the best answer.\n\nExample 3:\n\nInput: nums = [1,2,3,4], x = 3\nOutput: 3\nExplanation: We can choose nums[0] = 1 and nums[3] = 4.\nThey are at least 3 indices apart, and their absolute difference is the minimum, that is 3.\nIt can be shown that 3 is the best answer.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\n0 <= x < nums.length"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard1",
+  "en": "Get the smallest diff between numbers in an array",
+  "keep": [],
+  "bl": "Array-er shonkhagulor moddhe shobcheye chhoto parthokko ber koro",
+  "en_bt": "Find the smallest difference among the numbers of the array"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard2",
+  "en": "the pair has to be least x apart",
+  "keep": [],
+  "bl": "Jora-ta ontoto x dure hote hobe",
+  "en_bt": "The pair must be at least x apart"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard3",
+  "en": "we're dealing with a zero-indexed array and an integer x",
+  "keep": [],
+  "bl": "Amra ekta zero-indexed array ar ekta integer x niye kaj korchhi",
+  "en_bt": "We are working with a zero-indexed array and an integer x"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard4",
+  "en": "for nums = [4,3,2,4] and x = 2, the result is 0",
+  "keep": [
+   "[4,3,2,4]"
+  ],
+  "bl": "nums = [4,3,2,4] ar x = 2 hole, folafol 0",
+  "en_bt": "If nums = [4,3,2,4] and x = 2, the result is 0"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard5",
+  "en": "the number of elements can be as large as 100,000",
+  "keep": [],
+  "bl": "Element-er shonkha 100,000 porjonto boro hote pare",
+  "en_bt": "The number of elements can be as large as 100,000"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard6",
+  "en": "each number in the array can be up to a billion",
+  "keep": [],
+  "bl": "Array-er protita shonkha ek billion porjonto hote pare",
+  "en_bt": "Each number of the array can be up to one billion"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard7",
+  "en": "x is non-negative and less than the length of nums",
+  "keep": [],
+  "bl": "x orinatmok ar nums er doirghyer cheye chhoto",
+  "en_bt": "x is non-negative and smaller than the length of nums"
+ },
+ {
+  "id": "instruction#system_prompt",
+  "en": "You are an expert Python programmer. You will be given a question (problem specification) and will generate a correct Python program that matches the specification and passes all tests.\n\nFormat:\n- [Standalone] Make sure that your answer consists of only one Python function at the top level. Do not wrap with a class or split into multiple functions.",
+  "keep": [],
+  "bl": "Tumi ekjon dokkho Python programmer. Tomake ekti proshno (shomossar biboron) dewa hobe, ebong tumi biboroner sathe mile jay o shob test-e pass kore emon ekti shothik Python program likhbe.\n\nFormat:\n- [Shoyongshompurno] Nishchit koro je tomar uttore top level-e shudhu ektii Python function achhe. Etike class-e mure diyo na ebong ekadhik function-e bhag koro na.",
+  "en_bt": "You are a skilled Python programmer. You will be given a question (problem statement), and you will write a correct Python program that matches the statement and passes all tests.\n\nFormat:\n- [Self-contained] Make sure your answer has only one Python function at the top level. Do not wrap it in a class and do not split it into more than one function."
+ },
+ {
+  "id": "instruction#full_prompt_lcb",
+  "en": "### Question:\n[[QUESTION]]\n\n### Format: [[FORMATTING_PREAMBLE]]\n[[FORMATTING]]\n\n### Answer: (use the provided format with backticks)\n",
+  "keep": [
+   "[[FORMATTING]]",
+   "[[FORMATTING_PREAMBLE]]",
+   "[[QUESTION]]"
+  ],
+  "bl": "### Proshno:\n[[QUESTION]]\n\n### Format: [[FORMATTING_PREAMBLE]]\n[[FORMATTING]]\n\n### Uttor: (backtick bebohar kore dewa format onushoron koro)\n",
+  "en_bt": "### Question:\n[[QUESTION]]\n\n### Format: [[FORMATTING_PREAMBLE]]\n[[FORMATTING]]\n\n### Answer: (follow the given format using backticks)\n"
+ },
+ {
+  "id": "instruction#full_prompt_humaneval",
+  "en": "You must generate a valid Python function that satisfies the following instruction:\n\nInstruction:\n\n[[INSTRUCTION]]\n\nRules:\n- [Format] You must only return the Python function, matching the signature exactly.\n- [Validity] The Python function must be valid and executable. Do not include any other text or comments. (```python```)",
+  "keep": [
+   "[[INSTRUCTION]]",
+   "`python`"
+  ],
+  "bl": "Tomake emon ekti boidho Python function toiri korte hobe ja nicher nirdeshona puron kore:\n\nNirdeshona:\n\n[[INSTRUCTION]]\n\nNiyom:\n- [Format] Tumi shudhu Python function-ti return korbe, signature hubohu miliye.\n- [Boidhota] Python function-ti boidho o chalanor upojogi hote hobe. Onno kono lekha ba comment diyo na. (```python```)",
+  "en_bt": "You have to create a valid Python function that fulfills the instruction below:\n\nInstruction:\n\n[[INSTRUCTION]]\n\nRules:\n- [Format] You will return only the Python function, matching the signature exactly.\n- [Validity] The Python function must be valid and fit to run. Do not give any other text or comment. (```python```)"
+ },
+ {
+  "id": "instruction#formatting_preamble",
+  "en": "You will use the following starter code to write the solution to the problem and enclose your code within delimiters.",
+  "keep": [],
+  "bl": "Tumi nicher starter code bebohar kore shomossa-tir shomadhan likhbe ebong tomar code delimiter-er bhetore rakhbe.",
+  "en_bt": "You will write the solution to the problem using the starter code below and keep your code inside the delimiters."
+ },
+ {
+  "id": "instruction#complete_line",
+  "en": "Complete the following incomplete function signature:",
+  "keep": [],
+  "bl": "Nicher oshompurno function signature-ti shompurno koro:",
+  "en_bt": "Complete the incomplete function signature below:"
+ }
+]

@@ -27,9 +27,19 @@ We copied everything except the `.git` folder. Any file not listed here is uncha
 
 ## Files we did not touch but do not use
 
-`run_simulations.py`, `simulator_recap.py` and `utils_log.py` are unchanged. We run conversations with `src/run_conversations.py` instead, which logs in our own format.
+`run_simulations.py`, `simulator_recap.py` and `utils_log.py` are unchanged. We run conversations with `src/run_conversations.py` instead, which logs in our own format. RECAP (2026-12-11) is `run_conversations.py --settings recap`: the same steps as `simulator_recap.py` (recap-concat message, one reply, `verify_system_response`, `extract_answer`, the task's evaluator), with the translated message from `data/final/recap_message.json`.
 `run_simulations.py` and the two simulators' `__main__` blocks still default to `gpt-4o-mini` for the tested model; with our client that now raises an error, so they cannot be run by accident.
 
 ## Paid-API search
 
 Searched all of `upstream/` (after our edits) for `openai`, `azure`, `anthropic`, `google`, `api_key`. Results are in the Phase 1 report: `docs/agent/reports/01-setup.md`.
+
+## Database and code tasks (2026-12-23)
+
+| File | Change | Why |
+| --- | --- | --- |
+| `tasks/database/task_database.py`, `tasks/code/task_code.py` | The system message, prompt templates, fixed lines and question are taken from the sample when it has them. | Bangla and Banglish runs. Without these keys the prompts are upstream's (checked for all 207 problems by `scripts/test_tasks.py`). |
+| `tasks/code/task_code.py` | `check_correctness` comes from `src/code_sandbox.py`; a reply that mentions `class Solution` outside any code block now counts as no answer. | Upstream ran model-written code without protection, and crashed on such replies. The tests and the pass rule are upstream's (`eval_code.py` is unchanged). |
+| `tasks/database/eval_spider_exec.py` | Databases are opened read-only; a query is stopped after 60 s (upstream's own limit, which could not interrupt sqlite) or 1,000,000 rows. | A model's `DROP` or a runaway join must not damage the data or stop the run. |
+
+Scoring: database = upstream's rule for both checkers. Code = upstream's extraction and tests; our checker differs in one point: it adds the expected function name as a second name, where upstream replaces the model's name everywhere in the text (which breaks a function called `f` or `sum`). Both verdicts are logged.

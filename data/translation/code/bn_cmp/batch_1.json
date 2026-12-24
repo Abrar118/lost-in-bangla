@@ -1,0 +1,27 @@
+[
+ {
+  "id": "sharded-HumanEval/139#shard6",
+  "problem": "Reads as 'if you give the factorial of 4, you get 288'; English says the factorial of 4 is 288.",
+  "fix": "যেমন, 4 এর ফ্যাক্টরিয়াল থেকে পাবে 288"
+ },
+ {
+  "id": "sharded-HumanEval/74#shard1",
+  "problem": "'characters' became অক্ষর (letters); digits count too, and the question uses ক্যারেক্টার.",
+  "fix": "যে লিস্টে মোট ক্যারেক্টার কম, সেটা বের করো"
+ },
+ {
+  "id": "sharded-HumanEval/74#shard3",
+  "problem": "'characters' became অক্ষর (letters); digits count too, and the question uses ক্যারেক্টার.",
+  "fix": "দুটোতেই ক্যারেক্টারের সংখ্যা সমান হলে প্রথম লিস্টটা রিটার্ন করো"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard1",
+  "problem": "'characters' became অক্ষর (letters); punctuation is sorted too, and the question uses ক্যারেক্টার.",
+  "fix": "একটা স্ট্রিংয়ের ক্যারেক্টারগুলো নতুন করে সাজাও"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard4",
+  "problem": "'characters' became অক্ষর (letters); punctuation is sorted too, and the question uses ক্যারেক্টার.",
+  "fix": "শব্দের ভেতরের ক্যারেক্টারগুলো ASCII মান ধরে সর্ট করো"
+ }
+]

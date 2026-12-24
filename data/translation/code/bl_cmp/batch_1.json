@@ -1,0 +1,7 @@
+[
+ {
+  "id": "sharded-HumanEval/128#shard1",
+  "problem": "'aggregate them' became 'shegulo ekshonge koro' (roughly 'do them together'), which is unnatural and does not clearly say to combine the values.",
+  "fix": "Chinhogulor gunfol ber koro ar shegulo ekotro koro"
+ }
+]

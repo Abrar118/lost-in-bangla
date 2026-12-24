@@ -8,3 +8,4 @@ results/*
 !results/summary*.md
 !results/plots/
 !results/sim_check/
+upstream/data/spider/databases/

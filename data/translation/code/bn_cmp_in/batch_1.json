@@ -1,0 +1,2296 @@
+[
+ {
+  "id": "sharded-HumanEval/105#question",
+  "en": "\ndef by_length(arr):\n    \"\"\"\n    Given an array of integers, sort the integers that are between 1 and 9 inclusive,\n    reverse the resulting array, and then replace each digit by its corresponding name from\n    \"One\", \"Two\", \"Three\", \"Four\", \"Five\", \"Six\", \"Seven\", \"Eight\", \"Nine\".\n\n    For example:\n      arr = [2, 1, 1, 4, 5, 8, 2, 3]   \n            -> sort arr -> [1, 1, 2, 2, 3, 4, 5, 8] \n            -> reverse arr -> [8, 5, 4, 3, 2, 2, 1, 1]\n      return [\"Eight\", \"Five\", \"Four\", \"Three\", \"Two\", \"Two\", \"One\", \"One\"]\n    \n      If the array is empty, return an empty array:\n      arr = []\n      return []\n    \n      If the array has any strange number ignore it:\n      arr = [1, -1 , 55] \n            -> sort arr -> [-1, 1, 55]\n            -> reverse arr -> [55, 1, -1]\n      return = ['One']\n    \"\"\"\n",
+  "keep": [
+   "\"Eight\"",
+   "\"Five\"",
+   "\"Four\"",
+   "\"Nine\"",
+   "\"One\"",
+   "\"Seven\"",
+   "\"Six\"",
+   "\"Three\"",
+   "\"Two\"",
+   "'One'"
+  ],
+  "bn": "\ndef by_length(arr):\n    \"\"\"\n    ইন্টিজারের একটি অ্যারে দেওয়া আছে। এর মধ্যে যে ইন্টিজারগুলো 1 থেকে 9 এর মধ্যে (দুটোসহ), সেগুলো সর্ট করো,\n    সর্ট করা অ্যারেটা রিভার্স করো, তারপর প্রতিটি ডিজিটকে তার নাম দিয়ে বদলে দাও, নামগুলো হলো\n    \"One\", \"Two\", \"Three\", \"Four\", \"Five\", \"Six\", \"Seven\", \"Eight\", \"Nine\".\n\n    উদাহরণ:\n      arr = [2, 1, 1, 4, 5, 8, 2, 3]\n            -> arr সর্ট করো -> [1, 1, 2, 2, 3, 4, 5, 8]\n            -> arr রিভার্স করো -> [8, 5, 4, 3, 2, 2, 1, 1]\n      রিটার্ন করবে [\"Eight\", \"Five\", \"Four\", \"Three\", \"Two\", \"Two\", \"One\", \"One\"]\n\n      অ্যারে খালি থাকলে একটি খালি অ্যারে রিটার্ন করো:\n      arr = []\n      return []\n\n      অ্যারেতে কোনো অদ্ভুত সংখ্যা থাকলে সেটা বাদ দাও:\n      arr = [1, -1 , 55]\n            -> arr সর্ট করো -> [-1, 1, 55]\n            -> arr রিভার্স করো -> [55, 1, -1]\n      return = ['One']\n    \"\"\"\n",
+  "en_bt": "\ndef by_length(arr):\n    \"\"\"\n    An array of integers is given. Of these, sort the integers that are between 1 and 9 (both included),\n    reverse the sorted array, then replace each digit with its name, the names being\n    \"One\", \"Two\", \"Three\", \"Four\", \"Five\", \"Six\", \"Seven\", \"Eight\", \"Nine\".\n\n    Example:\n      arr = [2, 1, 1, 4, 5, 8, 2, 3]\n            -> sort arr -> [1, 1, 2, 2, 3, 4, 5, 8]\n            -> reverse arr -> [8, 5, 4, 3, 2, 2, 1, 1]\n      will return [\"Eight\", \"Five\", \"Four\", \"Three\", \"Two\", \"Two\", \"One\", \"One\"]\n\n      If the array is empty, return an empty array:\n      arr = []\n      return []\n\n      If there is any strange number in the array, leave it out:\n      arr = [1, -1 , 55]\n            -> sort arr -> [-1, 1, 55]\n            -> reverse arr -> [55, 1, -1]\n      return = ['One']\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard1",
+  "en": "Turn digits into names in a list",
+  "keep": [],
+  "bn": "লিস্টের ডিজিটগুলোকে নামে বদলাও",
+  "en_bt": "Change the digits of the list into names"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard2",
+  "en": "Starting with a list of numbers",
+  "keep": [],
+  "bn": "শুরুতে একটা সংখ্যার লিস্ট আছে",
+  "en_bt": "At the start there is a list of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard3",
+  "en": "Sort numbers if they're between 1 and 9",
+  "keep": [],
+  "bn": "সংখ্যাগুলো 1 থেকে 9 এর মধ্যে হলে সর্ট করো",
+  "en_bt": "Sort the numbers if they are between 1 and 9"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard4",
+  "en": "Then flip the list around",
+  "keep": [],
+  "bn": "তারপর লিস্টটা উল্টে দাও",
+  "en_bt": "Then flip the list over"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard5",
+  "en": "Use the words for numbers: One to Nine",
+  "keep": [],
+  "bn": "সংখ্যার নামগুলো ব্যবহার করো: One থেকে Nine",
+  "en_bt": "Use the names of the numbers: One to Nine"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard6",
+  "en": "If the list is empty, just give back an empty list",
+  "keep": [],
+  "bn": "লিস্ট খালি থাকলে শুধু একটা খালি লিস্ট ফেরত দাও",
+  "en_bt": "If the list is empty, just give back an empty list"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard7",
+  "en": "Ignore any weird numbers that aren't between 1 and 9",
+  "keep": [],
+  "bn": "1 থেকে 9 এর বাইরের অদ্ভুত সংখ্যাগুলো বাদ দাও",
+  "en_bt": "Leave out the strange numbers outside 1 to 9"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard8",
+  "en": "For instance, from [1, -1, 55] you'll get ['One']",
+  "keep": [
+   "'One'",
+   "[1, -1, 55]"
+  ],
+  "bn": "যেমন, [1, -1, 55] থেকে পাবে ['One']",
+  "en_bt": "For example, from [1, -1, 55] you get ['One']"
+ },
+ {
+  "id": "sharded-HumanEval/106#question",
+  "en": "\ndef f(n):\n    \"\"\" Implement the function f that takes n as a parameter,\n    and returns a list of size n, such that the value of the element at index i is the factorial of i if i is even\n    or the sum of numbers from 1 to i otherwise.\n    i starts from 1.\n    the factorial of i is the multiplication of the numbers from 1 to i (1 * 2 * ... * i).\n    Example:\n    f(5) == [1, 2, 6, 24, 15]\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef f(n):\n    \"\"\" ফাংশন f ইমপ্লিমেন্ট করো, যেটা প্যারামিটার হিসেবে n নেয়\n    এবং n সাইজের একটি লিস্ট রিটার্ন করে, যেখানে ইনডেক্স i এর এলিমেন্টের মান হবে i জোড় হলে i এর ফ্যাক্টরিয়াল,\n    আর না হলে 1 থেকে i পর্যন্ত সংখ্যাগুলোর যোগফল।\n    i শুরু হয় 1 থেকে।\n    i এর ফ্যাক্টরিয়াল হলো 1 থেকে i পর্যন্ত সংখ্যাগুলোর গুণফল (1 * 2 * ... * i)।\n    উদাহরণ:\n    f(5) == [1, 2, 6, 24, 15]\n    \"\"\"\n",
+  "en_bt": "\ndef f(n):\n    \"\"\" Implement the function f, which takes n as a parameter\n    and returns a list of size n, where the value of the element at index i will be the factorial of i if i is even,\n    and otherwise the sum of the numbers from 1 to i.\n    i starts from 1.\n    The factorial of i is the product of the numbers from 1 to i (1 * 2 * ... * i).\n    Example:\n    f(5) == [1, 2, 6, 24, 15]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard1",
+  "en": "Create a list of length n",
+  "keep": [],
+  "bn": "n দৈর্ঘ্যের একটা লিস্ট বানাও",
+  "en_bt": "Make a list of length n"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard2",
+  "en": "The function needs a number n as input",
+  "keep": [],
+  "bn": "ফাংশনের ইনপুট হিসেবে একটা সংখ্যা n লাগবে",
+  "en_bt": "A number n will be needed as the input of the function"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard3",
+  "en": "Use factorials for even indices",
+  "keep": [],
+  "bn": "জোড় ইনডেক্সের জন্য ফ্যাক্টরিয়াল ব্যবহার করো",
+  "en_bt": "Use the factorial for even indices"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard4",
+  "en": "Sum numbers up to i for odd indices",
+  "keep": [],
+  "bn": "বিজোড় ইনডেক্সের জন্য i পর্যন্ত সংখ্যাগুলোর যোগফল নাও",
+  "en_bt": "For odd indices, take the sum of the numbers up to i"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard5",
+  "en": "Indexing begins at 1, not 0",
+  "keep": [],
+  "bn": "ইনডেক্সিং 0 থেকে নয়, 1 থেকে শুরু হয়",
+  "en_bt": "Indexing starts from 1, not from 0"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard6",
+  "en": "Factorials are products from 1 to i",
+  "keep": [],
+  "bn": "ফ্যাক্টরিয়াল মানে 1 থেকে i পর্যন্ত সংখ্যাগুলোর গুণফল",
+  "en_bt": "Factorial means the product of the numbers from 1 to i"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard7",
+  "en": "For instance, the list for n=5 should be [1, 2, 6, 24, 15]",
+  "keep": [
+   "[1, 2, 6, 24, 15]"
+  ],
+  "bn": "যেমন, n=5 হলে লিস্টটা হবে [1, 2, 6, 24, 15]",
+  "en_bt": "For example, if n=5 the list will be [1, 2, 6, 24, 15]"
+ },
+ {
+  "id": "sharded-HumanEval/109#question",
+  "en": "\ndef move_one_ball(arr):\n    \"\"\"We have an array 'arr' of N integers arr[1], arr[2], ..., arr[N].The\n    numbers in the array will be randomly ordered. Your task is to determine if\n    it is possible to get an array sorted in non-decreasing order by performing \n    the following operation on the given array:\n        You are allowed to perform right shift operation any number of times.\n    \n    One right shift operation means shifting all elements of the array by one\n    position in the right direction. The last element of the array will be moved to\n    the starting position in the array i.e. 0th index. \n\n    If it is possible to obtain the sorted array by performing the above operation\n    then return True else return False.\n    If the given array is empty then return True.\n\n    Note: The given list is guaranteed to have unique elements.\n\n    For Example:\n    \n    move_one_ball([3, 4, 5, 1, 2])==>True\n    Explanation: By performin 2 right shift operations, non-decreasing order can\n                 be achieved for the given array.\n    move_one_ball([3, 5, 4, 1, 2])==>False\n    Explanation:It is not possible to get non-decreasing order for the given\n                array by performing any number of right shift operations.\n                \n    \"\"\"\n",
+  "keep": [
+   "'arr'"
+  ],
+  "bn": "\ndef move_one_ball(arr):\n    \"\"\"আমাদের কাছে N টি ইন্টিজারের একটি অ্যারে 'arr' আছে, arr[1], arr[2], ..., arr[N]।\n    অ্যারের সংখ্যাগুলো এলোমেলো ক্রমে থাকবে। তোমার কাজ হলো বের করা যে\n    দেওয়া অ্যারের ওপর নিচের অপারেশনটি করে অ্যারেটাকে নন-ডিক্রিজিং ক্রমে সর্ট করা সম্ভব কি না:\n        তুমি যতবার খুশি রাইট শিফট অপারেশন করতে পারবে।\n\n    একটি রাইট শিফট অপারেশন মানে অ্যারের সব এলিমেন্টকে এক ঘর ডান দিকে সরানো।\n    অ্যারের শেষ এলিমেন্টটি অ্যারের\n    শুরুর পজিশনে, অর্থাৎ 0 নম্বর ইনডেক্সে চলে যাবে।\n\n    উপরের অপারেশন করে সর্ট করা অ্যারে\n    পাওয়া সম্ভব হলে True রিটার্ন করো, না হলে False।\n    দেওয়া অ্যারে খালি হলে True রিটার্ন করো।\n\n    নোট: দেওয়া লিস্টের এলিমেন্টগুলো ইউনিক হওয়ার নিশ্চয়তা আছে।\n\n    উদাহরণ:\n\n    move_one_ball([3, 4, 5, 1, 2])==>True\n    ব্যাখ্যা: 2 বার রাইট শিফট অপারেশন করলে দেওয়া অ্যারেটা নন-ডিক্রিজিং\n                 ক্রমে পাওয়া যায়।\n    move_one_ball([3, 5, 4, 1, 2])==>False\n    ব্যাখ্যা: যতবারই রাইট শিফট অপারেশন করা হোক, দেওয়া\n                অ্যারেটাকে নন-ডিক্রিজিং ক্রমে পাওয়া সম্ভব নয়।\n\n    \"\"\"\n",
+  "en_bt": "\ndef move_one_ball(arr):\n    \"\"\"We have an array 'arr' of N integers, arr[1], arr[2], ..., arr[N].\n    The numbers of the array will be in random order. Your task is to find out\n    whether it is possible to sort the array into non-decreasing order by performing the following operation on the given array:\n        You can perform the right shift operation as many times as you like.\n\n    One right shift operation means moving all the elements of the array one place to the right.\n    The last element of the array will go to the\n    starting position of the array, that is, to index number 0.\n\n    If it is possible to get the sorted array by performing the above operation,\n    return True, otherwise False.\n    If the given array is empty, return True.\n\n    Note: The elements of the given list are guaranteed to be unique.\n\n    Example:\n\n    move_one_ball([3, 4, 5, 1, 2])==>True\n    Explanation: By performing the right shift operation 2 times, the given array is obtained in non-decreasing\n                 order.\n    move_one_ball([3, 5, 4, 1, 2])==>False\n    Explanation: No matter how many times the right shift operation is performed, it is not possible to get the given\n                array in non-decreasing order.\n\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard1",
+  "en": "Can we sort the array with right shifts?",
+  "keep": [],
+  "bn": "রাইট শিফট দিয়ে কি অ্যারেটা সর্ট করা যাবে?",
+  "en_bt": "Can the array be sorted using right shifts?"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard2",
+  "en": "We're dealing with an array of numbers",
+  "keep": [],
+  "bn": "আমাদের কাছে সংখ্যার একটা অ্যারে আছে",
+  "en_bt": "We have an array of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard3",
+  "en": "These numbers are in a random order to start with",
+  "keep": [],
+  "bn": "সংখ্যাগুলো শুরুতে এলোমেলো ক্রমে আছে",
+  "en_bt": "The numbers are in random order at the start"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard4",
+  "en": "You can do right shifts as many times as you want",
+  "keep": [],
+  "bn": "তুমি যতবার খুশি রাইট শিফট করতে পারবে",
+  "en_bt": "You can do right shifts as many times as you like"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard5",
+  "en": "A right shift moves each number one spot to the right",
+  "keep": [],
+  "bn": "রাইট শিফটে প্রতিটি সংখ্যা এক ঘর ডানে সরে যায়",
+  "en_bt": "In a right shift, every number moves one place to the right"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard6",
+  "en": "The last number goes to the front during a right shift",
+  "keep": [],
+  "bn": "রাইট শিফটের সময় শেষ সংখ্যাটা সামনে চলে আসে",
+  "en_bt": "During a right shift the last number comes to the front"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard7",
+  "en": "Return True if sorting is possible with right shifts, otherwise False",
+  "keep": [],
+  "bn": "রাইট শিফট দিয়ে সর্ট করা সম্ভব হলে True রিটার্ন করো, না হলে False",
+  "en_bt": "If it is possible to sort using right shifts, return True, otherwise False"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard8",
+  "en": "An empty array should return True",
+  "keep": [],
+  "bn": "খালি অ্যারে হলে True রিটার্ন করবে",
+  "en_bt": "If it is an empty array, it will return True"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard9",
+  "en": "All numbers in the list are unique",
+  "keep": [],
+  "bn": "লিস্টের সব সংখ্যা ইউনিক",
+  "en_bt": "All the numbers in the list are unique"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard10",
+  "en": "For example, [3, 4, 5, 1, 2] can be sorted with right shifts to give True",
+  "keep": [
+   "[3, 4, 5, 1, 2]"
+  ],
+  "bn": "যেমন, [3, 4, 5, 1, 2] রাইট শিফট দিয়ে সর্ট করা যায়, তাই উত্তর True",
+  "en_bt": "For example, [3, 4, 5, 1, 2] can be sorted using right shifts, so the answer is True"
+ },
+ {
+  "id": "sharded-HumanEval/111#question",
+  "en": "\ndef histogram(test):\n    \"\"\"Given a string representing a space separated lowercase letters, return a dictionary\n    of the letter with the most repetition and containing the corresponding count.\n    If several letters have the same occurrence, return all of them.\n    \n    Example:\n    histogram('a b c') == {'a': 1, 'b': 1, 'c': 1}\n    histogram('a b b a') == {'a': 2, 'b': 2}\n    histogram('a b c a b') == {'a': 2, 'b': 2}\n    histogram('b b b b a') == {'b': 4}\n    histogram('') == {}\n\n    \"\"\"\n",
+  "keep": [
+   "'a b b a'",
+   "'a b c a b'",
+   "'a b c'",
+   "'a'",
+   "'b b b b a'",
+   "'b'",
+   "'c'"
+  ],
+  "bn": "\ndef histogram(test):\n    \"\"\"স্পেস দিয়ে আলাদা করা ছোট হাতের অক্ষরের একটি স্ট্রিং দেওয়া আছে। যে অক্ষরটি সবচেয়ে বেশিবার এসেছে,\n    তার ও তার সংশ্লিষ্ট কাউন্টের একটি ডিকশনারি রিটার্ন করো।\n    একাধিক অক্ষরের কাউন্ট সমান হলে সবগুলোকেই রিটার্ন করো।\n\n    উদাহরণ:\n    histogram('a b c') == {'a': 1, 'b': 1, 'c': 1}\n    histogram('a b b a') == {'a': 2, 'b': 2}\n    histogram('a b c a b') == {'a': 2, 'b': 2}\n    histogram('b b b b a') == {'b': 4}\n    histogram('') == {}\n\n    \"\"\"\n",
+  "en_bt": "\ndef histogram(test):\n    \"\"\"A string of lowercase letters separated by spaces is given. Return a dictionary of the letter that occurs the most times,\n    with it and its corresponding count.\n    If several letters have equal counts, return all of them.\n\n    Example:\n    histogram('a b c') == {'a': 1, 'b': 1, 'c': 1}\n    histogram('a b b a') == {'a': 2, 'b': 2}\n    histogram('a b c a b') == {'a': 2, 'b': 2}\n    histogram('b b b b a') == {'b': 4}\n    histogram('') == {}\n\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard1",
+  "en": "Find the most repeated letters",
+  "keep": [],
+  "bn": "সবচেয়ে বেশিবার আসা অক্ষরগুলো বের করো",
+  "en_bt": "Find the letters that occur the most times"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard2",
+  "en": "Input is a string of lowercase letters with spaces",
+  "keep": [],
+  "bn": "ইনপুট হলো স্পেস দেওয়া ছোট হাতের অক্ষরের একটা স্ট্রিং",
+  "en_bt": "The input is a string of lowercase letters with spaces"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard3",
+  "en": "Output should be a dictionary",
+  "keep": [],
+  "bn": "আউটপুট একটা ডিকশনারি হবে",
+  "en_bt": "The output will be a dictionary"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard4",
+  "en": "Include the count of each letter",
+  "keep": [],
+  "bn": "প্রতিটি অক্ষরের কাউন্টও দাও",
+  "en_bt": "Give the count of each letter too"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard5",
+  "en": "Show all letters if they have the same counts",
+  "keep": [],
+  "bn": "কাউন্ট সমান হলে সবগুলো অক্ষরই দেখাও",
+  "en_bt": "If the counts are equal, show all the letters"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard6",
+  "en": "Example: 'b b b b a' becomes {'b': 4}",
+  "keep": [
+   "'b b b b a'",
+   "'b'"
+  ],
+  "bn": "উদাহরণ: 'b b b b a' থেকে পাবে {'b': 4}",
+  "en_bt": "Example: from 'b b b b a' you get {'b': 4}"
+ },
+ {
+  "id": "sharded-HumanEval/113#question",
+  "en": "\ndef odd_count(lst):\n    \"\"\"Given a list of strings, where each string consists of only digits, return a list.\n    Each element i of the output should be \"the number of odd elements in the\n    string i of the input.\" where all the i's should be replaced by the number\n    of odd digits in the i'th string of the input.\n\n    >>> odd_count(['1234567'])\n    [\"the number of odd elements 4n the str4ng 4 of the 4nput.\"]\n    >>> odd_count(['3',\"11111111\"])\n    [\"the number of odd elements 1n the str1ng 1 of the 1nput.\",\n     \"the number of odd elements 8n the str8ng 8 of the 8nput.\"]\n    \"\"\"\n",
+  "keep": [
+   "\"11111111\"",
+   "\"the number of odd elements 1n the str1ng 1 of the 1nput.\"",
+   "\"the number of odd elements 4n the str4ng 4 of the 4nput.\"",
+   "\"the number of odd elements 8n the str8ng 8 of the 8nput.\"",
+   "'1234567'",
+   "'3'"
+  ],
+  "bn": "\ndef odd_count(lst):\n    \"\"\"স্ট্রিংয়ের একটি লিস্ট দেওয়া আছে, যেখানে প্রতিটি স্ট্রিংয়ে শুধু ডিজিট আছে। একটি লিস্ট রিটার্ন করো।\n    আউটপুটের প্রতিটি এলিমেন্ট i হবে \"the number of odd elements in the\n    string i of the input.\" এই লেখাটি, যেখানে সব i এর জায়গায় বসবে ইনপুটের i-তম\n    স্ট্রিংয়ে থাকা বিজোড় ডিজিটের সংখ্যা।\n\n    >>> odd_count(['1234567'])\n    [\"the number of odd elements 4n the str4ng 4 of the 4nput.\"]\n    >>> odd_count(['3',\"11111111\"])\n    [\"the number of odd elements 1n the str1ng 1 of the 1nput.\",\n     \"the number of odd elements 8n the str8ng 8 of the 8nput.\"]\n    \"\"\"\n",
+  "en_bt": "\ndef odd_count(lst):\n    \"\"\"A list of strings is given, where each string contains only digits. Return a list.\n    Each element i of the output will be the text \"the number of odd elements in the\n    string i of the input.\", where in place of every i will go the number of odd digits in the i-th\n    string of the input.\n\n    >>> odd_count(['1234567'])\n    [\"the number of odd elements 4n the str4ng 4 of the 4nput.\"]\n    >>> odd_count(['3',\"11111111\"])\n    [\"the number of odd elements 1n the str1ng 1 of the 1nput.\",\n     \"the number of odd elements 8n the str8ng 8 of the 8nput.\"]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard1",
+  "en": "Get a list result from digit strings",
+  "keep": [],
+  "bn": "ডিজিটের স্ট্রিং থেকে একটা লিস্ট বানাও",
+  "en_bt": "Make a list from strings of digits"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard2",
+  "en": "We're starting with a bunch of strings",
+  "keep": [],
+  "bn": "আমরা শুরু করছি কয়েকটা স্ট্রিং দিয়ে",
+  "en_bt": "We are starting with a few strings"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard3",
+  "en": "Each string is made up of just numbers",
+  "keep": [],
+  "bn": "প্রতিটি স্ট্রিং শুধু সংখ্যা দিয়ে তৈরি",
+  "en_bt": "Each string is made only of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard4",
+  "en": "Each part of the output relates to the i-th string",
+  "keep": [],
+  "bn": "আউটপুটের প্রতিটি অংশ i-তম স্ট্রিংয়ের সঙ্গে সম্পর্কিত",
+  "en_bt": "Each part of the output is related to the i-th string"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard5",
+  "en": "Output is based on: 'the number of odd elements in the string i of the input.'",
+  "keep": [
+   "'the number of odd elements in the string i of the input.'"
+  ],
+  "bn": "আউটপুট হবে এর ওপর ভিত্তি করে: 'the number of odd elements in the string i of the input.'",
+  "en_bt": "The output will be based on this: 'the number of odd elements in the string i of the input.'"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard6",
+  "en": "Swap i's in each output with the count of odd numbers",
+  "keep": [],
+  "bn": "প্রতিটি আউটপুটের i গুলো বদলে বিজোড় সংখ্যার কাউন্ট বসাও",
+  "en_bt": "Replace the i's in each output and put in the count of odd numbers"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard7",
+  "en": "Count is from the i-th string",
+  "keep": [],
+  "bn": "কাউন্টটা i-তম স্ট্রিং থেকে নিতে হবে",
+  "en_bt": "The count has to be taken from the i-th string"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard8",
+  "en": "Example: '1234567' gives 'the number of odd elements 4n the str4ng 4 of the 4nput.'",
+  "keep": [
+   "'1234567'",
+   "'the number of odd elements 4n the str4ng 4 of the 4nput.'"
+  ],
+  "bn": "উদাহরণ: '1234567' দিলে পাবে 'the number of odd elements 4n the str4ng 4 of the 4nput.'",
+  "en_bt": "Example: if you give '1234567' you get 'the number of odd elements 4n the str4ng 4 of the 4nput.'"
+ },
+ {
+  "id": "sharded-HumanEval/114#question",
+  "en": "\ndef minSubArraySum(nums):\n    \"\"\"\n    Given an array of integers nums, find the minimum sum of any non-empty sub-array\n    of nums.\n    Example\n    minSubArraySum([2, 3, 4, 1, 2, 4]) == 1\n    minSubArraySum([-1, -2, -3]) == -6\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef minSubArraySum(nums):\n    \"\"\"\n    ইন্টিজারের একটি অ্যারে nums দেওয়া আছে। nums এর যেকোনো খালি-নয় এমন সাব-অ্যারের\n    সবচেয়ে ছোট যোগফল বের করো।\n    উদাহরণ\n    minSubArraySum([2, 3, 4, 1, 2, 4]) == 1\n    minSubArraySum([-1, -2, -3]) == -6\n    \"\"\"\n",
+  "en_bt": "\ndef minSubArraySum(nums):\n    \"\"\"\n    An array of integers nums is given. Find the smallest sum of any non-empty sub-array\n    of nums.\n    Example\n    minSubArraySum([2, 3, 4, 1, 2, 4]) == 1\n    minSubArraySum([-1, -2, -3]) == -6\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/114#shard1",
+  "en": "Find the smallest sum in a list",
+  "keep": [],
+  "bn": "একটা লিস্টের সবচেয়ে ছোট যোগফল বের করো",
+  "en_bt": "Find the smallest sum of a list"
+ },
+ {
+  "id": "sharded-HumanEval/114#shard2",
+  "en": "The input is a list of numbers",
+  "keep": [],
+  "bn": "ইনপুট হলো সংখ্যার একটা লিস্ট",
+  "en_bt": "The input is a list of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/114#shard3",
+  "en": "Only consider sums from non-empty sub-arrays",
+  "keep": [],
+  "bn": "শুধু খালি-নয় এমন সাব-অ্যারের যোগফল বিবেচনা করবে",
+  "en_bt": "Will consider only the sums of non-empty sub-arrays"
+ },
+ {
+  "id": "sharded-HumanEval/114#shard4",
+  "en": "For instance, with [2, 3, 4, 1, 2, 4], the smallest sum is 1",
+  "keep": [
+   "[2, 3, 4, 1, 2, 4]"
+  ],
+  "bn": "যেমন, [2, 3, 4, 1, 2, 4] এর ক্ষেত্রে সবচেয়ে ছোট যোগফল 1",
+  "en_bt": "For example, in the case of [2, 3, 4, 1, 2, 4] the smallest sum is 1"
+ },
+ {
+  "id": "sharded-HumanEval/118#question",
+  "en": "\ndef get_closest_vowel(word):\n    \"\"\"You are given a word. Your task is to find the closest vowel that stands between \n    two consonants from the right side of the word (case sensitive).\n    \n    Vowels in the beginning and ending doesn't count. Return empty string if you didn't\n    find any vowel met the above condition. \n\n    You may assume that the given string contains English letter only.\n\n    Example:\n    get_closest_vowel(\"yogurt\") ==> \"u\"\n    get_closest_vowel(\"FULL\") ==> \"U\"\n    get_closest_vowel(\"quick\") ==> \"\"\n    get_closest_vowel(\"ab\") ==> \"\"\n    \"\"\"\n",
+  "keep": [
+   "\"FULL\"",
+   "\"U\"",
+   "\"ab\"",
+   "\"quick\"",
+   "\"u\"",
+   "\"yogurt\""
+  ],
+  "bn": "\ndef get_closest_vowel(word):\n    \"\"\"তোমাকে একটি শব্দ দেওয়া হলো। তোমার কাজ হলো শব্দটির ডান দিক থেকে (কেস সেনসিটিভ)\n    দুটি ব্যঞ্জনবর্ণের মাঝখানে থাকা সবচেয়ে কাছের স্বরবর্ণ বের করা।\n\n    শুরুতে ও শেষে থাকা স্বরবর্ণ ধরা হবে না। উপরের শর্ত মেনে কোনো স্বরবর্ণ না পেলে\n    খালি স্ট্রিং রিটার্ন করো।\n\n    ধরে নিতে পারো দেওয়া স্ট্রিংয়ে শুধু ইংরেজি অক্ষর আছে।\n\n    উদাহরণ:\n    get_closest_vowel(\"yogurt\") ==> \"u\"\n    get_closest_vowel(\"FULL\") ==> \"U\"\n    get_closest_vowel(\"quick\") ==> \"\"\n    get_closest_vowel(\"ab\") ==> \"\"\n    \"\"\"\n",
+  "en_bt": "\ndef get_closest_vowel(word):\n    \"\"\"You are given a word. Your task is to find, from the right side of the word (case sensitive),\n    the closest vowel that is between two consonants.\n\n    Vowels at the beginning and at the end will not be counted. If you find no vowel meeting the above condition,\n    return an empty string.\n\n    You may assume that the given string contains only English letters.\n\n    Example:\n    get_closest_vowel(\"yogurt\") ==> \"u\"\n    get_closest_vowel(\"FULL\") ==> \"U\"\n    get_closest_vowel(\"quick\") ==> \"\"\n    get_closest_vowel(\"ab\") ==> \"\"\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard1",
+  "en": "Find the nearest vowel from the end",
+  "keep": [],
+  "bn": "শেষ থেকে সবচেয়ে কাছের স্বরবর্ণটা বের করো",
+  "en_bt": "Find the closest vowel from the end"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard2",
+  "en": "I've got a word to work with",
+  "keep": [],
+  "bn": "আমার কাছে কাজ করার জন্য একটা শব্দ আছে",
+  "en_bt": "I have a word to work on"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard3",
+  "en": "Look for a vowel between consonants",
+  "keep": [],
+  "bn": "ব্যঞ্জনবর্ণের মাঝখানে থাকা একটা স্বরবর্ণ খোঁজো",
+  "en_bt": "Look for a vowel that is between consonants"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard4",
+  "en": "Check from the right of the word",
+  "keep": [],
+  "bn": "শব্দের ডান দিক থেকে দেখো",
+  "en_bt": "Look from the right side of the word"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard5",
+  "en": "Pay attention to cases",
+  "keep": [],
+  "bn": "বড় হাতের ছোট হাতের অক্ষরের দিকে খেয়াল রেখো",
+  "en_bt": "Pay attention to uppercase and lowercase letters"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard6",
+  "en": "Ignore vowels at the start or end",
+  "keep": [],
+  "bn": "শুরু বা শেষের স্বরবর্ণ বাদ দাও",
+  "en_bt": "Leave out vowels at the start or the end"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard7",
+  "en": "Give me an empty string if no such vowel is found",
+  "keep": [],
+  "bn": "এমন কোনো স্বরবর্ণ না পেলে আমাকে একটা খালি স্ট্রিং দাও",
+  "en_bt": "If you don't find any such vowel, give me an empty string"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard8",
+  "en": "The word uses only English letters",
+  "keep": [],
+  "bn": "শব্দে শুধু ইংরেজি অক্ষর থাকবে",
+  "en_bt": "The word will contain only English letters"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard9",
+  "en": "Example: 'yogurt' gives you 'u'",
+  "keep": [
+   "'u'",
+   "'yogurt'"
+  ],
+  "bn": "উদাহরণ: 'yogurt' দিলে পাবে 'u'",
+  "en_bt": "Example: if you give 'yogurt' you get 'u'"
+ },
+ {
+  "id": "sharded-HumanEval/120#question",
+  "en": "\ndef maximum(arr, k):\n    \"\"\"\n    Given an array arr of integers and a positive integer k, return a sorted list \n    of length k with the maximum k numbers in arr.\n\n    Example 1:\n\n        Input: arr = [-3, -4, 5], k = 3\n        Output: [-4, -3, 5]\n\n    Example 2:\n\n        Input: arr = [4, -4, 4], k = 2\n        Output: [4, 4]\n\n    Example 3:\n\n        Input: arr = [-3, 2, 1, 2, -1, -2, 1], k = 1\n        Output: [2]\n\n    Note:\n        1. The length of the array will be in the range of [1, 1000].\n        2. The elements in the array will be in the range of [-1000, 1000].\n        3. 0 <= k <= len(arr)\n    \"\"\"\n",
+  "keep": [
+   "3. 0 <= k <= len(arr)"
+  ],
+  "bn": "\ndef maximum(arr, k):\n    \"\"\"\n    ইন্টিজারের একটি অ্যারে arr এবং একটি ধনাত্মক ইন্টিজার k দেওয়া আছে। arr এর সবচেয়ে বড় k টি সংখ্যা নিয়ে\n    k দৈর্ঘ্যের একটি সর্ট করা লিস্ট রিটার্ন করো।\n\n    উদাহরণ 1:\n\n        ইনপুট: arr = [-3, -4, 5], k = 3\n        আউটপুট: [-4, -3, 5]\n\n    উদাহরণ 2:\n\n        ইনপুট: arr = [4, -4, 4], k = 2\n        আউটপুট: [4, 4]\n\n    উদাহরণ 3:\n\n        ইনপুট: arr = [-3, 2, 1, 2, -1, -2, 1], k = 1\n        আউটপুট: [2]\n\n    নোট:\n        1. অ্যারের দৈর্ঘ্য [1, 1000] রেঞ্জের মধ্যে থাকবে।\n        2. অ্যারের এলিমেন্টগুলো [-1000, 1000] রেঞ্জের মধ্যে থাকবে।\n        3. 0 <= k <= len(arr)\n    \"\"\"\n",
+  "en_bt": "\ndef maximum(arr, k):\n    \"\"\"\n    An array of integers arr and a positive integer k are given. Return a sorted list of length k\n    made of the k largest numbers of arr.\n\n    Example 1:\n\n        Input: arr = [-3, -4, 5], k = 3\n        Output: [-4, -3, 5]\n\n    Example 2:\n\n        Input: arr = [4, -4, 4], k = 2\n        Output: [4, 4]\n\n    Example 3:\n\n        Input: arr = [-3, 2, 1, 2, -1, -2, 1], k = 1\n        Output: [2]\n\n    Note:\n        1. The length of the array will be within the range [1, 1000].\n        2. The elements of the array will be within the range [-1000, 1000].\n        3. 0 <= k <= len(arr)\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard1",
+  "en": "Get the top k biggest numbers from a list",
+  "keep": [],
+  "bn": "একটা লিস্ট থেকে সবচেয়ে বড় k টা সংখ্যা বের করো",
+  "en_bt": "Find the k largest numbers from a list"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard2",
+  "en": "You'll have a list of numbers and a number k to work with",
+  "keep": [],
+  "bn": "তোমার কাছে সংখ্যার একটা লিস্ট আর একটা সংখ্যা k থাকবে",
+  "en_bt": "You will have a list of numbers and a number k"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard3",
+  "en": "The result should be a sorted list of those top numbers and exactly k numbers long",
+  "keep": [],
+  "bn": "ফলাফল হবে ওই বড় সংখ্যাগুলোর একটা সর্ট করা লিস্ট, আর তার দৈর্ঘ্য ঠিক k",
+  "en_bt": "The result will be a sorted list of those large numbers, and its length is exactly k"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard4",
+  "en": "As an example, if the input is [-3, -4, 5] and k is 3, the output should be [-4, -3, 5]",
+  "keep": [
+   "[-3, -4, 5]",
+   "[-4, -3, 5]"
+  ],
+  "bn": "যেমন, ইনপুট [-3, -4, 5] আর k 3 হলে আউটপুট হবে [-4, -3, 5]",
+  "en_bt": "For example, if the input is [-3, -4, 5] and k is 3, the output will be [-4, -3, 5]"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard5",
+  "en": "The list will have between 1 and 1000 numbers",
+  "keep": [],
+  "bn": "লিস্টে 1 থেকে 1000 টি সংখ্যা থাকবে",
+  "en_bt": "The list will have 1 to 1000 numbers"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard6",
+  "en": "Every number in the list will range from -1000 to 1000",
+  "keep": [],
+  "bn": "লিস্টের প্রতিটি সংখ্যা -1000 থেকে 1000 এর মধ্যে থাকবে",
+  "en_bt": "Each number in the list will be between -1000 and 1000"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard7",
+  "en": "k can be anywhere from 0 to the length of the list",
+  "keep": [],
+  "bn": "k এর মান 0 থেকে লিস্টের দৈর্ঘ্য পর্যন্ত যেকোনো কিছু হতে পারে",
+  "en_bt": "The value of k can be anything from 0 up to the length of the list"
+ },
+ {
+  "id": "sharded-HumanEval/122#question",
+  "en": "\ndef add_elements(arr, k):\n    \"\"\"\n    Given a non-empty array of integers arr and an integer k, return\n    the sum of the elements with at most two digits from the first k elements of arr.\n\n    Example:\n\n        Input: arr = [111,21,3,4000,5,6,7,8,9], k = 4\n        Output: 24 # sum of 21 + 3\n\n    Constraints:\n        1. 1 <= len(arr) <= 100\n        2. 1 <= k <= len(arr)\n    \"\"\"\n",
+  "keep": [
+   "1. 1 <= len(arr) <= 100",
+   "2. 1 <= k <= len(arr)"
+  ],
+  "bn": "\ndef add_elements(arr, k):\n    \"\"\"\n    ইন্টিজারের একটি খালি-নয় এমন অ্যারে arr এবং একটি ইন্টিজার k দেওয়া আছে। arr এর প্রথম k টি এলিমেন্টের মধ্যে\n    যেগুলোতে সর্বোচ্চ দুটি ডিজিট আছে, সেগুলোর যোগফল রিটার্ন করো।\n\n    উদাহরণ:\n\n        ইনপুট: arr = [111,21,3,4000,5,6,7,8,9], k = 4\n        আউটপুট: 24 # 21 + 3 এর যোগফল\n\n    সীমাবদ্ধতা:\n        1. 1 <= len(arr) <= 100\n        2. 1 <= k <= len(arr)\n    \"\"\"\n",
+  "en_bt": "\ndef add_elements(arr, k):\n    \"\"\"\n    A non-empty array of integers arr and an integer k are given. Among the first k elements of arr,\n    return the sum of those that have at most two digits.\n\n    Example:\n\n        Input: arr = [111,21,3,4000,5,6,7,8,9], k = 4\n        Output: 24 # sum of 21 + 3\n\n    Constraints:\n        1. 1 <= len(arr) <= 100\n        2. 1 <= k <= len(arr)\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard1",
+  "en": "Add up some numbers from a list",
+  "keep": [],
+  "bn": "একটা লিস্টের কিছু সংখ্যা যোগ করো",
+  "en_bt": "Add some numbers of a list"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard2",
+  "en": "You have a non-empty list of numbers",
+  "keep": [],
+  "bn": "তোমার কাছে সংখ্যার একটা খালি-নয় লিস্ট আছে",
+  "en_bt": "You have a non-empty list of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard3",
+  "en": "There's a number k involved too",
+  "keep": [],
+  "bn": "এখানে একটা সংখ্যা k-ও আছে",
+  "en_bt": "There is also a number k here"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard4",
+  "en": "Consider only the numbers with two or fewer digits",
+  "keep": [],
+  "bn": "শুধু যেসব সংখ্যায় দুটি বা তার কম ডিজিট আছে, সেগুলো ধরো",
+  "en_bt": "Take only those numbers that have two or fewer digits"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard5",
+  "en": "Only look at the first k items in the list",
+  "keep": [],
+  "bn": "লিস্টের শুধু প্রথম k টা আইটেম দেখো",
+  "en_bt": "Look only at the first k items of the list"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard6",
+  "en": "For example, if the list is [111,21,3,4000,5,6,7,8,9] and k is 4, the sum is 24",
+  "keep": [
+   "[111,21,3,4000,5,6,7,8,9]"
+  ],
+  "bn": "যেমন, লিস্ট যদি [111,21,3,4000,5,6,7,8,9] হয় আর k হয় 4, তাহলে যোগফল 24",
+  "en_bt": "For example, if the list is [111,21,3,4000,5,6,7,8,9] and k is 4, then the sum is 24"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard7",
+  "en": "The list can have between 1 and 100 numbers",
+  "keep": [],
+  "bn": "লিস্টে 1 থেকে 100 টি সংখ্যা থাকতে পারে",
+  "en_bt": "The list can have 1 to 100 numbers"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard8",
+  "en": "k can be any number up to the length of the list",
+  "keep": [],
+  "bn": "k লিস্টের দৈর্ঘ্য পর্যন্ত যেকোনো সংখ্যা হতে পারে",
+  "en_bt": "k can be any number up to the length of the list"
+ },
+ {
+  "id": "sharded-HumanEval/123#question",
+  "en": "\ndef get_odd_collatz(n):\n    \"\"\"\n    Given a positive integer n, return a sorted list that has the odd numbers in collatz sequence.\n\n    The Collatz conjecture is a conjecture in mathematics that concerns a sequence defined\n    as follows: start with any positive integer n. Then each term is obtained from the \n    previous term as follows: if the previous term is even, the next term is one half of \n    the previous term. If the previous term is odd, the next term is 3 times the previous\n    term plus 1. The conjecture is that no matter what value of n, the sequence will always reach 1.\n\n    Note: \n        1. Collatz(1) is [1].\n        2. returned list sorted in increasing order.\n\n    For example:\n    get_odd_collatz(5) returns [1, 5] # The collatz sequence for 5 is [5, 16, 8, 4, 2, 1], so the odd numbers are only 1, and 5.\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef get_odd_collatz(n):\n    \"\"\"\n    একটি ধনাত্মক ইন্টিজার n দেওয়া আছে। কোলাটজ সিকোয়েন্সের বিজোড় সংখ্যাগুলো নিয়ে একটি সর্ট করা লিস্ট রিটার্ন করো।\n\n    কোলাটজ কনজেকচার হলো গণিতের একটি কনজেকচার, যেটি নিচের মতো করে সংজ্ঞায়িত একটি সিকোয়েন্স নিয়ে:\n    যেকোনো ধনাত্মক ইন্টিজার n দিয়ে শুরু করো। তারপর প্রতিটি টার্ম আগের টার্ম থেকে এভাবে পাওয়া যায়:\n    আগের টার্ম জোড় হলে পরের টার্ম হবে আগের টার্মের অর্ধেক। আগের টার্ম বিজোড় হলে\n    পরের টার্ম হবে আগের টার্মের 3 গুণ আর তার সঙ্গে 1 যোগ। কনজেকচারটি হলো, n এর মান যা-ই হোক, সিকোয়েন্সটি সবসময় 1 এ পৌঁছাবে।\n\n    নোট:\n        1. Collatz(1) হলো [1]।\n        2. রিটার্ন করা লিস্ট ঊর্ধ্বক্রমে সর্ট করা থাকবে।\n\n    উদাহরণ:\n    get_odd_collatz(5) returns [1, 5] # 5 এর কোলাটজ সিকোয়েন্স হলো [5, 16, 8, 4, 2, 1], তাই বিজোড় সংখ্যা শুধু 1 আর 5।\n    \"\"\"\n",
+  "en_bt": "\ndef get_odd_collatz(n):\n    \"\"\"\n    A positive integer n is given. Return a sorted list of the odd numbers of the Collatz sequence.\n\n    The Collatz conjecture is a conjecture of mathematics about a sequence defined as follows:\n    Start with any positive integer n. Then each term is obtained from the previous term like this:\n    if the previous term is even, the next term will be half of the previous term. If the previous term is odd,\n    the next term will be 3 times the previous term with 1 added to it. The conjecture is that whatever the value of n, the sequence will always reach 1.\n\n    Note:\n        1. Collatz(1) is [1].\n        2. The returned list will be sorted in ascending order.\n\n    Example:\n    get_odd_collatz(5) returns [1, 5] # The Collatz sequence of 5 is [5, 16, 8, 4, 2, 1], so the odd numbers are only 1 and 5.\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard1",
+  "en": "Find odd numbers in the Collatz sequence",
+  "keep": [],
+  "bn": "কোলাটজ সিকোয়েন্সের বিজোড় সংখ্যাগুলো বের করো",
+  "en_bt": "Find the odd numbers of the Collatz sequence"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard2",
+  "en": "Start with a positive number n",
+  "keep": [],
+  "bn": "একটা ধনাত্মক সংখ্যা n দিয়ে শুরু করো",
+  "en_bt": "Start with a positive number n"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard3",
+  "en": "List needs to be sorted",
+  "keep": [],
+  "bn": "লিস্টটা সর্ট করা থাকতে হবে",
+  "en_bt": "The list has to be sorted"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard4",
+  "en": "Collatz conjecture is a math theory",
+  "keep": [],
+  "bn": "কোলাটজ কনজেকচার হলো গণিতের একটা তত্ত্ব",
+  "en_bt": "The Collatz conjecture is a theory of mathematics"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard5",
+  "en": "Each sequence term comes from the one before it",
+  "keep": [],
+  "bn": "সিকোয়েন্সের প্রতিটি টার্ম তার আগেরটা থেকে আসে",
+  "en_bt": "Each term of the sequence comes from the one before it"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard6",
+  "en": "If a term is even, divide it by 2 for the next one",
+  "keep": [],
+  "bn": "কোনো টার্ম জোড় হলে পরেরটার জন্য ওটাকে 2 দিয়ে ভাগ করো",
+  "en_bt": "If a term is even, divide it by 2 for the next one"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard7",
+  "en": "If a term is odd, the next is 3 times it plus 1",
+  "keep": [],
+  "bn": "কোনো টার্ম বিজোড় হলে পরেরটা হবে ওটার 3 গুণ আর তার সঙ্গে 1 যোগ",
+  "en_bt": "If a term is odd, the next one will be 3 times it with 1 added"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard8",
+  "en": "Sequence eventually hits 1 no matter what according to the conjecture",
+  "keep": [],
+  "bn": "কনজেকচার অনুযায়ী যা-ই হোক, সিকোয়েন্স শেষ পর্যন্ত 1 এ পৌঁছায়",
+  "en_bt": "According to the conjecture, whatever happens, the sequence eventually reaches 1"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard9",
+  "en": "For n=1, the sequence is just [1]",
+  "keep": [
+   "[1]"
+  ],
+  "bn": "n=1 হলে সিকোয়েন্স শুধু [1]",
+  "en_bt": "If n=1 the sequence is just [1]"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard10",
+  "en": "Example: for n=5, odd terms are [1, 5]",
+  "keep": [
+   "[1, 5]"
+  ],
+  "bn": "উদাহরণ: n=5 হলে বিজোড় টার্মগুলো [1, 5]",
+  "en_bt": "Example: if n=5 the odd terms are [1, 5]"
+ },
+ {
+  "id": "sharded-HumanEval/124#question",
+  "en": "\ndef valid_date(date):\n    \"\"\"You have to write a function which validates a given date string and\n    returns True if the date is valid otherwise False.\n    The date is valid if all of the following rules are satisfied:\n    1. The date string is not empty.\n    2. The number of days is not less than 1 or higher than 31 days for months 1,3,5,7,8,10,12. And the number of days is not less than 1 or higher than 30 days for months 4,6,9,11. And, the number of days is not less than 1 or higher than 29 for the month 2.\n    3. The months should not be less than 1 or higher than 12.\n    4. The date should be in the format: mm-dd-yyyy\n\n    for example: \n    valid_date('03-11-2000') => True\n\n    valid_date('15-01-2012') => False\n\n    valid_date('04-0-2040') => False\n\n    valid_date('06-04-2020') => True\n\n    valid_date('06/04/2020') => False\n    \"\"\"\n",
+  "keep": [
+   "'03-11-2000'",
+   "'04-0-2040'",
+   "'06-04-2020'",
+   "'06/04/2020'",
+   "'15-01-2012'"
+  ],
+  "bn": "\ndef valid_date(date):\n    \"\"\"তোমাকে এমন একটি ফাংশন লিখতে হবে যেটা একটি দেওয়া ডেট স্ট্রিং ভ্যালিড কি না যাচাই করে\n    এবং ডেটটি ভ্যালিড হলে True রিটার্ন করে, না হলে False।\n    নিচের সব নিয়ম মানা হলে ডেটটি ভ্যালিড:\n    1. ডেট স্ট্রিং খালি নয়।\n    2. 1,3,5,7,8,10,12 নম্বর মাসগুলোর জন্য দিনের সংখ্যা 1 এর কম বা 31 এর বেশি নয়। আর 4,6,9,11 নম্বর মাসগুলোর জন্য দিনের সংখ্যা 1 এর কম বা 30 এর বেশি নয়। আর 2 নম্বর মাসের জন্য দিনের সংখ্যা 1 এর কম বা 29 এর বেশি নয়।\n    3. মাস 1 এর কম বা 12 এর বেশি হবে না।\n    4. ডেটটি এই ফরম্যাটে হতে হবে: mm-dd-yyyy\n\n    উদাহরণ:\n    valid_date('03-11-2000') => True\n\n    valid_date('15-01-2012') => False\n\n    valid_date('04-0-2040') => False\n\n    valid_date('06-04-2020') => True\n\n    valid_date('06/04/2020') => False\n    \"\"\"\n",
+  "en_bt": "\ndef valid_date(date):\n    \"\"\"You have to write a function that checks whether a given date string is valid\n    and returns True if the date is valid, otherwise False.\n    The date is valid if all the following rules are obeyed:\n    1. The date string is not empty.\n    2. For months number 1,3,5,7,8,10,12 the number of days is not less than 1 or more than 31. And for months number 4,6,9,11 the number of days is not less than 1 or more than 30. And for month number 2 the number of days is not less than 1 or more than 29.\n    3. The month will not be less than 1 or more than 12.\n    4. The date must be in this format: mm-dd-yyyy\n\n    Example:\n    valid_date('03-11-2000') => True\n\n    valid_date('15-01-2012') => False\n\n    valid_date('04-0-2040') => False\n\n    valid_date('06-04-2020') => True\n\n    valid_date('06/04/2020') => False\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard1",
+  "en": "Check if a date is valid",
+  "keep": [],
+  "bn": "একটা ডেট ভ্যালিড কি না দেখো",
+  "en_bt": "See whether a date is valid"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard2",
+  "en": "Get True for valid dates and False for invalid ones",
+  "keep": [],
+  "bn": "ডেট ভ্যালিড হলে True আর ইনভ্যালিড হলে False দাও",
+  "en_bt": "Give True if the date is valid and False if it is invalid"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard3",
+  "en": "The date shouldn't be empty",
+  "keep": [],
+  "bn": "ডেট খালি হওয়া চলবে না",
+  "en_bt": "The date must not be empty"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard4",
+  "en": "Days should be 1-31 for certain months (Jan, Mar, May, Jul, Aug, Oct, Dec)",
+  "keep": [],
+  "bn": "কিছু মাসে (জানুয়ারি, মার্চ, মে, জুলাই, আগস্ট, অক্টোবর, ডিসেম্বর) দিন হতে হবে 1-31",
+  "en_bt": "In some months (January, March, May, July, August, October, December) the day must be 1-31"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard5",
+  "en": "Days should be 1-30 for certain months (Apr, Jun, Sep, Nov)",
+  "keep": [],
+  "bn": "কিছু মাসে (এপ্রিল, জুন, সেপ্টেম্বর, নভেম্বর) দিন হতে হবে 1-30",
+  "en_bt": "In some months (April, June, September, November) the day must be 1-30"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard6",
+  "en": "Days should be 1-29 for February",
+  "keep": [],
+  "bn": "ফেব্রুয়ারিতে দিন হতে হবে 1-29",
+  "en_bt": "In February the day must be 1-29"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard7",
+  "en": "Months should be between 1 and 12",
+  "keep": [],
+  "bn": "মাস 1 থেকে 12 এর মধ্যে হতে হবে",
+  "en_bt": "The month must be between 1 and 12"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard8",
+  "en": "Follow the mm-dd-yyyy format",
+  "keep": [],
+  "bn": "mm-dd-yyyy ফরম্যাট মেনে চলো",
+  "en_bt": "Follow the mm-dd-yyyy format"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard9",
+  "en": "Example: '06/04/2020' is not valid",
+  "keep": [
+   "'06/04/2020'"
+  ],
+  "bn": "উদাহরণ: '06/04/2020' ভ্যালিড নয়",
+  "en_bt": "Example: '06/04/2020' is not valid"
+ },
+ {
+  "id": "sharded-HumanEval/128#question",
+  "en": "\ndef prod_signs(arr):\n    \"\"\"\n    You are given an array arr of integers and you need to return\n    sum of magnitudes of integers multiplied by product of all signs\n    of each number in the array, represented by 1, -1 or 0.\n    Note: return None for empty arr.\n\n    Example:\n    >>> prod_signs([1, 2, 2, -4]) == -9\n    >>> prod_signs([0, 1]) == 0\n    >>> prod_signs([]) == None\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef prod_signs(arr):\n    \"\"\"\n    ইন্টিজারের একটি অ্যারে arr দেওয়া আছে। অ্যারের প্রতিটি সংখ্যার চিহ্নের (1, -1 বা 0 দিয়ে প্রকাশ করা) গুণফল দিয়ে\n    ইন্টিজারগুলোর মানের (magnitude) যোগফলকে গুণ করে যা পাওয়া যায়, সেটা রিটার্ন করতে হবে।\n    নোট: arr খালি হলে None রিটার্ন করো।\n\n    উদাহরণ:\n    >>> prod_signs([1, 2, 2, -4]) == -9\n    >>> prod_signs([0, 1]) == 0\n    >>> prod_signs([]) == None\n    \"\"\"\n",
+  "en_bt": "\ndef prod_signs(arr):\n    \"\"\"\n    An array of integers arr is given. You have to return what is obtained by multiplying the sum of the values (magnitude) of the integers\n    by the product of the signs (expressed as 1, -1 or 0) of each number in the array.\n    Note: If arr is empty, return None.\n\n    Example:\n    >>> prod_signs([1, 2, 2, -4]) == -9\n    >>> prod_signs([0, 1]) == 0\n    >>> prod_signs([]) == None\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard1",
+  "en": "Calculate product of signs and aggregate them",
+  "keep": [],
+  "bn": "চিহ্নগুলোর গুণফল বের করে সেগুলো একসঙ্গে করো",
+  "en_bt": "Find the product of the signs and put them together"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard2",
+  "en": "You'll start with a list of numbers",
+  "keep": [],
+  "bn": "তুমি সংখ্যার একটা লিস্ট দিয়ে শুরু করবে",
+  "en_bt": "You will start with a list of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard3",
+  "en": "Add up the absolute values of the numbers",
+  "keep": [],
+  "bn": "সংখ্যাগুলোর পরম মান যোগ করো",
+  "en_bt": "Add the absolute values of the numbers"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard4",
+  "en": "Signs can be 1, -1, or 0",
+  "keep": [],
+  "bn": "চিহ্ন 1, -1 বা 0 হতে পারে",
+  "en_bt": "The sign can be 1, -1 or 0"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard5",
+  "en": "If there's no numbers, return None",
+  "keep": [],
+  "bn": "কোনো সংখ্যা না থাকলে None রিটার্ন করো",
+  "en_bt": "If there is no number, return None"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard6",
+  "en": "For example, if given [0, 1], you should return 0",
+  "keep": [
+   "[0, 1]"
+  ],
+  "bn": "যেমন, [0, 1] দিলে 0 রিটার্ন করবে",
+  "en_bt": "For example, if you give [0, 1] it will return 0"
+ },
+ {
+  "id": "sharded-HumanEval/137#question",
+  "en": "\ndef compare_one(a, b):\n    \"\"\"\n    Create a function that takes integers, floats, or strings representing\n    real numbers, and returns the larger variable in its given variable type.\n    Return None if the values are equal.\n    Note: If a real number is represented as a string, the floating point might be . or ,\n\n    compare_one(1, 2.5) ➞ 2.5\n    compare_one(1, \"2,3\") ➞ \"2,3\"\n    compare_one(\"5,1\", \"6\") ➞ \"6\"\n    compare_one(\"1\", 1) ➞ None\n    \"\"\"\n",
+  "keep": [
+   "\"1\"",
+   "\"2,3\"",
+   "\"5,1\"",
+   "\"6\""
+  ],
+  "bn": "\ndef compare_one(a, b):\n    \"\"\"\n    এমন একটি ফাংশন বানাও যেটা ইন্টিজার, ফ্লোট বা বাস্তব সংখ্যা বোঝায় এমন স্ট্রিং নেয়,\n    এবং যেটা বড়, সেটাকে তার নিজের ভেরিয়েবল টাইপেই রিটার্ন করে।\n    মান দুটি সমান হলে None রিটার্ন করো।\n    নোট: কোনো বাস্তব সংখ্যা স্ট্রিং হিসেবে দেওয়া থাকলে দশমিক চিহ্ন . অথবা , হতে পারে\n\n    compare_one(1, 2.5) ➞ 2.5\n    compare_one(1, \"2,3\") ➞ \"2,3\"\n    compare_one(\"5,1\", \"6\") ➞ \"6\"\n    compare_one(\"1\", 1) ➞ None\n    \"\"\"\n",
+  "en_bt": "\ndef compare_one(a, b):\n    \"\"\"\n    Make a function that takes integers, floats, or strings representing real numbers,\n    and returns the one that is larger, in its own variable type.\n    If the two values are equal, return None.\n    Note: If a real number is given as a string, the decimal mark can be . or ,\n\n    compare_one(1, 2.5) ➞ 2.5\n    compare_one(1, \"2,3\") ➞ \"2,3\"\n    compare_one(\"5,1\", \"6\") ➞ \"6\"\n    compare_one(\"1\", 1) ➞ None\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/137#shard1",
+  "en": "Find the larger value from two inputs",
+  "keep": [],
+  "bn": "দুটি ইনপুটের মধ্যে বড় মানটা বের করো",
+  "en_bt": "Find the larger value of the two inputs"
+ },
+ {
+  "id": "sharded-HumanEval/137#shard2",
+  "en": "The function works with numbers or number-like strings",
+  "keep": [],
+  "bn": "ফাংশনটা সংখ্যা বা সংখ্যার মতো স্ট্রিং নিয়ে কাজ করে",
+  "en_bt": "The function works with numbers or number-like strings"
+ },
+ {
+  "id": "sharded-HumanEval/137#shard3",
+  "en": "If the inputs are equal, return None",
+  "keep": [],
+  "bn": "ইনপুট দুটি সমান হলে None রিটার্ন করো",
+  "en_bt": "If the two inputs are equal, return None"
+ },
+ {
+  "id": "sharded-HumanEval/137#shard4",
+  "en": "Watch out for different decimal points in strings",
+  "keep": [],
+  "bn": "স্ট্রিংয়ে ভিন্ন ভিন্ন দশমিক চিহ্ন থাকতে পারে, সেদিকে খেয়াল রেখো",
+  "en_bt": "The strings may have different decimal marks, watch out for that"
+ },
+ {
+  "id": "sharded-HumanEval/137#shard5",
+  "en": "For example, comparing 1 and \"2,3\" returns \"2,3\"",
+  "keep": [
+   "\"2,3\""
+  ],
+  "bn": "যেমন, 1 আর \"2,3\" তুলনা করলে \"2,3\" রিটার্ন হয়",
+  "en_bt": "For example, comparing 1 and \"2,3\" returns \"2,3\""
+ },
+ {
+  "id": "sharded-HumanEval/138#question",
+  "en": "\ndef is_equal_to_sum_even(n):\n    \"\"\"Evaluate whether the given number n can be written as the sum of exactly 4 positive even numbers\n    Example\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef is_equal_to_sum_even(n):\n    \"\"\"দেওয়া সংখ্যা n কে ঠিক 4 টি ধনাত্মক জোড় সংখ্যার যোগফল হিসেবে লেখা যায় কি না যাচাই করো\n    উদাহরণ\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n",
+  "en_bt": "\ndef is_equal_to_sum_even(n):\n    \"\"\"Check whether the given number n can be written as the sum of exactly 4 positive even numbers\n    Example\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard1",
+  "en": "Check if a number can be expressed by adding up numbers",
+  "keep": [],
+  "bn": "কিছু সংখ্যা যোগ করে একটা সংখ্যা বানানো যায় কি না দেখো",
+  "en_bt": "See whether a number can be made by adding some numbers"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard2",
+  "en": "We're checking a given number",
+  "keep": [],
+  "bn": "আমরা একটা দেওয়া সংখ্যা যাচাই করছি",
+  "en_bt": "We are checking a given number"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard3",
+  "en": "there has to be exactly 4 numbers to add up",
+  "keep": [],
+  "bn": "যোগ করার জন্য ঠিক 4 টা সংখ্যা থাকতে হবে",
+  "en_bt": "There must be exactly 4 numbers to add"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard4",
+  "en": "each number has to be positive and even",
+  "keep": [],
+  "bn": "প্রতিটি সংখ্যা ধনাত্মক আর জোড় হতে হবে",
+  "en_bt": "Each number must be positive and even"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard5",
+  "en": "If the input is 6, the output is False",
+  "keep": [],
+  "bn": "ইনপুট 6 হলে আউটপুট False",
+  "en_bt": "If the input is 6 the output is False"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard6",
+  "en": "If the input is 8, the output is True",
+  "keep": [],
+  "bn": "ইনপুট 8 হলে আউটপুট True",
+  "en_bt": "If the input is 8 the output is True"
+ },
+ {
+  "id": "sharded-HumanEval/139#question",
+  "en": "\ndef special_factorial(n):\n    \"\"\"The Brazilian factorial is defined as:\n    brazilian_factorial(n) = n! * (n-1)! * (n-2)! * ... * 1!\n    where n > 0\n\n    For example:\n    >>> special_factorial(4)\n    288\n\n    The function will receive an integer as input and should return the special\n    factorial of this integer.\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef special_factorial(n):\n    \"\"\"ব্রাজিলিয়ান ফ্যাক্টরিয়ালের সংজ্ঞা:\n    brazilian_factorial(n) = n! * (n-1)! * (n-2)! * ... * 1!\n    যেখানে n > 0\n\n    উদাহরণ:\n    >>> special_factorial(4)\n    288\n\n    ফাংশনটি ইনপুট হিসেবে একটি ইন্টিজার পাবে এবং এই ইন্টিজারের স্পেশাল\n    ফ্যাক্টরিয়াল রিটার্ন করবে।\n    \"\"\"\n",
+  "en_bt": "\ndef special_factorial(n):\n    \"\"\"Definition of the Brazilian factorial:\n    brazilian_factorial(n) = n! * (n-1)! * (n-2)! * ... * 1!\n    where n > 0\n\n    Example:\n    >>> special_factorial(4)\n    288\n\n    The function will get an integer as input and will return the special\n    factorial of this integer.\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard1",
+  "en": "Find the Brazilian factorial of a number",
+  "keep": [],
+  "bn": "একটা সংখ্যার ব্রাজিলিয়ান ফ্যাক্টরিয়াল বের করো",
+  "en_bt": "Find the Brazilian factorial of a number"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard2",
+  "en": "We are dealing with something called a Brazilian factorial",
+  "keep": [],
+  "bn": "আমরা ব্রাজিলিয়ান ফ্যাক্টরিয়াল নামের একটা জিনিস নিয়ে কাজ করছি",
+  "en_bt": "We are working with a thing called the Brazilian factorial"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard3",
+  "en": "It's calculated by multiplying factorials from n down to 1",
+  "keep": [],
+  "bn": "এটা n থেকে 1 পর্যন্ত সংখ্যাগুলোর ফ্যাক্টরিয়াল গুণ করে হিসাব করা হয়",
+  "en_bt": "It is calculated by multiplying the factorials of the numbers from n to 1"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard4",
+  "en": "Input should be greater than 0",
+  "keep": [],
+  "bn": "ইনপুট 0 এর চেয়ে বড় হতে হবে",
+  "en_bt": "The input must be greater than 0"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard5",
+  "en": "The output is the special factorial value",
+  "keep": [],
+  "bn": "আউটপুট হলো স্পেশাল ফ্যাক্টরিয়ালের মান",
+  "en_bt": "The output is the value of the special factorial"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard6",
+  "en": "For example, the factorial of 4 gives you 288",
+  "keep": [],
+  "bn": "যেমন, 4 এর ফ্যাক্টরিয়াল দিলে পাবে 288",
+  "en_bt": "For example, if you give the factorial of 4 you get 288"
+ },
+ {
+  "id": "sharded-HumanEval/141#question",
+  "en": "\ndef file_name_check(file_name):\n    \"\"\"Create a function which takes a string representing a file's name, and returns\n    'Yes' if the the file's name is valid, and returns 'No' otherwise.\n    A file's name is considered to be valid if and only if all the following conditions \n    are met:\n    - There should not be more than three digits ('0'-'9') in the file's name.\n    - The file's name contains exactly one dot '.'\n    - The substring before the dot should not be empty, and it starts with a letter from \n    the latin alphapet ('a'-'z' and 'A'-'Z').\n    - The substring after the dot should be one of these: ['txt', 'exe', 'dll']\n    Examples:\n    file_name_check(\"example.txt\") # => 'Yes'\n    file_name_check(\"1example.dll\") # => 'No' (the name should start with a latin alphapet letter)\n    \"\"\"\n",
+  "keep": [
+   "\"1example.dll\"",
+   "\"example.txt\"",
+   "'.'",
+   "'0'",
+   "'9'",
+   "'A'",
+   "'No'",
+   "'Yes'",
+   "'Z'",
+   "'a'",
+   "'dll'",
+   "'exe'",
+   "'txt'",
+   "'z'"
+  ],
+  "bn": "\ndef file_name_check(file_name):\n    \"\"\"এমন একটি ফাংশন বানাও যেটা একটি ফাইলের নাম বোঝায় এমন স্ট্রিং নেয়, এবং\n    ফাইলের নাম ভ্যালিড হলে 'Yes' রিটার্ন করে, না হলে 'No' রিটার্ন করে।\n    নিচের সব শর্ত পূরণ হলে, এবং শুধু তখনই, ফাইলের নামকে ভ্যালিড ধরা হয়:\n    - ফাইলের নামে তিনটির বেশি ডিজিট ('0'-'9') থাকা চলবে না।\n    - ফাইলের নামে ঠিক একটি ডট '.' থাকবে\n    - ডটের আগের সাবস্ট্রিং খালি হতে পারবে না, এবং সেটা ল্যাটিন বর্ণমালার\n    একটি অক্ষর ('a'-'z' এবং 'A'-'Z') দিয়ে শুরু হতে হবে।\n    - ডটের পরের সাবস্ট্রিং এগুলোর যেকোনো একটি হতে হবে: ['txt', 'exe', 'dll']\n    উদাহরণ:\n    file_name_check(\"example.txt\") # => 'Yes'\n    file_name_check(\"1example.dll\") # => 'No' (নাম ল্যাটিন বর্ণমালার অক্ষর দিয়ে শুরু হওয়া উচিত)\n    \"\"\"\n",
+  "en_bt": "\ndef file_name_check(file_name):\n    \"\"\"Make a function that takes a string representing the name of a file, and\n    returns 'Yes' if the file name is valid, otherwise returns 'No'.\n    A file name is considered valid if, and only if, all the following conditions are met:\n    - There must not be more than three digits ('0'-'9') in the file name.\n    - The file name will have exactly one dot '.'\n    - The substring before the dot cannot be empty, and it must start with a letter of the Latin\n    alphabet ('a'-'z' and 'A'-'Z').\n    - The substring after the dot must be one of these: ['txt', 'exe', 'dll']\n    Example:\n    file_name_check(\"example.txt\") # => 'Yes'\n    file_name_check(\"1example.dll\") # => 'No' (the name should start with a letter of the Latin alphabet)\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard1",
+  "en": "Check if a filename is valid",
+  "keep": [],
+  "bn": "একটা ফাইলের নাম ভ্যালিড কি না দেখো",
+  "en_bt": "See whether a file name is valid"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard2",
+  "en": "Input is a string of a file name",
+  "keep": [],
+  "bn": "ইনপুট হলো একটা ফাইলের নামের স্ট্রিং",
+  "en_bt": "The input is a string of a file's name"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard3",
+  "en": "Name is valid only when it meets all criteria",
+  "keep": [],
+  "bn": "সব শর্ত পূরণ হলেই কেবল নামটা ভ্যালিড",
+  "en_bt": "The name is valid only if all the conditions are met"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard4",
+  "en": "Can't have more than three numbers in the name",
+  "keep": [],
+  "bn": "নামে তিনটির বেশি সংখ্যা থাকা যাবে না",
+  "en_bt": "The name cannot have more than three numbers"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard5",
+  "en": "Filename must have one dot",
+  "keep": [],
+  "bn": "ফাইলের নামে একটাই ডট থাকতে হবে",
+  "en_bt": "The file name must have only one dot"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard6",
+  "en": "Need something before the dot",
+  "keep": [],
+  "bn": "ডটের আগে কিছু একটা থাকতে হবে",
+  "en_bt": "There must be something before the dot"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard7",
+  "en": "Must start with a letter",
+  "keep": [],
+  "bn": "অবশ্যই একটা অক্ষর দিয়ে শুরু হতে হবে",
+  "en_bt": "It must definitely start with a letter"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard8",
+  "en": "Ending must be txt, exe, or dll",
+  "keep": [],
+  "bn": "শেষে অবশ্যই txt, exe বা dll থাকতে হবে",
+  "en_bt": "At the end there must be txt, exe or dll"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard9",
+  "en": "Return 'No' if it's not valid",
+  "keep": [
+   "'No'"
+  ],
+  "bn": "ভ্যালিড না হলে 'No' রিটার্ন করো",
+  "en_bt": "If it is not valid, return 'No'"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard10",
+  "en": "For example, '1example.dll' returns 'No'",
+  "keep": [
+   "'1example.dll'",
+   "'No'"
+  ],
+  "bn": "যেমন, '1example.dll' দিলে 'No' রিটার্ন করে",
+  "en_bt": "For example, giving '1example.dll' returns 'No'"
+ },
+ {
+  "id": "sharded-HumanEval/150#question",
+  "en": "\ndef x_or_y(n, x, y):\n    \"\"\"A simple program which should return the value of x if n is \n    a prime number and should return the value of y otherwise.\n\n    Examples:\n    for x_or_y(7, 34, 12) == 34\n    for x_or_y(15, 8, 5) == 5\n    \n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef x_or_y(n, x, y):\n    \"\"\"একটি সহজ প্রোগ্রাম, যেটা n প্রাইম সংখ্যা হলে x এর মান রিটার্ন করবে\n    এবং না হলে y এর মান রিটার্ন করবে।\n\n    উদাহরণ:\n    x_or_y(7, 34, 12) == 34 এর ক্ষেত্রে\n    x_or_y(15, 8, 5) == 5 এর ক্ষেত্রে\n\n    \"\"\"\n",
+  "en_bt": "\ndef x_or_y(n, x, y):\n    \"\"\"A simple program that will return the value of x if n is a prime number\n    and otherwise will return the value of y.\n\n    Example:\n    in the case of x_or_y(7, 34, 12) == 34\n    in the case of x_or_y(15, 8, 5) == 5\n\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/150#shard1",
+  "en": "Decide between two values based on a prime",
+  "keep": [],
+  "bn": "একটা প্রাইম সংখ্যার ওপর ভিত্তি করে দুটো মানের একটা বেছে নাও",
+  "en_bt": "Choose one of two values based on a prime number"
+ },
+ {
+  "id": "sharded-HumanEval/150#shard2",
+  "en": "choose x if the condition is met",
+  "keep": [],
+  "bn": "শর্ত মিললে x বেছে নাও",
+  "en_bt": "If the condition is met, choose x"
+ },
+ {
+  "id": "sharded-HumanEval/150#shard3",
+  "en": "condition is that n is a prime number",
+  "keep": [],
+  "bn": "শর্ত হলো n একটা প্রাইম সংখ্যা",
+  "en_bt": "The condition is that n is a prime number"
+ },
+ {
+  "id": "sharded-HumanEval/150#shard4",
+  "en": "otherwise, pick y",
+  "keep": [],
+  "bn": "না হলে y নাও",
+  "en_bt": "Otherwise take y"
+ },
+ {
+  "id": "sharded-HumanEval/150#shard5",
+  "en": "For example, with input (7, 34, 12), the output is 34",
+  "keep": [],
+  "bn": "যেমন, ইনপুট (7, 34, 12) হলে আউটপুট 34",
+  "en_bt": "For example, if the input is (7, 34, 12) the output is 34"
+ },
+ {
+  "id": "sharded-HumanEval/153#question",
+  "en": "\ndef Strongest_Extension(class_name, extensions):\n    \"\"\"You will be given the name of a class (a string) and a list of extensions.\n    The extensions are to be used to load additional classes to the class. The\n    strength of the extension is as follows: Let CAP be the number of the uppercase\n    letters in the extension's name, and let SM be the number of lowercase letters \n    in the extension's name, the strength is given by the fraction CAP - SM. \n    You should find the strongest extension and return a string in this \n    format: ClassName.StrongestExtensionName.\n    If there are two or more extensions with the same strength, you should\n    choose the one that comes first in the list.\n    For example, if you are given \"Slices\" as the class and a list of the\n    extensions: ['SErviNGSliCes', 'Cheese', 'StuFfed'] then you should\n    return 'Slices.SErviNGSliCes' since 'SErviNGSliCes' is the strongest extension \n    (its strength is -1).\n    Example:\n    for Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'\n    \"\"\"\n",
+  "keep": [
+   "\"Slices\"",
+   "'AA'",
+   "'Be'",
+   "'CC'",
+   "'Cheese'",
+   "'SErviNGSliCes'",
+   "'Slices.SErviNGSliCes'",
+   "'StuFfed'",
+   "'my_class'",
+   "'my_class.AA'"
+  ],
+  "bn": "\ndef Strongest_Extension(class_name, extensions):\n    \"\"\"তোমাকে একটি ক্লাসের নাম (একটি স্ট্রিং) এবং এক্সটেনশনের একটি লিস্ট দেওয়া হবে।\n    এক্সটেনশনগুলো ক্লাসে অতিরিক্ত ক্লাস লোড করার জন্য ব্যবহার করা হয়। এক্সটেনশনের\n    শক্তি (strength) হিসাব করার নিয়ম: এক্সটেনশনের নামে বড় হাতের অক্ষরের সংখ্যা CAP,\n    আর ছোট হাতের অক্ষরের সংখ্যা SM ধরলে, শক্তি হলো CAP - SM ভগ্নাংশটি।\n    তোমাকে সবচেয়ে শক্তিশালী এক্সটেনশন বের করে এই ফরম্যাটে একটি স্ট্রিং রিটার্ন করতে হবে:\n    ClassName.StrongestExtensionName।\n    দুই বা তার বেশি এক্সটেনশনের শক্তি সমান হলে, লিস্টে যেটা আগে আছে সেটা বেছে নেবে।\n    উদাহরণ হিসেবে, ক্লাস হিসেবে \"Slices\" আর এক্সটেনশনের লিস্ট\n    ['SErviNGSliCes', 'Cheese', 'StuFfed'] দেওয়া হলে তোমাকে\n    'Slices.SErviNGSliCes' রিটার্ন করতে হবে, কারণ 'SErviNGSliCes' সবচেয়ে শক্তিশালী এক্সটেনশন\n    (এর শক্তি -1)।\n    উদাহরণ:\n    Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'\n    \"\"\"\n",
+  "en_bt": "\ndef Strongest_Extension(class_name, extensions):\n    \"\"\"You will be given the name of a class (a string) and a list of extensions.\n    The extensions are used to load additional classes into the class. The rule for calculating\n    the strength of an extension: taking CAP as the number of uppercase letters in the extension's name,\n    and SM as the number of lowercase letters, the strength is the fraction CAP - SM.\n    You have to find the strongest extension and return a string in this format:\n    ClassName.StrongestExtensionName.\n    If two or more extensions have equal strength, you will choose the one that comes first in the list.\n    As an example, if given \"Slices\" as the class and the list of extensions\n    ['SErviNGSliCes', 'Cheese', 'StuFfed'], you have to\n    return 'Slices.SErviNGSliCes', because 'SErviNGSliCes' is the strongest extension\n    (its strength is -1).\n    Example:\n    Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard1",
+  "en": "What's the strongest extension?",
+  "keep": [],
+  "bn": "সবচেয়ে শক্তিশালী এক্সটেনশন কোনটা?",
+  "en_bt": "Which is the strongest extension?"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard2",
+  "en": "I'll give you a class name string and a list of extensions",
+  "keep": [],
+  "bn": "আমি তোমাকে একটা ক্লাসের নামের স্ট্রিং আর এক্সটেনশনের একটা লিস্ট দেব",
+  "en_bt": "I will give you a class name string and a list of extensions"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard3",
+  "en": "Extensions are for loading extra classes",
+  "keep": [],
+  "bn": "এক্সটেনশন দিয়ে বাড়তি ক্লাস লোড করা হয়",
+  "en_bt": "Additional classes are loaded with extensions"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard4",
+  "en": "Here's how you measure extension strength: CAP - SM",
+  "keep": [],
+  "bn": "এক্সটেনশনের শক্তি এভাবে মাপা হয়: CAP - SM",
+  "en_bt": "The strength of an extension is measured like this: CAP - SM"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard5",
+  "en": "Count the uppercase letters, that's CAP",
+  "keep": [],
+  "bn": "বড় হাতের অক্ষর গোনো, ওটাই CAP",
+  "en_bt": "Count the uppercase letters, that is CAP"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard6",
+  "en": "Count the lowercase letters, that's SM",
+  "keep": [],
+  "bn": "ছোট হাতের অক্ষর গোনো, ওটাই SM",
+  "en_bt": "Count the lowercase letters, that is SM"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard7",
+  "en": "Return it like: ClassName.StrongestExtensionName",
+  "keep": [],
+  "bn": "এভাবে রিটার্ন করো: ClassName.StrongestExtensionName",
+  "en_bt": "Return it like this: ClassName.StrongestExtensionName"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard8",
+  "en": "Pick the first if there's a tie",
+  "keep": [],
+  "bn": "শক্তি সমান হলে প্রথমটা নাও",
+  "en_bt": "If the strengths are equal, take the first one"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard9",
+  "en": "Example: 'my_class' with ['AA', 'Be', 'CC'] gives 'my_class.AA'",
+  "keep": [
+   "'AA'",
+   "'Be'",
+   "'CC'",
+   "'my_class'",
+   "'my_class.AA'"
+  ],
+  "bn": "উদাহরণ: ['AA', 'Be', 'CC'] সহ 'my_class' দিলে পাবে 'my_class.AA'",
+  "en_bt": "Example: if you give 'my_class' with ['AA', 'Be', 'CC'] you get 'my_class.AA'"
+ },
+ {
+  "id": "sharded-HumanEval/158#question",
+  "en": "\ndef find_max(words):\n    \"\"\"Write a function that accepts a list of strings.\n    The list contains different words. Return the word with maximum number\n    of unique characters. If multiple strings have maximum number of unique\n    characters, return the one which comes first in lexicographical order.\n\n    find_max([\"name\", \"of\", \"string\"]) == \"string\"\n    find_max([\"name\", \"enam\", \"game\"]) == \"enam\"\n    find_max([\"aaaaaaa\", \"bb\" ,\"cc\"]) == \"\"aaaaaaa\"\n    \"\"\"\n",
+  "keep": [
+   "\"aaaaaaa\"",
+   "\"bb\"",
+   "\"cc\"",
+   "\"enam\"",
+   "\"game\"",
+   "\"name\"",
+   "\"of\"",
+   "\"string\""
+  ],
+  "bn": "\ndef find_max(words):\n    \"\"\"এমন একটি ফাংশন লেখো যেটা স্ট্রিংয়ের একটি লিস্ট নেয়।\n    লিস্টে বিভিন্ন শব্দ আছে। যে শব্দে ইউনিক ক্যারেক্টারের সংখ্যা সবচেয়ে বেশি, সেই শব্দটি রিটার্ন করো।\n    একাধিক স্ট্রিংয়ে ইউনিক ক্যারেক্টারের সংখ্যা সবচেয়ে বেশি হলে,\n    ডিকশনারি ক্রমে (lexicographical order) যেটা আগে আসে সেটা রিটার্ন করো।\n\n    find_max([\"name\", \"of\", \"string\"]) == \"string\"\n    find_max([\"name\", \"enam\", \"game\"]) == \"enam\"\n    find_max([\"aaaaaaa\", \"bb\" ,\"cc\"]) == \"\"aaaaaaa\"\n    \"\"\"\n",
+  "en_bt": "\ndef find_max(words):\n    \"\"\"Write a function that takes a list of strings.\n    The list has various words. Return the word that has the highest number of unique characters.\n    If several strings have the highest number of unique characters,\n    return the one that comes first in dictionary order (lexicographical order).\n\n    find_max([\"name\", \"of\", \"string\"]) == \"string\"\n    find_max([\"name\", \"enam\", \"game\"]) == \"enam\"\n    find_max([\"aaaaaaa\", \"bb\" ,\"cc\"]) == \"\"aaaaaaa\"\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/158#shard1",
+  "en": "Find the word with the most unique letters",
+  "keep": [],
+  "bn": "সবচেয়ে বেশি ইউনিক অক্ষরওয়ালা শব্দটা বের করো",
+  "en_bt": "Find the word with the most unique letters"
+ },
+ {
+  "id": "sharded-HumanEval/158#shard2",
+  "en": "The function works with a list of words",
+  "keep": [],
+  "bn": "ফাংশনটা শব্দের একটা লিস্ট নিয়ে কাজ করে",
+  "en_bt": "The function works with a list of words"
+ },
+ {
+  "id": "sharded-HumanEval/158#shard3",
+  "en": "Pick the one that comes first if there's a tie",
+  "keep": [],
+  "bn": "সমান হলে যেটা আগে আসে সেটা নাও",
+  "en_bt": "If equal, take the one that comes first"
+ },
+ {
+  "id": "sharded-HumanEval/158#shard4",
+  "en": "Decide the order lexicographically",
+  "keep": [],
+  "bn": "ক্রম ঠিক করবে লেক্সিকোগ্রাফিক্যালি",
+  "en_bt": "The order will be decided lexicographically"
+ },
+ {
+  "id": "sharded-HumanEval/158#shard5",
+  "en": "For example, in ['name', 'of', 'string'], 'string' has the most unique letters",
+  "keep": [
+   "'name'",
+   "'of'",
+   "'string'"
+  ],
+  "bn": "যেমন, ['name', 'of', 'string'] এ 'string' এ সবচেয়ে বেশি ইউনিক অক্ষর আছে",
+  "en_bt": "For example, in ['name', 'of', 'string'], 'string' has the most unique letters"
+ },
+ {
+  "id": "sharded-HumanEval/159#question",
+  "en": "\ndef eat(number, need, remaining):\n    \"\"\"\n    You're a hungry rabbit, and you already have eaten a certain number of carrots,\n    but now you need to eat more carrots to complete the day's meals.\n    you should return an array of [ total number of eaten carrots after your meals,\n                                    the number of carrots left after your meals ]\n    if there are not enough remaining carrots, you will eat all remaining carrots, but will still be hungry.\n    \n    Example:\n    * eat(5, 6, 10) -> [11, 4]\n    * eat(4, 8, 9) -> [12, 1]\n    * eat(1, 10, 10) -> [11, 0]\n    * eat(2, 11, 5) -> [7, 0]\n    \n    Variables:\n    @number : integer\n        the number of carrots that you have eaten.\n    @need : integer\n        the number of carrots that you need to eat.\n    @remaining : integer\n        the number of remaining carrots thet exist in stock\n    \n    Constrain:\n    * 0 <= number <= 1000\n    * 0 <= need <= 1000\n    * 0 <= remaining <= 1000\n\n    Have fun :)\n    \"\"\"\n",
+  "keep": [
+   "* 0 <= need <= 1000",
+   "* 0 <= number <= 1000",
+   "* 0 <= remaining <= 1000"
+  ],
+  "bn": "\ndef eat(number, need, remaining):\n    \"\"\"\n    তুমি একটি ক্ষুধার্ত খরগোশ, আর তুমি ইতিমধ্যে নির্দিষ্ট কিছু গাজর খেয়েছ,\n    কিন্তু এখন দিনের খাবার শেষ করতে তোমাকে আরও গাজর খেতে হবে।\n    তোমাকে [ খাওয়ার পর মোট খাওয়া গাজরের সংখ্যা,\n                                    খাওয়ার পর বাকি থাকা গাজরের সংখ্যা ] এই অ্যারেটি রিটার্ন করতে হবে\n    যদি যথেষ্ট গাজর বাকি না থাকে, তাহলে তুমি বাকি সব গাজর খেয়ে ফেলবে, কিন্তু তখনও ক্ষুধার্ত থাকবে।\n\n    উদাহরণ:\n    * eat(5, 6, 10) -> [11, 4]\n    * eat(4, 8, 9) -> [12, 1]\n    * eat(1, 10, 10) -> [11, 0]\n    * eat(2, 11, 5) -> [7, 0]\n\n    ভেরিয়েবল:\n    @number : integer\n        তুমি যত গাজর খেয়েছ তার সংখ্যা।\n    @need : integer\n        তোমাকে যত গাজর খেতে হবে তার সংখ্যা।\n    @remaining : integer\n        স্টকে থাকা বাকি গাজরের সংখ্যা\n\n    সীমাবদ্ধতা:\n    * 0 <= number <= 1000\n    * 0 <= need <= 1000\n    * 0 <= remaining <= 1000\n\n    মজা করো :)\n    \"\"\"\n",
+  "en_bt": "\ndef eat(number, need, remaining):\n    \"\"\"\n    You are a hungry rabbit, and you have already eaten a certain number of carrots,\n    but now you have to eat more carrots to complete the day's meals.\n    You have to return this array [ total number of carrots eaten after eating,\n                                    number of carrots left after eating ]\n    If there are not enough carrots left, you will eat all the remaining carrots, but will still be hungry.\n\n    Example:\n    * eat(5, 6, 10) -> [11, 4]\n    * eat(4, 8, 9) -> [12, 1]\n    * eat(1, 10, 10) -> [11, 0]\n    * eat(2, 11, 5) -> [7, 0]\n\n    Variables:\n    @number : integer\n        The number of carrots you have eaten.\n    @need : integer\n        The number of carrots you have to eat.\n    @remaining : integer\n        The number of remaining carrots in stock\n\n    Constraints:\n    * 0 <= number <= 1000\n    * 0 <= need <= 1000\n    * 0 <= remaining <= 1000\n\n    Have fun :)\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard1",
+  "en": "How many carrots do I need to finish my meal?",
+  "keep": [],
+  "bn": "খাবার শেষ করতে আমার আর কয়টা গাজর লাগবে?",
+  "en_bt": "How many more carrots do I need to finish the meal?"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard2",
+  "en": "Imagine you're a rabbit with an appetite",
+  "keep": [],
+  "bn": "ভাবো তুমি একটা খরগোশ, যার খিদে পেয়েছে",
+  "en_bt": "Imagine you are a rabbit that is hungry"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard3",
+  "en": "You've already munched on some carrots",
+  "keep": [],
+  "bn": "তুমি ইতিমধ্যে কয়েকটা গাজর খেয়ে ফেলেছ",
+  "en_bt": "You have already eaten a few carrots"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard4",
+  "en": "You'll have to return a list with the total eaten and leftovers",
+  "keep": [],
+  "bn": "মোট খাওয়া আর বাকি থাকাটা দিয়ে একটা লিস্ট রিটার্ন করতে হবে",
+  "en_bt": "You have to return a list with the total eaten and what is left"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard5",
+  "en": "If there aren't enough carrots, eat what you can and stay hungry",
+  "keep": [],
+  "bn": "গাজর যথেষ্ট না থাকলে যতটা পারো খাও, আর ক্ষুধার্ত থাকো",
+  "en_bt": "If there are not enough carrots, eat as many as you can, and stay hungry"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard6",
+  "en": "I'll give you three numbers: number of carrots you already ate, how much you still need, and remaining carrots that exist",
+  "keep": [],
+  "bn": "আমি তোমাকে তিনটা সংখ্যা দেব: তুমি কয়টা গাজর আগেই খেয়েছ, আরও কয়টা লাগবে, আর স্টকে কয়টা গাজর বাকি আছে",
+  "en_bt": "I will give you three numbers: how many carrots you have already eaten, how many more are needed, and how many carrots are left in stock"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard7",
+  "en": "For example, if you ate 5, need 6, and have 10 left, the result is [11, 4]",
+  "keep": [
+   "[11, 4]"
+  ],
+  "bn": "যেমন, তুমি যদি 5 টা খেয়ে থাকো, আরও 6 টা লাগে, আর 10 টা বাকি থাকে, তাহলে ফলাফল [11, 4]",
+  "en_bt": "For example, if you have eaten 5, need 6 more, and 10 are left, then the result is [11, 4]"
+ },
+ {
+  "id": "sharded-HumanEval/17#question",
+  "en": "from typing import List\n\n\ndef parse_music(music_string: str) -> List[int]:\n    \"\"\" Input to this function is a string representing musical notes in a special ASCII format.\n    Your task is to parse this string and return list of integers corresponding to how many beats does each\n    not last.\n\n    Here is a legend:\n    'o' - whole note, lasts four beats\n    'o|' - half note, lasts two beats\n    '.|' - quater note, lasts one beat\n\n    >>> parse_music('o o| .| o| o| .| .| .| .| o o')\n    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]\n    \"\"\"\n",
+  "keep": [
+   "'.|'",
+   "'o o| .| o| o| .| .| .| .| o o'",
+   "'o'",
+   "'o|'"
+  ],
+  "bn": "from typing import List\n\n\ndef parse_music(music_string: str) -> List[int]:\n    \"\"\" এই ফাংশনের ইনপুট একটি স্ট্রিং, যেটা একটি বিশেষ ASCII ফরম্যাটে সংগীতের নোট বোঝায়।\n    তোমার কাজ হলো এই স্ট্রিং পার্স করে ইন্টিজারের একটি লিস্ট রিটার্ন করা, যেটা বলবে প্রতিটি\n    নোট কত বিট স্থায়ী হয়।\n\n    এখানে একটি লেজেন্ড দেওয়া হলো:\n    'o' - পূর্ণ নোট, চার বিট স্থায়ী হয়\n    'o|' - অর্ধেক নোট, দুই বিট স্থায়ী হয়\n    '.|' - সিকি নোট, এক বিট স্থায়ী হয়\n\n    >>> parse_music('o o| .| o| o| .| .| .| .| o o')\n    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]\n    \"\"\"\n",
+  "en_bt": "from typing import List\n\n\ndef parse_music(music_string: str) -> List[int]:\n    \"\"\" The input of this function is a string that represents musical notes in a special ASCII format.\n    Your task is to parse this string and return a list of integers that says how many beats each\n    note lasts.\n\n    Here is a legend:\n    'o' - whole note, lasts four beats\n    'o|' - half note, lasts two beats\n    '.|' - quarter note, lasts one beat\n\n    >>> parse_music('o o| .| o| o| .| .| .| .| o o')\n    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard1",
+  "en": "How to break down a music string?",
+  "keep": [],
+  "bn": "একটা মিউজিক স্ট্রিং কীভাবে ভাঙতে হয়?",
+  "en_bt": "How do you break up a music string?"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard2",
+  "en": "The input is a string type",
+  "keep": [],
+  "bn": "ইনপুট হলো স্ট্রিং টাইপের",
+  "en_bt": "The input is of string type"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard3",
+  "en": "The string represents musical notes using ASCII",
+  "keep": [],
+  "bn": "স্ট্রিংটা ASCII দিয়ে সংগীতের নোট বোঝায়",
+  "en_bt": "The string represents musical notes using ASCII"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard4",
+  "en": "Return a list made up of numbers of beats",
+  "keep": [],
+  "bn": "বিটের সংখ্যা দিয়ে তৈরি একটা লিস্ট রিটার্ন করো",
+  "en_bt": "Return a list made of numbers of beats"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard5",
+  "en": "An 'o' means it lasts four beats",
+  "keep": [
+   "'o'"
+  ],
+  "bn": "'o' মানে এটা চার বিট স্থায়ী হয়",
+  "en_bt": "'o' means it lasts four beats"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard6",
+  "en": "An 'o|' means it lasts two beats",
+  "keep": [
+   "'o|'"
+  ],
+  "bn": "'o|' মানে এটা দুই বিট স্থায়ী হয়",
+  "en_bt": "'o|' means it lasts two beats"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard7",
+  "en": "A '.|' means it lasts one beat",
+  "keep": [
+   "'.|'"
+  ],
+  "bn": "'.|' মানে এটা এক বিট স্থায়ী হয়",
+  "en_bt": "'.|' means it lasts one beat"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard8",
+  "en": "For example, the string 'o o| .| o| o| .| .| .| .| o o' converts to [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]",
+  "keep": [
+   "'o o| .| o| o| .| .| .| .| o o'",
+   "[4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]"
+  ],
+  "bn": "যেমন, 'o o| .| o| o| .| .| .| .| o o' স্ট্রিংটা রূপান্তরিত হয়ে হয় [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]",
+  "en_bt": "For example, the string 'o o| .| o| o| .| .| .| .| o o' is converted into [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]"
+ },
+ {
+  "id": "sharded-HumanEval/25#question",
+  "en": "from typing import List\n\n\ndef factorize(n: int) -> List[int]:\n    \"\"\" Return list of prime factors of given integer in the order from smallest to largest.\n    Each of the factors should be listed number of times corresponding to how many times it appeares in factorization.\n    Input number should be equal to the product of all factors\n    >>> factorize(8)\n    [2, 2, 2]\n    >>> factorize(25)\n    [5, 5]\n    >>> factorize(70)\n    [2, 5, 7]\n    \"\"\"\n",
+  "keep": [],
+  "bn": "from typing import List\n\n\ndef factorize(n: int) -> List[int]:\n    \"\"\" দেওয়া ইন্টিজারের মৌলিক গুণনীয়কগুলোর (prime factor) একটি লিস্ট রিটার্ন করো, ছোট থেকে বড় ক্রমে সাজানো।\n    প্রতিটি গুণনীয়ক ফ্যাক্টরাইজেশনে যতবার এসেছে, লিস্টে ততবার থাকবে।\n    ইনপুট সংখ্যাটি সব গুণনীয়কের গুণফলের সমান হতে হবে\n    >>> factorize(8)\n    [2, 2, 2]\n    >>> factorize(25)\n    [5, 5]\n    >>> factorize(70)\n    [2, 5, 7]\n    \"\"\"\n",
+  "en_bt": "from typing import List\n\n\ndef factorize(n: int) -> List[int]:\n    \"\"\" Return a list of the prime factors of the given integer, arranged in order from smallest to largest.\n    Each factor will be in the list as many times as it occurs in the factorization.\n    The input number must be equal to the product of all the factors\n    >>> factorize(8)\n    [2, 2, 2]\n    >>> factorize(25)\n    [5, 5]\n    >>> factorize(70)\n    [2, 5, 7]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard1",
+  "en": "Find the prime factors of a number",
+  "keep": [],
+  "bn": "একটা সংখ্যার মৌলিক গুণনীয়কগুলো বের করো",
+  "en_bt": "Find the prime factors of a number"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard2",
+  "en": "We're working with an integer",
+  "keep": [],
+  "bn": "আমরা একটা ইন্টিজার নিয়ে কাজ করছি",
+  "en_bt": "We are working with an integer"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard3",
+  "en": "List them from the smallest to the biggest",
+  "keep": [],
+  "bn": "ছোট থেকে বড় ক্রমে সেগুলো লিস্ট করো",
+  "en_bt": "List them in order from smallest to largest"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard4",
+  "en": "Include repeats based on factor occurrence",
+  "keep": [],
+  "bn": "গুণনীয়কটা যতবার আসে, ততবার রিপিট করে দাও",
+  "en_bt": "Repeat the factor as many times as it occurs"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard5",
+  "en": "Check if the product of factors equals the input",
+  "keep": [],
+  "bn": "গুণনীয়কগুলোর গুণফল ইনপুটের সমান কি না দেখে নাও",
+  "en_bt": "Check that the product of the factors equals the input"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard6",
+  "en": "for 8, it would be [2, 2, 2]",
+  "keep": [
+   "[2, 2, 2]"
+  ],
+  "bn": "8 এর জন্য হবে [2, 2, 2]",
+  "en_bt": "For 8 it will be [2, 2, 2]"
+ },
+ {
+  "id": "sharded-HumanEval/26#question",
+  "en": "from typing import List\n\n\ndef remove_duplicates(numbers: List[int]) -> List[int]:\n    \"\"\" From a list of integers, remove all elements that occur more than once.\n    Keep order of elements left the same as in the input.\n    >>> remove_duplicates([1, 2, 3, 2, 4])\n    [1, 3, 4]\n    \"\"\"\n",
+  "keep": [],
+  "bn": "from typing import List\n\n\ndef remove_duplicates(numbers: List[int]) -> List[int]:\n    \"\"\" ইন্টিজারের একটি লিস্ট থেকে যেসব এলিমেন্ট একাধিকবার আছে, সেগুলো সব বাদ দাও।\n    বাকি এলিমেন্টগুলোর ক্রম ইনপুটের মতোই রাখো।\n    >>> remove_duplicates([1, 2, 3, 2, 4])\n    [1, 3, 4]\n    \"\"\"\n",
+  "en_bt": "from typing import List\n\n\ndef remove_duplicates(numbers: List[int]) -> List[int]:\n    \"\"\" From a list of integers, remove all the elements that are there more than once.\n    Keep the order of the remaining elements the same as in the input.\n    >>> remove_duplicates([1, 2, 3, 2, 4])\n    [1, 3, 4]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/26#shard1",
+  "en": "Filter out duplicates from a list",
+  "keep": [],
+  "bn": "একটা লিস্ট থেকে ডুপ্লিকেট ছেঁকে বাদ দাও",
+  "en_bt": "Sift out the duplicates from a list"
+ },
+ {
+  "id": "sharded-HumanEval/26#shard2",
+  "en": "The input is a list of numbers",
+  "keep": [],
+  "bn": "ইনপুট হলো সংখ্যার একটা লিস্ট",
+  "en_bt": "The input is a list of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/26#shard3",
+  "en": "Keep the remaining numbers in their original order",
+  "keep": [],
+  "bn": "বাকি সংখ্যাগুলো আগের ক্রমেই রাখো",
+  "en_bt": "Keep the remaining numbers in the earlier order"
+ },
+ {
+  "id": "sharded-HumanEval/26#shard4",
+  "en": "duplicates must entirely be removed",
+  "keep": [],
+  "bn": "ডুপ্লিকেট পুরোপুরি সরিয়ে ফেলতে হবে",
+  "en_bt": "The duplicates have to be removed completely"
+ },
+ {
+  "id": "sharded-HumanEval/26#shard5",
+  "en": "For example, [1, 2, 3, 2, 4] becomes [1, 3, 4]",
+  "keep": [
+   "[1, 2, 3, 2, 4]",
+   "[1, 3, 4]"
+  ],
+  "bn": "যেমন, [1, 2, 3, 2, 4] হয়ে যায় [1, 3, 4]",
+  "en_bt": "For example, [1, 2, 3, 2, 4] becomes [1, 3, 4]"
+ },
+ {
+  "id": "sharded-HumanEval/36#question",
+  "en": "\n\ndef fizz_buzz(n: int):\n    \"\"\"Return the number of times the digit 7 appears in integers less than n which are divisible by 11 or 13.\n    >>> fizz_buzz(50)\n    0\n    >>> fizz_buzz(78)\n    2\n    >>> fizz_buzz(79)\n    3\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\n\ndef fizz_buzz(n: int):\n    \"\"\"n এর চেয়ে ছোট যেসব ইন্টিজার 11 বা 13 দিয়ে বিভাজ্য, সেগুলোতে ডিজিট 7 মোট কতবার আসে, সেই সংখ্যা রিটার্ন করো।\n    >>> fizz_buzz(50)\n    0\n    >>> fizz_buzz(78)\n    2\n    >>> fizz_buzz(79)\n    3\n    \"\"\"\n",
+  "en_bt": "\n\ndef fizz_buzz(n: int):\n    \"\"\"Return the number of times the digit 7 occurs in total in the integers smaller than n that are divisible by 11 or 13.\n    >>> fizz_buzz(50)\n    0\n    >>> fizz_buzz(78)\n    2\n    >>> fizz_buzz(79)\n    3\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/36#shard1",
+  "en": "Count how often 7 shows up",
+  "keep": [],
+  "bn": "7 কতবার আসে সেটা গোনো",
+  "en_bt": "Count how many times 7 occurs"
+ },
+ {
+  "id": "sharded-HumanEval/36#shard2",
+  "en": "look at numbers below a given number",
+  "keep": [],
+  "bn": "একটা দেওয়া সংখ্যার চেয়ে ছোট সংখ্যাগুলো দেখো",
+  "en_bt": "Look at the numbers smaller than a given number"
+ },
+ {
+  "id": "sharded-HumanEval/36#shard3",
+  "en": "consider only numbers divisible by 11 or 13",
+  "keep": [],
+  "bn": "শুধু 11 বা 13 দিয়ে বিভাজ্য সংখ্যাগুলো ধরো",
+  "en_bt": "Take only the numbers divisible by 11 or 13"
+ },
+ {
+  "id": "sharded-HumanEval/36#shard4",
+  "en": "for example, if n is 50, the result is 0",
+  "keep": [],
+  "bn": "যেমন, n যদি 50 হয়, ফলাফল 0",
+  "en_bt": "For example, if n is 50, the result is 0"
+ },
+ {
+  "id": "sharded-HumanEval/39#question",
+  "en": "\n\ndef prime_fib(n: int):\n    \"\"\"\n    prime_fib returns n-th number that is a Fibonacci number and it's also prime.\n    >>> prime_fib(1)\n    2\n    >>> prime_fib(2)\n    3\n    >>> prime_fib(3)\n    5\n    >>> prime_fib(4)\n    13\n    >>> prime_fib(5)\n    89\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\n\ndef prime_fib(n: int):\n    \"\"\"\n    prime_fib এমন n-তম সংখ্যা রিটার্ন করে, যেটা একটি ফিবোনাচ্চি সংখ্যা এবং একইসঙ্গে মৌলিক সংখ্যাও।\n    >>> prime_fib(1)\n    2\n    >>> prime_fib(2)\n    3\n    >>> prime_fib(3)\n    5\n    >>> prime_fib(4)\n    13\n    >>> prime_fib(5)\n    89\n    \"\"\"\n",
+  "en_bt": "\n\ndef prime_fib(n: int):\n    \"\"\"\n    prime_fib returns the n-th number that is a Fibonacci number and at the same time also a prime number.\n    >>> prime_fib(1)\n    2\n    >>> prime_fib(2)\n    3\n    >>> prime_fib(3)\n    5\n    >>> prime_fib(4)\n    13\n    >>> prime_fib(5)\n    89\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/39#shard1",
+  "en": "Find the n-th special number",
+  "keep": [],
+  "bn": "n-তম বিশেষ সংখ্যাটা বের করো",
+  "en_bt": "Find the n-th special number"
+ },
+ {
+  "id": "sharded-HumanEval/39#shard2",
+  "en": "The number should be part of the Fibonacci sequence",
+  "keep": [],
+  "bn": "সংখ্যাটা ফিবোনাচ্চি সিকোয়েন্সের অংশ হতে হবে",
+  "en_bt": "The number must be part of the Fibonacci sequence"
+ },
+ {
+  "id": "sharded-HumanEval/39#shard3",
+  "en": "The number should also be a prime",
+  "keep": [],
+  "bn": "সংখ্যাটা মৌলিক সংখ্যাও হতে হবে",
+  "en_bt": "The number must also be a prime number"
+ },
+ {
+  "id": "sharded-HumanEval/39#shard4",
+  "en": "For example, if the input is 1, the output is 2",
+  "keep": [],
+  "bn": "যেমন, ইনপুট 1 হলে আউটপুট 2",
+  "en_bt": "For example, if the input is 1 the output is 2"
+ },
+ {
+  "id": "sharded-HumanEval/43#question",
+  "en": "\n\ndef pairs_sum_to_zero(l):\n    \"\"\"\n    pairs_sum_to_zero takes a list of integers as an input.\n    it returns True if there are two distinct elements in the list that\n    sum to zero, and False otherwise.\n    >>> pairs_sum_to_zero([1, 3, 5, 0])\n    False\n    >>> pairs_sum_to_zero([1, 3, -2, 1])\n    False\n    >>> pairs_sum_to_zero([1, 2, 3, 7])\n    False\n    >>> pairs_sum_to_zero([2, 4, -5, 3, 5, 7])\n    True\n    >>> pairs_sum_to_zero([1])\n    False\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\n\ndef pairs_sum_to_zero(l):\n    \"\"\"\n    pairs_sum_to_zero ইনপুট হিসেবে ইন্টিজারের একটি লিস্ট নেয়।\n    লিস্টে দুটি আলাদা (distinct) এলিমেন্ট থাকলে, যাদের যোগফল শূন্য, তাহলে এটা True রিটার্ন করে,\n    না হলে False রিটার্ন করে।\n    >>> pairs_sum_to_zero([1, 3, 5, 0])\n    False\n    >>> pairs_sum_to_zero([1, 3, -2, 1])\n    False\n    >>> pairs_sum_to_zero([1, 2, 3, 7])\n    False\n    >>> pairs_sum_to_zero([2, 4, -5, 3, 5, 7])\n    True\n    >>> pairs_sum_to_zero([1])\n    False\n    \"\"\"\n",
+  "en_bt": "\n\ndef pairs_sum_to_zero(l):\n    \"\"\"\n    pairs_sum_to_zero takes a list of integers as input.\n    If there are two distinct elements in the list whose sum is zero, then it returns True,\n    otherwise it returns False.\n    >>> pairs_sum_to_zero([1, 3, 5, 0])\n    False\n    >>> pairs_sum_to_zero([1, 3, -2, 1])\n    False\n    >>> pairs_sum_to_zero([1, 2, 3, 7])\n    False\n    >>> pairs_sum_to_zero([2, 4, -5, 3, 5, 7])\n    True\n    >>> pairs_sum_to_zero([1])\n    False\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard1",
+  "en": "Check if two numbers add up to zero",
+  "keep": [],
+  "bn": "দুটো সংখ্যা যোগ করলে শূন্য হয় কি না দেখো",
+  "en_bt": "See whether adding two numbers gives zero"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard2",
+  "en": "The input is a list of numbers",
+  "keep": [],
+  "bn": "ইনপুট হলো সংখ্যার একটা লিস্ট",
+  "en_bt": "The input is a list of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard3",
+  "en": "Return True if you find such numbers",
+  "keep": [],
+  "bn": "এমন সংখ্যা পেলে True রিটার্ন করো",
+  "en_bt": "If you find such numbers, return True"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard4",
+  "en": "Return False if no such numbers exist",
+  "keep": [],
+  "bn": "এমন সংখ্যা না থাকলে False রিটার্ন করো",
+  "en_bt": "If there are no such numbers, return False"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard5",
+  "en": "two numbers have to be distinct",
+  "keep": [],
+  "bn": "সংখ্যা দুটো আলাদা হতে হবে",
+  "en_bt": "The two numbers must be different"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard6",
+  "en": "For instance, with [2, 4, -5, 3, 5, 7], the result is True",
+  "keep": [
+   "[2, 4, -5, 3, 5, 7]"
+  ],
+  "bn": "যেমন, [2, 4, -5, 3, 5, 7] এর ক্ষেত্রে ফলাফল True",
+  "en_bt": "For example, in the case of [2, 4, -5, 3, 5, 7] the result is True"
+ },
+ {
+  "id": "sharded-HumanEval/44#question",
+  "en": "\n\ndef change_base(x: int, base: int):\n    \"\"\"Change numerical base of input number x to base.\n    return string representation after the conversion.\n    base numbers are less than 10.\n    >>> change_base(8, 3)\n    '22'\n    >>> change_base(8, 2)\n    '1000'\n    >>> change_base(7, 2)\n    '111'\n    \"\"\"\n",
+  "keep": [
+   "'1000'",
+   "'111'",
+   "'22'"
+  ],
+  "bn": "\n\ndef change_base(x: int, base: int):\n    \"\"\" ইনপুট সংখ্যা x এর সংখ্যাপদ্ধতির বেস বদলে base করো।\n    রূপান্তরের পর সংখ্যাটির স্ট্রিং রূপ রিটার্ন করো।\n    বেস সংখ্যাগুলো 10 এর চেয়ে ছোট।\n    >>> change_base(8, 3)\n    '22'\n    >>> change_base(8, 2)\n    '1000'\n    >>> change_base(7, 2)\n    '111'\n    \"\"\"\n",
+  "en_bt": "\n\ndef change_base(x: int, base: int):\n    \"\"\" Change the base of the number system of the input number x to base.\n    After the conversion, return the string form of the number.\n    The base numbers are smaller than 10.\n    >>> change_base(8, 3)\n    '22'\n    >>> change_base(8, 2)\n    '1000'\n    >>> change_base(7, 2)\n    '111'\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/44#shard1",
+  "en": "Convert a number to a different base",
+  "keep": [],
+  "bn": "একটা সংখ্যাকে অন্য বেসে রূপান্তর করো",
+  "en_bt": "Convert a number to another base"
+ },
+ {
+  "id": "sharded-HumanEval/44#shard2",
+  "en": "give back the result as a string",
+  "keep": [],
+  "bn": "ফলাফলটা স্ট্রিং হিসেবে ফেরত দাও",
+  "en_bt": "Give back the result as a string"
+ },
+ {
+  "id": "sharded-HumanEval/44#shard3",
+  "en": "work with two numbers, the number and the target base",
+  "keep": [],
+  "bn": "দুটো সংখ্যা নিয়ে কাজ করো, সংখ্যাটা আর যে বেসে বদলাতে হবে সেটা",
+  "en_bt": "Work with two numbers, the number and the base it has to be changed to"
+ },
+ {
+  "id": "sharded-HumanEval/44#shard4",
+  "en": "the base will be a single-digit number",
+  "keep": [],
+  "bn": "বেসটা এক ডিজিটের সংখ্যা হবে",
+  "en_bt": "The base will be a one-digit number"
+ },
+ {
+  "id": "sharded-HumanEval/44#shard5",
+  "en": "for example, converting 8 to base 3 gives '22'",
+  "keep": [
+   "'22'"
+  ],
+  "bn": "যেমন, 8 কে বেস 3 এ রূপান্তর করলে পাবে '22'",
+  "en_bt": "For example, converting 8 to base 3 gives you '22'"
+ },
+ {
+  "id": "sharded-HumanEval/5#question",
+  "en": "from typing import List\n\n\ndef intersperse(numbers: List[int], delimeter: int) -> List[int]:\n    \"\"\" Insert a number 'delimeter' between every two consecutive elements of input list `numbers'\n    >>> intersperse([], 4)\n    []\n    >>> intersperse([1, 2, 3], 4)\n    [1, 4, 2, 4, 3]\n    \"\"\"\n",
+  "keep": [
+   "'delimeter'"
+  ],
+  "bn": "from typing import List\n\n\ndef intersperse(numbers: List[int], delimeter: int) -> List[int]:\n    \"\"\" ইনপুট লিস্ট `numbers' এর প্রতি দুটি পরপর এলিমেন্টের মাঝখানে একটি সংখ্যা 'delimeter' বসাও\n    >>> intersperse([], 4)\n    []\n    >>> intersperse([1, 2, 3], 4)\n    [1, 4, 2, 4, 3]\n    \"\"\"\n",
+  "en_bt": "from typing import List\n\n\ndef intersperse(numbers: List[int], delimeter: int) -> List[int]:\n    \"\"\" Insert a number 'delimeter' between every two consecutive elements of the input list `numbers'\n    >>> intersperse([], 4)\n    []\n    >>> intersperse([1, 2, 3], 4)\n    [1, 4, 2, 4, 3]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/5#shard1",
+  "en": "Add a delimiter between list items",
+  "keep": [],
+  "bn": "লিস্টের আইটেমগুলোর মাঝে একটা ডিলিমিটার বসাও",
+  "en_bt": "Insert a delimiter between the items of the list"
+ },
+ {
+  "id": "sharded-HumanEval/5#shard2",
+  "en": "put it between each pair of numbers",
+  "keep": [],
+  "bn": "প্রতি জোড়া সংখ্যার মাঝখানে ওটা বসাও",
+  "en_bt": "Put it between each pair of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/5#shard3",
+  "en": "use a list of numbers as the input",
+  "keep": [],
+  "bn": "ইনপুট হিসেবে সংখ্যার একটা লিস্ট ব্যবহার করো",
+  "en_bt": "Use a list of numbers as input"
+ },
+ {
+  "id": "sharded-HumanEval/5#shard4",
+  "en": "for an empty list and any number, return an empty list",
+  "keep": [],
+  "bn": "খালি লিস্ট আর যেকোনো সংখ্যার জন্য একটা খালি লিস্ট রিটার্ন করো",
+  "en_bt": "For an empty list and any number, return an empty list"
+ },
+ {
+  "id": "sharded-HumanEval/59#question",
+  "en": "\n\ndef largest_prime_factor(n: int):\n    \"\"\"Return the largest prime factor of n. Assume n > 1 and is not a prime.\n    >>> largest_prime_factor(13195)\n    29\n    >>> largest_prime_factor(2048)\n    2\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\n\ndef largest_prime_factor(n: int):\n    \"\"\"n এর সবচেয়ে বড় মৌলিক গুণনীয়ক রিটার্ন করো। ধরে নাও n > 1 এবং n মৌলিক সংখ্যা নয়।\n    >>> largest_prime_factor(13195)\n    29\n    >>> largest_prime_factor(2048)\n    2\n    \"\"\"\n",
+  "en_bt": "\n\ndef largest_prime_factor(n: int):\n    \"\"\"Return the largest prime factor of n. Assume that n > 1 and n is not a prime number.\n    >>> largest_prime_factor(13195)\n    29\n    >>> largest_prime_factor(2048)\n    2\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/59#shard1",
+  "en": "Find the biggest prime factor",
+  "keep": [],
+  "bn": "সবচেয়ে বড় মৌলিক গুণনীয়কটা বের করো",
+  "en_bt": "Find the largest prime factor"
+ },
+ {
+  "id": "sharded-HumanEval/59#shard2",
+  "en": "The number is always bigger than 1",
+  "keep": [],
+  "bn": "সংখ্যাটা সবসময় 1 এর চেয়ে বড়",
+  "en_bt": "The number is always greater than 1"
+ },
+ {
+  "id": "sharded-HumanEval/59#shard3",
+  "en": "The number isn't a prime itself",
+  "keep": [],
+  "bn": "সংখ্যাটা নিজে মৌলিক নয়",
+  "en_bt": "The number itself is not prime"
+ },
+ {
+  "id": "sharded-HumanEval/59#shard4",
+  "en": "For instance, 13195 gives 29",
+  "keep": [],
+  "bn": "যেমন, 13195 এর জন্য পাবে 29",
+  "en_bt": "For example, for 13195 you get 29"
+ },
+ {
+  "id": "sharded-HumanEval/62#question",
+  "en": "\n\ndef derivative(xs: list):\n    \"\"\" xs represent coefficients of a polynomial.\n    xs[0] + xs[1] * x + xs[2] * x^2 + ....\n     Return derivative of this polynomial in the same form.\n    >>> derivative([3, 1, 2, 4, 5])\n    [1, 4, 12, 20]\n    >>> derivative([1, 2, 3])\n    [2, 6]\n    \"\"\"\n",
+  "keep": [
+   "xs[0] + xs[1] * x + xs[2] * x^2 + ...."
+  ],
+  "bn": "\n\ndef derivative(xs: list):\n    \"\"\" xs একটি বহুপদীর (polynomial) সহগগুলো (coefficient) বোঝায়।\n    xs[0] + xs[1] * x + xs[2] * x^2 + ....\n     এই বহুপদীর ডেরিভেটিভ একই ফর্মে রিটার্ন করো।\n    >>> derivative([3, 1, 2, 4, 5])\n    [1, 4, 12, 20]\n    >>> derivative([1, 2, 3])\n    [2, 6]\n    \"\"\"\n",
+  "en_bt": "\n\ndef derivative(xs: list):\n    \"\"\" xs represents the coefficients of a polynomial.\n    xs[0] + xs[1] * x + xs[2] * x^2 + ....\n     Return the derivative of this polynomial in the same form.\n    >>> derivative([3, 1, 2, 4, 5])\n    [1, 4, 12, 20]\n    >>> derivative([1, 2, 3])\n    [2, 6]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/62#shard1",
+  "en": "Find the derivative of a polynomial",
+  "keep": [],
+  "bn": "একটা বহুপদীর ডেরিভেটিভ বের করো",
+  "en_bt": "Find the derivative of a polynomial"
+ },
+ {
+  "id": "sharded-HumanEval/62#shard2",
+  "en": "The input is a list of polynomial coefficients",
+  "keep": [],
+  "bn": "ইনপুট হলো বহুপদীর সহগগুলোর একটা লিস্ট",
+  "en_bt": "The input is a list of the coefficients of a polynomial"
+ },
+ {
+  "id": "sharded-HumanEval/62#shard3",
+  "en": "Terms are structured like a typical polynomial",
+  "keep": [],
+  "bn": "টার্মগুলো সাধারণ বহুপদীর মতো করে সাজানো",
+  "en_bt": "The terms are arranged like in an ordinary polynomial"
+ },
+ {
+  "id": "sharded-HumanEval/62#shard4",
+  "en": "output the coefficients after getting derivative",
+  "keep": [],
+  "bn": "ডেরিভেটিভ নেওয়ার পর সহগগুলো আউটপুট দাও",
+  "en_bt": "Output the coefficients after taking the derivative"
+ },
+ {
+  "id": "sharded-HumanEval/62#shard5",
+  "en": "For instance, [3, 1, 2, 4, 5] becomes [1, 4, 12, 20] after derivation",
+  "keep": [
+   "[1, 4, 12, 20]",
+   "[3, 1, 2, 4, 5]"
+  ],
+  "bn": "যেমন, ডেরিভেটিভ নেওয়ার পর [3, 1, 2, 4, 5] হয়ে যায় [1, 4, 12, 20]",
+  "en_bt": "For example, after taking the derivative [3, 1, 2, 4, 5] becomes [1, 4, 12, 20]"
+ },
+ {
+  "id": "sharded-HumanEval/63#question",
+  "en": "\n\ndef fibfib(n: int):\n    \"\"\"The FibFib number sequence is a sequence similar to the Fibbonacci sequnece that's defined as follows:\n    fibfib(0) == 0\n    fibfib(1) == 0\n    fibfib(2) == 1\n    fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).\n    Please write a function to efficiently compute the n-th element of the fibfib number sequence.\n    >>> fibfib(1)\n    0\n    >>> fibfib(5)\n    4\n    >>> fibfib(8)\n    24\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\n\ndef fibfib(n: int):\n    \"\"\"FibFib সংখ্যা সিকোয়েন্স হলো ফিবোনাচ্চি সিকোয়েন্সের মতো একটি সিকোয়েন্স, যার সংজ্ঞা নিচের মতো:\n    fibfib(0) == 0\n    fibfib(1) == 0\n    fibfib(2) == 1\n    fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).\n    fibfib সংখ্যা সিকোয়েন্সের n-তম এলিমেন্ট দক্ষভাবে হিসাব করার জন্য একটি ফাংশন লেখো।\n    >>> fibfib(1)\n    0\n    >>> fibfib(5)\n    4\n    >>> fibfib(8)\n    24\n    \"\"\"\n",
+  "en_bt": "\n\ndef fibfib(n: int):\n    \"\"\"The FibFib number sequence is a sequence like the Fibonacci sequence, defined as follows:\n    fibfib(0) == 0\n    fibfib(1) == 0\n    fibfib(2) == 1\n    fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).\n    Write a function to efficiently calculate the n-th element of the fibfib number sequence.\n    >>> fibfib(1)\n    0\n    >>> fibfib(5)\n    4\n    >>> fibfib(8)\n    24\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard1",
+  "en": "Find the n-th number in a sequence",
+  "keep": [],
+  "bn": "একটা সিকোয়েন্সের n-তম সংখ্যাটা বের করো",
+  "en_bt": "Find the n-th number of a sequence"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard2",
+  "en": "We're dealing with the Fibonacci number-like sequence here",
+  "keep": [],
+  "bn": "এখানে ফিবোনাচ্চি সংখ্যার মতো একটা সিকোয়েন্স নিয়ে কাজ হচ্ছে",
+  "en_bt": "Here the work is with a sequence like the Fibonacci numbers"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard3",
+  "en": "Starting point: fibfib(0) is 0",
+  "keep": [],
+  "bn": "শুরুতে: fibfib(0) হলো 0",
+  "en_bt": "At the start: fibfib(0) is 0"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard4",
+  "en": "Also, fibfib(1) is 0",
+  "keep": [],
+  "bn": "আবার, fibfib(1) হলো 0",
+  "en_bt": "Again, fibfib(1) is 0"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard5",
+  "en": "Then, fibfib(2) equals 1",
+  "keep": [],
+  "bn": "তারপর, fibfib(2) সমান 1",
+  "en_bt": "Then, fibfib(2) equals 1"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard6",
+  "en": "Add the last three numbers for the next one",
+  "keep": [],
+  "bn": "পরেরটার জন্য আগের তিনটা সংখ্যা যোগ করো",
+  "en_bt": "For the next one, add the previous three numbers"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard7",
+  "en": "for example, fibfib(5) results in 4",
+  "keep": [],
+  "bn": "যেমন, fibfib(5) এর ফল 4",
+  "en_bt": "For example, the result of fibfib(5) is 4"
+ },
+ {
+  "id": "sharded-HumanEval/7#question",
+  "en": "from typing import List\n\n\ndef filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    \"\"\" Filter an input list of strings only for ones that contain given substring\n    >>> filter_by_substring([], 'a')\n    []\n    >>> filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a')\n    ['abc', 'bacd', 'array']\n    \"\"\"\n",
+  "keep": [
+   "'a'",
+   "'abc'",
+   "'array'",
+   "'bacd'",
+   "'cde'"
+  ],
+  "bn": "from typing import List\n\n\ndef filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    \"\"\" স্ট্রিংয়ের একটি ইনপুট লিস্ট থেকে শুধু সেগুলো ফিল্টার করো, যেগুলোতে দেওয়া সাবস্ট্রিং আছে\n    >>> filter_by_substring([], 'a')\n    []\n    >>> filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a')\n    ['abc', 'bacd', 'array']\n    \"\"\"\n",
+  "en_bt": "from typing import List\n\n\ndef filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    \"\"\" From an input list of strings, filter only those that contain the given substring\n    >>> filter_by_substring([], 'a')\n    []\n    >>> filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a')\n    ['abc', 'bacd', 'array']\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/7#shard1",
+  "en": "Find strings that match a substring",
+  "keep": [],
+  "bn": "সাবস্ট্রিং মেলে এমন স্ট্রিংগুলো বের করো",
+  "en_bt": "Find the strings in which the substring matches"
+ },
+ {
+  "id": "sharded-HumanEval/7#shard2",
+  "en": "search for strings in a list that have a specific substring",
+  "keep": [],
+  "bn": "একটা লিস্টে এমন স্ট্রিং খোঁজো যেগুলোতে নির্দিষ্ট একটা সাবস্ট্রিং আছে",
+  "en_bt": "Look in a list for strings that have a particular substring"
+ },
+ {
+  "id": "sharded-HumanEval/7#shard3",
+  "en": "if the list is empty and I search for 'a', the result should be empty",
+  "keep": [
+   "'a'"
+  ],
+  "bn": "লিস্ট খালি হলে আর আমি 'a' খুঁজলে, ফলাফল খালি হওয়া উচিত",
+  "en_bt": "If the list is empty and I search for 'a', the result should be empty"
+ },
+ {
+  "id": "sharded-HumanEval/7#shard4",
+  "en": "expect an empty list if nothing matches",
+  "keep": [],
+  "bn": "কিছু না মিললে একটা খালি লিস্ট আশা করি",
+  "en_bt": "If nothing matches, I expect an empty list"
+ },
+ {
+  "id": "sharded-HumanEval/7#shard5",
+  "en": "with the list ['abc', 'bacd', 'cde', 'array'] and 'a', only the first and last match",
+  "keep": [
+   "'a'",
+   "'abc'",
+   "'array'",
+   "'bacd'",
+   "'cde'"
+  ],
+  "bn": "['abc', 'bacd', 'cde', 'array'] লিস্ট আর 'a' দিলে শুধু প্রথমটা আর শেষটা মেলে",
+  "en_bt": "If you give the list ['abc', 'bacd', 'cde', 'array'] and 'a', only the first and the last match"
+ },
+ {
+  "id": "sharded-HumanEval/71#question",
+  "en": "\ndef triangle_area(a, b, c):\n    '''\n    Given the lengths of the three sides of a triangle. Return the area of\n    the triangle rounded to 2 decimal points if the three sides form a valid triangle. \n    Otherwise return -1\n    Three sides make a valid triangle when the sum of any two sides is greater \n    than the third side.\n    Example:\n    triangle_area(3, 4, 5) == 6.00\n    triangle_area(1, 2, 10) == -1\n    '''\n",
+  "keep": [],
+  "bn": "\ndef triangle_area(a, b, c):\n    '''\n    একটি ত্রিভুজের তিন বাহুর দৈর্ঘ্য দেওয়া আছে। তিন বাহু মিলে একটি বৈধ ত্রিভুজ তৈরি হলে\n    ত্রিভুজটির ক্ষেত্রফল দশমিকের পর 2 ঘর পর্যন্ত রাউন্ড করে রিটার্ন করো।\n    না হলে -1 রিটার্ন করো\n    যেকোনো দুই বাহুর যোগফল তৃতীয় বাহুর চেয়ে বড় হলে তিন বাহু একটি বৈধ ত্রিভুজ তৈরি করে।\n    উদাহরণ:\n    triangle_area(3, 4, 5) == 6.00\n    triangle_area(1, 2, 10) == -1\n    '''\n",
+  "en_bt": "\ndef triangle_area(a, b, c):\n    '''\n    The lengths of the three sides of a triangle are given. If the three sides together form a valid triangle,\n    return the area of the triangle rounded to 2 places after the decimal point.\n    Otherwise return -1\n    The three sides form a valid triangle if the sum of any two sides is greater than the third side.\n    Example:\n    triangle_area(3, 4, 5) == 6.00\n    triangle_area(1, 2, 10) == -1\n    '''\n"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard1",
+  "en": "Calculate triangle area ",
+  "keep": [],
+  "bn": "ত্রিভুজের ক্ষেত্রফল হিসাব করো",
+  "en_bt": "Calculate the area of a triangle"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard2",
+  "en": "You have the lengths of all three sides",
+  "keep": [],
+  "bn": "তোমার কাছে তিন বাহুরই দৈর্ঘ্য আছে",
+  "en_bt": "You have the lengths of all three sides"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard3",
+  "en": "Check if they make a real triangle",
+  "keep": [],
+  "bn": "এগুলো দিয়ে সত্যিকারের ত্রিভুজ হয় কি না দেখো",
+  "en_bt": "See whether these make a real triangle"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard4",
+  "en": "A real triangle exists when any two sides are greater than the third",
+  "keep": [],
+  "bn": "যেকোনো দুই বাহু তৃতীয়টার চেয়ে বড় হলে সত্যিকারের ত্রিভুজ হয়",
+  "en_bt": "If any two sides are bigger than the third one, it is a real triangle"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard5",
+  "en": "If not valid, just return -1",
+  "keep": [],
+  "bn": "বৈধ না হলে শুধু -1 রিটার্ন করো",
+  "en_bt": "If it is not valid, just return -1"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard6",
+  "en": "For instance, 3, 4, 5 gives an area of 6.00",
+  "keep": [],
+  "bn": "যেমন, 3, 4, 5 দিলে ক্ষেত্রফল হয় 6.00",
+  "en_bt": "For example, if you give 3, 4, 5 the area is 6.00"
+ },
+ {
+  "id": "sharded-HumanEval/73#question",
+  "en": "\ndef smallest_change(arr):\n    \"\"\"\n    Given an array arr of integers, find the minimum number of elements that\n    need to be changed to make the array palindromic. A palindromic array is an array that\n    is read the same backwards and forwards. In one change, you can change one element to any other element.\n\n    For example:\n    smallest_change([1,2,3,5,4,7,9,6]) == 4\n    smallest_change([1, 2, 3, 4, 3, 2, 2]) == 1\n    smallest_change([1, 2, 3, 2, 1]) == 0\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef smallest_change(arr):\n    \"\"\"\n    ইন্টিজারের একটি অ্যারে arr দেওয়া আছে। অ্যারেটিকে প্যালিনড্রোম বানাতে সর্বনিম্ন কয়টি এলিমেন্ট\n    বদলাতে হবে, সেটা বের করো। প্যালিনড্রোম অ্যারে হলো এমন অ্যারে, যেটা সামনে থেকে পড়লেও\n    যা, পেছন থেকে পড়লেও তা-ই। এক বারের পরিবর্তনে তুমি একটি এলিমেন্টকে অন্য যেকোনো এলিমেন্টে বদলাতে পারবে।\n\n    উদাহরণ:\n    smallest_change([1,2,3,5,4,7,9,6]) == 4\n    smallest_change([1, 2, 3, 4, 3, 2, 2]) == 1\n    smallest_change([1, 2, 3, 2, 1]) == 0\n    \"\"\"\n",
+  "en_bt": "\ndef smallest_change(arr):\n    \"\"\"\n    An array of integers arr is given. Find out the minimum number of elements that\n    have to be changed to make the array a palindrome. A palindrome array is an array that is the same\n    whether read from the front or from the back. In one change you can change one element into any other element.\n\n    Example:\n    smallest_change([1,2,3,5,4,7,9,6]) == 4\n    smallest_change([1, 2, 3, 4, 3, 2, 2]) == 1\n    smallest_change([1, 2, 3, 2, 1]) == 0\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard1",
+  "en": "How to make an array palindromic?",
+  "keep": [],
+  "bn": "একটা অ্যারেকে প্যালিনড্রোম বানাবো কীভাবে?",
+  "en_bt": "How do I make an array a palindrome?"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard2",
+  "en": "Start with a list of numbers",
+  "keep": [],
+  "bn": "সংখ্যার একটা লিস্ট দিয়ে শুরু করো",
+  "en_bt": "Start with a list of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard3",
+  "en": "Figure out the least changes needed",
+  "keep": [],
+  "bn": "সবচেয়ে কম কয়টা পরিবর্তন লাগবে সেটা বের করো",
+  "en_bt": "Find out the fewest number of changes needed"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard4",
+  "en": "A palindromic array reads the same from both ends",
+  "keep": [],
+  "bn": "প্যালিনড্রোম অ্যারে দুই দিক থেকে একই রকম পড়া যায়",
+  "en_bt": "A palindrome array reads the same from both directions"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard5",
+  "en": "You can swap one item for another in each move",
+  "keep": [],
+  "bn": "প্রতিবার একটা আইটেমের জায়গায় অন্য একটা আইটেম বসাতে পারবে",
+  "en_bt": "Each time you can put another item in the place of one item"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard6",
+  "en": "For example, the list [1,2,3,5,4,7,9,6] needs 4 changes",
+  "keep": [
+   "[1,2,3,5,4,7,9,6]"
+  ],
+  "bn": "যেমন, [1,2,3,5,4,7,9,6] লিস্টে 4 টা পরিবর্তন লাগে",
+  "en_bt": "For example, the list [1,2,3,5,4,7,9,6] needs 4 changes"
+ },
+ {
+  "id": "sharded-HumanEval/74#question",
+  "en": "\ndef total_match(lst1, lst2):\n    '''\n    Write a function that accepts two lists of strings and returns the list that has \n    total number of chars in the all strings of the list less than the other list.\n\n    if the two lists have the same number of chars, return the first list.\n\n    Examples\n    total_match([], []) ➞ []\n    total_match(['hi', 'admin'], ['hI', 'Hi']) ➞ ['hI', 'Hi']\n    total_match(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) ➞ ['hi', 'admin']\n    total_match(['hi', 'admin'], ['hI', 'hi', 'hi']) ➞ ['hI', 'hi', 'hi']\n    total_match(['4'], ['1', '2', '3', '4', '5']) ➞ ['4']\n    '''\n",
+  "keep": [
+   "'1'",
+   "'2'",
+   "'3'",
+   "'4'",
+   "'5'",
+   "'Hi'",
+   "'admin'",
+   "'hI'",
+   "'hi'",
+   "'project'"
+  ],
+  "bn": "\ndef total_match(lst1, lst2):\n    '''\n    এমন একটি ফাংশন লেখো যেটা স্ট্রিংয়ের দুটি লিস্ট নেয় এবং সেই লিস্টটি রিটার্ন করে, যার সব স্ট্রিং মিলিয়ে\n    মোট ক্যারেক্টারের সংখ্যা অন্য লিস্টের চেয়ে কম।\n\n    দুটি লিস্টে ক্যারেক্টারের সংখ্যা সমান হলে প্রথম লিস্টটি রিটার্ন করো।\n\n    উদাহরণ\n    total_match([], []) ➞ []\n    total_match(['hi', 'admin'], ['hI', 'Hi']) ➞ ['hI', 'Hi']\n    total_match(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) ➞ ['hi', 'admin']\n    total_match(['hi', 'admin'], ['hI', 'hi', 'hi']) ➞ ['hI', 'hi', 'hi']\n    total_match(['4'], ['1', '2', '3', '4', '5']) ➞ ['4']\n    '''\n",
+  "en_bt": "\ndef total_match(lst1, lst2):\n    '''\n    Write a function that takes two lists of strings and returns the list whose total number of characters,\n    over all its strings, is less than that of the other list.\n\n    If the two lists have an equal number of characters, return the first list.\n\n    Example\n    total_match([], []) ➞ []\n    total_match(['hi', 'admin'], ['hI', 'Hi']) ➞ ['hI', 'Hi']\n    total_match(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) ➞ ['hi', 'admin']\n    total_match(['hi', 'admin'], ['hI', 'hi', 'hi']) ➞ ['hI', 'hi', 'hi']\n    total_match(['4'], ['1', '2', '3', '4', '5']) ➞ ['4']\n    '''\n"
+ },
+ {
+  "id": "sharded-HumanEval/74#shard1",
+  "en": "Find the list with fewer total characters",
+  "keep": [],
+  "bn": "যে লিস্টে মোট অক্ষর কম, সেটা বের করো",
+  "en_bt": "Find the list that has fewer letters in total"
+ },
+ {
+  "id": "sharded-HumanEval/74#shard2",
+  "en": "Take in two lists of strings as input",
+  "keep": [],
+  "bn": "ইনপুট হিসেবে স্ট্রিংয়ের দুটো লিস্ট নাও",
+  "en_bt": "Take two lists of strings as input"
+ },
+ {
+  "id": "sharded-HumanEval/74#shard3",
+  "en": "Return the first list if both have the same number of characters",
+  "keep": [],
+  "bn": "দুটোতেই অক্ষরের সংখ্যা সমান হলে প্রথম লিস্টটা রিটার্ন করো",
+  "en_bt": "If the number of letters is equal in both, return the first list"
+ },
+ {
+  "id": "sharded-HumanEval/74#shard4",
+  "en": "For example, if both input lists are empty, return an empty list",
+  "keep": [],
+  "bn": "যেমন, ইনপুটের দুটো লিস্টই খালি হলে একটা খালি লিস্ট রিটার্ন করো",
+  "en_bt": "For example, if both input lists are empty, return an empty list"
+ },
+ {
+  "id": "sharded-HumanEval/76#question",
+  "en": "\ndef is_simple_power(x, n):\n    \"\"\"Your task is to write a function that returns true if a number x is a simple\n    power of n and false in other cases.\n    x is a simple power of n if n**int=x\n    For example:\n    is_simple_power(1, 4) => true\n    is_simple_power(2, 2) => true\n    is_simple_power(8, 2) => true\n    is_simple_power(3, 2) => false\n    is_simple_power(3, 1) => false\n    is_simple_power(5, 3) => false\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef is_simple_power(x, n):\n    \"\"\"তোমার কাজ হলো এমন একটি ফাংশন লেখা, যেটা সংখ্যা x যদি n এর একটি সিম্পল পাওয়ার হয় তাহলে true রিটার্ন করে,\n    আর অন্য ক্ষেত্রে false।\n    n**int=x হলে x হলো n এর একটি সিম্পল পাওয়ার\n    উদাহরণ:\n    is_simple_power(1, 4) => true\n    is_simple_power(2, 2) => true\n    is_simple_power(8, 2) => true\n    is_simple_power(3, 2) => false\n    is_simple_power(3, 1) => false\n    is_simple_power(5, 3) => false\n    \"\"\"\n",
+  "en_bt": "\ndef is_simple_power(x, n):\n    \"\"\"Your task is to write a function that returns true if the number x is a simple power of n,\n    and false in other cases.\n    x is a simple power of n if n**int=x\n    Example:\n    is_simple_power(1, 4) => true\n    is_simple_power(2, 2) => true\n    is_simple_power(8, 2) => true\n    is_simple_power(3, 2) => false\n    is_simple_power(3, 1) => false\n    is_simple_power(5, 3) => false\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/76#shard1",
+  "en": "Check if a number is a power of another",
+  "keep": [],
+  "bn": "একটা সংখ্যা অন্য সংখ্যার পাওয়ার কি না দেখো",
+  "en_bt": "See whether a number is a power of another number"
+ },
+ {
+  "id": "sharded-HumanEval/76#shard2",
+  "en": "If it's not a power, return false",
+  "keep": [],
+  "bn": "পাওয়ার না হলে false রিটার্ন করো",
+  "en_bt": "If it is not a power, return false"
+ },
+ {
+  "id": "sharded-HumanEval/76#shard3",
+  "en": "A number x is a power of n if n raised to some integer equals x",
+  "keep": [],
+  "bn": "n কে কোনো একটা ইন্টিজার পাওয়ারে তুললে x হলে, সংখ্যা x হলো n এর পাওয়ার",
+  "en_bt": "If raising n to some integer power gives x, then the number x is a power of n"
+ },
+ {
+  "id": "sharded-HumanEval/76#shard4",
+  "en": "For example, 1 is a simple power of 4, returning true",
+  "keep": [],
+  "bn": "যেমন, 1 হলো 4 এর একটা সিম্পল পাওয়ার, তাই true রিটার্ন করে",
+  "en_bt": "For example, 1 is a simple power of 4, so it returns true"
+ },
+ {
+  "id": "sharded-HumanEval/76#shard5",
+  "en": "For example, 3 is not a power of 2, returning false",
+  "keep": [],
+  "bn": "যেমন, 3 হলো 2 এর পাওয়ার নয়, তাই false রিটার্ন করে",
+  "en_bt": "For example, 3 is not a power of 2, so it returns false"
+ },
+ {
+  "id": "sharded-HumanEval/8#question",
+  "en": "from typing import List, Tuple\n\n\ndef sum_product(numbers: List[int]) -> Tuple[int, int]:\n    \"\"\" For a given list of integers, return a tuple consisting of a sum and a product of all the integers in a list.\n    Empty sum should be equal to 0 and empty product should be equal to 1.\n    >>> sum_product([])\n    (0, 1)\n    >>> sum_product([1, 2, 3, 4])\n    (10, 24)\n    \"\"\"\n",
+  "keep": [],
+  "bn": "from typing import List, Tuple\n\n\ndef sum_product(numbers: List[int]) -> Tuple[int, int]:\n    \"\"\" ইন্টিজারের একটি দেওয়া লিস্টের জন্য, লিস্টের সব ইন্টিজারের যোগফল ও গুণফল নিয়ে গঠিত একটি টাপল রিটার্ন করো।\n    খালি লিস্টের যোগফল 0 এর সমান এবং গুণফল 1 এর সমান ধরতে হবে।\n    >>> sum_product([])\n    (0, 1)\n    >>> sum_product([1, 2, 3, 4])\n    (10, 24)\n    \"\"\"\n",
+  "en_bt": "from typing import List, Tuple\n\n\ndef sum_product(numbers: List[int]) -> Tuple[int, int]:\n    \"\"\" For a given list of integers, return a tuple made up of the sum and the product of all the integers in the list.\n    The sum of an empty list should be taken as equal to 0 and the product as equal to 1.\n    >>> sum_product([])\n    (0, 1)\n    >>> sum_product([1, 2, 3, 4])\n    (10, 24)\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard1",
+  "en": "Calculate the sum and the product ",
+  "keep": [],
+  "bn": "যোগফল আর গুণফল হিসাব করো",
+  "en_bt": "Calculate the sum and the product"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard2",
+  "en": "Start with a list of numbers",
+  "keep": [],
+  "bn": "সংখ্যার একটা লিস্ট দিয়ে শুরু করো",
+  "en_bt": "Start with a list of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard3",
+  "en": "Output needs to be a tuple of (sum, product)",
+  "keep": [],
+  "bn": "আউটপুট হতে হবে (sum, product) এর একটা টাপল",
+  "en_bt": "The output must be a tuple of (sum, product)"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard4",
+  "en": "If the list is empty, the sum should be 0",
+  "keep": [],
+  "bn": "লিস্ট খালি হলে যোগফল হবে 0",
+  "en_bt": "If the list is empty, the sum will be 0"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard5",
+  "en": "If the list is empty, the product should be 1",
+  "keep": [],
+  "bn": "লিস্ট খালি হলে গুণফল হবে 1",
+  "en_bt": "If the list is empty, the product will be 1"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard6",
+  "en": "Example: an empty list gives (0, 1)",
+  "keep": [],
+  "bn": "উদাহরণ: খালি লিস্ট দিলে পাবে (0, 1)",
+  "en_bt": "Example: if you give an empty list you get (0, 1)"
+ },
+ {
+  "id": "sharded-HumanEval/83#question",
+  "en": "\ndef starts_one_ends(n):\n    \"\"\"\n    Given a positive integer n, return the count of the numbers of n-digit\n    positive integers that start or end with 1.\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef starts_one_ends(n):\n    \"\"\"\n    একটি ধনাত্মক ইন্টিজার n দেওয়া আছে। n-ডিজিটের যেসব ধনাত্মক ইন্টিজার 1 দিয়ে শুরু বা শেষ হয়,\n    তাদের সংখ্যা রিটার্ন করো।\n    \"\"\"\n",
+  "en_bt": "\ndef starts_one_ends(n):\n    \"\"\"\n    A positive integer n is given. Return the count of n-digit positive integers\n    that start or end with 1.\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/83#shard1",
+  "en": "Count something for me",
+  "keep": [],
+  "bn": "আমার জন্য কিছু একটা গুনে দাও",
+  "en_bt": "Count something for me"
+ },
+ {
+  "id": "sharded-HumanEval/83#shard2",
+  "en": "The function takes a positive integer n as input",
+  "keep": [],
+  "bn": "ফাংশনটা ইনপুট হিসেবে একটা ধনাত্মক ইন্টিজার n নেয়",
+  "en_bt": "The function takes a positive integer n as input"
+ },
+ {
+  "id": "sharded-HumanEval/83#shard3",
+  "en": "We're dealing with numbers that have exactly n digits",
+  "keep": [],
+  "bn": "আমরা এমন সংখ্যা নিয়ে কাজ করছি যাতে ঠিক n টা ডিজিট আছে",
+  "en_bt": "We are working with numbers that have exactly n digits"
+ },
+ {
+  "id": "sharded-HumanEval/83#shard4",
+  "en": "Return the count of numbers that start or end with 1",
+  "keep": [],
+  "bn": "যেসব সংখ্যা 1 দিয়ে শুরু বা শেষ হয়, তাদের সংখ্যা রিটার্ন করো",
+  "en_bt": "Return the count of the numbers that start or end with 1"
+ },
+ {
+  "id": "sharded-HumanEval/86#question",
+  "en": "\ndef anti_shuffle(s):\n    \"\"\"\n    Write a function that takes a string and returns an ordered version of it.\n    Ordered version of string, is a string where all words (separated by space)\n    are replaced by a new word where all the characters arranged in\n    ascending order based on ascii value.\n    Note: You should keep the order of words and blank spaces in the sentence.\n\n    For example:\n    anti_shuffle('Hi') returns 'Hi'\n    anti_shuffle('hello') returns 'ehllo'\n    anti_shuffle('Hello World!!!') returns 'Hello !!!Wdlor'\n    \"\"\"\n",
+  "keep": [
+   "'Hello !!!Wdlor'",
+   "'Hello World!!!'",
+   "'Hi'",
+   "'ehllo'",
+   "'hello'"
+  ],
+  "bn": "\ndef anti_shuffle(s):\n    \"\"\"\n    এমন একটি ফাংশন লেখো যেটা একটি স্ট্রিং নেয় এবং তার একটি সাজানো (ordered) সংস্করণ রিটার্ন করে।\n    স্ট্রিংয়ের সাজানো সংস্করণ হলো এমন একটি স্ট্রিং, যেখানে সব শব্দ (স্পেস দিয়ে আলাদা করা)\n    একটি নতুন শব্দ দিয়ে বদলে দেওয়া হয়, যে শব্দে সব ক্যারেক্টার ascii মান অনুযায়ী\n    ঊর্ধ্বক্রমে সাজানো থাকে।\n    নোট: বাক্যে শব্দ আর ফাঁকা জায়গার ক্রম ঠিক রাখতে হবে।\n\n    উদাহরণ:\n    anti_shuffle('Hi') returns 'Hi'\n    anti_shuffle('hello') returns 'ehllo'\n    anti_shuffle('Hello World!!!') returns 'Hello !!!Wdlor'\n    \"\"\"\n",
+  "en_bt": "\ndef anti_shuffle(s):\n    \"\"\"\n    Write a function that takes a string and returns an ordered version of it.\n    The ordered version of a string is a string in which all the words (separated by spaces)\n    are replaced by a new word, in which all the characters are arranged in\n    ascending order according to ascii value.\n    Note: The order of words and blank spaces in the sentence must be kept right.\n\n    Example:\n    anti_shuffle('Hi') returns 'Hi'\n    anti_shuffle('hello') returns 'ehllo'\n    anti_shuffle('Hello World!!!') returns 'Hello !!!Wdlor'\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard1",
+  "en": "Reorder a string's characters",
+  "keep": [],
+  "bn": "একটা স্ট্রিংয়ের অক্ষরগুলো নতুন করে সাজাও",
+  "en_bt": "Rearrange the letters of a string"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard2",
+  "en": "the input is gonna be a string",
+  "keep": [],
+  "bn": "ইনপুট একটা স্ট্রিং হবে",
+  "en_bt": "The input will be a string"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard3",
+  "en": "swap each word with a new one",
+  "keep": [],
+  "bn": "প্রতিটা শব্দকে একটা নতুন শব্দ দিয়ে বদলে দাও",
+  "en_bt": "Replace each word with a new word"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard4",
+  "en": "sort characters by ASCII value within word",
+  "keep": [],
+  "bn": "শব্দের ভেতরের অক্ষরগুলো ASCII মান ধরে সর্ট করো",
+  "en_bt": "Sort the letters inside the words by ASCII value"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard5",
+  "en": "don't mess with word and space order",
+  "keep": [],
+  "bn": "শব্দ আর স্পেসের ক্রম ঘাঁটাঘাঁটি কোরো না",
+  "en_bt": "Don't meddle with the order of words and spaces"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard6",
+  "en": "for example, 'Hello World!!!' becomes 'Hello !!!Wdlor'",
+  "keep": [
+   "'Hello !!!Wdlor'",
+   "'Hello World!!!'"
+  ],
+  "bn": "যেমন, 'Hello World!!!' হয়ে যায় 'Hello !!!Wdlor'",
+  "en_bt": "For example, 'Hello World!!!' becomes 'Hello !!!Wdlor'"
+ },
+ {
+  "id": "sharded-HumanEval/88#question",
+  "en": "\ndef sort_array(array):\n    \"\"\"\n    Given an array of non-negative integers, return a copy of the given array after sorting,\n    you will sort the given array in ascending order if the sum( first index value, last index value) is odd,\n    or sort it in descending order if the sum( first index value, last index value) is even.\n\n    Note:\n    * don't change the given array.\n\n    Examples:\n    * sort_array([]) => []\n    * sort_array([5]) => [5]\n    * sort_array([2, 4, 3, 0, 1, 5]) => [0, 1, 2, 3, 4, 5]\n    * sort_array([2, 4, 3, 0, 1, 5, 6]) => [6, 5, 4, 3, 2, 1, 0]\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef sort_array(array):\n    \"\"\"\n    অ-ঋণাত্মক ইন্টিজারের একটি অ্যারে দেওয়া আছে। সর্ট করার পর দেওয়া অ্যারের একটি কপি রিটার্ন করো।\n    sum( প্রথম ইনডেক্সের মান, শেষ ইনডেক্সের মান) বিজোড় হলে দেওয়া অ্যারেকে ঊর্ধ্বক্রমে সর্ট করবে,\n    আর sum( প্রথম ইনডেক্সের মান, শেষ ইনডেক্সের মান) জোড় হলে নিম্নক্রমে সর্ট করবে।\n\n    নোট:\n    * দেওয়া অ্যারে বদলাবে না।\n\n    উদাহরণ:\n    * sort_array([]) => []\n    * sort_array([5]) => [5]\n    * sort_array([2, 4, 3, 0, 1, 5]) => [0, 1, 2, 3, 4, 5]\n    * sort_array([2, 4, 3, 0, 1, 5, 6]) => [6, 5, 4, 3, 2, 1, 0]\n    \"\"\"\n",
+  "en_bt": "\ndef sort_array(array):\n    \"\"\"\n    An array of non-negative integers is given. Return a copy of the given array after sorting.\n    If sum( value at first index, value at last index) is odd, it will sort the given array in ascending order,\n    and if sum( value at first index, value at last index) is even, it will sort in descending order.\n\n    Note:\n    * The given array will not change.\n\n    Example:\n    * sort_array([]) => []\n    * sort_array([5]) => [5]\n    * sort_array([2, 4, 3, 0, 1, 5]) => [0, 1, 2, 3, 4, 5]\n    * sort_array([2, 4, 3, 0, 1, 5, 6]) => [6, 5, 4, 3, 2, 1, 0]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard1",
+  "en": "Sort a list and give me a copy",
+  "keep": [],
+  "bn": "একটা লিস্ট সর্ট করে আমাকে তার একটা কপি দাও",
+  "en_bt": "Sort a list and give me a copy of it"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard2",
+  "en": "I'm working with a list of non-negative numbers",
+  "keep": [],
+  "bn": "আমি অ-ঋণাত্মক সংখ্যার একটা লিস্ট নিয়ে কাজ করছি",
+  "en_bt": "I am working with a list of non-negative numbers"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard3",
+  "en": "sort it from small to large",
+  "keep": [],
+  "bn": "ছোট থেকে বড় ক্রমে সর্ট করো",
+  "en_bt": "Sort in order from smallest to largest"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard4",
+  "en": "do ascending if the first and last numbers add up to an odd number",
+  "keep": [],
+  "bn": "প্রথম আর শেষ সংখ্যার যোগফল বিজোড় হলে ঊর্ধ্বক্রমে করো",
+  "en_bt": "If the sum of the first and last numbers is odd, do it in ascending order"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard5",
+  "en": "do descending if they add up to an even number",
+  "keep": [],
+  "bn": "যোগফল জোড় হলে নিম্নক্রমে করো",
+  "en_bt": "If the sum is even, do it in descending order"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard6",
+  "en": "don't touch my original list",
+  "keep": [],
+  "bn": "আমার আসল লিস্টে হাত দিয়ো না",
+  "en_bt": "Don't touch my original list"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard7",
+  "en": "for example, [2, 4, 3, 0, 1, 5, 6] becomes [6, 5, 4, 3, 2, 1, 0]",
+  "keep": [
+   "[2, 4, 3, 0, 1, 5, 6]",
+   "[6, 5, 4, 3, 2, 1, 0]"
+  ],
+  "bn": "যেমন, [2, 4, 3, 0, 1, 5, 6] হয়ে যায় [6, 5, 4, 3, 2, 1, 0]",
+  "en_bt": "For example, [2, 4, 3, 0, 1, 5, 6] becomes [6, 5, 4, 3, 2, 1, 0]"
+ },
+ {
+  "id": "sharded-HumanEval/90#question",
+  "en": "\ndef next_smallest(lst):\n    \"\"\"\n    You are given a list of integers.\n    Write a function next_smallest() that returns the 2nd smallest element of the list.\n    Return None if there is no such element.\n    \n    next_smallest([1, 2, 3, 4, 5]) == 2\n    next_smallest([5, 1, 4, 3, 2]) == 2\n    next_smallest([]) == None\n    next_smallest([1, 1]) == None\n    \"\"\"\n",
+  "keep": [],
+  "bn": "\ndef next_smallest(lst):\n    \"\"\"\n    তোমাকে ইন্টিজারের একটি লিস্ট দেওয়া হলো।\n    next_smallest() নামে একটি ফাংশন লেখো, যেটা লিস্টের 2য় সবচেয়ে ছোট এলিমেন্ট রিটার্ন করে।\n    এমন এলিমেন্ট না থাকলে None রিটার্ন করো।\n\n    next_smallest([1, 2, 3, 4, 5]) == 2\n    next_smallest([5, 1, 4, 3, 2]) == 2\n    next_smallest([]) == None\n    next_smallest([1, 1]) == None\n    \"\"\"\n",
+  "en_bt": "\ndef next_smallest(lst):\n    \"\"\"\n    You are given a list of integers.\n    Write a function named next_smallest() that returns the 2nd smallest element of the list.\n    If there is no such element, return None.\n\n    next_smallest([1, 2, 3, 4, 5]) == 2\n    next_smallest([5, 1, 4, 3, 2]) == 2\n    next_smallest([]) == None\n    next_smallest([1, 1]) == None\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/90#shard1",
+  "en": "Find the 2nd smallest number in a list",
+  "keep": [],
+  "bn": "একটা লিস্টের 2য় সবচেয়ে ছোট সংখ্যাটা বের করো",
+  "en_bt": "Find the 2nd smallest number of a list"
+ },
+ {
+  "id": "sharded-HumanEval/90#shard2",
+  "en": "The input is a list of numbers",
+  "keep": [],
+  "bn": "ইনপুট হলো সংখ্যার একটা লিস্ট",
+  "en_bt": "The input is a list of numbers"
+ },
+ {
+  "id": "sharded-HumanEval/90#shard3",
+  "en": "If there's no second smallest, return None",
+  "keep": [],
+  "bn": "দ্বিতীয় সবচেয়ে ছোট সংখ্যা না থাকলে None রিটার্ন করো",
+  "en_bt": "If there is no second smallest number, return None"
+ },
+ {
+  "id": "sharded-HumanEval/90#shard4",
+  "en": "For example, for an empty list, the result should be None",
+  "keep": [],
+  "bn": "যেমন, খালি লিস্ট হলে ফলাফল হওয়া উচিত None",
+  "en_bt": "For example, if the list is empty, the result should be None"
+ }
+]

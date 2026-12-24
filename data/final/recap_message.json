@@ -1,0 +1,8 @@
+{
+ "en": "Just to recapitulate, the entire task is:\n\n[[SAMPLE_TEXT]]\n\nNow please complete the task correctly taking all the information into account.",
+ "bn": "সংক্ষেপে আবার বলছি, পুরো কাজটি হলো:\n\n[[SAMPLE_TEXT]]\n\nএখন সব তথ্য বিবেচনায় নিয়ে কাজটি সঠিকভাবে শেষ করুন।",
+ "bl": "Shongkhepe abar bolchhi, puro kajti holo:\n\n[[SAMPLE_TEXT]]\n\nEkhon shob tottho bibechonay niye kajti thikmoto shesh korun.",
+ "en_source": "upstream/simulator_recap.py recap_message, word for word",
+ "bn_bl_status": "Written by Claude 2026-12-11; checked by a native speaker before the RECAP runs (user, 2026-12-23). Keep [[SAMPLE_TEXT]] exactly.",
+ "note": "[[SAMPLE_TEXT]] = the CONCAT prompt (all shards as '- shard' lines; math inside the translated Q/A labels), as upstream's recap-concat."
+}

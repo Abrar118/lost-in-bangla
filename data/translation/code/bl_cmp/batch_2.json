@@ -1,0 +1,7 @@
+[
+ {
+  "id": "sharded-livecodebench/2756#question",
+  "problem": "'non-negative' is written as 'orinatmok', which in Latin letters is easily read as 'negative' (the back-translation read it that way), reversing the condition in two places.",
+  "fix": "Tomake ekti integer array prices dewa hoyechhe, ja ekti dokaner bibhinno chocolate-er dam nirdesh kore. Tomake ekti matro integer money-o dewa hoyechhe, ja tomar shurute thaka takar poriman.\nTomake thik duti chocolate emonbhabe kinte hobe jate tomar kachhe kichhu oboshishto taka thake ja rinatmok noy. Tumi je duti chocolate kinbe tader damer jogfol shorbonimno korte chao.\nDuti chocolate kenar por tomar kachhe joto taka oboshishto thakbe ta return koro. Denay na pore duti chocolate kenar kono upay na thakle money return koro. Mone rakhbe, oboshishto taka kichhutei rinatmok hote parbe na.\n\nUdahoron 1:\n\nInput: prices = [1,2,2], money = 3\nOutput: 0\nByakkha: Jothakrome 1 ebong 2 unit damer chocolate duti keno. Erpor tomar kachhe 3 - 3 = 0 unit taka thakbe. Otoeb, amra 0 return kori.\n\nUdahoron 2:\n\nInput: prices = [3,2,3], money = 3\nOutput: 3\nByakkha: Denay na pore 2ti chocolate kena shombhob noy, tai amra 3 return kori.\n\n\nShimaboddhota:\n\n2 <= prices.length <= 50\n1 <= prices[i] <= 100\n1 <= money <= 100"
+ }
+]

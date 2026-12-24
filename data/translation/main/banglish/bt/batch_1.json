@@ -1,0 +1,634 @@
+[
+ {
+  "id": "mgsm-rev2/1#question",
+  "en_bt": "Janet's ducks lay 16 eggs every day. She eats three eggs every morning for breakfast and every day makes muffins for friends using four eggs. The remaining duck eggs she sells every day at the farmers' market at $2 per egg. How many dollars does she earn every day at the farmers' market?"
+ },
+ {
+  "id": "mgsm-rev2/1#shard1",
+  "en_bt": "Janet's daily income in dollars at the farmers' market"
+ },
+ {
+  "id": "mgsm-rev2/1#shard2",
+  "en_bt": "Janet sells at the farmers' market the duck eggs that remain each day"
+ },
+ {
+  "id": "mgsm-rev2/1#shard3",
+  "en_bt": "At the farmers' market Janet gets $2 for each fresh duck egg"
+ },
+ {
+  "id": "mgsm-rev2/1#shard4",
+  "en_bt": "Janet's ducks lay 16 eggs a day"
+ },
+ {
+  "id": "mgsm-rev2/1#shard5",
+  "en_bt": "Janet eats 3 duck eggs for breakfast every morning"
+ },
+ {
+  "id": "mgsm-rev2/1#shard6",
+  "en_bt": "Janet uses 4 duck eggs every day to make muffins for friends"
+ },
+ {
+  "id": "mgsm-rev2/3#question",
+  "en_bt": "Josh decides to buy a house, renovate it and sell it. He buys a house for 80,000 dollars and then spends 50,000 dollars on repairs. This has increased the actual value of the house by 150%. How many dollars of profit did he make?"
+ },
+ {
+  "id": "mgsm-rev2/3#shard1",
+  "en_bt": "Josh's profit from buying a house, repairing it and selling it"
+ },
+ {
+  "id": "mgsm-rev2/3#shard2",
+  "en_bt": "As a result of the repairs the house's previous price increased by 150%"
+ },
+ {
+  "id": "mgsm-rev2/3#shard3",
+  "en_bt": "Josh bought the house for $80,000"
+ },
+ {
+  "id": "mgsm-rev2/3#shard4",
+  "en_bt": "Then Josh spent $50,000 on repairs"
+ },
+ {
+  "id": "mgsm-rev2/3#shard5",
+  "en_bt": "Josh decided he would try to buy a house, repair it and sell it"
+ },
+ {
+  "id": "mgsm-rev2/5#question",
+  "en_bt": "To keep each of her chickens healthy every day, Wendi feeds each of them three cups of a chicken feed mixture, which includes grains, mealworms and vegetables. She feeds the chickens separately in three meals. In the morning, she gives the chicken flock 15 cups of feed. In the afternoon, she gives the chickens another 25 cups of feed. If Wendi's flock has 20 chickens, how many cups of feed does she need to give for the final feeding of the day?"
+ },
+ {
+  "id": "mgsm-rev2/5#shard1",
+  "en_bt": "How many cups of feed does Wendi need for the chickens' last meal of the day"
+ },
+ {
+  "id": "mgsm-rev2/5#shard2",
+  "en_bt": "Wendi's chicken flock has 20 chickens"
+ },
+ {
+  "id": "mgsm-rev2/5#shard3",
+  "en_bt": "Wendi gives each chicken 3 cups of mixed feed every day"
+ },
+ {
+  "id": "mgsm-rev2/5#shard4",
+  "en_bt": "Wendi gives the chickens another 25 cups of feed in the afternoon"
+ },
+ {
+  "id": "mgsm-rev2/5#shard5",
+  "en_bt": "Wendi gives the chickens 15 cups of feed in the morning"
+ },
+ {
+  "id": "mgsm-rev2/5#shard6",
+  "en_bt": "Wendi feeds the chickens separately in 3 meals every day"
+ },
+ {
+  "id": "mgsm-rev2/5#shard7",
+  "en_bt": "Wendi's chicken mixed feed has seeds"
+ },
+ {
+  "id": "mgsm-rev2/5#shard8",
+  "en_bt": "Wendi's chicken mixed feed has mealworms"
+ },
+ {
+  "id": "mgsm-rev2/5#shard9",
+  "en_bt": "Wendi's chicken mixed feed has vegetables"
+ },
+ {
+  "id": "mgsm-rev2/5#shard10",
+  "en_bt": "Wendi's chicken mixed feed helps keep the chickens healthy"
+ },
+ {
+  "id": "mgsm-rev2/15#question",
+  "en_bt": "Among 20 students in a dance class, 20% have enrolled in contemporary dance, 25% of the remainder in jazz dance, and the rest in hip-hop dance. What percentage of the total students have enrolled in hip-hop dance?"
+ },
+ {
+  "id": "mgsm-rev2/15#shard1",
+  "en_bt": "What percentage of the students have enrolled their names in hip-hop dance?"
+ },
+ {
+  "id": "mgsm-rev2/15#shard2",
+  "en_bt": "There are 20 students in the dance class"
+ },
+ {
+  "id": "mgsm-rev2/15#shard3",
+  "en_bt": "20% of the students have chosen contemporary dance"
+ },
+ {
+  "id": "mgsm-rev2/15#shard4",
+  "en_bt": "Among the remaining students, 25% have chosen jazz dance"
+ },
+ {
+  "id": "mgsm-rev2/15#shard5",
+  "en_bt": "And the remaining students are in the hip-hop dance group"
+ },
+ {
+  "id": "mgsm-rev2/16#question",
+  "en_bt": "A businessman wants to choose one of 2 purchase plans: jewelry worth $5,000 or an electronic gadget worth $8,000. His financial adviser estimates that within this month the jewelry market will grow by 2.5% and the electronic gadget market will grow by 1.2%. If the businessman, by choosing one plan, wants to make the maximum profit at the end of this month, what could the amount of that profit be?"
+ },
+ {
+  "id": "mgsm-rev2/16#shard1",
+  "en_bt": "The businessman's possible maximum profit by the end of this month from one purchase plan"
+ },
+ {
+  "id": "mgsm-rev2/16#shard2",
+  "en_bt": "The businessman can buy jewelry priced at $5,000"
+ },
+ {
+  "id": "mgsm-rev2/16#shard3",
+  "en_bt": "The businessman's financial adviser thinks the jewelry market will grow by 2.5% this month"
+ },
+ {
+  "id": "mgsm-rev2/16#shard4",
+  "en_bt": "The businessman can buy an electronic gadget priced at $8,000"
+ },
+ {
+  "id": "mgsm-rev2/16#shard5",
+  "en_bt": "The businessman's financial adviser thinks the electronic gadget market will grow by 1.2% in the same month"
+ },
+ {
+  "id": "mgsm-rev2/16#shard6",
+  "en_bt": "The businessman is choosing one of 2 purchase plans"
+ },
+ {
+  "id": "mgsm-rev2/18#question",
+  "en_bt": "Jill gets $20 per hour for teaching and a salary of $30 for being a cheerleading coach. If she works 50 weeks in a year, working 35 hours a week as a teacher and 15 hours a week as a coach, what is her annual salary?"
+ },
+ {
+  "id": "mgsm-rev2/18#shard1",
+  "en_bt": "Jill's annual salary"
+ },
+ {
+  "id": "mgsm-rev2/18#shard2",
+  "en_bt": "Jill gets $20 per hour for teaching"
+ },
+ {
+  "id": "mgsm-rev2/18#shard3",
+  "en_bt": "Jill gets $30 per hour for teaching cheerleading"
+ },
+ {
+  "id": "mgsm-rev2/18#shard4",
+  "en_bt": "Jill teaches 35 hours a week"
+ },
+ {
+  "id": "mgsm-rev2/18#shard5",
+  "en_bt": "Jill teaches cheerleading 15 hours a week"
+ },
+ {
+  "id": "mgsm-rev2/18#shard6",
+  "en_bt": "Jill works 50 weeks a year"
+ },
+ {
+  "id": "mgsm-rev2/22#question",
+  "en_bt": "Raymond and Samantha are cousins. Raymond was born 6 years before Samantha. At the age of 23, Raymond had a son. If Samantha's age is now 31 years, how many years ago was Raymond's son born?"
+ },
+ {
+  "id": "mgsm-rev2/22#shard1",
+  "en_bt": "How many years ago was Raymond's son born"
+ },
+ {
+  "id": "mgsm-rev2/22#shard2",
+  "en_bt": "Raymond's son is born when Raymond is 23 years old"
+ },
+ {
+  "id": "mgsm-rev2/22#shard3",
+  "en_bt": "Samantha's age is now 31"
+ },
+ {
+  "id": "mgsm-rev2/22#shard4",
+  "en_bt": "Raymond is born 6 years before Samantha's birth"
+ },
+ {
+  "id": "mgsm-rev2/22#shard5",
+  "en_bt": "Raymond and Samantha are cousins"
+ },
+ {
+  "id": "mgsm-rev2/35#question",
+  "en_bt": "Siobhan has 2 fewer jewels than Aaron. Aaron has 5 more jewels than half of Raymond's jewels. If Raymond has 40 jewels, how many jewels does Siobhan have?"
+ },
+ {
+  "id": "mgsm-rev2/35#shard1",
+  "en_bt": "How many jewels does Siobhan have"
+ },
+ {
+  "id": "mgsm-rev2/35#shard2",
+  "en_bt": "Siobhan has 2 fewer jewels than Aaron"
+ },
+ {
+  "id": "mgsm-rev2/35#shard3",
+  "en_bt": "Aaron has 5 more jewels than half of Raymond's jewels"
+ },
+ {
+  "id": "mgsm-rev2/35#shard4",
+  "en_bt": "Raymond has 40 jewels"
+ },
+ {
+  "id": "mgsm-rev2/36#question",
+  "en_bt": "Mike plays ping-pong for 40 minutes. In the first 20 minutes he scored 4 points. In the second 20 minutes he scored 25% more points. How many points did he score in total?"
+ },
+ {
+  "id": "mgsm-rev2/36#shard1",
+  "en_bt": "Mike's total points in ping-pong"
+ },
+ {
+  "id": "mgsm-rev2/36#shard2",
+  "en_bt": "Mike gets 4 points in the first 20 minutes"
+ },
+ {
+  "id": "mgsm-rev2/36#shard3",
+  "en_bt": "Mike gets 25% more points in the second 20 minutes than in the first 20 minutes"
+ },
+ {
+  "id": "mgsm-rev2/36#shard4",
+  "en_bt": "Mike plays ping-pong for 40 minutes"
+ },
+ {
+  "id": "mgsm-rev2/37#question",
+  "en_bt": "Terry eats 2 yogurts a day. Recently 4 yogurts are being sold at a discounted price of $5.00. How many dollars does he spend on yogurt in 30 days?"
+ },
+ {
+  "id": "mgsm-rev2/37#shard1",
+  "en_bt": "Terry's expense on yogurt in 30 days"
+ },
+ {
+  "id": "mgsm-rev2/37#shard2",
+  "en_bt": "Terry eats 2 yogurts a day"
+ },
+ {
+  "id": "mgsm-rev2/37#shard3",
+  "en_bt": "Yogurt is now being sold at a discount, 4 for $5.00"
+ },
+ {
+  "id": "mgsm-rev2/40#question",
+  "en_bt": "Dana can run at a speed four times faster than walking, but she can skip at half her running speed. If she can skip 3 miles per hour, how many miles can she travel in six hours if she spends one-third of the time running and two-thirds of the time walking?"
+ },
+ {
+  "id": "mgsm-rev2/40#shard1",
+  "en_bt": "How many miles can Dana go in six hours"
+ },
+ {
+  "id": "mgsm-rev2/40#shard2",
+  "en_bt": "Dana spends one-third of the travel time running"
+ },
+ {
+  "id": "mgsm-rev2/40#shard3",
+  "en_bt": "Dana spends two-thirds of the travel time walking"
+ },
+ {
+  "id": "mgsm-rev2/40#shard4",
+  "en_bt": "Dana runs at a speed four times faster than walking"
+ },
+ {
+  "id": "mgsm-rev2/40#shard5",
+  "en_bt": "Dana moves skipping along at half the running speed"
+ },
+ {
+  "id": "mgsm-rev2/40#shard6",
+  "en_bt": "Dana can skip along at a speed of 3 miles per hour"
+ },
+ {
+  "id": "mgsm-rev2/41#question",
+  "en_bt": "Brandon's iPhone is four times older than Ben's iPhone. Ben's iPhone is twice as old as Suzy's iPhone. If Suzy's iPhone is 1 year old, how old is Brandon's iPhone?"
+ },
+ {
+  "id": "mgsm-rev2/41#shard1",
+  "en_bt": "The age of Brandon's iPhone"
+ },
+ {
+  "id": "mgsm-rev2/41#shard2",
+  "en_bt": "The age of Brandon's iPhone is four times the age of Ben's iPhone"
+ },
+ {
+  "id": "mgsm-rev2/41#shard3",
+  "en_bt": "The age of Ben's iPhone is twice the age of Suzy's iPhone"
+ },
+ {
+  "id": "mgsm-rev2/41#shard4",
+  "en_bt": "The age of Suzy's iPhone is 1 year"
+ },
+ {
+  "id": "mgsm-rev2/42#question",
+  "en_bt": "Sitting atop Mount Furbor, the gigantic dragon Purg breathes fire from its mouth on anything within a distance of 1000 feet. The only known weapon that can kill the dragon is the golden javelin, which Polly can throw up to a distance of 400 feet, but that distance is within the reach of the dragon's fire. But when Polly holds a sapphire, she can throw the javelin up to three times the distance compared to when she is not holding the gem. If she holds the gem, then how far outside the reach of the dragon's fire can Polly stand and strike the dragon with the golden javelin?"
+ },
+ {
+  "id": "mgsm-rev2/42#shard1",
+  "en_bt": "Holding the sapphire in hand, how far outside the reach of Purg's fire can Polly stand and still strike Purg with the golden javelin"
+ },
+ {
+  "id": "mgsm-rev2/42#shard2",
+  "en_bt": "Purg breathes fire from its mouth toward whatever is within 1000 feet"
+ },
+ {
+  "id": "mgsm-rev2/42#shard3",
+  "en_bt": "When she holds the sapphire in hand, Polly can throw the golden javelin three times farther than when she does not hold it"
+ },
+ {
+  "id": "mgsm-rev2/42#shard4",
+  "en_bt": "Even without holding the sapphire, Polly can throw the golden javelin 400 feet"
+ },
+ {
+  "id": "mgsm-rev2/42#shard5",
+  "en_bt": "The distance Polly's golden javelin goes without the sapphire is largely inside the reach of Purg's fire"
+ },
+ {
+  "id": "mgsm-rev2/42#shard6",
+  "en_bt": "Among the known weapons, Purg can be killed only with the golden javelin"
+ },
+ {
+  "id": "mgsm-rev2/42#shard7",
+  "en_bt": "Purg is a gigantic dragon"
+ },
+ {
+  "id": "mgsm-rev2/42#shard8",
+  "en_bt": "Purg is sitting on the high peak of Mount Furbo"
+ },
+ {
+  "id": "mgsm-rev2/45#question",
+  "en_bt": "Charlie wants to sell candles. With each pound of wax, he can make 10 tapered candles. It costs $10.00 to buy one pound of wax and wicks. If he sells each candle at $2.00, what will his net profit be if he makes and sells 20 candles?"
+ },
+ {
+  "id": "mgsm-rev2/45#shard1",
+  "en_bt": "Calculate Charlie's net profit from selling 20 candles"
+ },
+ {
+  "id": "mgsm-rev2/45#shard2",
+  "en_bt": "Charlie is starting to sell candles made with beeswax."
+ },
+ {
+  "id": "mgsm-rev2/45#shard3",
+  "en_bt": "10 candles can be made with each pound of beeswax."
+ },
+ {
+  "id": "mgsm-rev2/45#shard4",
+  "en_bt": "The cost of materials for 1 pound of beeswax and wicks is $10."
+ },
+ {
+  "id": "mgsm-rev2/45#shard5",
+  "en_bt": "Each candle is sold for $2."
+ },
+ {
+  "id": "mgsm-rev2/51#question",
+  "en_bt": "Lloyd has an egg farm. Every day his hens lay 252 eggs and he sells them at $2 per dozen. How much does he earn from eggs each week?"
+ },
+ {
+  "id": "mgsm-rev2/51#shard1",
+  "en_bt": "Lloyd's weekly income from eggs"
+ },
+ {
+  "id": "mgsm-rev2/51#shard2",
+  "en_bt": "Lloyd sells the eggs at $2 per dozen"
+ },
+ {
+  "id": "mgsm-rev2/51#shard3",
+  "en_bt": "Lloyd's hens get 252 eggs a day"
+ },
+ {
+  "id": "mgsm-rev2/51#shard4",
+  "en_bt": "Lloyd has an egg farm"
+ },
+ {
+  "id": "mgsm-rev2/52#question",
+  "en_bt": "Tom's ship can travel 10 miles per hour. He sails from 1 pm to 4 pm. Then he comes back at a speed of 6 miles. How long does it take him to come back?"
+ },
+ {
+  "id": "mgsm-rev2/52#shard1",
+  "en_bt": "The time Tom takes to return on the ship"
+ },
+ {
+  "id": "mgsm-rev2/52#shard2",
+  "en_bt": "Tom returns at a speed of 6 miles per hour"
+ },
+ {
+  "id": "mgsm-rev2/52#shard3",
+  "en_bt": "Tom goes by ship from 1 pm to 4 pm in the afternoon"
+ },
+ {
+  "id": "mgsm-rev2/52#shard4",
+  "en_bt": "Tom's ship can move at a speed of 10 miles per hour"
+ },
+ {
+  "id": "mgsm-rev2/53#question",
+  "en_bt": "Uriah's book bag is getting too heavy for him. 15 pounds must be removed from it. Each of his comic books weighs 1/4 pound and each of his toys weighs 1/2 pound. If he takes out 30 comic books, how many more toys does he have to take out?"
+ },
+ {
+  "id": "mgsm-rev2/53#shard1",
+  "en_bt": "How many toys does Uriah have to take out of his book bag"
+ },
+ {
+  "id": "mgsm-rev2/53#shard2",
+  "en_bt": "Uriah has to take 15 pounds out of his book bag"
+ },
+ {
+  "id": "mgsm-rev2/53#shard3",
+  "en_bt": "Uriah is taking out 30 comic books"
+ },
+ {
+  "id": "mgsm-rev2/53#shard4",
+  "en_bt": "Each of Uriah's toys weighs 1/2 pound"
+ },
+ {
+  "id": "mgsm-rev2/53#shard5",
+  "en_bt": "Each of Uriah's comic books weighs 1/4 pound"
+ },
+ {
+  "id": "mgsm-rev2/53#shard6",
+  "en_bt": "Uriah's book bag is getting too heavy for him"
+ },
+ {
+  "id": "mgsm-rev2/56#question",
+  "en_bt": "Jean has 30 lollipops. Jean ate 2 lollipops. With the remaining lollipops, Jean wants to fill each bag with 2 lollipops. Then how many bags can Jean fill?"
+ },
+ {
+  "id": "mgsm-rev2/56#shard1",
+  "en_bt": "How many bags can Jean fill with lollipops"
+ },
+ {
+  "id": "mgsm-rev2/56#shard2",
+  "en_bt": "Jean wants to fill each bag with 2 of the remaining lollipops"
+ },
+ {
+  "id": "mgsm-rev2/56#shard3",
+  "en_bt": "Jean eats 2 of the lollipops"
+ },
+ {
+  "id": "mgsm-rev2/56#shard4",
+  "en_bt": "Jean has 30 lollipops at the start"
+ },
+ {
+  "id": "mgsm-rev2/57#question",
+  "en_bt": "Peter plans to go to see a movie this week. He always buys a $7 ticket and $7 popcorn. If he has $42 this week, how many times can he go to see a movie?"
+ },
+ {
+  "id": "mgsm-rev2/57#shard1",
+  "en_bt": "How many times can Peter go to see a movie this week"
+ },
+ {
+  "id": "mgsm-rev2/57#shard2",
+  "en_bt": "Peter has $42 for this week"
+ },
+ {
+  "id": "mgsm-rev2/57#shard3",
+  "en_bt": "Peter always buys a cinema ticket worth $7"
+ },
+ {
+  "id": "mgsm-rev2/57#shard4",
+  "en_bt": "Whenever Peter goes to see a movie he always buys $7 popcorn"
+ },
+ {
+  "id": "mgsm-rev2/57#shard5",
+  "en_bt": "Peter is planning to go to see a movie this week"
+ },
+ {
+  "id": "mgsm-rev2/68#question",
+  "en_bt": "A treasure hunter found a treasure chest full of gems. There were 175 diamonds, 35 fewer rubies than diamonds, and twice as many emeralds as rubies. How many gems were there in the chest in total?"
+ },
+ {
+  "id": "mgsm-rev2/68#shard1",
+  "en_bt": "The total number of gems in the chest"
+ },
+ {
+  "id": "mgsm-rev2/68#shard2",
+  "en_bt": "The chest had 175 diamonds"
+ },
+ {
+  "id": "mgsm-rev2/68#shard3",
+  "en_bt": "The chest had 35 fewer rubies than diamonds"
+ },
+ {
+  "id": "mgsm-rev2/68#shard4",
+  "en_bt": "The chest had twice as many emeralds as rubies"
+ },
+ {
+  "id": "mgsm-rev2/68#shard5",
+  "en_bt": "A treasure hunter found a chest full of gems kept buried in the ground"
+ },
+ {
+  "id": "mgsm-rev2/69#question",
+  "en_bt": "Doctor Wertz's school has twice as many boys as girls. If there are 60 girls there and 5 students for every teacher, then how many teachers are there?"
+ },
+ {
+  "id": "mgsm-rev2/69#shard1",
+  "en_bt": "The number of teachers at Dr. Wertz's school"
+ },
+ {
+  "id": "mgsm-rev2/69#shard2",
+  "en_bt": "At Dr. Wertz's school there are 5 students for each teacher"
+ },
+ {
+  "id": "mgsm-rev2/69#shard3",
+  "en_bt": "At Dr. Wertz's school there are 60 girls"
+ },
+ {
+  "id": "mgsm-rev2/69#shard4",
+  "en_bt": "The school has twice as many boys as girls"
+ },
+ {
+  "id": "mgsm-rev2/70#question",
+  "en_bt": "Bailey starts with a certain amount of money. Then for 8 weeks he gets a weekly allowance of $5. At the end of 8 weeks, if he has a total of $100, then how much money did Bailey start with?"
+ },
+ {
+  "id": "mgsm-rev2/70#shard1",
+  "en_bt": "The amount of money Bailey had at the start"
+ },
+ {
+  "id": "mgsm-rev2/70#shard2",
+  "en_bt": "At the end of 8 weeks Bailey had a total of $100"
+ },
+ {
+  "id": "mgsm-rev2/70#shard3",
+  "en_bt": "Bailey gets $5 pocket money a week"
+ },
+ {
+  "id": "mgsm-rev2/70#shard4",
+  "en_bt": "Bailey received weekly pocket money for 8 weeks"
+ },
+ {
+  "id": "mgsm-rev2/71#question",
+  "en_bt": "Judy teaches 5 dance classes every day on the days of the week and 8 classes on Saturday. If each class has 15 students and she charges $15.00 for each student, how many dollars does she earn in 1 week?"
+ },
+ {
+  "id": "mgsm-rev2/71#shard1",
+  "en_bt": "Judy's income from dance classes in 1 week"
+ },
+ {
+  "id": "mgsm-rev2/71#shard2",
+  "en_bt": "Judy takes $15.00 from each student"
+ },
+ {
+  "id": "mgsm-rev2/71#shard3",
+  "en_bt": "Each of Judy's dance classes has 15 students"
+ },
+ {
+  "id": "mgsm-rev2/71#shard4",
+  "en_bt": "Judy takes 5 dance classes every working day"
+ },
+ {
+  "id": "mgsm-rev2/71#shard5",
+  "en_bt": "Judy takes 8 dance classes on Saturday"
+ },
+ {
+  "id": "mgsm-rev2/78#question",
+  "en_bt": "If Raymond does half the laundry compared to Sarah, and Sarah does 4 times more laundry compared to David, then if Sarah does 400 pounds of laundry, calculate the difference in the amount of laundry done by Raymond and David."
+ },
+ {
+  "id": "mgsm-rev2/78#shard1",
+  "en_bt": "The difference in pounds in the weight of clothes washed by Raymond and David"
+ },
+ {
+  "id": "mgsm-rev2/78#shard2",
+  "en_bt": "Sarah washes 400 pounds of clothes"
+ },
+ {
+  "id": "mgsm-rev2/78#shard3",
+  "en_bt": "Raymond washes half as much clothing as Sarah washes"
+ },
+ {
+  "id": "mgsm-rev2/78#shard4",
+  "en_bt": "Sarah washes 4 times as much clothing as David washes"
+ },
+ {
+  "id": "mgsm-rev2/81#question",
+  "en_bt": "Each of two girls received 1/6 part of 24 liters of water. Then a boy received 6 liters of water. How much water will remain?"
+ },
+ {
+  "id": "mgsm-rev2/81#shard1",
+  "en_bt": "How many liters of water are left"
+ },
+ {
+  "id": "mgsm-rev2/81#shard2",
+  "en_bt": "Initially there were 24 liters of water"
+ },
+ {
+  "id": "mgsm-rev2/81#shard3",
+  "en_bt": "Each of the two girls got 1/6 share of the water"
+ },
+ {
+  "id": "mgsm-rev2/81#shard4",
+  "en_bt": "Then one boy got 6 liters of water"
+ },
+ {
+  "id": "mgsm-rev2/82#question",
+  "en_bt": "Charlie had 10 stickers. He bought 21 stickers from a shop in the mall and received 23 stickers on his birthday. Then Charlie gave his sister 9 stickers and used 28 stickers to decorate greeting cards. How many stickers will Charlie have left?"
+ },
+ {
+  "id": "mgsm-rev2/82#shard1",
+  "en_bt": "How many stickers Charlie has left"
+ },
+ {
+  "id": "mgsm-rev2/82#shard2",
+  "en_bt": "Initially Charlie had 10 stickers"
+ },
+ {
+  "id": "mgsm-rev2/82#shard3",
+  "en_bt": "Charlie bought 21 stickers from a shop in the shopping mall"
+ },
+ {
+  "id": "mgsm-rev2/82#shard4",
+  "en_bt": "Charlie got 23 stickers on his birthday"
+ },
+ {
+  "id": "mgsm-rev2/82#shard5",
+  "en_bt": "Then Charlie gave his sister 9 stickers"
+ },
+ {
+  "id": "mgsm-rev2/82#shard6",
+  "en_bt": "Charlie also used 28 stickers to decorate a greeting card"
+ }
+]

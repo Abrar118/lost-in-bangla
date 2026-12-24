@@ -1,11 +1,12 @@
 """Loads configs/config.yaml. Every other script gets its settings from here."""
+import os
 import sys
 from pathlib import Path
 
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-CONFIG_PATH = ROOT / "configs" / "config.yaml"
+CONFIG_PATH = Path(os.environ.get("AAI_CONFIG") or ROOT / "configs" / "config.yaml")   # AAI_CONFIG: a test config (fake servers)
 
 
 def load_config():

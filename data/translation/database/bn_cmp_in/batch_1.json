@@ -1,0 +1,4134 @@
+[
+ {
+  "id": "sharded-spider-val-1008-medium#question",
+  "en": "Show the name of singers whose birth year is either 1948 or 1949?",
+  "keep": [],
+  "bn": "যেসব গায়কের জন্মসাল 1948 অথবা 1949, তাদের নাম দেখাও।",
+  "en_bt": "Show the names of the singers whose birth year is 1948 or 1949."
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard1",
+  "en": "singers age analysis",
+  "keep": [],
+  "bn": "গায়কদের বয়স নিয়ে অ্যানালাইসিস",
+  "en_bt": "Analysis about singers' ages"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard2",
+  "en": "the singers should be filtered by their birth year",
+  "keep": [],
+  "bn": "গায়কদের জন্মসাল দিয়ে ফিল্টার করতে হবে",
+  "en_bt": "Need to filter by the singers' birth year"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard3",
+  "en": "the singer's birth year should be 1948",
+  "keep": [],
+  "bn": "গায়কের জন্মসাল হতে হবে 1948",
+  "en_bt": "The singer's birth year must be 1948"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard4",
+  "en": "alternatively, the singer's birth year can also be 1949",
+  "keep": [],
+  "bn": "অথবা গায়কের জন্মসাল 1949-ও হতে পারে",
+  "en_bt": "Or the singer's birth year can also be 1949"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard5",
+  "en": "only return the names of the singers",
+  "keep": [],
+  "bn": "শুধু গায়কদের নাম রিটার্ন করো",
+  "en_bt": "Return only the singers' names"
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#question",
+  "en": "Show different citizenship of singers and the number of singers of each citizenship.",
+  "keep": [],
+  "bn": "গায়কদের আলাদা আলাদা নাগরিকত্ব আর প্রতিটি নাগরিকত্বের গায়কের সংখ্যা দেখাও।",
+  "en_bt": "Show the distinct citizenships of the singers and the number of singers of each citizenship."
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard1",
+  "en": "singers and their origins analysis",
+  "keep": [],
+  "bn": "গায়ক আর তাদের উৎস নিয়ে অ্যানালাইসিস",
+  "en_bt": "Analysis about singers and their origins"
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard2",
+  "en": "let's group singers based on what their nationality is",
+  "keep": [],
+  "bn": "চলো গায়কদের জাতীয়তা অনুযায়ী গ্রুপ করি",
+  "en_bt": "Let's group the singers by nationality"
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard3",
+  "en": "ok, I just need the count per citizenship",
+  "keep": [],
+  "bn": "ঠিক আছে, আমার শুধু প্রতি নাগরিকত্বের কাউন্টটা লাগবে",
+  "en_bt": "Okay, I only need the count per citizenship"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#question",
+  "en": "Show distinct names of singers that have songs with sales more than 300000.",
+  "keep": [],
+  "bn": "যেসব গায়কের গানের সেলস 300000-এর বেশি, তাদের আলাদা আলাদা নাম দেখাও।",
+  "en_bt": "Show the distinct names of the singers whose song sales are more than 300000."
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard1",
+  "en": "popular singers analysis",
+  "keep": [],
+  "bn": "জনপ্রিয় গায়কদের অ্যানালাইসিস",
+  "en_bt": "Analysis of popular singers"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard2",
+  "en": "only show unique names of the singers",
+  "keep": [],
+  "bn": "শুধু গায়কদের ইউনিক নামগুলো দেখাও",
+  "en_bt": "Show only the unique names of the singers"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard3",
+  "en": "let's define popular as having songs with sales above a threshold",
+  "keep": [],
+  "bn": "চলো ধরি, একটা থ্রেশহোল্ডের চেয়ে বেশি সেলসের গান থাকলেই জনপ্রিয়",
+  "en_bt": "Let's say having a song with sales above a threshold is enough to be popular"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard4",
+  "en": "let's make the sales song threshold greater than 300k",
+  "keep": [],
+  "bn": "চলো গানের সেলসের থ্রেশহোল্ড ধরি 300k-এর বেশি",
+  "en_bt": "Let's take the song sales threshold to be more than 300k"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#question",
+  "en": "What are the countries having at least one car maker? List name and id.",
+  "keep": [],
+  "bn": "কোন কোন দেশে কমপক্ষে একটা কার মেকার আছে? নাম আর id দাও।",
+  "en_bt": "Which countries have at least one car maker? Give the name and id."
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard1",
+  "en": "list of manufacturing countries",
+  "keep": [],
+  "bn": "গাড়ি তৈরি করে এমন দেশগুলোর লিস্ট",
+  "en_bt": "List of countries that make cars"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard2",
+  "en": "filter the countries to include only those that have at least one car maker",
+  "keep": [],
+  "bn": "শুধু সেইসব দেশ রাখো যেগুলোতে কমপক্ষে একটা কার মেকার আছে",
+  "en_bt": "Keep only those countries that have at least one car maker"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard3",
+  "en": "for each country, also include its id in the result",
+  "keep": [],
+  "bn": "প্রতিটা দেশের জন্য তার id-ও রেজাল্টে দাও",
+  "en_bt": "For each country, also give its id in the result"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard4",
+  "en": "return the name of each country in the result",
+  "keep": [],
+  "bn": "রেজাল্টে প্রতিটা দেশের নাম রিটার্ন করো",
+  "en_bt": "Return each country's name in the result"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#question",
+  "en": "Which countries in europe have at least 3 car manufacturers?",
+  "keep": [],
+  "bn": "ইউরোপের কোন কোন দেশে কমপক্ষে 3টা গাড়ির প্রস্তুতকারক আছে?",
+  "en_bt": "Which countries in Europe have at least 3 car manufacturers?"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard1",
+  "en": "countries with manufacturing industries",
+  "keep": [],
+  "bn": "ম্যানুফ্যাকচারিং শিল্প আছে এমন দেশ",
+  "en_bt": "Countries that have a manufacturing industry"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard2",
+  "en": "focus only on countries located in Europe",
+  "keep": [],
+  "bn": "শুধু ইউরোপে থাকা দেশগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus only on the countries located in Europe"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard3",
+  "en": "identify countries that have a minimum of 3 manufacturers",
+  "keep": [],
+  "bn": "যেসব দেশে কমপক্ষে 3টা প্রস্তুতকারক আছে সেগুলো বের করো",
+  "en_bt": "Find the countries that have at least 3 manufacturers"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard4",
+  "en": "specifically look for car manufacturers in those countries",
+  "keep": [],
+  "bn": "ওই দেশগুলোতে বিশেষ করে গাড়ির প্রস্তুতকারক খুঁজো",
+  "en_bt": "In those countries, look specifically for car manufacturers"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#question",
+  "en": "Show location and name for all stadiums with a capacity between 5000 and 10000.",
+  "keep": [],
+  "bn": "যেসব স্টেডিয়ামের ক্যাপাসিটি 5000 থেকে 10000-এর মধ্যে, তাদের সবার লোকেশন আর নাম দেখাও।",
+  "en_bt": "Show the location and name of all stadiums whose capacity is between 5000 and 10000."
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard1",
+  "en": "list of medium-sized stadiums",
+  "keep": [],
+  "bn": "মাঝারি সাইজের স্টেডিয়ামের লিস্ট",
+  "en_bt": "List of medium-sized stadiums"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard2",
+  "en": "the stadiums should have a seating capacity of at most 10k",
+  "keep": [],
+  "bn": "স্টেডিয়ামে বসার ক্যাপাসিটি সর্বোচ্চ 10k হতে হবে",
+  "en_bt": "The stadium's seating capacity must be at most 10k"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard3",
+  "en": "but it should also have at least 5k seats",
+  "keep": [],
+  "bn": "কিন্তু কমপক্ষে 5k সিটও থাকতে হবে",
+  "en_bt": "But it must also have at least 5k seats"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard4",
+  "en": "include the location of each stadium in the results",
+  "keep": [],
+  "bn": "রেজাল্টে প্রতিটা স্টেডিয়ামের লোকেশন রাখো",
+  "en_bt": "Include each stadium's location in the result"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard5",
+  "en": "include the name of each stadium in the results",
+  "keep": [],
+  "bn": "রেজাল্টে প্রতিটা স্টেডিয়ামের নাম রাখো",
+  "en_bt": "Include each stadium's name in the result"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#question",
+  "en": "How many car models were produced by the maker with full name American Motor Company?",
+  "keep": [
+   "American Motor Company"
+  ],
+  "bn": "পুরো নাম American Motor Company এমন মেকারের বানানো কার মডেল কয়টা?",
+  "en_bt": "How many car models are made by the maker whose full name is American Motor Company?"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard1",
+  "en": "American Motor Company cars",
+  "keep": [
+   "American Motor Company"
+  ],
+  "bn": "American Motor Company-র গাড়ি",
+  "en_bt": "American Motor Company's cars"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard2",
+  "en": "ensure the maker is identified by their full name, American Motor Company",
+  "keep": [
+   "American Motor Company"
+  ],
+  "bn": "নিশ্চিত করো মেকারকে তার পুরো নাম American Motor Company দিয়ে চেনা হচ্ছে",
+  "en_bt": "Make sure the maker is identified by its full name, American Motor Company"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard3",
+  "en": "the query is specifically about the maker of the cars, not any other entity",
+  "keep": [],
+  "bn": "কোয়েরিটা বিশেষভাবে গাড়ির মেকার নিয়ে, অন্য কোনো এনটিটি নিয়ে না",
+  "en_bt": "The query is specifically about the car maker, not about any other entity"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard4",
+  "en": "focus on determining the exact number of car models related to the company",
+  "keep": [],
+  "bn": "কোম্পানিটার সাথে সম্পর্কিত কার মডেলের সঠিক সংখ্যা বের করার দিকে ফোকাস করো",
+  "en_bt": "Focus on finding the exact number of car models related to the company"
+ },
+ {
+  "id": "sharded-spider-val-149-medium#question",
+  "en": "Which makers designed more than 3 car models? List full name and the id.",
+  "keep": [],
+  "bn": "কোন কোন মেকার 3টার বেশি কার মডেল ডিজাইন করেছে? পুরো নাম আর id দাও।",
+  "en_bt": "Which makers have designed more than 3 car models? Give the full name and id."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard1",
+  "en": "car makers",
+  "keep": [],
+  "bn": "কার মেকার",
+  "en_bt": "Car makers"
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard2",
+  "en": "the query is about car makers that designed cars, not just manufacturers or sellers.",
+  "keep": [],
+  "bn": "কোয়েরিটা সেইসব কার মেকার নিয়ে যারা গাড়ি ডিজাইন করেছে, শুধু প্রস্তুতকারক বা বিক্রেতা না।",
+  "en_bt": "The query is about those car makers who have designed cars, not just manufacturers or sellers."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard3",
+  "en": "filter for only those makers that have designed more than 3 car models.",
+  "keep": [],
+  "bn": "শুধু সেইসব মেকার ফিল্টার করো যারা 3টার বেশি কার মডেল ডিজাইন করেছে।",
+  "en_bt": "Filter only those makers who have designed more than 3 car models."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard4",
+  "en": "retrieve the full name of the car maker.",
+  "keep": [],
+  "bn": "কার মেকারের পুরো নামটা নিয়ে আসো।",
+  "en_bt": "Fetch the car maker's full name."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard5",
+  "en": "also include the unique id for each car maker in the result.",
+  "keep": [],
+  "bn": "রেজাল্টে প্রতিটা কার মেকারের ইউনিক id-ও দাও।",
+  "en_bt": "Also give each car maker's unique id in the result."
+ },
+ {
+  "id": "sharded-spider-val-2-medium#question",
+  "en": "Show name, country, age for all singers ordered by age from the oldest to the youngest.",
+  "keep": [],
+  "bn": "সব গায়কের নাম, দেশ, বয়স দেখাও, বয়স অনুযায়ী সবচেয়ে বড় থেকে সবচেয়ে ছোট ক্রমে সাজিয়ে।",
+  "en_bt": "Show the name, country and age of all singers, sorted by age from oldest to youngest."
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard1",
+  "en": "datasheet of singers",
+  "keep": [],
+  "bn": "গায়কদের ডেটাশিট",
+  "en_bt": "Singers' datasheet"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard2",
+  "en": "ensure the list is ordered by their age",
+  "keep": [],
+  "bn": "নিশ্চিত করো লিস্টটা তাদের বয়স অনুযায়ী সাজানো",
+  "en_bt": "Make sure the list is sorted by their age"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard3",
+  "en": "start ordering the singers with the oldest first",
+  "keep": [],
+  "bn": "সবচেয়ে বয়স্ক গায়ককে আগে রেখে সাজানো শুরু করো",
+  "en_bt": "Start the sorting by putting the oldest singer first"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard4",
+  "en": "include the singers' countries in the details",
+  "keep": [],
+  "bn": "ডিটেইলসে গায়কদের দেশও রাখো",
+  "en_bt": "Also include the singers' country in the details"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard5",
+  "en": "include the names of the singers as part of the details",
+  "keep": [],
+  "bn": "ডিটেইলসের অংশ হিসেবে গায়কদের নাম রাখো",
+  "en_bt": "Include the singers' names as part of the details"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard6",
+  "en": "include the ages of the singers in the list",
+  "keep": [],
+  "bn": "লিস্টে গায়কদের বয়সও রাখো",
+  "en_bt": "Also include the singers' age in the list"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#question",
+  "en": "How many 'United Airlines' flights go to Airport 'ASY'?",
+  "keep": [
+   "'ASY'",
+   "'United Airlines'"
+  ],
+  "bn": "'United Airlines'-এর কয়টা ফ্লাইট Airport 'ASY'-তে যায়?",
+  "en_bt": "How many flights of 'United Airlines' go to Airport 'ASY'?"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard1",
+  "en": "flight pattern analysis",
+  "keep": [],
+  "bn": "ফ্লাইট প্যাটার্ন অ্যানালাইসিস",
+  "en_bt": "Flight pattern analysis"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard2",
+  "en": "specifically consider flights traveling to a destination",
+  "keep": [],
+  "bn": "বিশেষভাবে গন্তব্যের দিকে যাচ্ছে এমন ফ্লাইটগুলো ধরো",
+  "en_bt": "Take specifically the flights that are going towards the destination"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard3",
+  "en": "I just need the total count of these flights",
+  "keep": [],
+  "bn": "আমার শুধু এই ফ্লাইটগুলোর মোট কাউন্ট লাগবে",
+  "en_bt": "I only need the total count of these flights"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard4",
+  "en": "focus on flights specifically arriving at Airport 'ASY'",
+  "keep": [
+   "'ASY'"
+  ],
+  "bn": "বিশেষভাবে Airport 'ASY'-তে পৌঁছানো ফ্লাইটগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus specifically on the flights arriving at Airport 'ASY'"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard5",
+  "en": "ok, let's focus on flights from United Airlines",
+  "keep": [
+   "United Airlines"
+  ],
+  "bn": "ঠিক আছে, চলো United Airlines-এর ফ্লাইটগুলোর দিকে ফোকাস করি",
+  "en_bt": "Okay, let's focus on United Airlines' flights"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#question",
+  "en": "How many 'United Airlines' flights depart from Airport 'AHD'?",
+  "keep": [
+   "'AHD'",
+   "'United Airlines'"
+  ],
+  "bn": "'United Airlines'-এর কয়টা ফ্লাইট Airport 'AHD' থেকে ছাড়ে?",
+  "en_bt": "How many flights of 'United Airlines' depart from Airport 'AHD'?"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard1",
+  "en": "United Airlines flights analysis",
+  "keep": [
+   "United Airlines"
+  ],
+  "bn": "United Airlines ফ্লাইট অ্যানালাইসিস",
+  "en_bt": "United Airlines flight analysis"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard2",
+  "en": "ensure the flights in question are departing flights",
+  "keep": [],
+  "bn": "নিশ্চিত করো যে ফ্লাইটগুলো ছেড়ে যাচ্ছে সেগুলোই ধরা হচ্ছে",
+  "en_bt": "Make sure that the flights being counted are the departing ones"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard3",
+  "en": "just return the total number of such flights",
+  "keep": [],
+  "bn": "শুধু এমন ফ্লাইটের মোট সংখ্যা রিটার্ন করো",
+  "en_bt": "Return only the total number of such flights"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard4",
+  "en": "focus on flights that depart from Airport 'AHD' specifically",
+  "keep": [
+   "'AHD'"
+  ],
+  "bn": "বিশেষভাবে Airport 'AHD' থেকে ছাড়া ফ্লাইটগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus specifically on the flights departing from Airport 'AHD'"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#question",
+  "en": "What are airlines that have flights arriving at airport 'AHD'?",
+  "keep": [
+   "'AHD'"
+  ],
+  "bn": "কোন কোন এয়ারলাইনের ফ্লাইট airport 'AHD'-তে পৌঁছায়?",
+  "en_bt": "Which airlines' flights arrive at airport 'AHD'?"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard1",
+  "en": "help me find the right airlines",
+  "keep": [],
+  "bn": "সঠিক এয়ারলাইনগুলো খুঁজে পেতে আমাকে হেল্প করো",
+  "en_bt": "Help me find the right airlines"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard2",
+  "en": "the flights should be arriving rather than departing or connecting",
+  "keep": [],
+  "bn": "ফ্লাইটগুলো পৌঁছানোর হতে হবে, ছেড়ে যাওয়া বা কানেক্টিং না",
+  "en_bt": "The flights must be arriving ones, not departing or connecting"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard3",
+  "en": "focus on airlines that operate flights",
+  "keep": [],
+  "bn": "যেসব এয়ারলাইন ফ্লাইট অপারেট করে সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the airlines that operate flights"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard4",
+  "en": "ensure the flights are arriving specifically at airport 'AHD'",
+  "keep": [
+   "'AHD'"
+  ],
+  "bn": "নিশ্চিত করো ফ্লাইটগুলো বিশেষভাবে airport 'AHD'-তে পৌঁছাচ্ছে",
+  "en_bt": "Make sure the flights are arriving specifically at airport 'AHD'"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#question",
+  "en": "What are flight numbers of flights departing from City \"Aberdeen \"?",
+  "keep": [
+   "\"Aberdeen \""
+  ],
+  "bn": "শহর \"Aberdeen \" থেকে ছাড়া ফ্লাইটগুলোর ফ্লাইট নম্বর কী কী?",
+  "en_bt": "What are the flight numbers of the flights departing from city \"Aberdeen \"?"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard1",
+  "en": "search for specific flights",
+  "keep": [],
+  "bn": "নির্দিষ্ট ফ্লাইট খোঁজো",
+  "en_bt": "Find specific flights"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard2",
+  "en": "narrow the search to flights departing from a specific location",
+  "keep": [],
+  "bn": "সার্চটা এমন ফ্লাইটে সীমিত করো যেগুলো একটা নির্দিষ্ট জায়গা থেকে ছাড়ে",
+  "en_bt": "Limit the search to flights that depart from a particular place"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard3",
+  "en": "ensure the departure city is Aberdeen",
+  "keep": [
+   "Aberdeen"
+  ],
+  "bn": "নিশ্চিত করো ছাড়ার শহর Aberdeen",
+  "en_bt": "Make sure the departure city is Aberdeen"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard4",
+  "en": "retrieve only the flight numbers for the results",
+  "keep": [],
+  "bn": "রেজাল্টে শুধু ফ্লাইট নম্বরগুলো রিটার্ন করো",
+  "en_bt": "Return only the flight numbers in the result"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#question",
+  "en": "What are flight numbers of flights arriving at City \"Aberdeen\"?",
+  "keep": [
+   "\"Aberdeen\""
+  ],
+  "bn": "শহর \"Aberdeen\"-এ পৌঁছানো ফ্লাইটগুলোর ফ্লাইট নম্বর কী কী?",
+  "en_bt": "What are the flight numbers of the flights arriving at city \"Aberdeen\"?"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard1",
+  "en": "flights lookup",
+  "keep": [],
+  "bn": "ফ্লাইট লুকআপ",
+  "en_bt": "Flight lookup"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard2",
+  "en": "the destination city should specifically be Aberdeen",
+  "keep": [
+   "Aberdeen"
+  ],
+  "bn": "গন্তব্য শহর বিশেষভাবে Aberdeen হতে হবে",
+  "en_bt": "The destination city must specifically be Aberdeen"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard3",
+  "en": "filter the flights to include only those that are arriving at that destination",
+  "keep": [],
+  "bn": "ফ্লাইটগুলো ফিল্টার করে শুধু সেগুলো রাখো যেগুলো ওই গন্তব্যে পৌঁছাচ্ছে",
+  "en_bt": "Filter the flights and keep only those arriving at that destination"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard4",
+  "en": "return the flight numbers for the filtered flights",
+  "keep": [],
+  "bn": "ফিল্টার করা ফ্লাইটগুলোর ফ্লাইট নম্বর রিটার্ন করো",
+  "en_bt": "Return the flight numbers of the filtered flights"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#question",
+  "en": "Find the name of airports which do not have any flight in and out.",
+  "keep": [],
+  "bn": "যেসব এয়ারপোর্টে কোনো ফ্লাইট আসা-যাওয়া করে না, সেগুলোর নাম বের করো।",
+  "en_bt": "Find the names of the airports that no flight comes to or goes from."
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard1",
+  "en": "list of stranded airports",
+  "keep": [],
+  "bn": "স্ট্র্যান্ডেড এয়ারপোর্টের লিস্ট",
+  "en_bt": "List of stranded airports"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard2",
+  "en": "let's say a stranded airports should not have any outgoing flights eithe",
+  "keep": [],
+  "bn": "ধরি, একটা স্ট্র্যান্ডেড এয়ারপোর্টে কোনো আউটগোয়িং ফ্লাইটও থাকা চলবে না",
+  "en_bt": "Let's say a stranded airport must not have any outgoing flight either"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard3",
+  "en": "and it should also not have any incoming flights",
+  "keep": [],
+  "bn": "আর সেখানে কোনো ইনকামিং ফ্লাইটও থাকা চলবে না",
+  "en_bt": "And there must not be any incoming flight there either"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard4",
+  "en": "provide the names of such airports",
+  "keep": [],
+  "bn": "এমন এয়ারপোর্টগুলোর নাম দাও",
+  "en_bt": "Give the names of such airports"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#question",
+  "en": "Which cities do more than one employee under age 30 come from?",
+  "keep": [],
+  "bn": "বয়স 30-এর নিচে এমন একাধিক কর্মচারী কোন কোন শহর থেকে এসেছে?",
+  "en_bt": "Which cities do more than one employee under the age of 30 come from?"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard1",
+  "en": "cities with young employees",
+  "keep": [],
+  "bn": "কম বয়সী কর্মচারী আছে এমন শহর",
+  "en_bt": "Cities that have young employees"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard2",
+  "en": "focus on cities where there are multiple employees meeting the criteria",
+  "keep": [],
+  "bn": "যেসব শহরে শর্তে মেলে এমন একাধিক কর্মচারী আছে, সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the cities that have more than one employee meeting the condition"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard3",
+  "en": "determine which cities the employees originate from",
+  "keep": [],
+  "bn": "কর্মচারীরা কোন কোন শহর থেকে এসেছে সেটা বের করো",
+  "en_bt": "Find out which cities the employees come from"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard4",
+  "en": "the employees in question should be under the age of 30",
+  "keep": [],
+  "bn": "সংশ্লিষ্ট কর্মচারীদের বয়স 30-এর নিচে হতে হবে",
+  "en_bt": "The relevant employees' age must be under 30"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#question",
+  "en": "Find the names of stores whose number products is more than the average number of products.",
+  "keep": [],
+  "bn": "যেসব স্টোরের প্রোডাক্টের সংখ্যা গড় প্রোডাক্ট সংখ্যার চেয়ে বেশি, সেগুলোর নাম বের করো।",
+  "en_bt": "Find the names of the stores whose number of products is more than the average number of products."
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard1",
+  "en": "stores with many products",
+  "keep": [],
+  "bn": "অনেক প্রোডাক্ট আছে এমন স্টোর",
+  "en_bt": "Stores that have many products"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard2",
+  "en": "consider stores that have a higher count than a specific threshold",
+  "keep": [],
+  "bn": "যেসব স্টোরের কাউন্ট একটা নির্দিষ্ট থ্রেশহোল্ডের চেয়ে বেশি সেগুলো ধরো",
+  "en_bt": "Take the stores whose count is above a certain threshold"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard3",
+  "en": "retrieve the names of the qualifying stores",
+  "keep": [],
+  "bn": "যোগ্য স্টোরগুলোর নাম নিয়ে আসো",
+  "en_bt": "Fetch the names of the qualifying stores"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard4",
+  "en": "focus on the number of products each store has",
+  "keep": [],
+  "bn": "প্রতিটা স্টোরের কতগুলো করে প্রোডাক্ট আছে সেই সংখ্যার দিকে ফোকাস করো",
+  "en_bt": "Focus on the count of how many products each store has"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard5",
+  "en": "let's say many products is more than the average number of products across all stores",
+  "keep": [],
+  "bn": "ধরা যাক, অনেক প্রোডাক্ট মানে সব স্টোর মিলিয়ে গড় প্রোডাক্ট সংখ্যার চেয়ে বেশি",
+  "en_bt": "Let's say many products means more than the average number of products across all stores"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#question",
+  "en": "Find the name of the employee who got the highest one time bonus.",
+  "keep": [],
+  "bn": "যে কর্মচারী সবচেয়ে বেশি এককালীন বোনাস পেয়েছে তার নাম বের করো।",
+  "en_bt": "Find the name of the employee who received the largest one-time bonus."
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard1",
+  "en": "hard-working employee information",
+  "keep": [],
+  "bn": "পরিশ্রমী কর্মচারীদের তথ্য",
+  "en_bt": "Information on hardworking employees"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard2",
+  "en": "return the name of the selected employee who fits the criteria",
+  "keep": [],
+  "bn": "শর্তে মেলে এমন যে কর্মচারীকে বেছে নেওয়া হয়েছে, তার নাম রিটার্ন করো",
+  "en_bt": "Return the name of the employee who has been selected as meeting the condition"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard3",
+  "en": "pay attention to the one-time bonus category for the employee in question",
+  "keep": [],
+  "bn": "সংশ্লিষ্ট কর্মচারীর এককালীন বোনাসের ক্যাটাগরির দিকে খেয়াল রাখো",
+  "en_bt": "Pay attention to the relevant employee's one-time bonus category"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard4",
+  "en": "focus on the employee who received the highest amount in that category",
+  "keep": [],
+  "bn": "ওই ক্যাটাগরিতে যে কর্মচারী সবচেয়ে বেশি অ্যামাউন্ট পেয়েছে তার দিকে ফোকাস করো",
+  "en_bt": "Focus on the employee who received the highest amount in that category"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#question",
+  "en": "Find the names of employees who never won any award in the evaluation.",
+  "keep": [],
+  "bn": "যেসব কর্মচারী ইভ্যালুয়েশনে কখনো কোনো অ্যাওয়ার্ড জেতেনি তাদের নাম বের করো।",
+  "en_bt": "Find the names of the employees who have never won any award in an evaluation."
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard1",
+  "en": "analysis of our employees",
+  "keep": [],
+  "bn": "আমাদের কর্মচারীদের অ্যানালাইসিস",
+  "en_bt": "Analysis of our employees"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard2",
+  "en": "specifically let's bring in award information from their evaluation",
+  "keep": [],
+  "bn": "বিশেষ করে ওদের ইভ্যালুয়েশন থেকে অ্যাওয়ার্ডের তথ্যটা নিয়ে আসি",
+  "en_bt": "In particular, let's get the award information from their evaluations"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard3",
+  "en": "let's filter to only employees who have never won any awards",
+  "keep": [],
+  "bn": "ফিল্টার করে শুধু সেই কর্মচারীদের রাখি যারা কখনো কোনো অ্যাওয়ার্ড জেতেনি",
+  "en_bt": "Let's filter and keep only those employees who have never won any award"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard4",
+  "en": "I just need the names of these employees",
+  "keep": [],
+  "bn": "আমার শুধু এই কর্মচারীদের নামগুলো লাগবে",
+  "en_bt": "I only need the names of these employees"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#question",
+  "en": "Find the name of the shops that do not hire any employee.",
+  "keep": [],
+  "bn": "যেসব দোকান কোনো কর্মচারী নিয়োগ দেয় না তাদের নাম বের করো।",
+  "en_bt": "Find the names of the shops that do not employ any employee."
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard1",
+  "en": "shops",
+  "keep": [],
+  "bn": "দোকান",
+  "en_bt": "Shops"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard2",
+  "en": "return the names of these shops",
+  "keep": [],
+  "bn": "এই দোকানগুলোর নাম রিটার্ন করো",
+  "en_bt": "Return the names of these shops"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard3",
+  "en": "ensure that no employees are hired by these shops",
+  "keep": [],
+  "bn": "নিশ্চিত করো এই দোকানগুলো কোনো কর্মচারী নিয়োগ দেয়নি",
+  "en_bt": "Make sure these shops have not employed any employee"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard4",
+  "en": "find shops that do not hire staff or workers",
+  "keep": [],
+  "bn": "যেসব দোকান স্টাফ বা কর্মী নিয়োগ দেয় না সেগুলো খুঁজে বের করো",
+  "en_bt": "Find the shops that do not hire staff or workers"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#question",
+  "en": "How many documents are using the template with type code 'PPT'?",
+  "keep": [
+   "'PPT'"
+  ],
+  "bn": "টাইপ কোড 'PPT' এমন টেমপ্লেট ব্যবহার করছে কয়টা ডকুমেন্ট?",
+  "en_bt": "How many documents are using a template with type code 'PPT'?"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard1",
+  "en": "analysis of template usage",
+  "keep": [],
+  "bn": "টেমপ্লেট ব্যবহারের অ্যানালাইসিস",
+  "en_bt": "Template usage analysis"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard2",
+  "en": "the documents should be those that are specifically using a template",
+  "keep": [],
+  "bn": "ডকুমেন্টগুলো এমন হতে হবে যেগুলো বিশেষভাবে একটা টেমপ্লেট ব্যবহার করছে",
+  "en_bt": "The documents must be ones that are specifically using a template"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard3",
+  "en": "the type code for the template should be 'PPT'",
+  "keep": [
+   "'PPT'"
+  ],
+  "bn": "টেমপ্লেটের টাইপ কোড হতে হবে 'PPT'",
+  "en_bt": "The template's type code must be 'PPT'"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard4",
+  "en": "I just need the total of documents that use these templates",
+  "keep": [],
+  "bn": "আমার শুধু এই টেমপ্লেটগুলো ব্যবহার করা ডকুমেন্টের মোট সংখ্যা লাগবে",
+  "en_bt": "I only need the total number of documents using these templates"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#question",
+  "en": "Show ids for all templates not used by any document.",
+  "keep": [],
+  "bn": "কোনো ডকুমেন্টে ব্যবহার হয়নি এমন সব টেমপ্লেটের id দেখাও।",
+  "en_bt": "Show the ids of all templates that are not used in any document."
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard1",
+  "en": "find useless templates",
+  "keep": [],
+  "bn": "অকেজো টেমপ্লেট খুঁজে বের করো",
+  "en_bt": "Find the useless templates"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard2",
+  "en": "let's say a template is useful based on how often it's used in docs",
+  "keep": [],
+  "bn": "ধরি, একটা টেমপ্লেট কাজের কি না সেটা নির্ভর করে ডকসে কতবার ব্যবহার হয় তার ওপর",
+  "en_bt": "Let's say whether a template is useful depends on how many times it is used in docs"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard3",
+  "en": "so a useless template is used in no document",
+  "keep": [],
+  "bn": "তাহলে অকেজো টেমপ্লেট মানে যেটা কোনো ডকুমেন্টে ব্যবহার হয় না",
+  "en_bt": "So a useless template means one that is not used in any document"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard4",
+  "en": "return all the IDs of the useless templates",
+  "keep": [],
+  "bn": "অকেজো টেমপ্লেটগুলোর সব ID রিটার্ন করো",
+  "en_bt": "Return all IDs of the useless templates"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#question",
+  "en": "What are the ids of templates with template type code PP or PPT?",
+  "keep": [
+   "PPT"
+  ],
+  "bn": "টেমপ্লেট টাইপ কোড PP বা PPT, এমন টেমপ্লেটগুলোর id কী কী?",
+  "en_bt": "What are the ids of the templates whose template type code is PP or PPT?"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard1",
+  "en": "retrieving valuable templates",
+  "keep": [],
+  "bn": "মূল্যবান টেমপ্লেট খুঁজে বের করা",
+  "en_bt": "Finding valuable templates"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard2",
+  "en": "include templates with the type code PPT",
+  "keep": [
+   "PPT"
+  ],
+  "bn": "টাইপ কোড PPT আছে এমন টেমপ্লেট রাখো",
+  "en_bt": "Keep the templates that have type code PPT"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard3",
+  "en": "also focus on templates that have the type code PP",
+  "keep": [
+   "PP"
+  ],
+  "bn": "টাইপ কোড PP আছে এমন টেমপ্লেটের দিকেও ফোকাস করো",
+  "en_bt": "Also focus on the templates that have type code PP"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard4",
+  "en": "I just need the matching template IDs, nothing else",
+  "keep": [],
+  "bn": "আমার শুধু মিলে যাওয়া টেমপ্লেট ID-গুলো লাগবে, আর কিছু না",
+  "en_bt": "I only need the matching template IDs, nothing else"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#question",
+  "en": "Show the name of teachers aged either 32 or 33?",
+  "keep": [],
+  "bn": "যেসব শিক্ষকের বয়স 32 অথবা 33, তাদের নাম দেখাও।",
+  "en_bt": "Show the names of the teachers whose age is 32 or 33."
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard1",
+  "en": "list of pretty young teachers",
+  "keep": [],
+  "bn": "বেশ কম বয়সী শিক্ষকদের লিস্ট",
+  "en_bt": "List of fairly young teachers"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard2",
+  "en": "make sure to include only the names of the teachers",
+  "keep": [],
+  "bn": "নিশ্চিত করো শুধু শিক্ষকদের নামগুলো থাকে",
+  "en_bt": "Make sure only the teachers' names are there"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard3",
+  "en": "consider teachers who are aged 33 as well",
+  "keep": [],
+  "bn": "যাদের বয়স 33 তাদেরও ধরো",
+  "en_bt": "Also take those whose age is 33"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard4",
+  "en": "focus on teachers who are aged 32",
+  "keep": [],
+  "bn": "যাদের বয়স 32 তাদের দিকে ফোকাস করো",
+  "en_bt": "Focus on those whose age is 32"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#question",
+  "en": "Show different hometown of teachers and the number of teachers from each hometown.",
+  "keep": [],
+  "bn": "শিক্ষকদের আলাদা আলাদা হোমটাউন আর প্রতিটি হোমটাউন থেকে কতজন শিক্ষক তা দেখাও।",
+  "en_bt": "Show the distinct hometowns of the teachers and how many teachers are from each hometown."
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard1",
+  "en": "teacher cultural analysis",
+  "keep": [],
+  "bn": "শিক্ষকদের সাংস্কৃতিক অ্যানালাইসিস",
+  "en_bt": "Cultural analysis of teachers"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard2",
+  "en": "let's list out the hometown of each teacher",
+  "keep": [],
+  "bn": "চলো প্রতিটা শিক্ষকের হোমটাউন লিস্ট করি",
+  "en_bt": "Let's list each teacher's hometown"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard3",
+  "en": "ok now let's group teachers by hometown",
+  "keep": [],
+  "bn": "ঠিক আছে, এবার শিক্ষকদের হোমটাউন অনুযায়ী গ্রুপ করি",
+  "en_bt": "Okay, now let's group the teachers by hometown"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard4",
+  "en": "for each hometown, let's jsut return the number of teachers that come from there",
+  "keep": [],
+  "bn": "প্রতিটা হোমটাউনের জন্য শুধু সেখান থেকে আসা শিক্ষকের সংখ্যা রিটার্ন করি",
+  "en_bt": "For each hometown, let's return only the number of teachers who come from there"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#question",
+  "en": "What is the average, minimum, and maximum age of all singers from France?",
+  "keep": [],
+  "bn": "ফ্রান্সের সব গায়কের গড়, সর্বনিম্ন আর সর্বোচ্চ বয়স কত?",
+  "en_bt": "What are the average, minimum and maximum age of all singers from France?"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard1",
+  "en": "popular singers",
+  "keep": [],
+  "bn": "জনপ্রিয় গায়ক",
+  "en_bt": "Popular singers"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard2",
+  "en": "focus on singers who are from France",
+  "keep": [],
+  "bn": "ফ্রান্সের গায়কদের দিকে ফোকাস করো",
+  "en_bt": "Focus on the singers from France"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard3",
+  "en": "provide the average age of these singers",
+  "keep": [],
+  "bn": "এই গায়কদের গড় বয়স দাও",
+  "en_bt": "Give the average age of these singers"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard4",
+  "en": "also include the minimum age of the singers",
+  "keep": [],
+  "bn": "গায়কদের সর্বনিম্ন বয়সও দাও",
+  "en_bt": "Also give the singers' minimum age"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard5",
+  "en": "don't forget to include the maximum age of the singers",
+  "keep": [],
+  "bn": "গায়কদের সর্বোচ্চ বয়সও দিতে ভুলো না",
+  "en_bt": "Don't forget to also give the singers' maximum age"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#question",
+  "en": "Show names of teachers and the courses they are arranged to teach in ascending alphabetical order of the teacher's name.",
+  "keep": [],
+  "bn": "শিক্ষকদের নাম আর তারা যেসব কোর্স পড়ানোর জন্য নির্ধারিত, সেগুলো দেখাও, শিক্ষকের নামের বর্ণানুক্রমে ঊর্ধ্বক্রমে সাজিয়ে।",
+  "en_bt": "Show the teachers' names and the courses they are assigned to teach, sorted in ascending alphabetical order of the teacher's name."
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard1",
+  "en": "course schedule datasheet",
+  "keep": [],
+  "bn": "কোর্স শিডিউলের ডেটাশিট",
+  "en_bt": "Course schedule datasheet"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard2",
+  "en": "ensure the list specifies the courses each teacher is responsible for teaching",
+  "keep": [],
+  "bn": "নিশ্চিত করো লিস্টে প্রতিটা শিক্ষক কোন কোন কোর্স পড়ানোর দায়িত্বে আছেন সেটা থাকে",
+  "en_bt": "Make sure the list shows which courses each teacher is responsible for teaching"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard3",
+  "en": "you should include just the teacher name and the course",
+  "keep": [],
+  "bn": "শুধু শিক্ষকের নাম আর কোর্স রাখবে",
+  "en_bt": "Keep only the teacher's name and course"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard4",
+  "en": "sort the list alphabetically on the teachers' names ",
+  "keep": [],
+  "bn": "লিস্টটা শিক্ষকদের নামের বর্ণানুক্রমে সাজাও",
+  "en_bt": "Sort the list alphabetically by the teachers' names"
+ },
+ {
+  "id": "sharded-spider-val-409-hard#question",
+  "en": "List the names of teachers who have not been arranged to teach courses.",
+  "keep": [],
+  "bn": "যেসব শিক্ষককে কোনো কোর্স পড়ানোর জন্য ঠিক করা হয়নি তাদের নাম দাও।",
+  "en_bt": "Give the names of the teachers who have not been assigned to teach any course."
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard1",
+  "en": "inactive teachers analysis",
+  "keep": [],
+  "bn": "নিষ্ক্রিয় শিক্ষকদের অ্যানালাইসিস",
+  "en_bt": "Analysis of inactive teachers"
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard2",
+  "en": "let's say a teacher is inactive if they've not been assigned or scheduled to teach",
+  "keep": [],
+  "bn": "ধরি, একজন শিক্ষক নিষ্ক্রিয় যদি তাকে পড়ানোর জন্য অ্যাসাইন বা শিডিউল করা না হয়ে থাকে",
+  "en_bt": "Let's say a teacher is inactive if they have not been assigned or scheduled to teach"
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard3",
+  "en": "provide the names of these teachers",
+  "keep": [],
+  "bn": "এই শিক্ষকদের নামগুলো দাও",
+  "en_bt": "Give the names of these teachers"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#question",
+  "en": "Find the names of the visitors whose membership level is higher than 4, and order the results by the level from high to low.",
+  "keep": [],
+  "bn": "যেসব ভিজিটরের মেম্বারশিপ লেভেল 4-এর বেশি তাদের নাম বের করো, আর রেজাল্ট লেভেল অনুযায়ী বেশি থেকে কম ক্রমে সাজাও।",
+  "en_bt": "Find the names of the visitors whose membership level is more than 4, and sort the result by level from high to low."
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard1",
+  "en": "list of vip visitors",
+  "keep": [],
+  "bn": "ভিআইপি ভিজিটরদের লিস্ট",
+  "en_bt": "List of VIP visitors"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard2",
+  "en": "retrieve only the names of the filtered visitors",
+  "keep": [],
+  "bn": "ফিল্টার করা ভিজিটরদের শুধু নামগুলো নিয়ে আসো",
+  "en_bt": "Fetch only the names of the filtered visitors"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard3",
+  "en": "ensure the results are sorted in a specific way",
+  "keep": [],
+  "bn": "নিশ্চিত করো রেজাল্ট একটা নির্দিষ্ট উপায়ে সাজানো থাকবে",
+  "en_bt": "Make sure the result is sorted in a particular way"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard4",
+  "en": "filter the visitors whose membership level is greater than 4",
+  "keep": [],
+  "bn": "যেসব ভিজিটরের মেম্বারশিপ লেভেল 4-এর বেশি তাদের ফিল্টার করো",
+  "en_bt": "Filter the visitors whose membership level is more than 4"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard5",
+  "en": "make sure to sort from high to low",
+  "keep": [],
+  "bn": "নিশ্চিত করো বেশি থেকে কম ক্রমে সাজানো হয়",
+  "en_bt": "Make sure it is sorted from high to low"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard6",
+  "en": "sort the results by their membership level value",
+  "keep": [],
+  "bn": "রেজাল্ট তাদের মেম্বারশিপ লেভেলের ভ্যালু দিয়ে সাজাও",
+  "en_bt": "Sort the result by the value of their membership level"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#question",
+  "en": "find the id, name and age for visitors who visited some museums more than once.",
+  "keep": [],
+  "bn": "যেসব ভিজিটর কিছু মিউজিয়ামে একবারের বেশি গিয়েছে তাদের id, নাম আর বয়স বের করো।",
+  "en_bt": "Find the id, name and age of the visitors who have gone to some museums more than once."
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard1",
+  "en": "frequent museum visitors",
+  "keep": [],
+  "bn": "ঘন ঘন মিউজিয়ামে যাওয়া ভিজিটর",
+  "en_bt": "Visitors who go to museums frequently"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard2",
+  "en": "consider people who have visited these museums",
+  "keep": [],
+  "bn": "যারা এই মিউজিয়ামগুলোতে গিয়েছে তাদের ধরো",
+  "en_bt": "Take those who have gone to these museums"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard3",
+  "en": "look for visitors who have visited museums multiple times",
+  "keep": [],
+  "bn": "যেসব ভিজিটর মিউজিয়ামে একাধিকবার গিয়েছে তাদের খোঁজো",
+  "en_bt": "Find the visitors who have gone to a museum more than once"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard4",
+  "en": "retrieve the unique ID of these visitors",
+  "keep": [],
+  "bn": "এই ভিজিটরদের ইউনিক ID নিয়ে আসো",
+  "en_bt": "Fetch the unique IDs of these visitors"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard5",
+  "en": "focus on visitors to museums specifically",
+  "keep": [],
+  "bn": "বিশেষ করে মিউজিয়ামের ভিজিটরদের দিকে ফোকাস করো",
+  "en_bt": "In particular, focus on museum visitors"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard6",
+  "en": "retrieve the names of these visitors",
+  "keep": [],
+  "bn": "এই ভিজিটরদের নাম নিয়ে আসো",
+  "en_bt": "Fetch the names of these visitors"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard7",
+  "en": "return the ages of the visitors along with other details",
+  "keep": [],
+  "bn": "অন্য ডিটেইলসের সাথে ভিজিটরদের বয়সও রিটার্ন করো",
+  "en_bt": "Along with the other details, also return the visitors' age"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#question",
+  "en": "What is the name of the museum that had no visitor yet?",
+  "keep": [],
+  "bn": "কোন মিউজিয়ামে এখনো কোনো ভিজিটর আসেনি তার নাম কী?",
+  "en_bt": "What is the name of the museum where no visitor has come yet?"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard1",
+  "en": "unpopular museum analysis",
+  "keep": [],
+  "bn": "অজনপ্রিয় মিউজিয়ামের অ্যানালাইসিস",
+  "en_bt": "Analysis of unpopular museums"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard2",
+  "en": "focus on museums that have not had any visitors at all",
+  "keep": [],
+  "bn": "যেসব মিউজিয়ামে একজন ভিজিটরও আসেনি সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the museums where not even one visitor has come"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard3",
+  "en": "return the name of the museum that meets the criteria",
+  "keep": [],
+  "bn": "শর্তে মেলে এমন মিউজিয়ামের নাম রিটার্ন করো",
+  "en_bt": "Return the name of the museum that meets the condition"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#question",
+  "en": "Find the name and age of the visitor who bought the most tickets at once.",
+  "keep": [],
+  "bn": "যে ভিজিটর একসাথে সবচেয়ে বেশি টিকিট কিনেছে তার নাম আর বয়স বের করো।",
+  "en_bt": "Find the name and age of the visitor who bought the most tickets at one time."
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard1",
+  "en": "details about rich visitor",
+  "keep": [],
+  "bn": "ধনী ভিজিটর সম্পর্কে ডিটেইলস",
+  "en_bt": "Details about rich visitors"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard2",
+  "en": "focus on the visitor who purchased the maximum number of tickets",
+  "keep": [],
+  "bn": "যে ভিজিটর সর্বোচ্চ সংখ্যক টিকিট কিনেছে তার দিকে ফোকাস করো",
+  "en_bt": "Focus on the visitor who bought the highest number of tickets"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard3",
+  "en": "retrieve the visitor's name as part of the details",
+  "keep": [],
+  "bn": "ডিটেইলসের অংশ হিসেবে ভিজিটরের নাম নিয়ে আসো",
+  "en_bt": "Fetch the visitor's name as part of the details"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard4",
+  "en": "ensure the ticket purchase was all in a single transaction",
+  "keep": [],
+  "bn": "নিশ্চিত করো টিকিট কেনা পুরোটা একটাই ট্রানজেকশনে হয়েছে",
+  "en_bt": "Make sure the whole ticket purchase was made in a single transaction"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard5",
+  "en": "retrieve the visitor's age along with the name",
+  "keep": [],
+  "bn": "নামের সাথে ভিজিটরের বয়সও নিয়ে আসো",
+  "en_bt": "Along with the name, also fetch the visitor's age"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#question",
+  "en": "What is the total ticket expense of the visitors whose membership level is 1?",
+  "keep": [],
+  "bn": "যেসব ভিজিটরের মেম্বারশিপ লেভেল 1 তাদের মোট টিকিট খরচ কত?",
+  "en_bt": "What is the total ticket spending of the visitors whose membership level is 1?"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard1",
+  "en": "analysis of revenue",
+  "keep": [],
+  "bn": "রেভিনিউ অ্যানালাইসিস",
+  "en_bt": "Revenue analysis"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard2",
+  "en": "narrow down to the membership level criterion for the visitors",
+  "keep": [],
+  "bn": "ভিজিটরদের জন্য মেম্বারশিপ লেভেলের শর্তে সীমিত করো",
+  "en_bt": "Limit by a membership level condition for visitors"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard3",
+  "en": "focus only on visitors, not other categories like staff or members",
+  "keep": [],
+  "bn": "শুধু ভিজিটরদের দিকে ফোকাস করো, স্টাফ বা মেম্বারদের মতো অন্য ক্যাটাগরির দিকে না",
+  "en_bt": "Focus only on visitors, not on other categories such as staff or members"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard4",
+  "en": "filter the visitors to only those whose membership level equals 1",
+  "keep": [],
+  "bn": "শুধু সেই ভিজিটরদের ফিল্টার করো যাদের মেম্বারশিপ লেভেল 1-এর সমান",
+  "en_bt": "Filter only those visitors whose membership level is equal to 1"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard5",
+  "en": "now calculate the total ticket expense for all the matching visitors",
+  "keep": [],
+  "bn": "এবার মিলে যাওয়া সব ভিজিটরের মোট টিকিট খরচ হিসাব করো",
+  "en_bt": "Now calculate the total ticket spending of all matching visitors"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#question",
+  "en": "Find the number of concerts happened in the stadium with the highest capacity .",
+  "keep": [],
+  "bn": "সবচেয়ে বেশি ক্যাপাসিটির স্টেডিয়ামে কতগুলো কনসার্ট হয়েছে তার সংখ্যা বের করো।",
+  "en_bt": "Find the number of concerts that have been held in the stadium with the largest capacity."
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard1",
+  "en": "big stadium analysis",
+  "keep": [],
+  "bn": "বড় স্টেডিয়ামের অ্যানালাইসিস",
+  "en_bt": "Analysis of large stadiums"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard2",
+  "en": "the query should return the number of concerts that occurred in the stadium",
+  "keep": [],
+  "bn": "কোয়েরিটা স্টেডিয়ামে যতগুলো কনসার্ট হয়েছে তার সংখ্যা রিটার্ন করবে",
+  "en_bt": "The query will return the number of concerts that have been held in the stadium"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard3",
+  "en": "focus on events that actually took place in the stadium",
+  "keep": [],
+  "bn": "যেসব ইভেন্ট আসলেই ওই স্টেডিয়ামে হয়েছে সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the events that were actually held in that stadium"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard4",
+  "en": "the stadium should be the one with the highest seating capacity",
+  "keep": [],
+  "bn": "স্টেডিয়ামটা হতে হবে যেটার বসার ক্যাপাসিটি সবচেয়ে বেশি",
+  "en_bt": "The stadium must be the one with the largest seating capacity"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#question",
+  "en": "List the first name and birth date of all players from the country with code USA.",
+  "keep": [
+   "USA"
+  ],
+  "bn": "কান্ট্রি কোড USA এমন দেশের সব খেলোয়াড়ের প্রথম নাম আর জন্মতারিখ লিস্ট করো।",
+  "en_bt": "List the first name and birth date of all players from the country with country code USA."
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard1",
+  "en": "datasheet on specific players",
+  "keep": [],
+  "bn": "নির্দিষ্ট খেলোয়াড়দের ডেটাশিট",
+  "en_bt": "Datasheet of specific players"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard2",
+  "en": "let's focus on players from a specific country",
+  "keep": [],
+  "bn": "চলো একটা নির্দিষ্ট দেশের খেলোয়াড়দের দিকে ফোকাস করি",
+  "en_bt": "Let's focus on the players of a particular country"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard3",
+  "en": "let's say the country identified by the code USA",
+  "keep": [
+   "USA"
+  ],
+  "bn": "ধরি, দেশটা হলো যেটার কোড USA",
+  "en_bt": "Let's say the country is the one whose code is USA"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard4",
+  "en": "return the first name of each player",
+  "keep": [],
+  "bn": "প্রতিটা খেলোয়াড়ের প্রথম নাম রিটার্ন করো",
+  "en_bt": "Return each player's first name"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard5",
+  "en": "also include the birth date of each player in the results",
+  "keep": [],
+  "bn": "রেজাল্টে প্রতিটা খেলোয়াড়ের জন্মতারিখও রাখো",
+  "en_bt": "Also include each player's birth date in the result"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#question",
+  "en": "List the first and last name of all players in the order of birth date.",
+  "keep": [],
+  "bn": "জন্মতারিখের ক্রমে সব খেলোয়াড়ের প্রথম আর শেষ নাম লিস্ট করো।",
+  "en_bt": "List the first and last names of all players in order of birth date."
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard1",
+  "en": "list of players",
+  "keep": [],
+  "bn": "খেলোয়াড়দের লিস্ট",
+  "en_bt": "List of players"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard2",
+  "en": "include each player's last name in the results",
+  "keep": [],
+  "bn": "রেজাল্টে প্রতিটা খেলোয়াড়ের শেষ নাম রাখো",
+  "en_bt": "Include each player's last name in the result"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard3",
+  "en": "include each player's first name in the results",
+  "keep": [],
+  "bn": "রেজাল্টে প্রতিটা খেলোয়াড়ের প্রথম নাম রাখো",
+  "en_bt": "Include each player's first name in the result"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard4",
+  "en": "the players should be listed by their birth date, starting from the earliest",
+  "keep": [],
+  "bn": "খেলোয়াড়দের জন্মতারিখ অনুযায়ী লিস্ট করো, সবচেয়ে আগের তারিখ থেকে শুরু করে",
+  "en_bt": "List the players by birth date, starting from the earliest date"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#question",
+  "en": "List the first and last name of all players who are left / L hand in the order of birth date.",
+  "keep": [],
+  "bn": "যেসব খেলোয়াড় বাঁ-হাতি / L হ্যান্ডের, জন্মতারিখের ক্রমে তাদের সবার প্রথম আর শেষ নাম লিস্ট করো।",
+  "en_bt": "List the first and last names of all players who are left-handed / hand L, in order of birth date."
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard1",
+  "en": "list of all players",
+  "keep": [],
+  "bn": "সব খেলোয়াড়ের লিস্ট",
+  "en_bt": "List of all players"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard2",
+  "en": "for each player, also include their last name in the result",
+  "keep": [],
+  "bn": "প্রতিটা খেলোয়াড়ের জন্য রেজাল্টে তার শেষ নামও রাখো",
+  "en_bt": "For each player, also include their last name in the result"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard3",
+  "en": "filter the players to only include those who are left-handed or L hand",
+  "keep": [],
+  "bn": "শুধু বাঁ-হাতি বা L হ্যান্ডের খেলোয়াড় রাখতে খেলোয়াড়দের ফিল্টার করো",
+  "en_bt": "Filter the players to keep only left-handed or hand-L players"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard4",
+  "en": "for each player, include their first name in the result",
+  "keep": [],
+  "bn": "প্রতিটা খেলোয়াড়ের জন্য রেজাল্টে তার প্রথম নাম রাখো",
+  "en_bt": "For each player, include their first name in the result"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard5",
+  "en": "arrange the players in the order of their birth dates",
+  "keep": [],
+  "bn": "খেলোয়াড়দের জন্মতারিখের ক্রমে সাজাও",
+  "en_bt": "Sort the players in order of birth date"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#question",
+  "en": "find the names of loser and winner who played in the match with greatest number of minutes.",
+  "keep": [],
+  "bn": "সবচেয়ে বেশি মিনিটের ম্যাচে খেলা পরাজিত আর বিজয়ী খেলোয়াড়ের নাম বের করো।",
+  "en_bt": "Find the names of the loser and winner players who played in the match with the most minutes."
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard1",
+  "en": "match with longest duration",
+  "keep": [],
+  "bn": "সবচেয়ে লম্বা সময়ের ম্যাচ",
+  "en_bt": "The longest match"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard2",
+  "en": "one of the names should be the player who won the match",
+  "keep": [],
+  "bn": "নামগুলোর একটা হবে ম্যাচটা যে খেলোয়াড় জিতেছে তার",
+  "en_bt": "One of the names will be that of the player who won the match"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard3",
+  "en": "focus on the players who participated in this match",
+  "keep": [],
+  "bn": "এই ম্যাচে যারা অংশ নিয়েছে সেই খেলোয়াড়দের দিকে ফোকাস করো",
+  "en_bt": "Focus on the players who took part in this match"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard4",
+  "en": "find the names of individuals involved in the match",
+  "keep": [],
+  "bn": "ম্যাচে জড়িত ব্যক্তিদের নাম বের করো",
+  "en_bt": "Find the names of the persons involved in the match"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard5",
+  "en": "one of the names should be the player who lost the match",
+  "keep": [],
+  "bn": "নামগুলোর একটা হবে ম্যাচটা যে খেলোয়াড় হেরেছে তার",
+  "en_bt": "One of the names will be that of the player who lost the match"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#question",
+  "en": "find the code of the country where has the greatest number of players.",
+  "keep": [],
+  "bn": "যে দেশে সবচেয়ে বেশি খেলোয়াড় আছে তার কোড বের করো।",
+  "en_bt": "Find the code of the country that has the most players."
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard1",
+  "en": "analysis of player origin",
+  "keep": [],
+  "bn": "খেলোয়াড়দের উৎসের অ্যানালাইসিস",
+  "en_bt": "Analysis of players' origins"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard2",
+  "en": "focus on countries with data on players",
+  "keep": [],
+  "bn": "যেসব দেশের খেলোয়াড় সম্পর্কে ডেটা আছে সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the countries for whose players there is data"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard3",
+  "en": "consider the country with the highest count of players",
+  "keep": [],
+  "bn": "যে দেশে খেলোয়াড়ের সংখ্যা সবচেয়ে বেশি সেটা ধরো",
+  "en_bt": "Take the country where the number of players is the highest"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard4",
+  "en": "just return that country's code, nothing else",
+  "keep": [],
+  "bn": "শুধু ওই দেশের কোডটা রিটার্ন করো, আর কিছু না",
+  "en_bt": "Return only that country's code, nothing else"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#question",
+  "en": "List the name and tonnage ordered by in descending alphaetical order for the names.",
+  "keep": [],
+  "bn": "নাম আর টনেজ লিস্ট করো, নামগুলো বর্ণানুক্রমে অবরোহী ক্রমে সাজিয়ে।",
+  "en_bt": "List the name and tonnage, with the names sorted in descending alphabetical order."
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard1",
+  "en": "order spreadsheet",
+  "keep": [],
+  "bn": "অর্ডারের স্প্রেডশিট",
+  "en_bt": "Spreadsheet of orders"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard2",
+  "en": "provide the tonnage associated with each name",
+  "keep": [],
+  "bn": "প্রতিটা নামের সাথে সম্পর্কিত টনেজ দাও",
+  "en_bt": "Give the tonnage related to each name"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard3",
+  "en": "ensure the data is organized in a specific order",
+  "keep": [],
+  "bn": "নিশ্চিত করো ডেটা একটা নির্দিষ্ট ক্রমে সাজানো",
+  "en_bt": "Make sure the data is sorted in a particular order"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard4",
+  "en": "sort the names in descending alphabetical order",
+  "keep": [],
+  "bn": "নামগুলো বর্ণানুক্রমে অবরোহী ক্রমে সাজাও",
+  "en_bt": "Sort the names in descending alphabetical order"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#question",
+  "en": "What is maximum and minimum death toll caused each time?",
+  "keep": [],
+  "bn": "প্রতিবারে যে মৃতের সংখ্যা হয়েছে তার সর্বোচ্চ আর সর্বনিম্ন কত?",
+  "en_bt": "What are the maximum and minimum of the death toll that occurred each time?"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard1",
+  "en": "death toll data",
+  "keep": [],
+  "bn": "মৃতের সংখ্যার ডেটা",
+  "en_bt": "Death toll data"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard2",
+  "en": "ensure the death toll is considered for each specific event or instance",
+  "keep": [],
+  "bn": "নিশ্চিত করো মৃতের সংখ্যা প্রতিটা নির্দিষ্ট ঘটনা বা ইনস্ট্যান্স ধরে ধরা হচ্ছে",
+  "en_bt": "Make sure the death toll is being counted per each particular event or instance"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard3",
+  "en": "also find the minimum death toll recorded for any given instance",
+  "keep": [],
+  "bn": "যেকোনো একটা ইনস্ট্যান্সে রেকর্ড হওয়া সর্বনিম্ন মৃতের সংখ্যাও বের করো",
+  "en_bt": "Also find the minimum death toll recorded in any one instance"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard4",
+  "en": "retrieve the maximum death toll recorded for any given instance",
+  "keep": [],
+  "bn": "যেকোনো একটা ইনস্ট্যান্সে রেকর্ড হওয়া সর্বোচ্চ মৃতের সংখ্যা নিয়ে আসো",
+  "en_bt": "Fetch the maximum death toll recorded in any one instance"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#question",
+  "en": "What are the name and results of the battles when the bulgarian commander is not 'Boril'",
+  "keep": [
+   "'Boril'"
+  ],
+  "bn": "বুলগেরিয়ান কমান্ডার 'Boril' না এমন যুদ্ধগুলোর নাম আর ফলাফল কী কী?",
+  "en_bt": "What are the names and results of the battles where the Bulgarian commander is not 'Boril'?"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard1",
+  "en": "historical battles",
+  "keep": [],
+  "bn": "ঐতিহাসিক যুদ্ধ",
+  "en_bt": "Historical battles"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard2",
+  "en": "but the commander should not be 'Boril'",
+  "keep": [
+   "'Boril'"
+  ],
+  "bn": "কিন্তু কমান্ডার 'Boril' হতে পারবে না",
+  "en_bt": "But the commander cannot be 'Boril'"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard3",
+  "en": "also include the outcomes or results of these battles",
+  "keep": [],
+  "bn": "এই যুদ্ধগুলোর আউটকাম বা ফলাফলও দাও",
+  "en_bt": "Also give the outcome or result of these battles"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard4",
+  "en": "provide the names of these battles",
+  "keep": [],
+  "bn": "এই যুদ্ধগুলোর নাম দাও",
+  "en_bt": "Give the names of these battles"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard5",
+  "en": "focus on battles involving Bulgarian commanders",
+  "keep": [],
+  "bn": "বুলগেরিয়ান কমান্ডাররা যেসব যুদ্ধে ছিল সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the battles that Bulgarian commanders were in"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#question",
+  "en": "What are the different ids and names of the battles that lost any 'Brig' type shipes?",
+  "keep": [
+   "'Brig'"
+  ],
+  "bn": "যেসব যুদ্ধে 'Brig' টাইপের কোনো জাহাজ হারিয়ে গেছে, সেগুলোর আলাদা আলাদা id আর নাম কী কী?",
+  "en_bt": "What are the distinct ids and names of the battles in which any ship of type 'Brig' was lost?"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard1",
+  "en": "battles with specific losses",
+  "keep": [],
+  "bn": "নির্দিষ্ট ক্ষতি হয়েছে এমন যুদ্ধ",
+  "en_bt": "Battles that had specific losses"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard2",
+  "en": "the losses should specifically include 'Brig' type ships",
+  "keep": [
+   "'Brig'"
+  ],
+  "bn": "ক্ষতির মধ্যে বিশেষভাবে 'Brig' টাইপের জাহাজ থাকতে হবে",
+  "en_bt": "The losses must specifically include ships of type 'Brig'"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard3",
+  "en": "return the unique identifiers for these battles",
+  "keep": [],
+  "bn": "এই যুদ্ধগুলোর ইউনিক আইডেন্টিফায়ার রিটার্ন করো",
+  "en_bt": "Return the unique identifiers of these battles"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard4",
+  "en": "also include the names of the battles in the results",
+  "keep": [],
+  "bn": "রেজাল্টে যুদ্ধগুলোর নামও দাও",
+  "en_bt": "Also give the names of the battles in the result"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#question",
+  "en": "What are the ids and names of the battles that led to more than 10 people killed in total.",
+  "keep": [],
+  "bn": "যেসব যুদ্ধে মোট 10 জনের বেশি মানুষ মারা গেছে, তাদের id আর নাম কী কী?",
+  "en_bt": "What are the ids and names of the battles in which a total of more than 10 people died?"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard1",
+  "en": "historical battles",
+  "keep": [],
+  "bn": "ঐতিহাসিক যুদ্ধ",
+  "en_bt": "Historical battles"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard2",
+  "en": "focus on battles that resulted in more than 10 people being killed",
+  "keep": [],
+  "bn": "যেসব যুদ্ধে 10 জনের বেশি মানুষ মারা গেছে সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the battles in which more than 10 people died"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard3",
+  "en": "the total number of deaths should exceed 10 across all participants",
+  "keep": [],
+  "bn": "সব পক্ষ মিলিয়ে মোট মৃতের সংখ্যা 10-এর বেশি হতে হবে",
+  "en_bt": "The total death toll across all sides must be more than 10"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard4",
+  "en": "also include the names of the battles with their IDs",
+  "keep": [],
+  "bn": "যুদ্ধগুলোর নামও তাদের ID-র সাথে দাও",
+  "en_bt": "Also give the names of the battles along with their IDs"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard5",
+  "en": "provide the unique identifiers for the battles",
+  "keep": [],
+  "bn": "যুদ্ধগুলোর ইউনিক আইডেন্টিফায়ার দাও",
+  "en_bt": "Give the unique identifiers of the battles"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#question",
+  "en": "Find the number of dog pets that are raised by female students (with sex F).",
+  "keep": [
+   "sex F"
+  ],
+  "bn": "মেয়ে শিক্ষার্থীরা (sex F) যেসব পোষা কুকুর পালন করে, সেগুলোর সংখ্যা বের করো।",
+  "en_bt": "Find the number of pet dogs that female students (sex F) keep."
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard1",
+  "en": "dog pets owned by students",
+  "keep": [],
+  "bn": "শিক্ষার্থীদের মালিকানায় থাকা পোষা কুকুর",
+  "en_bt": "Pet dogs owned by students"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard2",
+  "en": "return a count or the number of such dog pets",
+  "keep": [],
+  "bn": "এমন পোষা কুকুরের কাউন্ট বা সংখ্যা রিটার্ন করো",
+  "en_bt": "Return the count or number of such pet dogs"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard3",
+  "en": "focus on dog pets raised or cared for by someone, in this case students",
+  "keep": [],
+  "bn": "কারো পালন করা বা দেখাশোনা করা পোষা কুকুরের দিকে ফোকাস করো, এই ক্ষেত্রে শিক্ষার্থীরা",
+  "en_bt": "Focus on pet dogs that are kept or looked after by someone, in this case students"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard4",
+  "en": "ensure the students raising the dogs are female only",
+  "keep": [],
+  "bn": "নিশ্চিত করো কুকুর পালন করা শিক্ষার্থীরা শুধু মেয়ে",
+  "en_bt": "Make sure the students keeping dogs are only female"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard5",
+  "en": "consider only students explicitly marked as female (sex = F)",
+  "keep": [
+   "sex = F"
+  ],
+  "bn": "শুধু সেই শিক্ষার্থীদের ধরো যাদের স্পষ্টভাবে মেয়ে হিসেবে মার্ক করা আছে (sex = F)",
+  "en_bt": "Take only those students who are clearly marked as female (sex = F)"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#question",
+  "en": "What is the description of the department whose name has the substring the computer?",
+  "keep": [
+   "computer"
+  ],
+  "bn": "যে ডিপার্টমেন্টের নামে the computer সাবস্ট্রিং আছে তার ডেসক্রিপশন কী?",
+  "en_bt": "What is the description of the department whose name has the substring the computer?"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard1",
+  "en": "information about departments",
+  "keep": [],
+  "bn": "ডিপার্টমেন্ট সম্পর্কে তথ্য",
+  "en_bt": "Information about departments"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard2",
+  "en": "focus on departments based on their names",
+  "keep": [],
+  "bn": "ডিপার্টমেন্টের নামের ভিত্তিতে ডিপার্টমেন্টগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the departments based on the department name"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard3",
+  "en": "the department name should contain the substring 'the computer'",
+  "keep": [
+   "'the computer'"
+  ],
+  "bn": "ডিপার্টমেন্টের নামে সাবস্ট্রিং 'the computer' থাকতে হবে",
+  "en_bt": "The department's name must have the substring 'the computer'"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard4",
+  "en": "retrieve the description of the matching department",
+  "keep": [],
+  "bn": "মিলে যাওয়া ডিপার্টমেন্টের ডেসক্রিপশন নিয়ে আসো",
+  "en_bt": "Fetch the description of the matching department"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#question",
+  "en": "Show the date and id of the transcript with at least 2 course results.",
+  "keep": [],
+  "bn": "যে ট্রান্সক্রিপ্টে কমপক্ষে 2টা কোর্স রেজাল্ট আছে তার তারিখ আর id দেখাও।",
+  "en_bt": "Show the date and id of the transcript that has at least 2 course results."
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard1",
+  "en": "transcripts info gathering",
+  "keep": [],
+  "bn": "ট্রান্সক্রিপ্টের তথ্য জোগাড় করা",
+  "en_bt": "Gathering transcript information"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard2",
+  "en": "look for transcripts that have at least 2 course results",
+  "keep": [],
+  "bn": "কমপক্ষে 2টা কোর্স রেজাল্ট আছে এমন ট্রান্সক্রিপ্ট খোঁজো",
+  "en_bt": "Find transcripts that have at least 2 course results"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard3",
+  "en": "include the date associated with each transcript",
+  "keep": [],
+  "bn": "প্রতিটা ট্রান্সক্রিপ্টের সাথে যুক্ত তারিখ রাখো",
+  "en_bt": "Include the date associated with each transcript"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard4",
+  "en": "also include the id of each transcript",
+  "keep": [],
+  "bn": "প্রতিটা ট্রান্সক্রিপ্টের id-ও রাখো",
+  "en_bt": "Also include each transcript's id"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#question",
+  "en": "Who is the first student to register? List the first name, middle name and last name.",
+  "keep": [],
+  "bn": "প্রথম যে শিক্ষার্থী রেজিস্টার করেছে সে কে? প্রথম নাম, মাঝের নাম আর শেষ নাম দাও।",
+  "en_bt": "Who is the first student that registered? Give the first name, middle name and last name."
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard1",
+  "en": "first student to register",
+  "keep": [],
+  "bn": "রেজিস্টার করা প্রথম শিক্ষার্থী",
+  "en_bt": "The first student who registered"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard2",
+  "en": "include the middle name of the first registered student as well",
+  "keep": [],
+  "bn": "প্রথম রেজিস্টার করা শিক্ষার্থীর মাঝের নামও রাখো",
+  "en_bt": "Also include the middle name of the first registered student"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard3",
+  "en": "provide the first name of the first registered student",
+  "keep": [],
+  "bn": "প্রথম রেজিস্টার করা শিক্ষার্থীর প্রথম নাম দাও",
+  "en_bt": "Give the first name of the first registered student"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard4",
+  "en": "also provide the last name of the first registered student",
+  "keep": [],
+  "bn": "প্রথম রেজিস্টার করা শিক্ষার্থীর শেষ নামও দাও",
+  "en_bt": "Also give the last name of the first registered student"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#question",
+  "en": "Find the first name of students who have cat or dog pet.",
+  "keep": [],
+  "bn": "যেসব শিক্ষার্থীর বিড়াল বা কুকুর পোষা প্রাণী আছে তাদের প্রথম নাম বের করো।",
+  "en_bt": "Find the first names of the students who have a cat or dog pet."
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard1",
+  "en": "students",
+  "keep": [],
+  "bn": "শিক্ষার্থী",
+  "en_bt": "Students"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard2",
+  "en": "focus on students who have a cat as a pet",
+  "keep": [],
+  "bn": "যেসব শিক্ষার্থীর পোষা প্রাণী হিসেবে বিড়াল আছে তাদের দিকে ফোকাস করো",
+  "en_bt": "Focus on the students who have a cat as a pet"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard3",
+  "en": "also include students who have a dog as a pet",
+  "keep": [],
+  "bn": "যেসব শিক্ষার্থীর পোষা প্রাণী হিসেবে কুকুর আছে তাদেরও রাখো",
+  "en_bt": "Also include the students who have a dog as a pet"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard4",
+  "en": "only return the first name of the students",
+  "keep": [],
+  "bn": "শুধু শিক্ষার্থীদের প্রথম নাম রিটার্ন করো",
+  "en_bt": "Return only the students' first names"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#question",
+  "en": "How many times at most can a course enrollment result show in different transcripts? Also show the course enrollment id.",
+  "keep": [],
+  "bn": "একটা কোর্স এনরোলমেন্ট রেজাল্ট আলাদা আলাদা ট্রান্সক্রিপ্টে সর্বোচ্চ কতবার দেখা যেতে পারে? কোর্স এনরোলমেন্ট id-ও দেখাও।",
+  "en_bt": "What is the maximum number of times a course enrollment result can appear in different transcripts? Also show the course enrollment id."
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard1",
+  "en": "course enrollment result",
+  "keep": [],
+  "bn": "কোর্স এনরোলমেন্ট রেজাল্ট",
+  "en_bt": "Course enrollment results"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard2",
+  "en": "focus on different transcripts where the enrollment result is recorded",
+  "keep": [],
+  "bn": "যেসব আলাদা আলাদা ট্রান্সক্রিপ্টে এনরোলমেন্ট রেজাল্ট রেকর্ড করা আছে সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the different transcripts in which enrollment results are recorded"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard3",
+  "en": "include the course enrollment IDs in the result",
+  "keep": [],
+  "bn": "রেজাল্টে কোর্স এনরোলমেন্ট ID-গুলোও রাখো",
+  "en_bt": "Also include the course enrollment IDs in the result"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard4",
+  "en": "determine the maximum number of times a course enrollment result appears",
+  "keep": [],
+  "bn": "একটা কোর্স এনরোলমেন্ট রেজাল্ট সর্বোচ্চ কতবার আসে তা বের করো",
+  "en_bt": "Find the maximum number of times a course enrollment result occurs"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#question",
+  "en": "List the title of all cartoon directed by \"Ben Jones\" or \"Brandon Vietti\".",
+  "keep": [
+   "\"Ben Jones\"",
+   "\"Brandon Vietti\""
+  ],
+  "bn": "\"Ben Jones\" অথবা \"Brandon Vietti\"-র পরিচালনা করা সব কার্টুনের টাইটেল লিস্ট করো।",
+  "en_bt": "List the titles of all cartoons directed by \"Ben Jones\" or \"Brandon Vietti\"."
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard1",
+  "en": "list of cartoons",
+  "keep": [],
+  "bn": "কার্টুনের লিস্ট",
+  "en_bt": "List of cartoons"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard2",
+  "en": "focus only on cartoons that were specifically directed by someone",
+  "keep": [],
+  "bn": "শুধু সেইসব কার্টুনের দিকে ফোকাস করো যেগুলো বিশেষভাবে কারো পরিচালনায় বানানো",
+  "en_bt": "Focus only on those cartoons that were made under the direction of someone specifically"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard3",
+  "en": "specifically look for cartoons directed by Ben Jones",
+  "keep": [
+   "Ben Jones"
+  ],
+  "bn": "বিশেষ করে Ben Jones-এর পরিচালনা করা কার্টুন খোঁজো",
+  "en_bt": "In particular, find cartoons directed by Ben Jones"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard4",
+  "en": "alternatively, look for cartoons directed by Brandon Vietti as well",
+  "keep": [
+   "Brandon Vietti"
+  ],
+  "bn": "অথবা Brandon Vietti-র পরিচালনা করা কার্টুনও খোঁজো",
+  "en_bt": "Or also find cartoons directed by Brandon Vietti"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard5",
+  "en": "make sure to include only the titles of these cartoons in the response",
+  "keep": [],
+  "bn": "রেসপন্সে শুধু এই কার্টুনগুলোর টাইটেল রাখবে",
+  "en_bt": "Keep only the titles of these cartoons in the response"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#question",
+  "en": "Which country has the most of TV Channels? List the country and number of TV Channels it has.",
+  "keep": [],
+  "bn": "কোন দেশের টিভি চ্যানেল সবচেয়ে বেশি? দেশ আর তার টিভি চ্যানেলের সংখ্যা দাও।",
+  "en_bt": "Which country has the most TV channels? Give the country and its number of TV channels."
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard1",
+  "en": "tv channel analysis",
+  "keep": [],
+  "bn": "টিভি চ্যানেল অ্যানালাইসিস",
+  "en_bt": "TV channel analysis"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard2",
+  "en": "focus on identifying which country has the greatest number of TV channels",
+  "keep": [],
+  "bn": "কোন দেশের টিভি চ্যানেলের সংখ্যা সবচেয়ে বেশি সেটা বের করার দিকে ফোকাস করো",
+  "en_bt": "Focus on finding which country has the highest number of TV channels"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard3",
+  "en": "ensure that the name of the country is explicitly listed in the response",
+  "keep": [],
+  "bn": "নিশ্চিত করো রেসপন্সে দেশের নামটা স্পষ্টভাবে লিস্ট করা আছে",
+  "en_bt": "Make sure the country's name is clearly listed in the response"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard4",
+  "en": "and for that country also return the number of channels",
+  "keep": [],
+  "bn": "আর ওই দেশের চ্যানেলের সংখ্যাও রিটার্ন করো",
+  "en_bt": "And also return the number of channels of that country"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#question",
+  "en": "List the language used least number of TV Channel. List language and number of TV Channel.",
+  "keep": [],
+  "bn": "যে ভাষা সবচেয়ে কম টিভি চ্যানেলে ব্যবহার হয় সেটা লিস্ট করো। ভাষা আর টিভি চ্যানেলের সংখ্যা দাও।",
+  "en_bt": "List the language that is used in the fewest TV channels. Give the language and the number of TV channels."
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard1",
+  "en": "least popular languages",
+  "keep": [],
+  "bn": "সবচেয়ে কম জনপ্রিয় ভাষা",
+  "en_bt": "The least popular language"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard2",
+  "en": "measure popularity based on number of TV channels that use the language",
+  "keep": [],
+  "bn": "ভাষাটা কতগুলো টিভি চ্যানেলে ব্যবহার হয় তার সংখ্যা দিয়ে জনপ্রিয়তা মাপো",
+  "en_bt": "Measure popularity by the number of TV channels the language is used in"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard3",
+  "en": "I just need the least popular one",
+  "keep": [],
+  "bn": "আমার শুধু সবচেয়ে কম জনপ্রিয়টা লাগবে",
+  "en_bt": "I only need the least popular one"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard4",
+  "en": "make sure to include the name of the language in the response",
+  "keep": [],
+  "bn": "নিশ্চিত করো রেসপন্সে ভাষার নাম আছে",
+  "en_bt": "Make sure the response has the language's name"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard5",
+  "en": "let's also include the actual count of TV channels for the language",
+  "keep": [],
+  "bn": "চলো ওই ভাষার টিভি চ্যানেলের আসল কাউন্টও রাখি",
+  "en_bt": "Let's also keep the actual count of that language's TV channels"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#question",
+  "en": "List the title of all  Cartoons showed on TV Channel with series name \"Sky Radio\".",
+  "keep": [
+   "\"Sky Radio\""
+  ],
+  "bn": "সিরিজের নাম \"Sky Radio\" এমন টিভি চ্যানেলে দেখানো সব কার্টুনের টাইটেল লিস্ট করো।",
+  "en_bt": "List the titles of all cartoons shown on the TV channel with series name \"Sky Radio\"."
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard1",
+  "en": "popular cartoons",
+  "keep": [],
+  "bn": "জনপ্রিয় কার্টুন",
+  "en_bt": "Popular cartoons"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard2",
+  "en": "ensure the series name is specifically 'Sky Radio'",
+  "keep": [
+   "'Sky Radio'"
+  ],
+  "bn": "নিশ্চিত করো সিরিজের নাম বিশেষভাবে 'Sky Radio'",
+  "en_bt": "Make sure the series name is specifically 'Sky Radio'"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard3",
+  "en": "filter for cartoons that were aired on a TV channel",
+  "keep": [],
+  "bn": "যেসব কার্টুন কোনো টিভি চ্যানেলে প্রচার হয়েছে সেগুলো ফিল্টার করো",
+  "en_bt": "Filter the cartoons that have been broadcast on some TV channel"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard4",
+  "en": "return only the title of the cartoons",
+  "keep": [],
+  "bn": "শুধু কার্টুনগুলোর টাইটেল রিটার্ন করো",
+  "en_bt": "Return only the titles of the cartoons"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard5",
+  "en": "focus on cartoons that have a specific series name",
+  "keep": [],
+  "bn": "যেসব কার্টুনের একটা নির্দিষ্ট সিরিজের নাম আছে সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the cartoons that have a particular series name"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#question",
+  "en": "What is minimum and maximum share of TV series?",
+  "keep": [],
+  "bn": "টিভি সিরিজের শেয়ারের সর্বনিম্ন আর সর্বোচ্চ কত?",
+  "en_bt": "What are the minimum and maximum of the TV series' share?"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard1",
+  "en": "tv series popularity analysis",
+  "keep": [],
+  "bn": "টিভি সিরিজের জনপ্রিয়তার অ্যানালাইসিস",
+  "en_bt": "Analysis of TV series popularity"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard2",
+  "en": "identify the minimum share of all TV series",
+  "keep": [],
+  "bn": "সব টিভি সিরিজের সর্বনিম্ন শেয়ার বের করো",
+  "en_bt": "Find the minimum share of all TV series"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard3",
+  "en": "and also identify the maximum share of all TV series",
+  "keep": [],
+  "bn": "আর সব টিভি সিরিজের সর্বোচ্চ শেয়ারও বের করো",
+  "en_bt": "And also find the maximum share of all TV series"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#question",
+  "en": "Find the id of students who do not have a cat pet.",
+  "keep": [],
+  "bn": "যেসব শিক্ষার্থীর পোষা বিড়াল নেই তাদের id বের করো।",
+  "en_bt": "Find the ids of the students who do not have a pet cat."
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard1",
+  "en": "list of students analysis",
+  "keep": [],
+  "bn": "শিক্ষার্থীদের লিস্টের অ্যানালাইসিস",
+  "en_bt": "Analysis of the list of students"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard2",
+  "en": "focus only on students who do not have a specific type of pet",
+  "keep": [],
+  "bn": "শুধু সেই শিক্ষার্থীদের দিকে ফোকাস করো যাদের একটা নির্দিষ্ট ধরনের পোষা প্রাণী নেই",
+  "en_bt": "Focus only on those students who do not have a particular type of pet"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard3",
+  "en": "ok let's focus on cats, and students who don't own any",
+  "keep": [],
+  "bn": "ঠিক আছে, চলো বিড়ালের দিকে ফোকাস করি, আর যাদের একটাও নেই তাদের ধরি",
+  "en_bt": "Okay, let's focus on cats, and take those who don't have even one"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard4",
+  "en": "I don't want student names, for privacy purpose just give me student ids",
+  "keep": [],
+  "bn": "আমার শিক্ষার্থীদের নাম চাই না, প্রাইভেসির জন্য শুধু শিক্ষার্থীদের id দাও",
+  "en_bt": "I don't want the students' names; for privacy give only the students' ids"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#question",
+  "en": "which countries' tv channels are playing some cartoon written by Todd Casey?",
+  "keep": [
+   "Todd Casey"
+  ],
+  "bn": "Todd Casey-র লেখা কোনো কার্টুন কোন কোন দেশের টিভি চ্যানেলে চলছে?",
+  "en_bt": "In which countries' TV channels is any cartoon written by Todd Casey running?"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard1",
+  "en": "tv channels airing cartoons",
+  "keep": [],
+  "bn": "কার্টুন প্রচার করা টিভি চ্যানেল",
+  "en_bt": "TV channels that broadcast cartoons"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard2",
+  "en": "determine which countries these tv channels belong to",
+  "keep": [],
+  "bn": "এই টিভি চ্যানেলগুলো কোন কোন দেশের সেটা বের করো",
+  "en_bt": "Find which countries these TV channels belong to"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard3",
+  "en": "ensure the tv channels are actively playing the relevant cartoons",
+  "keep": [],
+  "bn": "নিশ্চিত করো টিভি চ্যানেলগুলো সত্যিই ওই কার্টুনগুলো চালাচ্ছে",
+  "en_bt": "Make sure the TV channels are really running those cartoons"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard4",
+  "en": "make sure the cartoons being aired are specifically written by Todd Casey",
+  "keep": [
+   "Todd Casey"
+  ],
+  "bn": "নিশ্চিত করো যেসব কার্টুন প্রচার হচ্ছে সেগুলো বিশেষভাবে Todd Casey-র লেখা",
+  "en_bt": "Make sure the cartoons being broadcast are specifically written by Todd Casey"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#question",
+  "en": "What are the names of poker players whose earnings is higher than 300000?",
+  "keep": [],
+  "bn": "যেসব পোকার প্লেয়ারের আয় 300000-এর বেশি তাদের নাম কী কী?",
+  "en_bt": "What are the names of the poker players whose earnings are more than 300000?"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard1",
+  "en": "famous poker players",
+  "keep": [],
+  "bn": "বিখ্যাত পোকার প্লেয়ার",
+  "en_bt": "Famous poker players"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard2",
+  "en": "only consider poker players whose earnings are above 300,000",
+  "keep": [],
+  "bn": "শুধু সেইসব পোকার প্লেয়ার ধরো যাদের আয় 300,000-এর ওপরে",
+  "en_bt": "Take only those poker players whose earnings are above 300,000"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard3",
+  "en": "return the names of these poker players",
+  "keep": [],
+  "bn": "এই পোকার প্লেয়ারদের নাম রিটার্ন করো",
+  "en_bt": "Return the names of these poker players"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard4",
+  "en": "focus on the earnings of the poker players",
+  "keep": [],
+  "bn": "পোকার প্লেয়ারদের আয়ের দিকে ফোকাস করো",
+  "en_bt": "Focus on the poker players' earnings"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#question",
+  "en": "What are the names of poker players in descending order of earnings?",
+  "keep": [],
+  "bn": "পোকার প্লেয়ারদের নাম আয়ের অবরোহী ক্রমে কী কী?",
+  "en_bt": "What are the names of the poker players in descending order of earnings?"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard1",
+  "en": "famous poker players",
+  "keep": [],
+  "bn": "বিখ্যাত পোকার প্লেয়ার",
+  "en_bt": "Famous poker players"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard2",
+  "en": "rank the earnings in descending order from highest to lowest",
+  "keep": [],
+  "bn": "আয়গুলো সর্বোচ্চ থেকে সর্বনিম্ন অবরোহী ক্রমে র‍্যাঙ্ক করো",
+  "en_bt": "Rank the earnings in descending order from highest to lowest"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard3",
+  "en": "focus on the earnings of these poker players",
+  "keep": [],
+  "bn": "এই পোকার প্লেয়ারদের আয়ের দিকে ফোকাস করো",
+  "en_bt": "Focus on the earnings of these poker players"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard4",
+  "en": "return the names of the poker players",
+  "keep": [],
+  "bn": "পোকার প্লেয়ারদের নাম রিটার্ন করো",
+  "en_bt": "Return the names of the poker players"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#question",
+  "en": "What are different nationalities of people and the corresponding number of people from each nation?",
+  "keep": [],
+  "bn": "মানুষের আলাদা আলাদা জাতীয়তা কী কী, আর প্রতিটা জাতি থেকে কতজন মানুষ?",
+  "en_bt": "What are the distinct nationalities of people, and how many people are from each nation?"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard1",
+  "en": "list of nationalities",
+  "keep": [],
+  "bn": "জাতীয়তার লিস্ট",
+  "en_bt": "List of nationalities"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard2",
+  "en": "besides, I'd like some statistics with each nationality",
+  "keep": [],
+  "bn": "এছাড়া, প্রতিটা জাতীয়তার সাথে কিছু পরিসংখ্যান চাই",
+  "en_bt": "Also, I want some statistics with each nationality"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard3",
+  "en": "just have with each nationality how many people are from there",
+  "keep": [],
+  "bn": "প্রতিটা জাতীয়তার সাথে শুধু সেখান থেকে কতজন মানুষ আছে সেটা দাও",
+  "en_bt": "With each nationality, give only how many people are from there"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#question",
+  "en": "List the names and birth dates of people in ascending alphabetical order of name.",
+  "keep": [],
+  "bn": "মানুষের নাম আর জন্মতারিখ লিস্ট করো, নামের বর্ণানুক্রমে ঊর্ধ্বক্রমে সাজিয়ে।",
+  "en_bt": "List the names and birth dates of people, sorted in ascending alphabetical order of name."
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard1",
+  "en": "list of people",
+  "keep": [],
+  "bn": "মানুষের লিস্ট",
+  "en_bt": "List of people"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard2",
+  "en": "order the list alphabetically by the names of the people",
+  "keep": [],
+  "bn": "লিস্টটা মানুষের নামের বর্ণানুক্রমে সাজাও",
+  "en_bt": "Sort the list alphabetically by people's names"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard3",
+  "en": "include the birth dates of the people in the list",
+  "keep": [],
+  "bn": "লিস্টে মানুষের জন্মতারিখ রাখো",
+  "en_bt": "Include people's birth dates in the list"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard4",
+  "en": "include the names of the people in the list",
+  "keep": [],
+  "bn": "লিস্টে মানুষের নাম রাখো",
+  "en_bt": "Include people's names in the list"
+ },
+ {
+  "id": "sharded-spider-val-683-hard#question",
+  "en": "List the names of people that are not poker players.",
+  "keep": [],
+  "bn": "যারা পোকার প্লেয়ার না এমন মানুষের নাম লিস্ট করো।",
+  "en_bt": "List the names of the people who are not poker players."
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard1",
+  "en": "analysis of people",
+  "keep": [],
+  "bn": "মানুষের অ্যানালাইসিস",
+  "en_bt": "Analysis of people"
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard2",
+  "en": "exclude poker players specifically from the result",
+  "keep": [],
+  "bn": "রেজাল্ট থেকে পোকার প্লেয়ারদের বাদ দাও",
+  "en_bt": "Exclude the poker players from the result"
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard3",
+  "en": "return only the names of the people meeting the criteria",
+  "keep": [],
+  "bn": "শর্তে মেলে এমন মানুষের শুধু নামগুলো রিটার্ন করো",
+  "en_bt": "Return only the names of the people who meet the condition"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#question",
+  "en": "List the contestant numbers and names, ordered by contestant name descending.",
+  "keep": [],
+  "bn": "কনটেস্ট্যান্ট নম্বর আর নাম লিস্ট করো, কনটেস্ট্যান্টের নাম অনুযায়ী অবরোহী ক্রমে সাজিয়ে।",
+  "en_bt": "List the contestant number and name, sorted by contestant name in descending order."
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard1",
+  "en": "datasheet of contestants",
+  "keep": [],
+  "bn": "কনটেস্ট্যান্টদের ডেটাশিট",
+  "en_bt": "Datasheet of contestants"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard2",
+  "en": "return the corresponding contestant numbers alongside their names",
+  "keep": [],
+  "bn": "নামের সাথে সংশ্লিষ্ট কনটেস্ট্যান্ট নম্বরও রিটার্ন করো",
+  "en_bt": "Along with the name, also return the corresponding contestant number"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard3",
+  "en": "the results should be sorted by the contestant names",
+  "keep": [],
+  "bn": "রেজাল্ট কনটেস্ট্যান্টদের নাম দিয়ে সাজাতে হবে",
+  "en_bt": "The result must be sorted by the contestants' names"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard4",
+  "en": "the sorting should be in reverse alphabetical based on their name",
+  "keep": [],
+  "bn": "সাজানোটা তাদের নামের বর্ণানুক্রমের উল্টো ক্রমে হবে",
+  "en_bt": "The sorting will be in reverse alphabetical order of their names"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#question",
+  "en": "List the vote ids, phone numbers and states of all votes.",
+  "keep": [],
+  "bn": "সব ভোটের ভোট id, ফোন নম্বর আর স্টেট লিস্ট করো।",
+  "en_bt": "List the vote id, phone number and state of all votes."
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard1",
+  "en": "list all votes",
+  "keep": [],
+  "bn": "সব ভোট লিস্ট করো",
+  "en_bt": "List all votes"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard2",
+  "en": "include the states where the votes were cast",
+  "keep": [],
+  "bn": "ভোটগুলো যেসব স্টেট থেকে দেওয়া হয়েছে সেগুলোও রাখো",
+  "en_bt": "Also include the states from which the votes were cast"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard3",
+  "en": "include the phone numbers associated with each vote",
+  "keep": [],
+  "bn": "প্রতিটা ভোটের সাথে যুক্ত ফোন নম্বরও রাখো",
+  "en_bt": "Also include the phone number associated with each vote"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard4",
+  "en": "provide the vote ids for each vote in the list",
+  "keep": [],
+  "bn": "লিস্টে প্রতিটা ভোটের ভোট id দাও",
+  "en_bt": "Give each vote's vote id in the list"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#question",
+  "en": "What are the contestant numbers and names of the contestants who had at least two votes?",
+  "keep": [],
+  "bn": "যেসব কনটেস্ট্যান্ট কমপক্ষে দুইটা ভোট পেয়েছে তাদের কনটেস্ট্যান্ট নম্বর আর নাম কী কী?",
+  "en_bt": "What are the contestant numbers and names of the contestants who got at least two votes?"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard1",
+  "en": "contestants info",
+  "keep": [],
+  "bn": "কনটেস্ট্যান্টদের তথ্য",
+  "en_bt": "Information about contestants"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard2",
+  "en": "focus on contestants who received at least two votes",
+  "keep": [],
+  "bn": "যেসব কনটেস্ট্যান্ট কমপক্ষে দুইটা ভোট পেয়েছে তাদের দিকে ফোকাস করো",
+  "en_bt": "Focus on the contestants who got at least two votes"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard3",
+  "en": "I need to know their contestant number",
+  "keep": [],
+  "bn": "আমার ওদের কনটেস্ট্যান্ট নম্বর জানা দরকার",
+  "en_bt": "I need to know their contestant numbers"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard4",
+  "en": "retrieve the names of these contestants as well",
+  "keep": [],
+  "bn": "এই কনটেস্ট্যান্টদের নামও নিয়ে আসো",
+  "en_bt": "Also fetch the names of these contestants"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#question",
+  "en": "Of all the contestants who got voted, what is the contestant number and name of the contestant who got least votes?",
+  "keep": [],
+  "bn": "যেসব কনটেস্ট্যান্ট ভোট পেয়েছে তাদের মধ্যে যে সবচেয়ে কম ভোট পেয়েছে তার কনটেস্ট্যান্ট নম্বর আর নাম কী?",
+  "en_bt": "Among the contestants who got votes, what are the contestant number and name of the one who got the fewest votes?"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard1",
+  "en": "contestants voted",
+  "keep": [],
+  "bn": "ভোট পাওয়া কনটেস্ট্যান্ট",
+  "en_bt": "Contestants who got votes"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard2",
+  "en": "retrieve the number assigned to the contestant with the least votes",
+  "keep": [],
+  "bn": "সবচেয়ে কম ভোট পাওয়া কনটেস্ট্যান্টের নম্বরটা নিয়ে আসো",
+  "en_bt": "Fetch the number of the contestant who got the fewest votes"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard3",
+  "en": "focus on the contestant among these who received the least votes",
+  "keep": [],
+  "bn": "এদের মধ্যে যে কনটেস্ট্যান্ট সবচেয়ে কম ভোট পেয়েছে তার দিকে ফোকাস করো",
+  "en_bt": "Among them, focus on the contestant who got the fewest votes"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard4",
+  "en": "retrieve the name of the contestant with the least votes",
+  "keep": [],
+  "bn": "সবচেয়ে কম ভোট পাওয়া কনটেস্ট্যান্টের নাম নিয়ে আসো",
+  "en_bt": "Fetch the name of the contestant who got the fewest votes"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#question",
+  "en": "What are the create dates, states, and phone numbers of the votes that were for the contestant named 'Tabatha Gehling'?",
+  "keep": [
+   "'Tabatha Gehling'"
+  ],
+  "bn": "'Tabatha Gehling' নামের কনটেস্ট্যান্টের পক্ষে দেওয়া ভোটগুলোর তৈরির তারিখ, স্টেট আর ফোন নম্বর কী কী?",
+  "en_bt": "What are the creation date, state and phone number of the votes cast for the contestant named 'Tabatha Gehling'?"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard1",
+  "en": "votes for a contestant",
+  "keep": [],
+  "bn": "একজন কনটেস্ট্যান্টের পক্ষে ভোট",
+  "en_bt": "Votes for one contestant"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard2",
+  "en": "include the states associated with the filtered votes",
+  "keep": [],
+  "bn": "ফিল্টার করা ভোটগুলোর সাথে যুক্ত স্টেটগুলোও রাখো",
+  "en_bt": "Also include the states associated with the filtered votes"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard3",
+  "en": "also include the phone numbers linked to the filtered votes",
+  "keep": [],
+  "bn": "ফিল্টার করা ভোটগুলোর সাথে লিঙ্ক করা ফোন নম্বরও রাখো",
+  "en_bt": "Also include the phone numbers linked with the filtered votes"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard4",
+  "en": "filter the votes to only those for the contestant named 'Tabatha Gehling'",
+  "keep": [
+   "'Tabatha Gehling'"
+  ],
+  "bn": "ভোটগুলো ফিল্টার করে শুধু সেগুলো রাখো যেগুলো 'Tabatha Gehling' নামের কনটেস্ট্যান্টের জন্য",
+  "en_bt": "Filter the votes and keep only those that are for the contestant named 'Tabatha Gehling'"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard5",
+  "en": "retrieve the creation dates of the filtered votes",
+  "keep": [],
+  "bn": "ফিল্টার করা ভোটগুলোর তৈরির তারিখ নিয়ে আসো",
+  "en_bt": "Fetch the creation date of the filtered votes"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#question",
+  "en": "Return the names of the contestants whose names contain the substring 'Al' .",
+  "keep": [
+   "'Al'"
+  ],
+  "bn": "যেসব কনটেস্ট্যান্টের নামে সাবস্ট্রিং 'Al' আছে তাদের নাম রিটার্ন করো।",
+  "en_bt": "Return the names of the contestants whose name has the substring 'Al'."
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard1",
+  "en": "list of contestants",
+  "keep": [],
+  "bn": "কনটেস্ট্যান্টদের লিস্ট",
+  "en_bt": "List of contestants"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard2",
+  "en": "focus specifically on the names of the contestants",
+  "keep": [],
+  "bn": "বিশেষভাবে কনটেস্ট্যান্টদের নামের দিকে ফোকাস করো",
+  "en_bt": "Focus specifically on the contestants' names"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard3",
+  "en": "the pattern in the name should include the substring 'Al'",
+  "keep": [
+   "'Al'"
+  ],
+  "bn": "নামের প্যাটার্নে সাবস্ট্রিং 'Al' থাকতে হবে",
+  "en_bt": "The name pattern must have the substring 'Al'"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard4",
+  "en": "filter contestants to include only those whose names match a certain pattern",
+  "keep": [],
+  "bn": "কনটেস্ট্যান্টদের ফিল্টার করে শুধু তাদের রাখো যাদের নাম একটা নির্দিষ্ট প্যাটার্নের সাথে মেলে",
+  "en_bt": "Filter the contestants and keep only those whose name matches a particular pattern"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#question",
+  "en": "Find the average and maximum age for each type of pet.",
+  "keep": [],
+  "bn": "প্রতি ধরনের পোষা প্রাণীর গড় আর সর্বোচ্চ বয়স বের করো।",
+  "en_bt": "Find the average and maximum age for each type of pet."
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard1",
+  "en": "pet type analysis",
+  "keep": [],
+  "bn": "পোষা প্রাণীর ধরনের অ্যানালাইসিস",
+  "en_bt": "Analysis of pet types"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard2",
+  "en": "calculate the average age for each type of pet",
+  "keep": [],
+  "bn": "প্রতি ধরনের পোষা প্রাণীর গড় বয়স হিসাব করো",
+  "en_bt": "Calculate the average age of each type of pet"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard3",
+  "en": "focus on finding statistics grouped by each type of pet",
+  "keep": [],
+  "bn": "প্রতিটা ধরনের পোষা প্রাণী অনুযায়ী গ্রুপ করা পরিসংখ্যান বের করার দিকে ফোকাস করো",
+  "en_bt": "Focus on finding statistics grouped by each type of pet"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard4",
+  "en": "also determine the maximum age for each type of pet",
+  "keep": [],
+  "bn": "প্রতি ধরনের পোষা প্রাণীর সর্বোচ্চ বয়সও বের করো",
+  "en_bt": "Also find the maximum age of each type of pet"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#question",
+  "en": "What is the name of country that has the shortest life expectancy in Asia?",
+  "keep": [],
+  "bn": "এশিয়ায় যে দেশের গড় আয়ু সবচেয়ে কম তার নাম কী?",
+  "en_bt": "What is the name of the country in Asia with the lowest average life expectancy?"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard1",
+  "en": "dangerous country analysis",
+  "keep": [],
+  "bn": "বিপজ্জনক দেশের অ্যানালাইসিস",
+  "en_bt": "Analysis of dangerous countries"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard2",
+  "en": "let's measure danger by the life expectancy of that country",
+  "keep": [],
+  "bn": "চলো দেশটার গড় আয়ু দিয়ে বিপদ মাপি",
+  "en_bt": "Let's measure danger by the country's average life expectancy"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard3",
+  "en": "limit the search to countries in Asia",
+  "keep": [],
+  "bn": "সার্চটা এশিয়ার দেশগুলোতে সীমিত রাখো",
+  "en_bt": "Keep the search limited to countries in Asia"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard4",
+  "en": "just return the country that's most dangerous",
+  "keep": [],
+  "bn": "শুধু সবচেয়ে বিপজ্জনক দেশটা রিটার্ন করো",
+  "en_bt": "Return only the most dangerous country"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard5",
+  "en": "I just need its name, nothing else",
+  "keep": [],
+  "bn": "আমার শুধু ওর নামটা লাগবে, আর কিছু না",
+  "en_bt": "I only need its name, nothing else"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#question",
+  "en": "What is the total surface area of the continents Asia and Europe?",
+  "keep": [],
+  "bn": "এশিয়া আর ইউরোপ মহাদেশের মোট সারফেস এরিয়া কত?",
+  "en_bt": "What is the total surface area of the continents Asia and Europe?"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard1",
+  "en": "continent calculations",
+  "keep": [],
+  "bn": "মহাদেশ নিয়ে হিসাব",
+  "en_bt": "Calculation about continents"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard2",
+  "en": "focus on calculating the total surface area of the specified continents",
+  "keep": [],
+  "bn": "নির্দিষ্ট মহাদেশগুলোর মোট সারফেস এরিয়া হিসাব করার দিকে ফোকাস করো",
+  "en_bt": "Focus on calculating the total surface area of specific continents"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard3",
+  "en": "include the continent Asia in the calculation for surface area",
+  "keep": [],
+  "bn": "সারফেস এরিয়ার হিসাবে এশিয়া মহাদেশ ধরো",
+  "en_bt": "Include the continent of Asia in the surface area calculation"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard4",
+  "en": "also include the continent Europe in the calculation for surface area",
+  "keep": [],
+  "bn": "সারফেস এরিয়ার হিসাবে ইউরোপ মহাদেশও ধরো",
+  "en_bt": "Also include the continent of Europe in the surface area calculation"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#question",
+  "en": "What are the names of nations where both English and French are official languages?",
+  "keep": [],
+  "bn": "যেসব রাষ্ট্রে ইংরেজি আর ফরাসি দুটোই সরকারি ভাষা, সেই রাষ্ট্রগুলোর নাম কী কী?",
+  "en_bt": "What are the names of the states in which both English and French are official languages?"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard1",
+  "en": "multi-lingual country datasheet",
+  "keep": [],
+  "bn": "বহুভাষী দেশের ডেটাশিট",
+  "en_bt": "Datasheet of multilingual countries"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard2",
+  "en": "focus on nations where English is one of the official languages",
+  "keep": [],
+  "bn": "যেসব রাষ্ট্রে ইংরেজি সরকারি ভাষাগুলোর একটা সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the states where English is one of the official languages"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard3",
+  "en": "ensure that French is also an official language in the same nations",
+  "keep": [],
+  "bn": "নিশ্চিত করো একই রাষ্ট্রগুলোতে ফরাসিও সরকারি ভাষা",
+  "en_bt": "Make sure French is also an official language in the same states"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard4",
+  "en": "retrieve the names of the nations that match these criteria",
+  "keep": [],
+  "bn": "এই শর্তগুলো মেলে এমন রাষ্ট্রগুলোর নাম নিয়ে আসো",
+  "en_bt": "Fetch the names of the states that meet these conditions"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#question",
+  "en": "Find the first name and age of students who have a pet.",
+  "keep": [],
+  "bn": "যেসব শিক্ষার্থীর পোষা প্রাণী আছে তাদের প্রথম নাম আর বয়স বের করো।",
+  "en_bt": "Find the first name and age of the students who have pets."
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard1",
+  "en": "analysis of students",
+  "keep": [],
+  "bn": "শিক্ষার্থীদের অ্যানালাইসিস",
+  "en_bt": "Analysis of students"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard2",
+  "en": "only consider students who own a pet",
+  "keep": [],
+  "bn": "শুধু সেই শিক্ষার্থীদের ধরো যাদের পোষা প্রাণী আছে",
+  "en_bt": "Take only those students who have pets"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard3",
+  "en": "include the first names of the students in the results",
+  "keep": [],
+  "bn": "রেজাল্টে শিক্ষার্থীদের প্রথম নাম রাখো",
+  "en_bt": "Include the students' first names in the result"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard4",
+  "en": "also include the ages of the students in the results",
+  "keep": [],
+  "bn": "রেজাল্টে শিক্ষার্থীদের বয়সও রাখো",
+  "en_bt": "Also include the students' age in the result"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#question",
+  "en": "What are the countries where either English or Dutch is the official language ?",
+  "keep": [],
+  "bn": "কোন কোন দেশে সরকারি ভাষা ইংরেজি অথবা ডাচ?",
+  "en_bt": "In which countries is the official language English or Dutch?"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard1",
+  "en": "analysis of countries",
+  "keep": [],
+  "bn": "দেশগুলোর অ্যানালাইসিস",
+  "en_bt": "Analysis of countries"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard2",
+  "en": "consider countries where English is one of the official languages",
+  "keep": [],
+  "bn": "যেসব দেশে ইংরেজি সরকারি ভাষাগুলোর একটা সেগুলো ধরো",
+  "en_bt": "Take the countries where English is one of the official languages"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard3",
+  "en": "let's also include countries where Dutch is an official language",
+  "keep": [],
+  "bn": "চলো যেসব দেশে ডাচ সরকারি ভাষা সেগুলোও রাখি",
+  "en_bt": "Let's also keep the countries where Dutch is an official language"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard4",
+  "en": "just return the name of countries, nothing else",
+  "keep": [],
+  "bn": "শুধু দেশগুলোর নাম রিটার্ন করো, আর কিছু না",
+  "en_bt": "Return only the names of the countries, nothing else"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#question",
+  "en": "Find the id of the pet owned by student whose last name is ‘Smith’.",
+  "keep": [
+   "Smith"
+  ],
+  "bn": "যে শিক্ষার্থীর শেষ নাম ‘Smith’ তার পোষা প্রাণীর id বের করো।",
+  "en_bt": "Find the id of the pet of the student whose last name is ‘Smith’."
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard1",
+  "en": "locating pet information",
+  "keep": [],
+  "bn": "পোষা প্রাণীর তথ্য খোঁজা",
+  "en_bt": "Looking for pet information"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard2",
+  "en": "I have the last name of the owner of the pet",
+  "keep": [],
+  "bn": "আমার কাছে পোষা প্রাণীর মালিকের শেষ নাম আছে",
+  "en_bt": "I have the pet owner's last name"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard3",
+  "en": "the owner's last name is Smith",
+  "keep": [
+   "Smith"
+  ],
+  "bn": "মালিকের শেষ নাম Smith",
+  "en_bt": "The owner's last name is Smith"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard4",
+  "en": "return just the id of their pet",
+  "keep": [],
+  "bn": "শুধু ওদের পোষা প্রাণীর id রিটার্ন করো",
+  "en_bt": "Return only their pet's id"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#question",
+  "en": "What is the total number of unique official languages spoken in the countries that are founded before 1930?",
+  "keep": [],
+  "bn": "1930-এর আগে প্রতিষ্ঠিত দেশগুলোতে যেসব ইউনিক সরকারি ভাষা বলা হয়, সেগুলোর মোট সংখ্যা কত?",
+  "en_bt": "What is the total number of unique official languages spoken in countries founded before 1930?"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard1",
+  "en": "list of countries",
+  "keep": [],
+  "bn": "দেশের লিস্ট",
+  "en_bt": "List of countries"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard2",
+  "en": "identify the unique official languages for these countries",
+  "keep": [],
+  "bn": "এই দেশগুলোর ইউনিক সরকারি ভাষাগুলো বের করো",
+  "en_bt": "Find the unique official languages of these countries"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard3",
+  "en": "calculate the total number of these unique official languages",
+  "keep": [],
+  "bn": "এই ইউনিক সরকারি ভাষাগুলোর মোট সংখ্যা হিসাব করো",
+  "en_bt": "Calculate the total number of these unique official languages"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard4",
+  "en": "filter the countries to include only those founded before 1930",
+  "keep": [],
+  "bn": "ফিল্টার করে শুধু সেই দেশগুলো রাখো যেগুলো 1930-এর আগে প্রতিষ্ঠিত",
+  "en_bt": "Filter and keep only those countries that were founded before 1930"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard5",
+  "en": "focus on the languages that are actively spoken as official within these countries",
+  "keep": [],
+  "bn": "এই দেশগুলোতে সরকারি ভাষা হিসেবে যেসব ভাষা সক্রিয়ভাবে বলা হয় সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the languages that are actively spoken as official languages in these countries"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#question",
+  "en": "Which Asian countries have a population that is larger than any country in Africa?",
+  "keep": [],
+  "bn": "এশিয়ার কোন কোন দেশের জনসংখ্যা আফ্রিকার যেকোনো দেশের চেয়ে বেশি?",
+  "en_bt": "Which countries in Asia have a population larger than any country in Africa?"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard1",
+  "en": "List of massive countries",
+  "keep": [],
+  "bn": "বিশাল দেশগুলোর লিস্ট",
+  "en_bt": "List of huge countries"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard2",
+  "en": "let's say a massive country is based on population",
+  "keep": [],
+  "bn": "ধরি, একটা বিশাল দেশ ঠিক হবে জনসংখ্যা দিয়ে",
+  "en_bt": "Let's say a huge country will be determined by population"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard3",
+  "en": "specifically, let's imagine it's above the pop of any African country",
+  "keep": [],
+  "bn": "আরও নির্দিষ্ট করে বলি, ধরো সেটা যেকোনো আফ্রিকান দেশের জনসংখ্যার চেয়ে বেশি",
+  "en_bt": "To be more specific, say it is larger than the population of any African country"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard4",
+  "en": "let's also make sure to filter only to the Asian continent",
+  "keep": [],
+  "bn": "আর ফিল্টারটা শুধু এশিয়া মহাদেশের মধ্যে রাখো",
+  "en_bt": "And keep the filter only within the continent of Asia"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard5",
+  "en": "return the list of matching countries",
+  "keep": [],
+  "bn": "মিলে যাওয়া দেশগুলোর লিস্ট রিটার্ন করো",
+  "en_bt": "Return the list of matching countries"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#question",
+  "en": "What are the codes of the countries that do not speak English and whose government forms are not Republic?",
+  "keep": [],
+  "bn": "যেসব দেশে ইংরেজি বলা হয় না আর সরকারের ধরন প্রজাতন্ত্র না, সেই দেশগুলোর কোড কী কী?",
+  "en_bt": "What are the codes of the countries where English is not spoken and the form of government is not a republic?"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard1",
+  "en": "country politics analysis",
+  "keep": [],
+  "bn": "দেশের রাজনীতির অ্যানালাইসিস",
+  "en_bt": "Analysis of countries' politics"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard2",
+  "en": "consider the government forms of the countries as a factor",
+  "keep": [],
+  "bn": "দেশগুলোর সরকারের ধরনকে একটা ফ্যাক্টর হিসেবে ধরো",
+  "en_bt": "Take the countries' form of government as a factor"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard3",
+  "en": "filter the countries to include only those where English is not spoken",
+  "keep": [],
+  "bn": "ফিল্টার করে শুধু সেই দেশগুলো রাখো যেখানে ইংরেজি বলা হয় না",
+  "en_bt": "Filter and keep only those countries where English is not spoken"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard4",
+  "en": "return the codes for the countries, not the names",
+  "keep": [],
+  "bn": "দেশগুলোর নাম না, কোড রিটার্ন করো",
+  "en_bt": "Return the codes of the countries, not the names"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard5",
+  "en": "filter to include only countries whose government forms are not Republic",
+  "keep": [],
+  "bn": "ফিল্টার করে শুধু সেই দেশগুলো রাখো যাদের সরকারের ধরন প্রজাতন্ত্র না",
+  "en_bt": "Filter and keep only those countries whose form of government is not a republic"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#question",
+  "en": "Return the different names of cities that are in Asia and for which Chinese is the official language.",
+  "keep": [],
+  "bn": "এশিয়ায় আছে আর যেখানে সরকারি ভাষা চীনা, এমন শহরগুলোর আলাদা আলাদা নাম রিটার্ন করো।",
+  "en_bt": "Return the distinct names of the cities that are in Asia and where the official language is Chinese."
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard1",
+  "en": "analysis of Asian cities",
+  "keep": [],
+  "bn": "এশিয়ার শহরগুলোর অ্যানালাইসিস",
+  "en_bt": "Analysis of cities of Asia"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard2",
+  "en": "list all the different names the cities might be known by",
+  "keep": [],
+  "bn": "শহরগুলো যে যে নামে পরিচিত হতে পারে সেই সব আলাদা আলাদা নাম লিস্ট করো",
+  "en_bt": "List all the different names by which the cities may be known"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard3",
+  "en": "restrict the cities to those located in Asia",
+  "keep": [],
+  "bn": "শহরগুলোকে এশিয়ায় থাকা শহরে সীমিত করো",
+  "en_bt": "Limit the cities to cities located in Asia"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard4",
+  "en": "focus on cities for which Chinese is an official language",
+  "keep": [],
+  "bn": "যেসব শহরে চীনা একটা সরকারি ভাষা সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the cities where Chinese is an official language"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#question",
+  "en": "What are the name, independence year, and surface area of the country with the smallest population?",
+  "keep": [],
+  "bn": "সবচেয়ে কম জনসংখ্যার দেশটার নাম, স্বাধীনতার বছর আর সারফেস এরিয়া কী?",
+  "en_bt": "What are the name, independence year and surface area of the country with the smallest population?"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard1",
+  "en": "small country retrieval",
+  "keep": [],
+  "bn": "ছোট দেশের তথ্য বের করা",
+  "en_bt": "Finding information about a small country"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard2",
+  "en": "focus on the country with the smallest population",
+  "keep": [],
+  "bn": "সবচেয়ে কম জনসংখ্যার দেশটার দিকে ফোকাস করো",
+  "en_bt": "Focus on the country with the smallest population"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard3",
+  "en": "find out the year of independence for the country",
+  "keep": [],
+  "bn": "দেশটার স্বাধীনতার বছর বের করো",
+  "en_bt": "Find the country's independence year"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard4",
+  "en": "also provide the surface area of the country",
+  "keep": [],
+  "bn": "দেশটার সারফেস এরিয়াও দাও",
+  "en_bt": "Also give the country's surface area"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard5",
+  "en": "retrieve the name of the country",
+  "keep": [],
+  "bn": "দেশটার নাম নিয়ে আসো",
+  "en_bt": "Fetch the country's name"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#question",
+  "en": "Find the number of pets for each student who has any pet and student id.",
+  "keep": [],
+  "bn": "যেসব শিক্ষার্থীর পোষা প্রাণী আছে, প্রত্যেকের পোষা প্রাণীর সংখ্যা আর শিক্ষার্থীর id বের করো।",
+  "en_bt": "Find the number of pets and the student id for each of the students who have pets."
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard1",
+  "en": "number of pets",
+  "keep": [],
+  "bn": "পোষা প্রাণীর সংখ্যা",
+  "en_bt": "Number of pets"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard2",
+  "en": "the number of pets should be grouped for each student",
+  "keep": [],
+  "bn": "পোষা প্রাণীর সংখ্যা প্রতিটা শিক্ষার্থী ধরে গ্রুপ করতে হবে",
+  "en_bt": "The number of pets must be grouped by each student"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard3",
+  "en": "ensure the student ID is also included for each student in the result",
+  "keep": [],
+  "bn": "নিশ্চিত করো রেজাল্টে প্রতিটা শিক্ষার্থীর জন্য শিক্ষার্থীর ID-ও থাকে",
+  "en_bt": "Make sure the result also has the student ID for each student"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard4",
+  "en": "only include students who have at least one pet",
+  "keep": [],
+  "bn": "শুধু সেই শিক্ষার্থীদের রাখো যাদের কমপক্ষে একটা পোষা প্রাণী আছে",
+  "en_bt": "Keep only those students who have at least one pet"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#question",
+  "en": "Find the number of cities in each district whose population is greater than the average population of cities?",
+  "keep": [],
+  "bn": "প্রতিটা ডিস্ট্রিক্টে যেসব শহরের জনসংখ্যা শহরগুলোর গড় জনসংখ্যার চেয়ে বেশি, সেই শহরের সংখ্যা বের করো।",
+  "en_bt": "For each district, find the number of cities whose population is more than the average population of the cities."
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard1",
+  "en": "large cities analysis",
+  "keep": [],
+  "bn": "বড় শহরের অ্যানালাইসিস",
+  "en_bt": "Analysis of large cities"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard2",
+  "en": "let's define a large city based on its population",
+  "keep": [],
+  "bn": "চলো একটা বড় শহর ঠিক করি তার জনসংখ্যা দিয়ে",
+  "en_bt": "Let's determine a large city by its population"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard3",
+  "en": "specifically, let's say a city is large if its pop is above the total avg city population",
+  "keep": [],
+  "bn": "আরও নির্দিষ্ট করে বলি, ধরো একটা শহর বড় যদি তার জনসংখ্যা সব শহরের মোট গড় জনসংখ্যার ওপরে হয়",
+  "en_bt": "To be more specific, say a city is large if its population is above the overall average population of all cities"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard4",
+  "en": "break the data down by each district separately",
+  "keep": [],
+  "bn": "ডেটা প্রতিটা ডিস্ট্রিক্ট আলাদা আলাদা করে ভেঙে দেখো",
+  "en_bt": "Look at the data broken down separately by each district"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard5",
+  "en": "and for each district, all I need is the number of large cities",
+  "keep": [],
+  "bn": "আর প্রতিটা ডিস্ট্রিক্টের জন্য আমার শুধু বড় শহরের সংখ্যাটা লাগবে",
+  "en_bt": "And for each district I only need the number of large cities"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#question",
+  "en": "Find the average life expectancy and total population for each continent where the average life expectancy is shorter than 72?",
+  "keep": [],
+  "bn": "যেসব মহাদেশের গড় আয়ু 72-এর কম, প্রতিটা মহাদেশের গড় আয়ু আর মোট জনসংখ্যা বের করো।",
+  "en_bt": "For the continents whose average life expectancy is less than 72, find each continent's average life expectancy and total population."
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard1",
+  "en": "average life expectancy by continent",
+  "keep": [],
+  "bn": "মহাদেশ অনুযায়ী গড় আয়ু",
+  "en_bt": "Average life expectancy by continent"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard2",
+  "en": "ensure the data is grouped by continent",
+  "keep": [],
+  "bn": "নিশ্চিত করো ডেটা মহাদেশ ধরে গ্রুপ করা",
+  "en_bt": "Make sure the data is grouped by continent"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard3",
+  "en": "filter to only include continents where the average life expectancy is shorter than 72 years",
+  "keep": [],
+  "bn": "ফিল্টার করে শুধু সেই মহাদেশগুলো রাখো যাদের গড় আয়ু 72 বছরের কম",
+  "en_bt": "Filter and keep only those continents whose average life expectancy is less than 72 years"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard4",
+  "en": "include the total population alongside average life expectancy",
+  "keep": [],
+  "bn": "গড় আয়ুর পাশে মোট জনসংখ্যাও রাখো",
+  "en_bt": "Beside the average life expectancy, also keep the total population"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#question",
+  "en": "For students who have pets , how many pets does each student have ? list their ids instead of names .",
+  "keep": [],
+  "bn": "যেসব শিক্ষার্থীর পোষা প্রাণী আছে, প্রত্যেকের কয়টা করে পোষা প্রাণী আছে? নামের বদলে তাদের id লিস্ট করো।",
+  "en_bt": "For the students who have pets, how many pets does each have? List their ids instead of names."
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard1",
+  "en": "student with pets analysis",
+  "keep": [],
+  "bn": "পোষা প্রাণী আছে এমন শিক্ষার্থীর অ্যানালাইসিস",
+  "en_bt": "Analysis of students who have pets"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard2",
+  "en": "filter out only to students who have pets",
+  "keep": [],
+  "bn": "ফিল্টার করে শুধু সেই শিক্ষার্থীদের রাখো যাদের পোষা প্রাণী আছে",
+  "en_bt": "Filter and keep only those students who have pets"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard3",
+  "en": "determine the number of pets for each student who has them",
+  "keep": [],
+  "bn": "যাদের পোষা প্রাণী আছে তাদের প্রত্যেকের পোষা প্রাণীর সংখ্যা বের করো",
+  "en_bt": "Find the number of pets of each of those who have pets"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard4",
+  "en": "for security purposes, let's only list student id, not their name",
+  "keep": [],
+  "bn": "নিরাপত্তার জন্য শুধু শিক্ষার্থীর id লিস্ট করি, নাম না",
+  "en_bt": "For security, let's list only the students' ids, not names"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#question",
+  "en": "What are the names and areas of countries with the top 5 largest area?",
+  "keep": [],
+  "bn": "সবচেয়ে বড় আয়তনের শীর্ষ 5টা দেশের নাম আর আয়তন কী?",
+  "en_bt": "What are the names and areas of the top 5 countries with the largest area?"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard1",
+  "en": "large country analysis",
+  "keep": [],
+  "bn": "বড় দেশের অ্যানালাইসিস",
+  "en_bt": "Analysis of large countries"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard2",
+  "en": "include the area of each of these countries in the response",
+  "keep": [],
+  "bn": "রেসপন্সে এই দেশগুলোর প্রতিটার আয়তন রাখো",
+  "en_bt": "Include the area of each of these countries in the response"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard3",
+  "en": "include the names of these countries as part of the response",
+  "keep": [],
+  "bn": "রেসপন্সের অংশ হিসেবে এই দেশগুলোর নাম রাখো",
+  "en_bt": "Include the names of these countries as part of the response"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard4",
+  "en": "focus on the countries with the top 5 largest areas",
+  "keep": [],
+  "bn": "সবচেয়ে বড় আয়তনের শীর্ষ 5টা দেশের দিকে ফোকাস করো",
+  "en_bt": "Focus on the top 5 countries with the largest area"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#question",
+  "en": "What are names of countries with the top 3 largest population?",
+  "keep": [],
+  "bn": "সবচেয়ে বেশি জনসংখ্যার শীর্ষ 3টা দেশের নাম কী কী?",
+  "en_bt": "What are the names of the top 3 countries with the largest population?"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard1",
+  "en": "large country datasheet",
+  "keep": [],
+  "bn": "বড় দেশের ডেটাশিট",
+  "en_bt": "Datasheet of large countries"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard2",
+  "en": "let's measure how large a country is based on its population",
+  "keep": [],
+  "bn": "চলো একটা দেশ কত বড় সেটা জনসংখ্যা দিয়ে মাপি",
+  "en_bt": "Let's measure how big a country is by population"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard3",
+  "en": "let's focus on the top-3 largest",
+  "keep": [],
+  "bn": "চলো সবচেয়ে বড় শীর্ষ 3টার দিকে ফোকাস করি",
+  "en_bt": "Let's focus on the top 3 biggest"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard4",
+  "en": "return only the names of the countries",
+  "keep": [],
+  "bn": "শুধু দেশগুলোর নাম রিটার্ন করো",
+  "en_bt": "Return only the names of the countries"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#question",
+  "en": "What are the names of the countries that are in the continent of Europe and have a population of 80000?",
+  "keep": [
+   "80000"
+  ],
+  "bn": "যে দেশগুলো ইউরোপ মহাদেশে আছে আর যাদের জনসংখ্যা 80000, সেই দেশগুলোর নাম কী কী?",
+  "en_bt": "What are the names of the countries that are in the continent of Europe and whose population is 80000?"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard1",
+  "en": "European countries",
+  "keep": [],
+  "bn": "ইউরোপীয় দেশ",
+  "en_bt": "European countries"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard2",
+  "en": "focus on countries specifically located within Europe",
+  "keep": [],
+  "bn": "বিশেষভাবে ইউরোপের ভেতরে থাকা দেশগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus specifically on the countries inside Europe"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard3",
+  "en": "consider countries that have a population size of exactly 80,000",
+  "keep": [],
+  "bn": "যেসব দেশের জনসংখ্যা ঠিক 80,000 সেগুলো ধরো",
+  "en_bt": "Take the countries whose population is exactly 80,000"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard4",
+  "en": "retrieve the names of the countries that meet the criteria",
+  "keep": [],
+  "bn": "শর্তে মেলে এমন দেশগুলোর নাম নিয়ে আসো",
+  "en_bt": "Fetch the names of the countries that meet the condition"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#question",
+  "en": "Find the last name of the student who has a cat that is age 3.",
+  "keep": [],
+  "bn": "যে শিক্ষার্থীর 3 বছর বয়সী একটা বিড়াল আছে তার শেষ নাম বের করো।",
+  "en_bt": "Find the last name of the student who has a cat that is 3 years old."
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard1",
+  "en": "student information",
+  "keep": [],
+  "bn": "শিক্ষার্থীর তথ্য",
+  "en_bt": "Student information"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard2",
+  "en": "focus on students who own a cat",
+  "keep": [],
+  "bn": "যেসব শিক্ষার্থীর বিড়াল আছে তাদের দিকে ফোকাস করো",
+  "en_bt": "Focus on the students who have cats"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard3",
+  "en": "narrow it down to cats that are specifically 3 years old",
+  "keep": [],
+  "bn": "সীমিত করো শুধু সেই বিড়ালগুলোতে যেগুলোর বয়স ঠিক 3 বছর",
+  "en_bt": "Limit only to those cats whose age is exactly 3 years"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard4",
+  "en": "retrieve the last name of the relevant student",
+  "keep": [],
+  "bn": "সংশ্লিষ্ট শিক্ষার্থীর শেষ নাম নিয়ে আসো",
+  "en_bt": "Fetch the last name of the relevant student"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#question",
+  "en": "What are the maximum and minimum share of performances whose type is not \"Live final\".",
+  "keep": [
+   "\"Live final\""
+  ],
+  "bn": "যেসব পারফরম্যান্সের টাইপ \"Live final\" না, সেগুলোর শেয়ারের সর্বোচ্চ আর সর্বনিম্ন কত?",
+  "en_bt": "What are the maximum and minimum share of the performances whose type is not \"Live final\"?"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard1",
+  "en": "performance share data",
+  "keep": [],
+  "bn": "পারফরম্যান্সের শেয়ারের ডেটা",
+  "en_bt": "Data on performances' share"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard2",
+  "en": "filter the performances by excluding a certain type",
+  "keep": [],
+  "bn": "একটা নির্দিষ্ট টাইপ বাদ দিয়ে পারফরম্যান্স ফিল্টার করো",
+  "en_bt": "Filter the performances by excluding a particular type"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard3",
+  "en": "the type of performance to exclude is 'Live final'",
+  "keep": [
+   "'Live final'"
+  ],
+  "bn": "যে টাইপের পারফরম্যান্স বাদ দিতে হবে সেটা হলো 'Live final'",
+  "en_bt": "The type of performance to be excluded is 'Live final'"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard4",
+  "en": "identify the minimum share of the filtered performances",
+  "keep": [],
+  "bn": "ফিল্টার করা পারফরম্যান্সের সর্বনিম্ন শেয়ার বের করো",
+  "en_bt": "Find the minimum share of the filtered performances"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard5",
+  "en": "and also identify the maximum share of the filtered performances",
+  "keep": [],
+  "bn": "আর ফিল্টার করা পারফরম্যান্সের সর্বোচ্চ শেয়ারও বের করো",
+  "en_bt": "And also find the maximum share of the filtered performances"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#question",
+  "en": "Show the names of conductors and the orchestras they have conducted.",
+  "keep": [],
+  "bn": "কন্ডাক্টরদের নাম আর তারা যেসব অর্কেস্ট্রা কন্ডাক্ট করেছে সেগুলো দেখাও।",
+  "en_bt": "Show the conductors' names and the orchestras they have conducted."
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard1",
+  "en": "conductors spreadsheet",
+  "keep": [],
+  "bn": "কন্ডাক্টরদের স্প্রেডশিট",
+  "en_bt": "Spreadsheet of conductors"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard2",
+  "en": "find the orchestras associated with the conductors",
+  "keep": [],
+  "bn": "কন্ডাক্টরদের সাথে সম্পর্কিত অর্কেস্ট্রাগুলো খুঁজে বের করো",
+  "en_bt": "Find the orchestras related to the conductors"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard3",
+  "en": "ensure these are orchestras they have actually conducted",
+  "keep": [],
+  "bn": "নিশ্চিত করো এগুলো সেইসব অর্কেস্ট্রা যেগুলো তারা সত্যিই কন্ডাক্ট করেছে",
+  "en_bt": "Make sure these are those orchestras that they have really conducted"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard4",
+  "en": "include the names of both the conductors and the orchestras",
+  "keep": [],
+  "bn": "কন্ডাক্টর আর অর্কেস্ট্রা দুটোরই নাম রাখো",
+  "en_bt": "Keep the names of both the conductor and the orchestra"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#question",
+  "en": "Show the names of conductors that have conducted more than one orchestras.",
+  "keep": [],
+  "bn": "যেসব কন্ডাক্টর একাধিক অর্কেস্ট্রা কন্ডাক্ট করেছে তাদের নাম দেখাও।",
+  "en_bt": "Show the names of the conductors who have conducted more than one orchestra."
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard1",
+  "en": "famous conductors",
+  "keep": [],
+  "bn": "বিখ্যাত কন্ডাক্টর",
+  "en_bt": "Famous conductors"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard2",
+  "en": "provide the names of the conductors that meet these criteria",
+  "keep": [],
+  "bn": "যে কন্ডাক্টররা এই শর্তে মেলে তাদের নাম দাও",
+  "en_bt": "Give the names of the conductors who meet this condition"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard3",
+  "en": "ensure the conductors have conducted multiple orchestras, not just one",
+  "keep": [],
+  "bn": "নিশ্চিত করো কন্ডাক্টররা একাধিক অর্কেস্ট্রা কন্ডাক্ট করেছে, শুধু একটা না",
+  "en_bt": "Make sure the conductors have conducted more than one orchestra, not just one"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard4",
+  "en": "only consider conductors based on their past conducting activities",
+  "keep": [],
+  "bn": "শুধু কন্ডাক্টরদের আগের কন্ডাক্টিংয়ের কাজের ভিত্তিতে ধরো",
+  "en_bt": "Take only based on the conductors' previous conducting work"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#question",
+  "en": "Please show the name of the conductor that has conducted orchestras founded after 2008.",
+  "keep": [],
+  "bn": "যে কন্ডাক্টর 2008-এর পরে প্রতিষ্ঠিত অর্কেস্ট্রা কন্ডাক্ট করেছে তার নাম দেখাও।",
+  "en_bt": "Show the name of the conductor who has conducted an orchestra founded after 2008."
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard1",
+  "en": "famous conductors",
+  "keep": [],
+  "bn": "বিখ্যাত কন্ডাক্টর",
+  "en_bt": "Famous conductors"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard2",
+  "en": "look for conductors who have led orchestras",
+  "keep": [],
+  "bn": "যেসব কন্ডাক্টর অর্কেস্ট্রা লিড করেছে তাদের খোঁজো",
+  "en_bt": "Find the conductors who have led orchestras"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard3",
+  "en": "focus on orchestras that were founded after 2008",
+  "keep": [],
+  "bn": "2008-এর পরে প্রতিষ্ঠিত অর্কেস্ট্রার দিকে ফোকাস করো",
+  "en_bt": "Focus on orchestras founded after 2008"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard4",
+  "en": "return the specific names of the conductors",
+  "keep": [],
+  "bn": "কন্ডাক্টরদের নির্দিষ্ট নামগুলো রিটার্ন করো",
+  "en_bt": "Return the specific names of the conductors"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#question",
+  "en": "Find the average age of students who do not have any pet .",
+  "keep": [],
+  "bn": "যেসব শিক্ষার্থীর কোনো পোষা প্রাণী নেই তাদের গড় বয়স বের করো।",
+  "en_bt": "Find the average age of the students who do not have any pet."
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard1",
+  "en": "students data",
+  "keep": [],
+  "bn": "শিক্ষার্থীদের ডেটা",
+  "en_bt": "Students' data"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard2",
+  "en": "focus only on students who do not have something",
+  "keep": [],
+  "bn": "শুধু সেই শিক্ষার্থীদের দিকে ফোকাস করো যাদের কিছু একটা নেই",
+  "en_bt": "Focus only on those students who don't have something"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard3",
+  "en": "specifically, these students should not have any pets",
+  "keep": [],
+  "bn": "আরও নির্দিষ্ট করে বলি, এই শিক্ষার্থীদের কোনো পোষা প্রাণী থাকবে না",
+  "en_bt": "To be more specific, these students will not have any pet"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard4",
+  "en": "calculate the average age of this subset of students",
+  "keep": [],
+  "bn": "শিক্ষার্থীদের এই অংশটার গড় বয়স হিসাব করো",
+  "en_bt": "Calculate the average age of this portion of the students"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#question",
+  "en": "Find the number of orchestras whose record format is \"CD\" or \"DVD\".",
+  "keep": [
+   "\"CD\"",
+   "\"DVD\""
+  ],
+  "bn": "যেসব অর্কেস্ট্রার রেকর্ড ফরম্যাট \"CD\" বা \"DVD\", তাদের সংখ্যা বের করো।",
+  "en_bt": "Find the number of orchestras whose record format is \"CD\" or \"DVD\"."
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard1",
+  "en": "orchestra recordings analysis",
+  "keep": [],
+  "bn": "অর্কেস্ট্রা রেকর্ডিংয়ের অ্যানালাইসিস",
+  "en_bt": "Analysis of orchestra recordings"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard2",
+  "en": "let's analyze orchestras based on their record format",
+  "keep": [],
+  "bn": "চলো রেকর্ড ফরম্যাটের ভিত্তিতে অর্কেস্ট্রাগুলো অ্যানালাইসিস করি",
+  "en_bt": "Let's analyze the orchestras based on record format"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard3",
+  "en": "consider orchestras that have a record format of CD",
+  "keep": [
+   "CD"
+  ],
+  "bn": "যেসব অর্কেস্ট্রার রেকর্ড ফরম্যাট CD সেগুলো ধরো",
+  "en_bt": "Take the orchestras whose record format is CD"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard4",
+  "en": "I guess let's also include orchestras whose record format is DVD",
+  "keep": [
+   "DVD"
+  ],
+  "bn": "মনে হয় যেসব অর্কেস্ট্রার রেকর্ড ফরম্যাট DVD সেগুলোও রাখি",
+  "en_bt": "I think let's also keep the orchestras whose record format is DVD"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard5",
+  "en": "ok what's the total nb of matching orchestras?",
+  "keep": [],
+  "bn": "ঠিক আছে, মিলে যাওয়া অর্কেস্ট্রার মোট সংখ্যা কত?",
+  "en_bt": "Okay, what is the total number of matching orchestras?"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#question",
+  "en": "How many high schoolers are there in grade 9 or 10?",
+  "keep": [],
+  "bn": "গ্রেড 9 বা 10-এ কয়জন হাইস্কুলের শিক্ষার্থী আছে?",
+  "en_bt": "How many high school students are there in grade 9 or 10?"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard1",
+  "en": "high-school analysis",
+  "keep": [],
+  "bn": "হাইস্কুল অ্যানালাইসিস",
+  "en_bt": "High school analysis"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard2",
+  "en": "you're looking specifically for a count of high schoolers",
+  "keep": [],
+  "bn": "তুমি বিশেষভাবে হাইস্কুলের শিক্ষার্থীদের সংখ্যা খুঁজছ",
+  "en_bt": "You are specifically looking for the number of high school students"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard3",
+  "en": "focus on high schoolers in grade 9",
+  "keep": [],
+  "bn": "গ্রেড 9-এর হাইস্কুলের শিক্ষার্থীদের দিকে ফোকাস করো",
+  "en_bt": "Focus on the grade 9 high school students"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard4",
+  "en": "include high schoolers in grade 10 as well",
+  "keep": [],
+  "bn": "গ্রেড 10-এর হাইস্কুলের শিক্ষার্থীদেরও ধরো",
+  "en_bt": "Also take the grade 10 high school students"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#question",
+  "en": "Show the names of all of the high schooler Kyle's friends.",
+  "keep": [
+   "Kyle"
+  ],
+  "bn": "হাইস্কুলের শিক্ষার্থী Kyle-এর সব বন্ধুর নাম দেখাও।",
+  "en_bt": "Show the names of all friends of the high school student Kyle."
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard1",
+  "en": "social network analysis",
+  "keep": [],
+  "bn": "সোশ্যাল নেটওয়ার্ক অ্যানালাইসিস",
+  "en_bt": "Social network analysis"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard2",
+  "en": "build a query to retriever all the friends of someone",
+  "keep": [],
+  "bn": "কারো সব বন্ধুকে রিট্রিভ করার একটা কোয়েরি বানাও",
+  "en_bt": "Make a query to retrieve all friends of someone"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard3",
+  "en": "ensure that every friend of Kyle is included in the list",
+  "keep": [
+   "Kyle"
+  ],
+  "bn": "নিশ্চিত করো Kyle-এর প্রতিটা বন্ধু লিস্টে আছে",
+  "en_bt": "Make sure every friend of Kyle is in the list"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard4",
+  "en": "focus on friends specifically of the high schooler named Kyle",
+  "keep": [
+   "Kyle"
+  ],
+  "bn": "Kyle নামের হাইস্কুলের শিক্ষার্থীর বন্ধুদের দিকে বিশেষভাবে ফোকাস করো",
+  "en_bt": "Focus specifically on the friends of the high school student named Kyle"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#question",
+  "en": "Show the ids of high schoolers who have friends and are also liked by someone else.",
+  "keep": [],
+  "bn": "যেসব হাইস্কুলের শিক্ষার্থীর বন্ধু আছে আর যাদের অন্য কেউ পছন্দও করে, তাদের id দেখাও।",
+  "en_bt": "Show the ids of the high school students who have friends and whom someone else also likes."
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard1",
+  "en": "cool high schoolers",
+  "keep": [],
+  "bn": "কুল হাইস্কুলের শিক্ষার্থী",
+  "en_bt": "Cool high school students"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard2",
+  "en": "focus on high schoolers who have friends",
+  "keep": [],
+  "bn": "যেসব হাইস্কুলের শিক্ষার্থীর বন্ধু আছে তাদের দিকে ফোকাস করো",
+  "en_bt": "Focus on the high school students who have friends"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard3",
+  "en": "return the ids of the high schoolers who meet these criteria",
+  "keep": [],
+  "bn": "যে হাইস্কুলের শিক্ষার্থীরা এই শর্তে মেলে তাদের id রিটার্ন করো",
+  "en_bt": "Return the ids of the high school students who meet this condition"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard4",
+  "en": "the high schoolers should also be liked by someone else",
+  "keep": [],
+  "bn": "হাইস্কুলের শিক্ষার্থীদের অন্য কেউ পছন্দও করতে হবে",
+  "en_bt": "Someone else must also like the high school students"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#question",
+  "en": "Show the names of students who have a grade higher than 5 and have at least 2 friends.",
+  "keep": [],
+  "bn": "যেসব শিক্ষার্থীর গ্রেড 5-এর বেশি আর কমপক্ষে 2 জন বন্ধু আছে তাদের নাম দেখাও।",
+  "en_bt": "Show the names of the students whose grade is more than 5 and who have at least 2 friends."
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard1",
+  "en": "list of students",
+  "keep": [],
+  "bn": "শিক্ষার্থীদের লিস্ট",
+  "en_bt": "List of students"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard2",
+  "en": "filter the students to include only those with a grade higher than 5",
+  "keep": [],
+  "bn": "ফিল্টার করে শুধু সেই শিক্ষার্থীদের রাখো যাদের গ্রেড 5-এর বেশি",
+  "en_bt": "Filter and keep only those students whose grade is more than 5"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard3",
+  "en": "further filter the students to include only those who have at least 2 friends",
+  "keep": [],
+  "bn": "আরও ফিল্টার করে শুধু সেই শিক্ষার্থীদের রাখো যাদের কমপক্ষে 2 জন বন্ধু আছে",
+  "en_bt": "Filter further and keep only those students who have at least 2 friends"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard4",
+  "en": "return only the names of the students that meet the criteria",
+  "keep": [],
+  "bn": "যেসব শিক্ষার্থী শর্তে মেলে শুধু তাদের নামগুলো রিটার্ন করো",
+  "en_bt": "Return only the names of the students who meet the conditions"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#question",
+  "en": "Which professional did not operate any treatment on dogs? List the professional's id, role and email.",
+  "keep": [],
+  "bn": "কোন প্রফেশনাল কুকুরের ওপর কোনো ট্রিটমেন্ট করেনি? প্রফেশনালের id, রোল আর ইমেইল লিস্ট করো।",
+  "en_bt": "Which professionals have not performed any treatment on dogs? List the professional's id, role and email."
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard1",
+  "en": "professionals",
+  "keep": [],
+  "bn": "প্রফেশনাল",
+  "en_bt": "Professionals"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard2",
+  "en": "retrieve the unique identification of the professional(s) matching the criteria",
+  "keep": [],
+  "bn": "শর্তে মেলে এমন প্রফেশনালের ইউনিক আইডেন্টিফিকেশন নিয়ে আসো",
+  "en_bt": "Fetch the unique identification of the professionals who meet the condition"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard3",
+  "en": "look for professionals who have not performed any operation or procedure",
+  "keep": [],
+  "bn": "যেসব প্রফেশনাল কোনো অপারেশন বা প্রসিডিউর করেনি তাদের খোঁজো",
+  "en_bt": "Find the professionals who have not done any operation or procedure"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard4",
+  "en": "focus specifically on treatments and operations conducted on dogs",
+  "keep": [],
+  "bn": "বিশেষভাবে কুকুরের ওপর করা ট্রিটমেন্ট আর অপারেশনের দিকে ফোকাস করো",
+  "en_bt": "Focus specifically on treatments and operations done on dogs"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard5",
+  "en": "include the professional's email address in the results",
+  "keep": [],
+  "bn": "রেজাল্টে প্রফেশনালের ইমেইল অ্যাড্রেস রাখো",
+  "en_bt": "Include the professional's email address in the result"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard6",
+  "en": "ensure that no treatments or procedures were performed by the professional",
+  "keep": [],
+  "bn": "নিশ্চিত করো প্রফেশনাল কোনো ট্রিটমেন্ট বা প্রসিডিউর করেনি",
+  "en_bt": "Make sure the professional has not done any treatment or procedure"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard7",
+  "en": "list the professional's role in their respective organization or field",
+  "keep": [],
+  "bn": "প্রফেশনাল তার নিজের অর্গানাইজেশন বা ফিল্ডে কী রোলে আছে সেটা লিস্ট করো",
+  "en_bt": "List what role the professional has in their own organization or field"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#question",
+  "en": "Which professionals have done at least two treatments? List the professional's id, role, and first name.",
+  "keep": [],
+  "bn": "কোন কোন প্রফেশনাল কমপক্ষে দুইটা ট্রিটমেন্ট করেছে? প্রফেশনালের id, রোল আর প্রথম নাম লিস্ট করো।",
+  "en_bt": "Which professionals have performed at least two treatments? List the professional's id, role and first name."
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard1",
+  "en": "professionals' analysis",
+  "keep": [],
+  "bn": "প্রফেশনালদের অ্যানালাইসিস",
+  "en_bt": "Analysis of professionals"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard2",
+  "en": "filter the professionals to only those who have completed at least two treatments",
+  "keep": [],
+  "bn": "ফিল্টার করে শুধু সেই প্রফেশনালদের রাখো যারা কমপক্ষে দুইটা ট্রিটমেন্ট শেষ করেছে",
+  "en_bt": "Filter and keep only those professionals who have completed at least two treatments"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard3",
+  "en": "include the professional's role in the returned results",
+  "keep": [],
+  "bn": "রিটার্ন করা রেজাল্টে প্রফেশনালের রোল রাখো",
+  "en_bt": "Include the professional's role in the returned result"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard4",
+  "en": "return the ID of each professional as part of the results",
+  "keep": [],
+  "bn": "রেজাল্টের অংশ হিসেবে প্রতিটা প্রফেশনালের ID রিটার্ন করো",
+  "en_bt": "Return each professional's ID as part of the result"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard5",
+  "en": "also include the professional's first name as part of the response",
+  "keep": [],
+  "bn": "রেসপন্সের অংশ হিসেবে প্রফেশনালের প্রথম নামও রাখো",
+  "en_bt": "Also include the professional's first name as part of the response"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#question",
+  "en": "Which professionals have done at least two types of treatments? List the professional id and cell phone.",
+  "keep": [],
+  "bn": "কোন কোন প্রফেশনাল কমপক্ষে দুই ধরনের ট্রিটমেন্ট করেছে? প্রফেশনালের id আর সেল ফোন লিস্ট করো।",
+  "en_bt": "Which professionals have performed at least two types of treatment? List the professional's id and cell phone."
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard1",
+  "en": "analysis of expert professionals",
+  "keep": [],
+  "bn": "বিশেষজ্ঞ প্রফেশনালদের অ্যানালাইসিস",
+  "en_bt": "Analysis of expert professionals"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard2",
+  "en": "let's say a professional is an expert if they have performed at least two different types of treatments",
+  "keep": [],
+  "bn": "ধরি, একজন প্রফেশনাল বিশেষজ্ঞ যদি সে কমপক্ষে দুই ধরনের আলাদা ট্রিটমেন্ট করে থাকে",
+  "en_bt": "Let's say a professional is an expert if they have performed at least two different types of treatment"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard3",
+  "en": "retrieve the unique identifier (id) for each of the filtered professionals",
+  "keep": [],
+  "bn": "ফিল্টার করা প্রতিটা প্রফেশনালের ইউনিক আইডেন্টিফায়ার (id) নিয়ে আসো",
+  "en_bt": "Fetch the unique identifier (id) of each filtered professional"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard4",
+  "en": "let's also include the cell phone contact information for each of the professionals",
+  "keep": [],
+  "bn": "চলো প্রতিটা প্রফেশনালের সেল ফোন কন্টাক্ট তথ্যও রাখি",
+  "en_bt": "Let's also keep each professional's cell phone contact information"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#question",
+  "en": "List the date of each treatment, together with the first name of the professional who operated it.",
+  "keep": [],
+  "bn": "প্রতিটা ট্রিটমেন্টের তারিখ লিস্ট করো, সাথে যে প্রফেশনাল সেটা করেছে তার প্রথম নাম।",
+  "en_bt": "List the date of each treatment, along with the first name of the professional who performed it."
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard1",
+  "en": "treatment dates",
+  "keep": [],
+  "bn": "ট্রিটমেন্টের তারিখ",
+  "en_bt": "Treatment dates"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard2",
+  "en": "include information about the professional associated with each treatment",
+  "keep": [],
+  "bn": "প্রতিটা ট্রিটমেন্টের সাথে যুক্ত প্রফেশনালের তথ্য রাখো",
+  "en_bt": "Include the information of the professional associated with each treatment"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard3",
+  "en": "for the professional, provide only their first name",
+  "keep": [],
+  "bn": "প্রফেশনালের ক্ষেত্রে শুধু তার প্রথম নাম দাও",
+  "en_bt": "For the professional, give only their first name"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard4",
+  "en": "specifically, the professional who carried out the treatment",
+  "keep": [],
+  "bn": "বিশেষ করে, যে প্রফেশনাল ট্রিটমেন্টটা করেছে",
+  "en_bt": "In particular, the professional who performed the treatment"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#question",
+  "en": "Find the model of the car whose weight is below the average weight.",
+  "keep": [],
+  "bn": "যে গাড়ির ওজন গড় ওজনের কম তার মডেল বের করো।",
+  "en_bt": "Find the model of the car whose weight is less than the average weight."
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard1",
+  "en": "cars",
+  "keep": [],
+  "bn": "গাড়ি",
+  "en_bt": "Cars"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard2",
+  "en": "return the specific model of the car that matches the criteria",
+  "keep": [],
+  "bn": "শর্তে মেলে এমন গাড়ির নির্দিষ্ট মডেলটা রিটার্ন করো",
+  "en_bt": "Return the specific model of the car that meets the condition"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard3",
+  "en": "specifically, the threshold is the average weight of all cars",
+  "keep": [],
+  "bn": "আরও নির্দিষ্ট করে, থ্রেশহোল্ড হলো সব গাড়ির গড় ওজন",
+  "en_bt": "More specifically, the threshold is the average weight of all cars"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard4",
+  "en": "focus on cars where the weight is below a certain threshold",
+  "keep": [],
+  "bn": "যেসব গাড়ির ওজন একটা নির্দিষ্ট থ্রেশহোল্ডের নিচে সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the cars whose weight is below a particular threshold"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#question",
+  "en": "Which owners live in the state whose name contains the substring 'North'? List his first name, last name and email.",
+  "keep": [
+   "'North'"
+  ],
+  "bn": "যে স্টেটের নামে সাবস্ট্রিং 'North' আছে, সেই স্টেটে কোন কোন মালিক থাকে? তার প্রথম নাম, শেষ নাম আর ইমেইল লিস্ট করো।",
+  "en_bt": "Which owners live in the state whose name has the substring 'North'? List their first name, last name and email."
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard1",
+  "en": "owners analysis",
+  "keep": [],
+  "bn": "মালিকদের অ্যানালাইসিস",
+  "en_bt": "Analysis of owners"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard2",
+  "en": "focus on owners who reside in some specific state",
+  "keep": [],
+  "bn": "যারা কোনো নির্দিষ্ট স্টেটে থাকে সেই মালিকদের দিকে ফোকাস করো",
+  "en_bt": "Focus on the owners who live in a particular state"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard3",
+  "en": "include the email address of the owners in the result",
+  "keep": [],
+  "bn": "রেজাল্টে মালিকদের ইমেইল অ্যাড্রেস রাখো",
+  "en_bt": "Include the owners' email addresses in the result"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard4",
+  "en": "also list the first name of the owners",
+  "keep": [],
+  "bn": "মালিকদের প্রথম নামও লিস্ট করো",
+  "en_bt": "Also list the owners' first names"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard5",
+  "en": "restrict this to states whose names include the word 'North'",
+  "keep": [
+   "'North'"
+  ],
+  "bn": "এটা সীমিত করো সেই স্টেটগুলোতে যেগুলোর নামে 'North' শব্দটা আছে",
+  "en_bt": "Limit it to those states whose names have the word 'North'"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard6",
+  "en": "add the last name of the owners",
+  "keep": [],
+  "bn": "মালিকদের শেষ নামও যোগ করো",
+  "en_bt": "Also add the owners' last names"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#question",
+  "en": "How many professionals did not operate any treatment on dogs?",
+  "keep": [],
+  "bn": "কয়জন প্রফেশনাল কুকুরের ওপর কোনো ট্রিটমেন্ট করেনি?",
+  "en_bt": "How many professionals have not performed any treatment on dogs?"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard1",
+  "en": "number of professionals",
+  "keep": [],
+  "bn": "প্রফেশনালের সংখ্যা",
+  "en_bt": "Number of professionals"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard2",
+  "en": "narrow the scope to only treatments or operations performed on dogs",
+  "keep": [],
+  "bn": "পরিধিটা শুধু কুকুরের ওপর করা ট্রিটমেন্ট বা অপারেশনে সীমিত করো",
+  "en_bt": "Limit the scope only to treatments or operations done on dogs"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard3",
+  "en": "focus on professionals who did not perform any operations",
+  "keep": [],
+  "bn": "যেসব প্রফেশনাল কোনো অপারেশন করেনি তাদের দিকে ফোকাস করো",
+  "en_bt": "Focus on the professionals who have not done any operation"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard4",
+  "en": "ensure the treatments or operations are explicitly included in this consideration",
+  "keep": [],
+  "bn": "নিশ্চিত করো ট্রিটমেন্ট বা অপারেশনগুলো স্পষ্টভাবে এই বিবেচনায় ধরা হচ্ছে",
+  "en_bt": "Make sure the treatments or operations are clearly being taken into this consideration"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#question",
+  "en": "List the dog name, age and weight of the dogs who have been abandoned? 1 stands for yes, and 0 stands for no.",
+  "keep": [],
+  "bn": "যেসব কুকুর পরিত্যক্ত হয়েছে তাদের কুকুরের নাম, বয়স আর ওজন লিস্ট করো। 1 মানে হ্যাঁ, আর 0 মানে না।",
+  "en_bt": "List the dog name, age and weight of the dogs that have been abandoned. 1 means yes, and 0 means no."
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard1",
+  "en": "abandoned dogs datasheet",
+  "keep": [],
+  "bn": "পরিত্যক্ত কুকুরের ডেটাশিট",
+  "en_bt": "Datasheet of abandoned dogs"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard2",
+  "en": "1 indicates the dog has been abandoned; 0 the inverse",
+  "keep": [],
+  "bn": "1 মানে কুকুরটা পরিত্যক্ত হয়েছে; 0 মানে উল্টোটা",
+  "en_bt": "1 means the dog has been abandoned; 0 means the opposite"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard3",
+  "en": "retrieve the names of the abandoned dogs",
+  "keep": [],
+  "bn": "পরিত্যক্ত কুকুরগুলোর নাম নিয়ে আসো",
+  "en_bt": "Fetch the names of the abandoned dogs"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard4",
+  "en": "provide the weight of each abandoned dog",
+  "keep": [],
+  "bn": "প্রতিটা পরিত্যক্ত কুকুরের ওজন দাও",
+  "en_bt": "Give the weight of each abandoned dog"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard5",
+  "en": "focus on dogs that have been abandoned",
+  "keep": [],
+  "bn": "যে কুকুরগুলো পরিত্যক্ত হয়েছে সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the dogs that have been abandoned"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard6",
+  "en": "also include the age of each abandoned dog",
+  "keep": [],
+  "bn": "প্রতিটা পরিত্যক্ত কুকুরের বয়সও রাখো",
+  "en_bt": "Also include the age of each abandoned dog"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#question",
+  "en": "Find the name of the makers that produced some cars in the year of 1970?",
+  "keep": [
+   "1970"
+  ],
+  "bn": "1970 সালে কিছু গাড়ি বানিয়েছে এমন মেকারদের নাম বের করো।",
+  "en_bt": "Find the names of the makers that made some cars in the year 1970."
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard1",
+  "en": "old car makers analysis",
+  "keep": [],
+  "bn": "পুরোনো কার মেকারের অ্যানালাইসিস",
+  "en_bt": "Analysis of old car makers"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard2",
+  "en": "focus on makers that produced vehicles a long time ago",
+  "keep": [],
+  "bn": "যেসব মেকার অনেক আগে যানবাহন তৈরি করেছে সেগুলোর দিকে ফোকাস করো",
+  "en_bt": "Focus on the makers who produced vehicles long ago"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard3",
+  "en": "ensure at least some cars were produced in the year 1970",
+  "keep": [
+   "1970"
+  ],
+  "bn": "নিশ্চিত করো অন্তত কিছু গাড়ি 1970 সালে তৈরি হয়েছে",
+  "en_bt": "Make sure at least some cars were produced in the year 1970"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard4",
+  "en": "return the name of each matching car maker",
+  "keep": [],
+  "bn": "মিলে যাওয়া প্রতিটা কার মেকারের নাম রিটার্ন করো",
+  "en_bt": "Return the name of each matching car maker"
+ },
+ {
+  "id": "instruction#system_prompt",
+  "en": "You are helping a user write SQL queries to a database. If something is not clear, you can ask the user to clarify what they need. The schema for the database being accessed is the following:\n        \n[[SCHEMA]]",
+  "keep": [
+   "[[SCHEMA]]"
+  ],
+  "bn": "তুমি একজন ইউজারকে একটা ডেটাবেসের জন্য SQL কোয়েরি লিখতে সাহায্য করছ। কোনো কিছু পরিষ্কার না হলে তুমি ইউজারকে জিজ্ঞেস করতে পারো তার ঠিক কী দরকার। যে ডেটাবেসে অ্যাক্সেস করা হচ্ছে তার স্কিমা নিচে দেওয়া হলো:\n        \n[[SCHEMA]]",
+  "en_bt": "You are helping a user write SQL queries for a database. If something is not clear, you can ask the user what exactly they need. The schema of the database being accessed is given below:\n        \n[[SCHEMA]]"
+ },
+ {
+  "id": "instruction#full_prompt",
+  "en": "You must generate the valid SQL query that answers the given user query in natural language.\n\nThe schema of the database you are responding to is as follows:\n[[DATABASE_SCHEMA]]\n\nThe user query is:\n[[USER_QUERY]]\n\nRules:\n- [Single Answer] Produce a single valid SQL query based on the database schema and the user query.\n- [Only SQL] Do not include any other text or comments.\n- [Validity] The SQL query must be valid and executable.\n- [Single Line] Produce your entire response in a single line.",
+  "keep": [
+   "[[DATABASE_SCHEMA]]",
+   "[[USER_QUERY]]"
+  ],
+  "bn": "তোমাকে এমন একটা বৈধ SQL কোয়েরি জেনারেট করতে হবে যেটা প্রাকৃতিক ভাষায় দেওয়া ইউজার কোয়েরির উত্তর দেয়।\n\nযে ডেটাবেসের জন্য তুমি উত্তর দিচ্ছ তার স্কিমা নিচে দেওয়া হলো:\n[[DATABASE_SCHEMA]]\n\nইউজার কোয়েরিটা হলো:\n[[USER_QUERY]]\n\nনিয়মাবলি:\n- [একটাই উত্তর] ডেটাবেস স্কিমা আর ইউজার কোয়েরির ওপর ভিত্তি করে একটাই বৈধ SQL কোয়েরি দাও।\n- [শুধু SQL] অন্য কোনো লেখা বা কমেন্ট দেবে না।\n- [বৈধতা] SQL কোয়েরিটা বৈধ আর এক্সিকিউটেবল হতে হবে।\n- [এক লাইন] তোমার পুরো উত্তরটা এক লাইনে দাও।",
+  "en_bt": "You have to generate a valid SQL query that answers the user query given in natural language.\n\nThe schema of the database you are answering for is given below:\n[[DATABASE_SCHEMA]]\n\nThe user query is:\n[[USER_QUERY]]\n\nRules:\n- [Only one answer] Give only one valid SQL query based on the database schema and the user query.\n- [SQL only] Do not give any other text or comments.\n- [Validity] The SQL query must be valid and executable.\n- [One line] Give your whole answer in one line."
+ },
+ {
+  "id": "instruction#concat_header",
+  "en": "Consider all the following:",
+  "keep": [],
+  "bn": "নিচের সবকিছু বিবেচনা করো:",
+  "en_bt": "Consider all of the following:"
+ }
+]

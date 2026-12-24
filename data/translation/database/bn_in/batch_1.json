@@ -1,0 +1,2988 @@
+[
+ {
+  "id": "sharded-spider-val-1008-medium#question",
+  "en": "Show the name of singers whose birth year is either 1948 or 1949?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard1",
+  "en": "singers age analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard2",
+  "en": "the singers should be filtered by their birth year",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard3",
+  "en": "the singer's birth year should be 1948",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard4",
+  "en": "alternatively, the singer's birth year can also be 1949",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard5",
+  "en": "only return the names of the singers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#question",
+  "en": "Show different citizenship of singers and the number of singers of each citizenship.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard1",
+  "en": "singers and their origins analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard2",
+  "en": "let's group singers based on what their nationality is",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard3",
+  "en": "ok, I just need the count per citizenship",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#question",
+  "en": "Show distinct names of singers that have songs with sales more than 300000.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard1",
+  "en": "popular singers analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard2",
+  "en": "only show unique names of the singers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard3",
+  "en": "let's define popular as having songs with sales above a threshold",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard4",
+  "en": "let's make the sales song threshold greater than 300k",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-123-medium#question",
+  "en": "What are the countries having at least one car maker? List name and id.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard1",
+  "en": "list of manufacturing countries",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard2",
+  "en": "filter the countries to include only those that have at least one car maker",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard3",
+  "en": "for each country, also include its id in the result",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard4",
+  "en": "return the name of each country in the result",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-129-extra#question",
+  "en": "Which countries in europe have at least 3 car manufacturers?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard1",
+  "en": "countries with manufacturing industries",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard2",
+  "en": "focus only on countries located in Europe",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard3",
+  "en": "identify countries that have a minimum of 3 manufacturers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard4",
+  "en": "specifically look for car manufacturers in those countries",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-14-medium#question",
+  "en": "Show location and name for all stadiums with a capacity between 5000 and 10000.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard1",
+  "en": "list of medium-sized stadiums",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard2",
+  "en": "the stadiums should have a seating capacity of at most 10k",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard3",
+  "en": "but it should also have at least 5k seats",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard4",
+  "en": "include the location of each stadium in the results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard5",
+  "en": "include the name of each stadium in the results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-147-medium#question",
+  "en": "How many car models were produced by the maker with full name American Motor Company?",
+  "keep": [
+   "American Motor Company"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard1",
+  "en": "American Motor Company cars",
+  "keep": [
+   "American Motor Company"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard2",
+  "en": "ensure the maker is identified by their full name, American Motor Company",
+  "keep": [
+   "American Motor Company"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard3",
+  "en": "the query is specifically about the maker of the cars, not any other entity",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard4",
+  "en": "focus on determining the exact number of car models related to the company",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-149-medium#question",
+  "en": "Which makers designed more than 3 car models? List full name and the id.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard1",
+  "en": "car makers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard2",
+  "en": "the query is about car makers that designed cars, not just manufacturers or sellers.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard3",
+  "en": "filter for only those makers that have designed more than 3 car models.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard4",
+  "en": "retrieve the full name of the car maker.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard5",
+  "en": "also include the unique id for each car maker in the result.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-2-medium#question",
+  "en": "Show name, country, age for all singers ordered by age from the oldest to the youngest.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard1",
+  "en": "datasheet of singers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard2",
+  "en": "ensure the list is ordered by their age",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard3",
+  "en": "start ordering the singers with the oldest first",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard4",
+  "en": "include the singers' countries in the details",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard5",
+  "en": "include the names of the singers as part of the details",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard6",
+  "en": "include the ages of the singers in the list",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-215-medium#question",
+  "en": "How many 'United Airlines' flights go to Airport 'ASY'?",
+  "keep": [
+   "'ASY'",
+   "'United Airlines'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard1",
+  "en": "flight pattern analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard2",
+  "en": "specifically consider flights traveling to a destination",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard3",
+  "en": "I just need the total count of these flights",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard4",
+  "en": "focus on flights specifically arriving at Airport 'ASY'",
+  "keep": [
+   "'ASY'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard5",
+  "en": "ok, let's focus on flights from United Airlines",
+  "keep": [
+   "United Airlines"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-217-medium#question",
+  "en": "How many 'United Airlines' flights depart from Airport 'AHD'?",
+  "keep": [
+   "'AHD'",
+   "'United Airlines'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard1",
+  "en": "United Airlines flights analysis",
+  "keep": [
+   "United Airlines"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard2",
+  "en": "ensure the flights in question are departing flights",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard3",
+  "en": "just return the total number of such flights",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard4",
+  "en": "focus on flights that depart from Airport 'AHD' specifically",
+  "keep": [
+   "'AHD'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-235-medium#question",
+  "en": "What are airlines that have flights arriving at airport 'AHD'?",
+  "keep": [
+   "'AHD'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard1",
+  "en": "help me find the right airlines",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard2",
+  "en": "the flights should be arriving rather than departing or connecting",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard3",
+  "en": "focus on airlines that operate flights",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard4",
+  "en": "ensure the flights are arriving specifically at airport 'AHD'",
+  "keep": [
+   "'AHD'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-251-medium#question",
+  "en": "What are flight numbers of flights departing from City \"Aberdeen \"?",
+  "keep": [
+   "\"Aberdeen \""
+  ]
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard1",
+  "en": "search for specific flights",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard2",
+  "en": "narrow the search to flights departing from a specific location",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard3",
+  "en": "ensure the departure city is Aberdeen",
+  "keep": [
+   "Aberdeen"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard4",
+  "en": "retrieve only the flight numbers for the results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-253-medium#question",
+  "en": "What are flight numbers of flights arriving at City \"Aberdeen\"?",
+  "keep": [
+   "\"Aberdeen\""
+  ]
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard1",
+  "en": "flights lookup",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard2",
+  "en": "the destination city should specifically be Aberdeen",
+  "keep": [
+   "Aberdeen"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard3",
+  "en": "filter the flights to include only those that are arriving at that destination",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard4",
+  "en": "return the flight numbers for the filtered flights",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-257-hard#question",
+  "en": "Find the name of airports which do not have any flight in and out.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard1",
+  "en": "list of stranded airports",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard2",
+  "en": "let's say a stranded airports should not have any outgoing flights eithe",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard3",
+  "en": "and it should also not have any incoming flights",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard4",
+  "en": "provide the names of such airports",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-265-medium#question",
+  "en": "Which cities do more than one employee under age 30 come from?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard1",
+  "en": "cities with young employees",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard2",
+  "en": "focus on cities where there are multiple employees meeting the criteria",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard3",
+  "en": "determine which cities the employees originate from",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard4",
+  "en": "the employees in question should be under the age of 30",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-275-hard#question",
+  "en": "Find the names of stores whose number products is more than the average number of products.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard1",
+  "en": "stores with many products",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard2",
+  "en": "consider stores that have a higher count than a specific threshold",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard3",
+  "en": "retrieve the names of the qualifying stores",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard4",
+  "en": "focus on the number of products each store has",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard5",
+  "en": "let's say many products is more than the average number of products across all stores",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-279-hard#question",
+  "en": "Find the name of the employee who got the highest one time bonus.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard1",
+  "en": "hard-working employee information",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard2",
+  "en": "return the name of the selected employee who fits the criteria",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard3",
+  "en": "pay attention to the one-time bonus category for the employee in question",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard4",
+  "en": "focus on the employee who received the highest amount in that category",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-281-hard#question",
+  "en": "Find the names of employees who never won any award in the evaluation.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard1",
+  "en": "analysis of our employees",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard2",
+  "en": "specifically let's bring in award information from their evaluation",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard3",
+  "en": "let's filter to only employees who have never won any awards",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard4",
+  "en": "I just need the names of these employees",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-285-hard#question",
+  "en": "Find the name of the shops that do not hire any employee.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard1",
+  "en": "shops",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard2",
+  "en": "return the names of these shops",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard3",
+  "en": "ensure that no employees are hired by these shops",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard4",
+  "en": "find shops that do not hire staff or workers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-307-medium#question",
+  "en": "How many documents are using the template with type code 'PPT'?",
+  "keep": [
+   "'PPT'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard1",
+  "en": "analysis of template usage",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard2",
+  "en": "the documents should be those that are specifically using a template",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard3",
+  "en": "the type code for the template should be 'PPT'",
+  "keep": [
+   "'PPT'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard4",
+  "en": "I just need the total of documents that use these templates",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-315-hard#question",
+  "en": "Show ids for all templates not used by any document.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard1",
+  "en": "find useless templates",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard2",
+  "en": "let's say a template is useful based on how often it's used in docs",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard3",
+  "en": "so a useless template is used in no document",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard4",
+  "en": "return all the IDs of the useless templates",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-323-medium#question",
+  "en": "What are the ids of templates with template type code PP or PPT?",
+  "keep": [
+   "PPT"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard1",
+  "en": "retrieving valuable templates",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard2",
+  "en": "include templates with the type code PPT",
+  "keep": [
+   "PPT"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard3",
+  "en": "also focus on templates that have the type code PP",
+  "keep": [
+   "PP"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard4",
+  "en": "I just need the matching template IDs, nothing else",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-389-medium#question",
+  "en": "Show the name of teachers aged either 32 or 33?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard1",
+  "en": "list of pretty young teachers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard2",
+  "en": "make sure to include only the names of the teachers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard3",
+  "en": "consider teachers who are aged 33 as well",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard4",
+  "en": "focus on teachers who are aged 32",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-393-medium#question",
+  "en": "Show different hometown of teachers and the number of teachers from each hometown.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard1",
+  "en": "teacher cultural analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard2",
+  "en": "let's list out the hometown of each teacher",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard3",
+  "en": "ok now let's group teachers by hometown",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard4",
+  "en": "for each hometown, let's jsut return the number of teachers that come from there",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-4-medium#question",
+  "en": "What is the average, minimum, and maximum age of all singers from France?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard1",
+  "en": "popular singers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard2",
+  "en": "focus on singers who are from France",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard3",
+  "en": "provide the average age of these singers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard4",
+  "en": "also include the minimum age of the singers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard5",
+  "en": "don't forget to include the maximum age of the singers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-401-hard#question",
+  "en": "Show names of teachers and the courses they are arranged to teach in ascending alphabetical order of the teacher's name.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard1",
+  "en": "course schedule datasheet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard2",
+  "en": "ensure the list specifies the courses each teacher is responsible for teaching",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard3",
+  "en": "you should include just the teacher name and the course",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard4",
+  "en": "sort the list alphabetically on the teachers' names ",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-409-hard#question",
+  "en": "List the names of teachers who have not been arranged to teach courses.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard1",
+  "en": "inactive teachers analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard2",
+  "en": "let's say a teacher is inactive if they've not been assigned or scheduled to teach",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard3",
+  "en": "provide the names of these teachers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-412-medium#question",
+  "en": "Find the names of the visitors whose membership level is higher than 4, and order the results by the level from high to low.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard1",
+  "en": "list of vip visitors",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard2",
+  "en": "retrieve only the names of the filtered visitors",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard3",
+  "en": "ensure the results are sorted in a specific way",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard4",
+  "en": "filter the visitors whose membership level is greater than 4",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard5",
+  "en": "make sure to sort from high to low",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard6",
+  "en": "sort the results by their membership level value",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-419-medium#question",
+  "en": "find the id, name and age for visitors who visited some museums more than once.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard1",
+  "en": "frequent museum visitors",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard2",
+  "en": "consider people who have visited these museums",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard3",
+  "en": "look for visitors who have visited museums multiple times",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard4",
+  "en": "retrieve the unique ID of these visitors",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard5",
+  "en": "focus on visitors to museums specifically",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard6",
+  "en": "retrieve the names of these visitors",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard7",
+  "en": "return the ages of the visitors along with other details",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-422-hard#question",
+  "en": "What is the name of the museum that had no visitor yet?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard1",
+  "en": "unpopular museum analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard2",
+  "en": "focus on museums that have not had any visitors at all",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard3",
+  "en": "return the name of the museum that meets the criteria",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-423-hard#question",
+  "en": "Find the name and age of the visitor who bought the most tickets at once.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard1",
+  "en": "details about rich visitor",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard2",
+  "en": "focus on the visitor who purchased the maximum number of tickets",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard3",
+  "en": "retrieve the visitor's name as part of the details",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard4",
+  "en": "ensure the ticket purchase was all in a single transaction",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard5",
+  "en": "retrieve the visitor's age along with the name",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-425-medium#question",
+  "en": "What is the total ticket expense of the visitors whose membership level is 1?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard1",
+  "en": "analysis of revenue",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard2",
+  "en": "narrow down to the membership level criterion for the visitors",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard3",
+  "en": "focus only on visitors, not other categories like staff or members",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard4",
+  "en": "filter the visitors to only those whose membership level equals 1",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard5",
+  "en": "now calculate the total ticket expense for all the matching visitors",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-43-hard#question",
+  "en": "Find the number of concerts happened in the stadium with the highest capacity .",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard1",
+  "en": "big stadium analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard2",
+  "en": "the query should return the number of concerts that occurred in the stadium",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard3",
+  "en": "focus on events that actually took place in the stadium",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard4",
+  "en": "the stadium should be the one with the highest seating capacity",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-433-medium#question",
+  "en": "List the first name and birth date of all players from the country with code USA.",
+  "keep": [
+   "USA"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard1",
+  "en": "datasheet on specific players",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard2",
+  "en": "let's focus on players from a specific country",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard3",
+  "en": "let's say the country identified by the code USA",
+  "keep": [
+   "USA"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard4",
+  "en": "return the first name of each player",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard5",
+  "en": "also include the birth date of each player in the results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-455-medium#question",
+  "en": "List the first and last name of all players in the order of birth date.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard1",
+  "en": "list of players",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard2",
+  "en": "include each player's last name in the results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard3",
+  "en": "include each player's first name in the results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard4",
+  "en": "the players should be listed by their birth date, starting from the earliest",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-457-medium#question",
+  "en": "List the first and last name of all players who are left / L hand in the order of birth date.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard1",
+  "en": "list of all players",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard2",
+  "en": "for each player, also include their last name in the result",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard3",
+  "en": "filter the players to only include those who are left-handed or L hand",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard4",
+  "en": "for each player, include their first name in the result",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard5",
+  "en": "arrange the players in the order of their birth dates",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-467-medium#question",
+  "en": "find the names of loser and winner who played in the match with greatest number of minutes.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard1",
+  "en": "match with longest duration",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard2",
+  "en": "one of the names should be the player who won the match",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard3",
+  "en": "focus on the players who participated in this match",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard4",
+  "en": "find the names of individuals involved in the match",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard5",
+  "en": "one of the names should be the player who lost the match",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-475-hard#question",
+  "en": "find the code of the country where has the greatest number of players.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard1",
+  "en": "analysis of player origin",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard2",
+  "en": "focus on countries with data on players",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard3",
+  "en": "consider the country with the highest count of players",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard4",
+  "en": "just return that country's code, nothing else",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-492-medium#question",
+  "en": "List the name and tonnage ordered by in descending alphaetical order for the names.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard1",
+  "en": "order spreadsheet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard2",
+  "en": "provide the tonnage associated with each name",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard3",
+  "en": "ensure the data is organized in a specific order",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard4",
+  "en": "sort the names in descending alphabetical order",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-494-medium#question",
+  "en": "What is maximum and minimum death toll caused each time?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard1",
+  "en": "death toll data",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard2",
+  "en": "ensure the death toll is considered for each specific event or instance",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard3",
+  "en": "also find the minimum death toll recorded for any given instance",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard4",
+  "en": "retrieve the maximum death toll recorded for any given instance",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-497-medium#question",
+  "en": "What are the name and results of the battles when the bulgarian commander is not 'Boril'",
+  "keep": [
+   "'Boril'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard1",
+  "en": "historical battles",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard2",
+  "en": "but the commander should not be 'Boril'",
+  "keep": [
+   "'Boril'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard3",
+  "en": "also include the outcomes or results of these battles",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard4",
+  "en": "provide the names of these battles",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard5",
+  "en": "focus on battles involving Bulgarian commanders",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-498-medium#question",
+  "en": "What are the different ids and names of the battles that lost any 'Brig' type shipes?",
+  "keep": [
+   "'Brig'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard1",
+  "en": "battles with specific losses",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard2",
+  "en": "the losses should specifically include 'Brig' type ships",
+  "keep": [
+   "'Brig'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard3",
+  "en": "return the unique identifiers for these battles",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard4",
+  "en": "also include the names of the battles in the results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-499-hard#question",
+  "en": "What are the ids and names of the battles that led to more than 10 people killed in total.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard1",
+  "en": "historical battles",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard2",
+  "en": "focus on battles that resulted in more than 10 people being killed",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard3",
+  "en": "the total number of deaths should exceed 10 across all participants",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard4",
+  "en": "also include the names of the battles with their IDs",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard5",
+  "en": "provide the unique identifiers for the battles",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-53-hard#question",
+  "en": "Find the number of dog pets that are raised by female students (with sex F).",
+  "keep": [
+   "sex F"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard1",
+  "en": "dog pets owned by students",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard2",
+  "en": "return a count or the number of such dog pets",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard3",
+  "en": "focus on dog pets raised or cared for by someone, in this case students",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard4",
+  "en": "ensure the students raising the dogs are female only",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard5",
+  "en": "consider only students explicitly marked as female (sex = F)",
+  "keep": [
+   "sex = F"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-531-medium#question",
+  "en": "What is the description of the department whose name has the substring the computer?",
+  "keep": [
+   "computer"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard1",
+  "en": "information about departments",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard2",
+  "en": "focus on departments based on their names",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard3",
+  "en": "the department name should contain the substring 'the computer'",
+  "keep": [
+   "'the computer'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard4",
+  "en": "retrieve the description of the matching department",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-551-medium#question",
+  "en": "Show the date and id of the transcript with at least 2 course results.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard1",
+  "en": "transcripts info gathering",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard2",
+  "en": "look for transcripts that have at least 2 course results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard3",
+  "en": "include the date associated with each transcript",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard4",
+  "en": "also include the id of each transcript",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-555-medium#question",
+  "en": "Who is the first student to register? List the first name, middle name and last name.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard1",
+  "en": "first student to register",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard2",
+  "en": "include the middle name of the first registered student as well",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard3",
+  "en": "provide the first name of the first registered student",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard4",
+  "en": "also provide the last name of the first registered student",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-57-extra#question",
+  "en": "Find the first name of students who have cat or dog pet.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard1",
+  "en": "students",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard2",
+  "en": "focus on students who have a cat as a pet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard3",
+  "en": "also include students who have a dog as a pet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard4",
+  "en": "only return the first name of the students",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-571-hard#question",
+  "en": "How many times at most can a course enrollment result show in different transcripts? Also show the course enrollment id.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard1",
+  "en": "course enrollment result",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard2",
+  "en": "focus on different transcripts where the enrollment result is recorded",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard3",
+  "en": "include the course enrollment IDs in the result",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard4",
+  "en": "determine the maximum number of times a course enrollment result appears",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-593-medium#question",
+  "en": "List the title of all cartoon directed by \"Ben Jones\" or \"Brandon Vietti\".",
+  "keep": [
+   "\"Ben Jones\"",
+   "\"Brandon Vietti\""
+  ]
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard1",
+  "en": "list of cartoons",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard2",
+  "en": "focus only on cartoons that were specifically directed by someone",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard3",
+  "en": "specifically look for cartoons directed by Ben Jones",
+  "keep": [
+   "Ben Jones"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard4",
+  "en": "alternatively, look for cartoons directed by Brandon Vietti as well",
+  "keep": [
+   "Brandon Vietti"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard5",
+  "en": "make sure to include only the titles of these cartoons in the response",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-595-hard#question",
+  "en": "Which country has the most of TV Channels? List the country and number of TV Channels it has.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard1",
+  "en": "tv channel analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard2",
+  "en": "focus on identifying which country has the greatest number of TV channels",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard3",
+  "en": "ensure that the name of the country is explicitly listed in the response",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard4",
+  "en": "and for that country also return the number of channels",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-605-hard#question",
+  "en": "List the language used least number of TV Channel. List language and number of TV Channel.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard1",
+  "en": "least popular languages",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard2",
+  "en": "measure popularity based on number of TV channels that use the language",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard3",
+  "en": "I just need the least popular one",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard4",
+  "en": "make sure to include the name of the language in the response",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard5",
+  "en": "let's also include the actual count of TV channels for the language",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-611-medium#question",
+  "en": "List the title of all  Cartoons showed on TV Channel with series name \"Sky Radio\".",
+  "keep": [
+   "\"Sky Radio\""
+  ]
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard1",
+  "en": "popular cartoons",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard2",
+  "en": "ensure the series name is specifically 'Sky Radio'",
+  "keep": [
+   "'Sky Radio'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard3",
+  "en": "filter for cartoons that were aired on a TV channel",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard4",
+  "en": "return only the title of the cartoons",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard5",
+  "en": "focus on cartoons that have a specific series name",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-617-medium#question",
+  "en": "What is minimum and maximum share of TV series?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard1",
+  "en": "tv series popularity analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard2",
+  "en": "identify the minimum share of all TV series",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard3",
+  "en": "and also identify the maximum share of all TV series",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-63-hard#question",
+  "en": "Find the id of students who do not have a cat pet.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard1",
+  "en": "list of students analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard2",
+  "en": "focus only on students who do not have a specific type of pet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard3",
+  "en": "ok let's focus on cats, and students who don't own any",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard4",
+  "en": "I don't want student names, for privacy purpose just give me student ids",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-633-medium#question",
+  "en": "which countries' tv channels are playing some cartoon written by Todd Casey?",
+  "keep": [
+   "Todd Casey"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard1",
+  "en": "tv channels airing cartoons",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard2",
+  "en": "determine which countries these tv channels belong to",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard3",
+  "en": "ensure the tv channels are actively playing the relevant cartoons",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard4",
+  "en": "make sure the cartoons being aired are specifically written by Todd Casey",
+  "keep": [
+   "Todd Casey"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-661-medium#question",
+  "en": "What are the names of poker players whose earnings is higher than 300000?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard1",
+  "en": "famous poker players",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard2",
+  "en": "only consider poker players whose earnings are above 300,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard3",
+  "en": "return the names of these poker players",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard4",
+  "en": "focus on the earnings of the poker players",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-671-medium#question",
+  "en": "What are the names of poker players in descending order of earnings?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard1",
+  "en": "famous poker players",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard2",
+  "en": "rank the earnings in descending order from highest to lowest",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard3",
+  "en": "focus on the earnings of these poker players",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard4",
+  "en": "return the names of the poker players",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-673-medium#question",
+  "en": "What are different nationalities of people and the corresponding number of people from each nation?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard1",
+  "en": "list of nationalities",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard2",
+  "en": "besides, I'd like some statistics with each nationality",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard3",
+  "en": "just have with each nationality how many people are from there",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-679-medium#question",
+  "en": "List the names and birth dates of people in ascending alphabetical order of name.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard1",
+  "en": "list of people",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard2",
+  "en": "order the list alphabetically by the names of the people",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard3",
+  "en": "include the birth dates of the people in the list",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard4",
+  "en": "include the names of the people in the list",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-683-hard#question",
+  "en": "List the names of people that are not poker players.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard1",
+  "en": "analysis of people",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard2",
+  "en": "exclude poker players specifically from the result",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard3",
+  "en": "return only the names of the people meeting the criteria",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-688-medium#question",
+  "en": "List the contestant numbers and names, ordered by contestant name descending.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard1",
+  "en": "datasheet of contestants",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard2",
+  "en": "return the corresponding contestant numbers alongside their names",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard3",
+  "en": "the results should be sorted by the contestant names",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard4",
+  "en": "the sorting should be in reverse alphabetical based on their name",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-689-medium#question",
+  "en": "List the vote ids, phone numbers and states of all votes.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard1",
+  "en": "list all votes",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard2",
+  "en": "include the states where the votes were cast",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard3",
+  "en": "include the phone numbers associated with each vote",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard4",
+  "en": "provide the vote ids for each vote in the list",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-694-medium#question",
+  "en": "What are the contestant numbers and names of the contestants who had at least two votes?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard1",
+  "en": "contestants info",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard2",
+  "en": "focus on contestants who received at least two votes",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard3",
+  "en": "I need to know their contestant number",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard4",
+  "en": "retrieve the names of these contestants as well",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-695-extra#question",
+  "en": "Of all the contestants who got voted, what is the contestant number and name of the contestant who got least votes?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard1",
+  "en": "contestants voted",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard2",
+  "en": "retrieve the number assigned to the contestant with the least votes",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard3",
+  "en": "focus on the contestant among these who received the least votes",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard4",
+  "en": "retrieve the name of the contestant with the least votes",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-699-medium#question",
+  "en": "What are the create dates, states, and phone numbers of the votes that were for the contestant named 'Tabatha Gehling'?",
+  "keep": [
+   "'Tabatha Gehling'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard1",
+  "en": "votes for a contestant",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard2",
+  "en": "include the states associated with the filtered votes",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard3",
+  "en": "also include the phone numbers linked to the filtered votes",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard4",
+  "en": "filter the votes to only those for the contestant named 'Tabatha Gehling'",
+  "keep": [
+   "'Tabatha Gehling'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard5",
+  "en": "retrieve the creation dates of the filtered votes",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-701-medium#question",
+  "en": "Return the names of the contestants whose names contain the substring 'Al' .",
+  "keep": [
+   "'Al'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard1",
+  "en": "list of contestants",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard2",
+  "en": "focus specifically on the names of the contestants",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard3",
+  "en": "the pattern in the name should include the substring 'Al'",
+  "keep": [
+   "'Al'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard4",
+  "en": "filter contestants to include only those whose names match a certain pattern",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-71-medium#question",
+  "en": "Find the average and maximum age for each type of pet.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard1",
+  "en": "pet type analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard2",
+  "en": "calculate the average age for each type of pet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard3",
+  "en": "focus on finding statistics grouped by each type of pet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard4",
+  "en": "also determine the maximum age for each type of pet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-720-hard#question",
+  "en": "What is the name of country that has the shortest life expectancy in Asia?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard1",
+  "en": "dangerous country analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard2",
+  "en": "let's measure danger by the life expectancy of that country",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard3",
+  "en": "limit the search to countries in Asia",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard4",
+  "en": "just return the country that's most dangerous",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard5",
+  "en": "I just need its name, nothing else",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-726-medium#question",
+  "en": "What is the total surface area of the continents Asia and Europe?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard1",
+  "en": "continent calculations",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard2",
+  "en": "focus on calculating the total surface area of the specified continents",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard3",
+  "en": "include the continent Asia in the calculation for surface area",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard4",
+  "en": "also include the continent Europe in the calculation for surface area",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-748-extra#question",
+  "en": "What are the names of nations where both English and French are official languages?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard1",
+  "en": "multi-lingual country datasheet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard2",
+  "en": "focus on nations where English is one of the official languages",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard3",
+  "en": "ensure that French is also an official language in the same nations",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard4",
+  "en": "retrieve the names of the nations that match these criteria",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-75-medium#question",
+  "en": "Find the first name and age of students who have a pet.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard1",
+  "en": "analysis of students",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard2",
+  "en": "only consider students who own a pet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard3",
+  "en": "include the first names of the students in the results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard4",
+  "en": "also include the ages of the students in the results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-754-extra#question",
+  "en": "What are the countries where either English or Dutch is the official language ?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard1",
+  "en": "analysis of countries",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard2",
+  "en": "consider countries where English is one of the official languages",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard3",
+  "en": "let's also include countries where Dutch is an official language",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard4",
+  "en": "just return the name of countries, nothing else",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-77-medium#question",
+  "en": "Find the id of the pet owned by student whose last name is ‘Smith’.",
+  "keep": [
+   "Smith"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard1",
+  "en": "locating pet information",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard2",
+  "en": "I have the last name of the owner of the pet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard3",
+  "en": "the owner's last name is Smith",
+  "keep": [
+   "Smith"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard4",
+  "en": "return just the id of their pet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-770-medium#question",
+  "en": "What is the total number of unique official languages spoken in the countries that are founded before 1930?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard1",
+  "en": "list of countries",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard2",
+  "en": "identify the unique official languages for these countries",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard3",
+  "en": "calculate the total number of these unique official languages",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard4",
+  "en": "filter the countries to include only those founded before 1930",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard5",
+  "en": "focus on the languages that are actively spoken as official within these countries",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-776-extra#question",
+  "en": "Which Asian countries have a population that is larger than any country in Africa?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard1",
+  "en": "List of massive countries",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard2",
+  "en": "let's say a massive country is based on population",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard3",
+  "en": "specifically, let's imagine it's above the pop of any African country",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard4",
+  "en": "let's also make sure to filter only to the Asian continent",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard5",
+  "en": "return the list of matching countries",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-782-hard#question",
+  "en": "What are the codes of the countries that do not speak English and whose government forms are not Republic?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard1",
+  "en": "country politics analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard2",
+  "en": "consider the government forms of the countries as a factor",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard3",
+  "en": "filter the countries to include only those where English is not spoken",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard4",
+  "en": "return the codes for the countries, not the names",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard5",
+  "en": "filter to include only countries whose government forms are not Republic",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-787-hard#question",
+  "en": "Return the different names of cities that are in Asia and for which Chinese is the official language.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard1",
+  "en": "analysis of Asian cities",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard2",
+  "en": "list all the different names the cities might be known by",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard3",
+  "en": "restrict the cities to those located in Asia",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard4",
+  "en": "focus on cities for which Chinese is an official language",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-788-medium#question",
+  "en": "What are the name, independence year, and surface area of the country with the smallest population?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard1",
+  "en": "small country retrieval",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard2",
+  "en": "focus on the country with the smallest population",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard3",
+  "en": "find out the year of independence for the country",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard4",
+  "en": "also provide the surface area of the country",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard5",
+  "en": "retrieve the name of the country",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-79-medium#question",
+  "en": "Find the number of pets for each student who has any pet and student id.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard1",
+  "en": "number of pets",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard2",
+  "en": "the number of pets should be grouped for each student",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard3",
+  "en": "ensure the student ID is also included for each student in the result",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard4",
+  "en": "only include students who have at least one pet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-794-extra#question",
+  "en": "Find the number of cities in each district whose population is greater than the average population of cities?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard1",
+  "en": "large cities analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard2",
+  "en": "let's define a large city based on its population",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard3",
+  "en": "specifically, let's say a city is large if its pop is above the total avg city population",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard4",
+  "en": "break the data down by each district separately",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard5",
+  "en": "and for each district, all I need is the number of large cities",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-798-medium#question",
+  "en": "Find the average life expectancy and total population for each continent where the average life expectancy is shorter than 72?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard1",
+  "en": "average life expectancy by continent",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard2",
+  "en": "ensure the data is grouped by continent",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard3",
+  "en": "filter to only include continents where the average life expectancy is shorter than 72 years",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard4",
+  "en": "include the total population alongside average life expectancy",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-80-medium#question",
+  "en": "For students who have pets , how many pets does each student have ? list their ids instead of names .",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard1",
+  "en": "student with pets analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard2",
+  "en": "filter out only to students who have pets",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard3",
+  "en": "determine the number of pets for each student who has them",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard4",
+  "en": "for security purposes, let's only list student id, not their name",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-800-medium#question",
+  "en": "What are the names and areas of countries with the top 5 largest area?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard1",
+  "en": "large country analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard2",
+  "en": "include the area of each of these countries in the response",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard3",
+  "en": "include the names of these countries as part of the response",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard4",
+  "en": "focus on the countries with the top 5 largest areas",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-802-medium#question",
+  "en": "What are names of countries with the top 3 largest population?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard1",
+  "en": "large country datasheet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard2",
+  "en": "let's measure how large a country is based on its population",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard3",
+  "en": "let's focus on the top-3 largest",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard4",
+  "en": "return only the names of the countries",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-808-medium#question",
+  "en": "What are the names of the countries that are in the continent of Europe and have a population of 80000?",
+  "keep": [
+   "80000"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard1",
+  "en": "European countries",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard2",
+  "en": "focus on countries specifically located within Europe",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard3",
+  "en": "consider countries that have a population size of exactly 80,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard4",
+  "en": "retrieve the names of the countries that meet the criteria",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-83-hard#question",
+  "en": "Find the last name of the student who has a cat that is age 3.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard1",
+  "en": "student information",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard2",
+  "en": "focus on students who own a cat",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard3",
+  "en": "narrow it down to cats that are specifically 3 years old",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard4",
+  "en": "retrieve the last name of the relevant student",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-832-medium#question",
+  "en": "What are the maximum and minimum share of performances whose type is not \"Live final\".",
+  "keep": [
+   "\"Live final\""
+  ]
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard1",
+  "en": "performance share data",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard2",
+  "en": "filter the performances by excluding a certain type",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard3",
+  "en": "the type of performance to exclude is 'Live final'",
+  "keep": [
+   "'Live final'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard4",
+  "en": "identify the minimum share of the filtered performances",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard5",
+  "en": "and also identify the maximum share of the filtered performances",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-840-medium#question",
+  "en": "Show the names of conductors and the orchestras they have conducted.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard1",
+  "en": "conductors spreadsheet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard2",
+  "en": "find the orchestras associated with the conductors",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard3",
+  "en": "ensure these are orchestras they have actually conducted",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard4",
+  "en": "include the names of both the conductors and the orchestras",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-842-medium#question",
+  "en": "Show the names of conductors that have conducted more than one orchestras.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard1",
+  "en": "famous conductors",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard2",
+  "en": "provide the names of the conductors that meet these criteria",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard3",
+  "en": "ensure the conductors have conducted multiple orchestras, not just one",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard4",
+  "en": "only consider conductors based on their past conducting activities",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-846-medium#question",
+  "en": "Please show the name of the conductor that has conducted orchestras founded after 2008.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard1",
+  "en": "famous conductors",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard2",
+  "en": "look for conductors who have led orchestras",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard3",
+  "en": "focus on orchestras that were founded after 2008",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard4",
+  "en": "return the specific names of the conductors",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-85-extra#question",
+  "en": "Find the average age of students who do not have any pet .",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard1",
+  "en": "students data",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard2",
+  "en": "focus only on students who do not have something",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard3",
+  "en": "specifically, these students should not have any pets",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard4",
+  "en": "calculate the average age of this subset of students",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-858-medium#question",
+  "en": "Find the number of orchestras whose record format is \"CD\" or \"DVD\".",
+  "keep": [
+   "\"CD\"",
+   "\"DVD\""
+  ]
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard1",
+  "en": "orchestra recordings analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard2",
+  "en": "let's analyze orchestras based on their record format",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard3",
+  "en": "consider orchestras that have a record format of CD",
+  "keep": [
+   "CD"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard4",
+  "en": "I guess let's also include orchestras whose record format is DVD",
+  "keep": [
+   "DVD"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard5",
+  "en": "ok what's the total nb of matching orchestras?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-874-medium#question",
+  "en": "How many high schoolers are there in grade 9 or 10?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard1",
+  "en": "high-school analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard2",
+  "en": "you're looking specifically for a count of high schoolers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard3",
+  "en": "focus on high schoolers in grade 9",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard4",
+  "en": "include high schoolers in grade 10 as well",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-890-hard#question",
+  "en": "Show the names of all of the high schooler Kyle's friends.",
+  "keep": [
+   "Kyle"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard1",
+  "en": "social network analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard2",
+  "en": "build a query to retriever all the friends of someone",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard3",
+  "en": "ensure that every friend of Kyle is included in the list",
+  "keep": [
+   "Kyle"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard4",
+  "en": "focus on friends specifically of the high schooler named Kyle",
+  "keep": [
+   "Kyle"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-898-hard#question",
+  "en": "Show the ids of high schoolers who have friends and are also liked by someone else.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard1",
+  "en": "cool high schoolers",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard2",
+  "en": "focus on high schoolers who have friends",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard3",
+  "en": "return the ids of the high schoolers who meet these criteria",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard4",
+  "en": "the high schoolers should also be liked by someone else",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-910-hard#question",
+  "en": "Show the names of students who have a grade higher than 5 and have at least 2 friends.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard1",
+  "en": "list of students",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard2",
+  "en": "filter the students to include only those with a grade higher than 5",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard3",
+  "en": "further filter the students to include only those who have at least 2 friends",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard4",
+  "en": "return only the names of the students that meet the criteria",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-928-extra#question",
+  "en": "Which professional did not operate any treatment on dogs? List the professional's id, role and email.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard1",
+  "en": "professionals",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard2",
+  "en": "retrieve the unique identification of the professional(s) matching the criteria",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard3",
+  "en": "look for professionals who have not performed any operation or procedure",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard4",
+  "en": "focus specifically on treatments and operations conducted on dogs",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard5",
+  "en": "include the professional's email address in the results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard6",
+  "en": "ensure that no treatments or procedures were performed by the professional",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard7",
+  "en": "list the professional's role in their respective organization or field",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-932-medium#question",
+  "en": "Which professionals have done at least two treatments? List the professional's id, role, and first name.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard1",
+  "en": "professionals' analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard2",
+  "en": "filter the professionals to only those who have completed at least two treatments",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard3",
+  "en": "include the professional's role in the returned results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard4",
+  "en": "return the ID of each professional as part of the results",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard5",
+  "en": "also include the professional's first name as part of the response",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-942-medium#question",
+  "en": "Which professionals have done at least two types of treatments? List the professional id and cell phone.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard1",
+  "en": "analysis of expert professionals",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard2",
+  "en": "let's say a professional is an expert if they have performed at least two different types of treatments",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard3",
+  "en": "retrieve the unique identifier (id) for each of the filtered professionals",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard4",
+  "en": "let's also include the cell phone contact information for each of the professionals",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-946-medium#question",
+  "en": "List the date of each treatment, together with the first name of the professional who operated it.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard1",
+  "en": "treatment dates",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard2",
+  "en": "include information about the professional associated with each treatment",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard3",
+  "en": "for the professional, provide only their first name",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard4",
+  "en": "specifically, the professional who carried out the treatment",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-97-extra#question",
+  "en": "Find the model of the car whose weight is below the average weight.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard1",
+  "en": "cars",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard2",
+  "en": "return the specific model of the car that matches the criteria",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard3",
+  "en": "specifically, the threshold is the average weight of all cars",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard4",
+  "en": "focus on cars where the weight is below a certain threshold",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-972-medium#question",
+  "en": "Which owners live in the state whose name contains the substring 'North'? List his first name, last name and email.",
+  "keep": [
+   "'North'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard1",
+  "en": "owners analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard2",
+  "en": "focus on owners who reside in some specific state",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard3",
+  "en": "include the email address of the owners in the result",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard4",
+  "en": "also list the first name of the owners",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard5",
+  "en": "restrict this to states whose names include the word 'North'",
+  "keep": [
+   "'North'"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard6",
+  "en": "add the last name of the owners",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-982-extra#question",
+  "en": "How many professionals did not operate any treatment on dogs?",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard1",
+  "en": "number of professionals",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard2",
+  "en": "narrow the scope to only treatments or operations performed on dogs",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard3",
+  "en": "focus on professionals who did not perform any operations",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard4",
+  "en": "ensure the treatments or operations are explicitly included in this consideration",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-984-medium#question",
+  "en": "List the dog name, age and weight of the dogs who have been abandoned? 1 stands for yes, and 0 stands for no.",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard1",
+  "en": "abandoned dogs datasheet",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard2",
+  "en": "1 indicates the dog has been abandoned; 0 the inverse",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard3",
+  "en": "retrieve the names of the abandoned dogs",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard4",
+  "en": "provide the weight of each abandoned dog",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard5",
+  "en": "focus on dogs that have been abandoned",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard6",
+  "en": "also include the age of each abandoned dog",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-99-extra#question",
+  "en": "Find the name of the makers that produced some cars in the year of 1970?",
+  "keep": [
+   "1970"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard1",
+  "en": "old car makers analysis",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard2",
+  "en": "focus on makers that produced vehicles a long time ago",
+  "keep": []
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard3",
+  "en": "ensure at least some cars were produced in the year 1970",
+  "keep": [
+   "1970"
+  ]
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard4",
+  "en": "return the name of each matching car maker",
+  "keep": []
+ },
+ {
+  "id": "instruction#system_prompt",
+  "en": "You are helping a user write SQL queries to a database. If something is not clear, you can ask the user to clarify what they need. The schema for the database being accessed is the following:\n        \n[[SCHEMA]]",
+  "keep": [
+   "[[SCHEMA]]"
+  ]
+ },
+ {
+  "id": "instruction#full_prompt",
+  "en": "You must generate the valid SQL query that answers the given user query in natural language.\n\nThe schema of the database you are responding to is as follows:\n[[DATABASE_SCHEMA]]\n\nThe user query is:\n[[USER_QUERY]]\n\nRules:\n- [Single Answer] Produce a single valid SQL query based on the database schema and the user query.\n- [Only SQL] Do not include any other text or comments.\n- [Validity] The SQL query must be valid and executable.\n- [Single Line] Produce your entire response in a single line.",
+  "keep": [
+   "[[DATABASE_SCHEMA]]",
+   "[[USER_QUERY]]"
+  ]
+ },
+ {
+  "id": "instruction#concat_header",
+  "en": "Consider all the following:",
+  "keep": []
+ }
+]

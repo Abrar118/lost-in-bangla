@@ -1,0 +1,2294 @@
+[
+ {
+  "id": "sharded-spider-val-1008-medium#question",
+  "bl": "Jesob gayoker jonmosal 1948 othoba 1949, tader nam dekhao."
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard1",
+  "bl": "Gayokder boyos niye analysis"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard2",
+  "bl": "Gayokder jonmosal diye filter korte hobe"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard3",
+  "bl": "Gayoker jonmosal hote hobe 1948"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard4",
+  "bl": "Othoba gayoker jonmosal 1949-o hote pare"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard5",
+  "bl": "Shudhu gayokder nam return koro"
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#question",
+  "bl": "Gayokder alada alada nagorikotto ar protiti nagorikotter gayoker shongkha dekhao."
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard1",
+  "bl": "Gayok ar tader utsho niye analysis"
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard2",
+  "bl": "Cholo gayokder jatiyota onujayi group kori"
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard3",
+  "bl": "Thik achhe, amar shudhu proti nagorikotter count ta lagbe"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#question",
+  "bl": "Jesob gayoker ganer sales 300000-er beshi, tader alada alada nam dekhao."
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard1",
+  "bl": "Jonopriyo gayokder analysis"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard2",
+  "bl": "Shudhu gayokder unique nam gulo dekhao"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard3",
+  "bl": "Cholo dhori, ekta threshold er cheye beshi sales er gan thaklei jonopriyo"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard4",
+  "bl": "Cholo ganer sales er threshold dhori 300k-er beshi"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#question",
+  "bl": "Kon kon deshe komopokkhe ekta car maker achhe? Nam ar id dao."
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard1",
+  "bl": "Manufacturing deshgulor list"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard2",
+  "bl": "Shudhu seisob desh rakho jegulote komopokkhe ekta car maker achhe"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard3",
+  "bl": "Protita desher jonno tar id-o result e dao"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard4",
+  "bl": "Result e protita desher nam return koro"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#question",
+  "bl": "Europe er kon kon deshe komopokkhe 3ta garir prostutkarok achhe?"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard1",
+  "bl": "Manufacturing shilpo achhe emon desh"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard2",
+  "bl": "Shudhu Europe e thaka deshgulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard3",
+  "bl": "Jesob deshe komopokkhe 3ta prostutkarok achhe segulo ber koro"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard4",
+  "bl": "Oi deshgulote bishesh kore garir prostutkarok khujo"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#question",
+  "bl": "Jesob stadium er capacity 5000 theke 10000-er moddhe, tader sobar location ar nam dekhao."
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard1",
+  "bl": "Majhari size er stadium er list"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard2",
+  "bl": "Stadium e boshar capacity shorboccho 10k hote hobe"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard3",
+  "bl": "Kintu komopokkhe 5k seat-o thakte hobe"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard4",
+  "bl": "Result e protita stadium er location rakho"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard5",
+  "bl": "Result e protita stadium er nam rakho"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#question",
+  "bl": "Puro nam American Motor Company emon maker er banano car model koyta?"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard1",
+  "bl": "American Motor Company-r gari"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard2",
+  "bl": "Nishchit koro maker ke tar puro nam American Motor Company diye chena hochhe"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard3",
+  "bl": "Query ta bisheshbhabe garir maker niye, onno kono entity niye na"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard4",
+  "bl": "Company tar sathe somporkito car model er sothik shongkha ber korar dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-149-medium#question",
+  "bl": "Kon kon maker 3tar beshi car model design korechhe? Puro nam ar id dao."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard1",
+  "bl": "Car maker"
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard2",
+  "bl": "Query ta seisob car maker niye jara gari design korechhe, shudhu prostutkarok ba bikreta na."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard3",
+  "bl": "Shudhu seisob maker filter koro jara 3tar beshi car model design korechhe."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard4",
+  "bl": "Car maker er puro nam ta niye asho."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard5",
+  "bl": "Result e protita car maker er unique id-o dao."
+ },
+ {
+  "id": "sharded-spider-val-2-medium#question",
+  "bl": "Sob gayoker nam, desh, boyos dekhao, boyos onujayi sobcheye boro theke sobcheye chhoto krome shajiye."
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard1",
+  "bl": "Gayokder datasheet"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard2",
+  "bl": "Nishchit koro list ta tader boyos onujayi shajano"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard3",
+  "bl": "Sobcheye boyoshko gayok ke age rekhe shajano shuru koro"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard4",
+  "bl": "Details e gayokder desh-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard5",
+  "bl": "Details er ongsho hisebe gayokder nam rakho"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard6",
+  "bl": "List e gayokder boyos-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#question",
+  "bl": "'United Airlines'-er koyta flight Airport 'ASY'-te jay?"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard1",
+  "bl": "Flight pattern analysis"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard2",
+  "bl": "Bisheshbhabe gontobber dike jachhe emon flight gulo dhoro"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard3",
+  "bl": "Amar shudhu ei flight gulor mot count lagbe"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard4",
+  "bl": "Bisheshbhabe Airport 'ASY'-te pouchhano flight gulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard5",
+  "bl": "Thik achhe, cholo United Airlines-er flight gulor dike focus kori"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#question",
+  "bl": "'United Airlines'-er koyta flight Airport 'AHD' theke chhare?"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard1",
+  "bl": "United Airlines flight analysis"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard2",
+  "bl": "Nishchit koro je flight gulo chhere jachhe segulo-i dhora hochhe"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard3",
+  "bl": "Shudhu emon flight er mot shongkha return koro"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard4",
+  "bl": "Bisheshbhabe Airport 'AHD' theke chhara flight gulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#question",
+  "bl": "Kon kon airline er flight airport 'AHD'-te pouchhay?"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard1",
+  "bl": "Sothik airline gulo khuje pete amake help koro"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard2",
+  "bl": "Flight gulo pouchhanor hote hobe, chhere jaowa ba connecting na"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard3",
+  "bl": "Jesob airline flight operate kore segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard4",
+  "bl": "Nishchit koro flight gulo bisheshbhabe airport 'AHD'-te pouchhachhe"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#question",
+  "bl": "Shohor \"Aberdeen \" theke chhara flight gulor flight number ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard1",
+  "bl": "Nirdishto flight khojo"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard2",
+  "bl": "Search ta emon flight e shimito koro jegulo ekta nirdishto jayga theke chhare"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard3",
+  "bl": "Nishchit koro chharar shohor Aberdeen"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard4",
+  "bl": "Result e shudhu flight number gulo return koro"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#question",
+  "bl": "Shohor \"Aberdeen\"-e pouchhano flight gulor flight number ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard1",
+  "bl": "Flight lookup"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard2",
+  "bl": "Gontobbo shohor bisheshbhabe Aberdeen hote hobe"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard3",
+  "bl": "Flight gulo filter kore shudhu segulo rakho jegulo oi gontobbe pouchhachhe"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard4",
+  "bl": "Filter kora flight gulor flight number return koro"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#question",
+  "bl": "Jesob airport e kono flight asha-jaowa kore na, segulor nam ber koro."
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard1",
+  "bl": "Stranded airport er list"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard2",
+  "bl": "Dhori, ekta stranded airport e kono outgoing flight-o thaka cholbe na"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard3",
+  "bl": "Ar sekhane kono incoming flight-o thaka cholbe na"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard4",
+  "bl": "Emon airport gulor nam dao"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#question",
+  "bl": "Boyos 30-er niche emon ekadhik kormochari kon kon shohor theke esechhe?"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard1",
+  "bl": "Kom boyoshi kormochari achhe emon shohor"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard2",
+  "bl": "Jesob shohore shorte mele emon ekadhik kormochari achhe, segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard3",
+  "bl": "Kormochari-ra kon kon shohor theke esechhe seta ber koro"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard4",
+  "bl": "Songslishto kormocharider boyos 30-er niche hote hobe"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#question",
+  "bl": "Jesob store er product er shongkha gor product shongkhar cheye beshi, segulor nam ber koro."
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard1",
+  "bl": "Onek product achhe emon store"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard2",
+  "bl": "Jesob store er count ekta nirdishto threshold er cheye beshi segulo dhoro"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard3",
+  "bl": "Joggo store gulor nam niye asho"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard4",
+  "bl": "Protita store er kotogulo kore product achhe sei shongkhar dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard5",
+  "bl": "Dhora jak, onek product mane sob store miliye gor product shongkhar cheye beshi"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#question",
+  "bl": "Je kormochari sobcheye beshi ekkalin bonus peyechhe tar nam ber koro."
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard1",
+  "bl": "Porishromi kormocharider tottho"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard2",
+  "bl": "Shorte mele emon je kormochari ke bechhe neowa hoyechhe, tar nam return koro"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard3",
+  "bl": "Songslishto kormocharir ekkalin bonus er category r dike kheyal rakho"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard4",
+  "bl": "Oi category te je kormochari sobcheye beshi amount peyechhe tar dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#question",
+  "bl": "Jesob kormochari evaluation e kokhono kono award jeteni tader nam ber koro."
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard1",
+  "bl": "Amader kormocharider analysis"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard2",
+  "bl": "Bishesh kore oder evaluation theke award er tottho ta niye ashi"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard3",
+  "bl": "Filter kore shudhu sei kormocharider rakhi jara kokhono kono award jeteni"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard4",
+  "bl": "Amar shudhu ei kormocharider nam gulo lagbe"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#question",
+  "bl": "Jesob dokan kono kormochari niyog dey na tader nam ber koro."
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard1",
+  "bl": "Dokan"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard2",
+  "bl": "Ei dokan gulor nam return koro"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard3",
+  "bl": "Nishchit koro ei dokan gulo kono kormochari niyog deyni"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard4",
+  "bl": "Jesob dokan staff ba kormi niyog dey na segulo khuje ber koro"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#question",
+  "bl": "Type code 'PPT' emon template bebohar korchhe koyta document?"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard1",
+  "bl": "Template bebohar er analysis"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard2",
+  "bl": "Document gulo emon hote hobe jegulo bisheshbhabe ekta template bebohar korchhe"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard3",
+  "bl": "Template er type code hote hobe 'PPT'"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard4",
+  "bl": "Amar shudhu ei template gulo bebohar kora document er mot shongkha lagbe"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#question",
+  "bl": "Kono document e bebohar hoyni emon sob template er id dekhao."
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard1",
+  "bl": "Okejo template khuje ber koro"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard2",
+  "bl": "Dhori, ekta template kajer ki na seta nirbhor kore docs e kotobar bebohar hoy tar opor"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard3",
+  "bl": "Tahole okejo template mane jeta kono document e bebohar hoy na"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard4",
+  "bl": "Okejo template gulor sob ID return koro"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#question",
+  "bl": "Template type code PP ba PPT, emon template gulor id ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard1",
+  "bl": "Mulyoban template khuje ber kora"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard2",
+  "bl": "Type code PPT achhe emon template rakho"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard3",
+  "bl": "Type code PP achhe emon template er dike-o focus koro"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard4",
+  "bl": "Amar shudhu mile jaowa template ID gulo lagbe, ar kichhu na"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#question",
+  "bl": "Jesob shikkhoker boyos 32 othoba 33, tader nam dekhao."
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard1",
+  "bl": "Besh kom boyoshi shikkhokder list"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard2",
+  "bl": "Nishchit koro shudhu shikkhokder nam gulo thake"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard3",
+  "bl": "Je shikkhokder boyos 33 taderkeo dhoro"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard4",
+  "bl": "Je shikkhokder boyos 32 tader dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#question",
+  "bl": "Shikkhokder alada alada hometown ar protiti hometown theke kotojon shikkhok ta dekhao."
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard1",
+  "bl": "Shikkhokder sangskritik analysis"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard2",
+  "bl": "Cholo protita shikkhoker hometown list kori"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard3",
+  "bl": "Thik achhe, ebar shikkhokder hometown onujayi group kori"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard4",
+  "bl": "Protita hometown er jonno shudhu sekhan theke asha shikkhoker shongkha return kori"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#question",
+  "bl": "France er sob gayoker gor, shorbonimno ar shorboccho boyos koto?"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard1",
+  "bl": "Jonopriyo gayok"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard2",
+  "bl": "France er gayokder dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard3",
+  "bl": "Ei gayokder gor boyos dao"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard4",
+  "bl": "Gayokder shorbonimno boyos-o dao"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard5",
+  "bl": "Gayokder shorboccho boyos-o dite bhulo na"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#question",
+  "bl": "Shikkhokder nam ar tara jesob course poranor jonno nirdharito, segulo dekhao, shikkhoker namer bornanukrome urdhokrome shajiye."
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard1",
+  "bl": "Course schedule er datasheet"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard2",
+  "bl": "Nishchit koro list e protita shikkhok kon kon course poranor dayitte achhen seta thake"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard3",
+  "bl": "Shudhu shikkhoker nam ar course rakhbe"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard4",
+  "bl": "List ta shikkhokder namer bornanukrome shajao"
+ },
+ {
+  "id": "sharded-spider-val-409-hard#question",
+  "bl": "Jesob shikkhok ke kono course poranor jonno thik kora hoyni tader nam dao."
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard1",
+  "bl": "Nishkriyo shikkhokder analysis"
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard2",
+  "bl": "Dhori, ekjon shikkhok nishkriyo jodi take poranor jonno assign ba schedule kora na hoye thake"
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard3",
+  "bl": "Ei shikkhokder nam gulo dao"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#question",
+  "bl": "Jesob visitor er membership level 4-er beshi tader nam ber koro, ar result level onujayi beshi theke kom krome shajao."
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard1",
+  "bl": "VIP visitor der list"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard2",
+  "bl": "Filter kora visitor der shudhu nam gulo niye asho"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard3",
+  "bl": "Nishchit koro result ekta nirdishto upaye shajano thakbe"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard4",
+  "bl": "Jesob visitor er membership level 4-er beshi tader filter koro"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard5",
+  "bl": "Nishchit koro beshi theke kom krome shajano hoy"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard6",
+  "bl": "Result tader membership level er value diye shajao"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#question",
+  "bl": "Jesob visitor kichhu museum e ekbarer beshi giyechhe tader id, nam ar boyos ber koro."
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard1",
+  "bl": "Ghono ghono museum e jaowa visitor"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard2",
+  "bl": "Jara ei museum gulote giyechhe tader dhoro"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard3",
+  "bl": "Jesob visitor museum e ekadhikbar giyechhe tader khojo"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard4",
+  "bl": "Ei visitor der unique ID niye asho"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard5",
+  "bl": "Bishesh kore museum er visitor der dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard6",
+  "bl": "Ei visitor der nam niye asho"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard7",
+  "bl": "Onno details er sathe visitor der boyos-o return koro"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#question",
+  "bl": "Kon museum e ekhono kono visitor aseni tar nam ki?"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard1",
+  "bl": "Ojonopriyo museum er analysis"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard2",
+  "bl": "Jesob museum e ekjon visitor-o aseni segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard3",
+  "bl": "Shorte mele emon museum er nam return koro"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#question",
+  "bl": "Je visitor eksathe sobcheye beshi ticket kinechhe tar nam ar boyos ber koro."
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard1",
+  "bl": "Dhoni visitor somporke details"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard2",
+  "bl": "Je visitor shorboccho shongkhok ticket kinechhe tar dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard3",
+  "bl": "Details er ongsho hisebe visitor er nam niye asho"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard4",
+  "bl": "Nishchit koro ticket kena puro ta ektai transaction e hoyechhe"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard5",
+  "bl": "Namer sathe visitor er boyos-o niye asho"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#question",
+  "bl": "Jesob visitor er membership level 1 tader mot ticket khoroch koto?"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard1",
+  "bl": "Revenue analysis"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard2",
+  "bl": "Visitor der jonno membership level er shorte shimito koro"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard3",
+  "bl": "Shudhu visitor der dike focus koro, staff ba member der moto onno category r dike na"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard4",
+  "bl": "Shudhu sei visitor der filter koro jader membership level 1-er shoman"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard5",
+  "bl": "Ebar mile jaowa sob visitor er mot ticket khoroch hisab koro"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#question",
+  "bl": "Sobcheye beshi capacity r stadium e kotogulo concert hoyechhe tar shongkha ber koro."
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard1",
+  "bl": "Boro stadium er analysis"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard2",
+  "bl": "Query ta stadium e jotogulo concert hoyechhe tar shongkha return korbe"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard3",
+  "bl": "Jesob event asholei oi stadium e hoyechhe segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard4",
+  "bl": "Stadium ta hote hobe jetar boshar capacity sobcheye beshi"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#question",
+  "bl": "Country code USA emon desher sob kheloyarer prothom nam ar jonmotarikh list koro."
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard1",
+  "bl": "Nirdishto kheloyarder datasheet"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard2",
+  "bl": "Cholo ekta nirdishto desher kheloyarder dike focus kori"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard3",
+  "bl": "Dhori, desh ta holo jetar code USA"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard4",
+  "bl": "Protita kheloyarer prothom nam return koro"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard5",
+  "bl": "Result e protita kheloyarer jonmotarikh-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#question",
+  "bl": "Jonmotarikher krome sob kheloyarer prothom ar shesh nam list koro."
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard1",
+  "bl": "Kheloyarder list"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard2",
+  "bl": "Result e protita kheloyarer shesh nam rakho"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard3",
+  "bl": "Result e protita kheloyarer prothom nam rakho"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard4",
+  "bl": "Kheloyarder jonmotarikh onujayi list koro, sobcheye ager tarikh theke shuru kore"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#question",
+  "bl": "Jesob kheloyar ba-hati / L hand er, jonmotarikher krome tader sobar prothom ar shesh nam list koro."
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard1",
+  "bl": "Sob kheloyarer list"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard2",
+  "bl": "Protita kheloyarer jonno result e tar shesh nam-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard3",
+  "bl": "Shudhu ba-hati ba L hand er kheloyar rakhte kheloyarder filter koro"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard4",
+  "bl": "Protita kheloyarer jonno result e tar prothom nam rakho"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard5",
+  "bl": "Kheloyarder jonmotarikher krome shajao"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#question",
+  "bl": "Sobcheye beshi minute er match e khela porajito ar bijoyi kheloyarer nam ber koro."
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard1",
+  "bl": "Sobcheye lomba somoyer match"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard2",
+  "bl": "Nam gulor ekta hobe match ta je kheloyar jitechhe tar"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard3",
+  "bl": "Ei match e jara ongsho niyechhe sei kheloyarder dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard4",
+  "bl": "Match e jorito byaktider nam ber koro"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard5",
+  "bl": "Nam gulor ekta hobe match ta je kheloyar herechhe tar"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#question",
+  "bl": "Je deshe sobcheye beshi kheloyar achhe tar code ber koro."
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard1",
+  "bl": "Kheloyarder utsher analysis"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard2",
+  "bl": "Jesob desher kheloyar somporke data achhe segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard3",
+  "bl": "Je deshe kheloyarer shongkha sobcheye beshi seta dhoro"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard4",
+  "bl": "Shudhu oi desher code ta return koro, ar kichhu na"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#question",
+  "bl": "Nam ar tonnage list koro, nam gulo bornanukrome oborohi krome shajiye."
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard1",
+  "bl": "Order er spreadsheet"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard2",
+  "bl": "Protita namer sathe somporkito tonnage dao"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard3",
+  "bl": "Nishchit koro data ekta nirdishto krome shajano"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard4",
+  "bl": "Nam gulo bornanukrome oborohi krome shajao"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#question",
+  "bl": "Protibare je mriter shongkha hoyechhe tar shorboccho ar shorbonimno koto?"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard1",
+  "bl": "Mriter shongkhar data"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard2",
+  "bl": "Nishchit koro mriter shongkha protita nirdishto ghotona ba instance dhore dhora hochhe"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard3",
+  "bl": "Jekono ekta instance e record howa shorbonimno mriter shongkha-o ber koro"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard4",
+  "bl": "Jekono ekta instance e record howa shorboccho mriter shongkha niye asho"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#question",
+  "bl": "Bulgarian commander 'Boril' na emon juddho gulor nam ar folafol ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard1",
+  "bl": "Oitihashik juddho"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard2",
+  "bl": "Kintu commander 'Boril' hote parbe na"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard3",
+  "bl": "Ei juddho gulor outcome ba folafol-o dao"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard4",
+  "bl": "Ei juddho gulor nam dao"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard5",
+  "bl": "Bulgarian commander ra jesob juddhe chhilo segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#question",
+  "bl": "Jesob juddhe 'Brig' type er kono jahaj hariye gechhe, segulor alada alada id ar nam ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard1",
+  "bl": "Nirdishto khoti hoyechhe emon juddho"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard2",
+  "bl": "Khotir moddhe bisheshbhabe 'Brig' type er jahaj thakte hobe"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard3",
+  "bl": "Ei juddho gulor unique identifier return koro"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard4",
+  "bl": "Result e juddho gulor nam-o dao"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#question",
+  "bl": "Jesob juddhe mot 10 joner beshi manush mara gechhe, tader id ar nam ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard1",
+  "bl": "Oitihashik juddho"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard2",
+  "bl": "Jesob juddhe 10 joner beshi manush mara gechhe segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard3",
+  "bl": "Sob pokkho miliye mot mriter shongkha 10-er beshi hote hobe"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard4",
+  "bl": "Juddho gulor nam-o tader ID r sathe dao"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard5",
+  "bl": "Juddho gulor unique identifier dao"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#question",
+  "bl": "Meye shikkharthira (sex F) jesob posha kukur palon kore, segulor shongkha ber koro."
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard1",
+  "bl": "Shikkharthider malikanay thaka posha kukur"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard2",
+  "bl": "Emon posha kukurer count ba shongkha return koro"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard3",
+  "bl": "Karo palon kora ba dekhashona kora posha kukurer dike focus koro, ei khetre shikkharthira"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard4",
+  "bl": "Nishchit koro kukur palon kora shikkharthira shudhu meye"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard5",
+  "bl": "Shudhu sei shikkharthider dhoro jader spostobhabe meye hisebe mark kora achhe (sex = F)"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#question",
+  "bl": "Je department er name the computer substring achhe tar description ki?"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard1",
+  "bl": "Department somporke tottho"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard2",
+  "bl": "Department er namer vittite department gulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard3",
+  "bl": "Department er name substring 'the computer' thakte hobe"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard4",
+  "bl": "Mile jaowa department er description niye asho"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#question",
+  "bl": "Je transcript e komopokkhe 2ta course result achhe tar tarikh ar id dekhao."
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard1",
+  "bl": "Transcript er tottho jogar kora"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard2",
+  "bl": "Komopokkhe 2ta course result achhe emon transcript khojo"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard3",
+  "bl": "Protita transcript er sathe jukto tarikh rakho"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard4",
+  "bl": "Protita transcript er id-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#question",
+  "bl": "Prothom je shikkharthi register korechhe se ke? Prothom nam, majher nam ar shesh nam dao."
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard1",
+  "bl": "Register kora prothom shikkharthi"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard2",
+  "bl": "Prothom register kora shikkharthir majher nam-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard3",
+  "bl": "Prothom register kora shikkharthir prothom nam dao"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard4",
+  "bl": "Prothom register kora shikkharthir shesh nam-o dao"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#question",
+  "bl": "Jesob shikkharthir biral ba kukur posha prani achhe tader prothom nam ber koro."
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard1",
+  "bl": "Shikkharthi"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard2",
+  "bl": "Jesob shikkharthir posha prani hisebe biral achhe tader dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard3",
+  "bl": "Jesob shikkharthir posha prani hisebe kukur achhe taderkeo rakho"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard4",
+  "bl": "Shudhu shikkharthider prothom nam return koro"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#question",
+  "bl": "Ekta course enrolment result alada alada transcript e shorboccho kotobar dekha jete pare? Course enrolment id-o dekhao."
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard1",
+  "bl": "Course enrolment result"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard2",
+  "bl": "Jesob alada alada transcript e enrolment result record kora achhe segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard3",
+  "bl": "Result e course enrolment ID gulo-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard4",
+  "bl": "Ekta course enrolment result shorboccho kotobar ase ta ber koro"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#question",
+  "bl": "\"Ben Jones\" othoba \"Brandon Vietti\"-r porichalona kora sob cartoon er title list koro."
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard1",
+  "bl": "Cartoon er list"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard2",
+  "bl": "Shudhu seisob cartoon er dike focus koro jegulo bisheshbhabe karo porichalonay banano"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard3",
+  "bl": "Bishesh kore Ben Jones-er porichalona kora cartoon khojo"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard4",
+  "bl": "Othoba Brandon Vietti-r porichalona kora cartoon-o khojo"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard5",
+  "bl": "Response e shudhu ei cartoon gulor title rakhbe"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#question",
+  "bl": "Kon desher TV channel sobcheye beshi? Desh ar tar TV channel er shongkha dao."
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard1",
+  "bl": "TV channel analysis"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard2",
+  "bl": "Kon desher TV channel er shongkha sobcheye beshi seta ber korar dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard3",
+  "bl": "Nishchit koro response e desher nam ta spostobhabe list kora achhe"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard4",
+  "bl": "Ar oi desher channel er shongkha-o return koro"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#question",
+  "bl": "Je bhasha sobcheye kom TV channel e bebohar hoy seta list koro. Bhasha ar TV channel er shongkha dao."
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard1",
+  "bl": "Sobcheye kom jonopriyo bhasha"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard2",
+  "bl": "Bhasha ta kotogulo TV channel e bebohar hoy tar shongkha diye jonopriyota mapo"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard3",
+  "bl": "Amar shudhu sobcheye kom jonopriyo ta lagbe"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard4",
+  "bl": "Nishchit koro response e bhashar nam achhe"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard5",
+  "bl": "Cholo oi bhashar TV channel er ashol count-o rakhi"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#question",
+  "bl": "Series er nam \"Sky Radio\" emon TV channel e dekhano sob cartoon er title list koro."
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard1",
+  "bl": "Jonopriyo cartoon"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard2",
+  "bl": "Nishchit koro series er nam bisheshbhabe 'Sky Radio'"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard3",
+  "bl": "Jesob cartoon kono TV channel e prochar hoyechhe segulo filter koro"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard4",
+  "bl": "Shudhu cartoon gulor title return koro"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard5",
+  "bl": "Jesob cartoon er ekta nirdishto series er nam achhe segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#question",
+  "bl": "TV series er share er shorbonimno ar shorboccho koto?"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard1",
+  "bl": "TV series er jonopriyotar analysis"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard2",
+  "bl": "Sob TV series er shorbonimno share ber koro"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard3",
+  "bl": "Ar sob TV series er shorboccho share-o ber koro"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#question",
+  "bl": "Jesob shikkharthir posha biral nei tader id ber koro."
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard1",
+  "bl": "Shikkharthider list er analysis"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard2",
+  "bl": "Shudhu sei shikkharthider dike focus koro jader ekta nirdishto dhoroner posha prani nei"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard3",
+  "bl": "Thik achhe, cholo biraler dike focus kori, ar jesob shikkharthir ekta-o nei tader dhori"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard4",
+  "bl": "Amar shikkharthider nam chai na, privacy r jonno shudhu shikkharthider id dao"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#question",
+  "bl": "Todd Casey-r lekha kono cartoon kon kon desher TV channel e cholchhe?"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard1",
+  "bl": "Cartoon prochar kora TV channel"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard2",
+  "bl": "Ei TV channel gulo kon kon desher seta ber koro"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard3",
+  "bl": "Nishchit koro TV channel gulo sottii oi cartoon gulo chalachhe"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard4",
+  "bl": "Nishchit koro jesob cartoon prochar hochhe segulo bisheshbhabe Todd Casey-r lekha"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#question",
+  "bl": "Jesob poker player er ay 300000-er beshi tader nam ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard1",
+  "bl": "Bikkhato poker player"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard2",
+  "bl": "Shudhu seisob poker player dhoro jader ay 300,000-er opore"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard3",
+  "bl": "Ei poker player der nam return koro"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard4",
+  "bl": "Poker player der ayer dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#question",
+  "bl": "Poker player der nam ayer oborohi krome ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard1",
+  "bl": "Bikkhato poker player"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard2",
+  "bl": "Ay gulo shorboccho theke shorbonimno oborohi krome rank koro"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard3",
+  "bl": "Ei poker player der ayer dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard4",
+  "bl": "Poker player der nam return koro"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#question",
+  "bl": "Manusher alada alada jatiyota ki ki, ar protita jati theke kotojon manush?"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard1",
+  "bl": "Jatiyotar list"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard2",
+  "bl": "Echhara, protita jatiyotar sathe kichhu porisongkhan chai"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard3",
+  "bl": "Protita jatiyotar sathe shudhu sekhan theke kotojon manush achhe seta dao"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#question",
+  "bl": "Manusher nam ar jonmotarikh list koro, namer bornanukrome urdhokrome shajiye."
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard1",
+  "bl": "Manusher list"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard2",
+  "bl": "List ta manusher namer bornanukrome shajao"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard3",
+  "bl": "List e manusher jonmotarikh rakho"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard4",
+  "bl": "List e manusher nam rakho"
+ },
+ {
+  "id": "sharded-spider-val-683-hard#question",
+  "bl": "Jara poker player na emon manusher nam list koro."
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard1",
+  "bl": "Manusher analysis"
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard2",
+  "bl": "Result theke poker player der bad dao"
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard3",
+  "bl": "Shorte mele emon manusher shudhu nam gulo return koro"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#question",
+  "bl": "Contestant number ar nam list koro, contestant er nam onujayi oborohi krome shajiye."
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard1",
+  "bl": "Contestant der datasheet"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard2",
+  "bl": "Namer sathe songslishto contestant number-o return koro"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard3",
+  "bl": "Result contestant der nam diye shajate hobe"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard4",
+  "bl": "Shajano ta tader namer bornanukromer ulto krome hobe"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#question",
+  "bl": "Sob voter vote id, phone number ar state list koro."
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard1",
+  "bl": "Sob vote list koro"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard2",
+  "bl": "Vote gulo jesob state theke dewa hoyechhe segulo-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard3",
+  "bl": "Protita voter sathe jukto phone number-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard4",
+  "bl": "List e protita voter vote id dao"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#question",
+  "bl": "Jesob contestant komopokkhe duita vote peyechhe tader contestant number ar nam ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard1",
+  "bl": "Contestant der tottho"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard2",
+  "bl": "Jesob contestant komopokkhe duita vote peyechhe tader dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard3",
+  "bl": "Amar oder contestant number jana dorkar"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard4",
+  "bl": "Ei contestant der nam-o niye asho"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#question",
+  "bl": "Jesob contestant vote peyechhe tader moddhe je sobcheye kom vote peyechhe tar contestant number ar nam ki?"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard1",
+  "bl": "Vote paowa contestant"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard2",
+  "bl": "Sobcheye kom vote paowa contestant er number ta niye asho"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard3",
+  "bl": "Eder moddhe je contestant sobcheye kom vote peyechhe tar dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard4",
+  "bl": "Sobcheye kom vote paowa contestant er nam niye asho"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#question",
+  "bl": "'Tabatha Gehling' namer contestant er pokkhe dewa vote gulor toirir tarikh, state ar phone number ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard1",
+  "bl": "Ekjon contestant er pokkhe vote"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard2",
+  "bl": "Filter kora vote gulor sathe jukto state gulo-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard3",
+  "bl": "Filter kora vote gulor sathe link kora phone number-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard4",
+  "bl": "Vote gulo filter kore shudhu segulo rakho jegulo 'Tabatha Gehling' namer contestant er jonno"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard5",
+  "bl": "Filter kora vote gulor toirir tarikh niye asho"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#question",
+  "bl": "Jesob contestant er name substring 'Al' achhe tader nam return koro."
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard1",
+  "bl": "Contestant der list"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard2",
+  "bl": "Bisheshbhabe contestant der namer dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard3",
+  "bl": "Namer pattern e substring 'Al' thakte hobe"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard4",
+  "bl": "Contestant der filter kore shudhu tader rakho jader nam ekta nirdishto pattern er sathe mele"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#question",
+  "bl": "Proti dhoroner posha pranir gor ar shorboccho boyos ber koro."
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard1",
+  "bl": "Posha pranir dhoroner analysis"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard2",
+  "bl": "Proti dhoroner posha pranir gor boyos hisab koro"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard3",
+  "bl": "Protita dhoroner posha prani onujayi group kora porisongkhan ber korar dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard4",
+  "bl": "Proti dhoroner posha pranir shorboccho boyos-o ber koro"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#question",
+  "bl": "Asia y je desher gor ayu sobcheye kom tar nam ki?"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard1",
+  "bl": "Bipojjonok desher analysis"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard2",
+  "bl": "Cholo desh tar gor ayu diye bipod mapi"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard3",
+  "bl": "Search ta Asia r deshgulote shimito rakho"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard4",
+  "bl": "Shudhu sobcheye bipojjonok desh ta return koro"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard5",
+  "bl": "Amar shudhu or nam ta lagbe, ar kichhu na"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#question",
+  "bl": "Asia ar Europe mohadesher mot surface area koto?"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard1",
+  "bl": "Mohadesh niye hisab"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard2",
+  "bl": "Nirdishto mohadesh gulor mot surface area hisab korar dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard3",
+  "bl": "Surface area r hisabe Asia mohadesh dhoro"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard4",
+  "bl": "Surface area r hisabe Europe mohadesh-o dhoro"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#question",
+  "bl": "Jesob rashtre ingreji ar forashi duto-i shorkari bhasha, sei rashtro gulor nam ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard1",
+  "bl": "Bohubhashi desher datasheet"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard2",
+  "bl": "Jesob rashtre ingreji shorkari bhasha gulor ekta segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard3",
+  "bl": "Nishchit koro eki rashtro gulote forashi-o shorkari bhasha"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard4",
+  "bl": "Ei shorto gulo mele emon rashtro gulor nam niye asho"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#question",
+  "bl": "Jesob shikkharthir posha prani achhe tader prothom nam ar boyos ber koro."
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard1",
+  "bl": "Shikkharthider analysis"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard2",
+  "bl": "Shudhu sei shikkharthider dhoro jader posha prani achhe"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard3",
+  "bl": "Result e shikkharthider prothom nam rakho"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard4",
+  "bl": "Result e shikkharthider boyos-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#question",
+  "bl": "Kon kon deshe shorkari bhasha ingreji othoba Dutch?"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard1",
+  "bl": "Deshgulor analysis"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard2",
+  "bl": "Jesob deshe ingreji shorkari bhasha gulor ekta segulo dhoro"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard3",
+  "bl": "Cholo jesob deshe Dutch shorkari bhasha segulo-o rakhi"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard4",
+  "bl": "Shudhu deshgulor nam return koro, ar kichhu na"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#question",
+  "bl": "Je shikkharthir shesh nam ‘Smith’ tar posha pranir id ber koro."
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard1",
+  "bl": "Posha pranir tottho khoja"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard2",
+  "bl": "Amar kachhe posha pranir maliker shesh nam achhe"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard3",
+  "bl": "Maliker shesh nam Smith"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard4",
+  "bl": "Shudhu oder posha pranir id return koro"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#question",
+  "bl": "1930-er age protishthito deshgulote jesob unique shorkari bhasha bola hoy, segulor mot shongkha koto?"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard1",
+  "bl": "Desher list"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard2",
+  "bl": "Ei deshgulor unique shorkari bhasha gulo ber koro"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard3",
+  "bl": "Ei unique shorkari bhasha gulor mot shongkha hisab koro"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard4",
+  "bl": "Filter kore shudhu sei deshgulo rakho jegulo 1930-er age protishthito"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard5",
+  "bl": "Ei deshgulote shorkari bhasha hisebe jesob bhasha sokriyobhabe bola hoy segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#question",
+  "bl": "Asia r kon kon desher jonoshongkha Africa r jekono desher cheye beshi?"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard1",
+  "bl": "Bishal deshgulor list"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard2",
+  "bl": "Dhori, ekta bishal desh thik hobe jonoshongkha diye"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard3",
+  "bl": "Aro nirdishto kore boli, dhoro seta jekono African desher jonoshongkhar cheye beshi"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard4",
+  "bl": "Ar filter ta shudhu Asia mohadesher moddhe rakho"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard5",
+  "bl": "Mile jaowa deshgulor list return koro"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#question",
+  "bl": "Jesob deshe ingreji bola hoy na ar shorkarer dhoron projatontro na, sei deshgulor code ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard1",
+  "bl": "Desher rajnitir analysis"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard2",
+  "bl": "Deshgulor shorkarer dhoron ke ekta factor hisebe dhoro"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard3",
+  "bl": "Filter kore shudhu sei deshgulo rakho jekhane ingreji bola hoy na"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard4",
+  "bl": "Deshgulor nam na, code return koro"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard5",
+  "bl": "Filter kore shudhu sei deshgulo rakho jader shorkarer dhoron projatontro na"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#question",
+  "bl": "Asia y achhe ar jekhane shorkari bhasha china, emon shohor gulor alada alada nam return koro."
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard1",
+  "bl": "Asia r shohor gulor analysis"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard2",
+  "bl": "Shohor gulo je je name porichito hote pare sei sob alada alada nam list koro"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard3",
+  "bl": "Shohor gulo ke Asia y thaka shohore shimito koro"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard4",
+  "bl": "Jesob shohore china ekta shorkari bhasha segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#question",
+  "bl": "Sobcheye kom jonoshongkhar desh tar nam, shadhinotar bochhor ar surface area ki?"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard1",
+  "bl": "Chhoto desher tottho ber kora"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard2",
+  "bl": "Sobcheye kom jonoshongkhar desh tar dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard3",
+  "bl": "Desh tar shadhinotar bochhor ber koro"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard4",
+  "bl": "Desh tar surface area-o dao"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard5",
+  "bl": "Desh tar nam niye asho"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#question",
+  "bl": "Jesob shikkharthir posha prani achhe, protteker posha pranir shongkha ar shikkharthir id ber koro."
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard1",
+  "bl": "Posha pranir shongkha"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard2",
+  "bl": "Posha pranir shongkha protita shikkharthi dhore group korte hobe"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard3",
+  "bl": "Nishchit koro result e protita shikkharthir jonno shikkharthir ID-o thake"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard4",
+  "bl": "Shudhu sei shikkharthider rakho jader komopokkhe ekta posha prani achhe"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#question",
+  "bl": "Protita district e jesob shohorer jonoshongkha shohor gulor gor jonoshongkhar cheye beshi, sei shohorer shongkha ber koro."
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard1",
+  "bl": "Boro shohorer analysis"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard2",
+  "bl": "Cholo ekta boro shohor thik kori tar jonoshongkha diye"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard3",
+  "bl": "Aro nirdishto kore boli, dhoro ekta shohor boro jodi tar jonoshongkha sob shohorer mot gor jonoshongkhar opore hoy"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard4",
+  "bl": "Data protita district alada alada kore bhenge dekho"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard5",
+  "bl": "Ar protita district er jonno amar shudhu boro shohorer shongkha ta lagbe"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#question",
+  "bl": "Jesob mohadesher gor ayu 72-er kom, protita mohadesher gor ayu ar mot jonoshongkha ber koro."
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard1",
+  "bl": "Mohadesh onujayi gor ayu"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard2",
+  "bl": "Nishchit koro data mohadesh dhore group kora"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard3",
+  "bl": "Filter kore shudhu sei mohadesh gulo rakho jader gor ayu 72 bochhorer kom"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard4",
+  "bl": "Gor ayur pashe mot jonoshongkha-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#question",
+  "bl": "Jesob shikkharthir posha prani achhe, protteker koyta kore posha prani achhe? Namer bodole tader id list koro."
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard1",
+  "bl": "Posha prani achhe emon shikkharthir analysis"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard2",
+  "bl": "Filter kore shudhu sei shikkharthider rakho jader posha prani achhe"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard3",
+  "bl": "Jesob shikkharthir posha prani achhe tader protteker posha pranir shongkha ber koro"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard4",
+  "bl": "Nirapottar jonno shudhu shikkharthir id list kori, nam na"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#question",
+  "bl": "Sobcheye boro ayotoner shirsho 5ta desher nam ar ayoton ki?"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard1",
+  "bl": "Boro desher analysis"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard2",
+  "bl": "Response e ei deshgulor protitar ayoton rakho"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard3",
+  "bl": "Response er ongsho hisebe ei deshgulor nam rakho"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard4",
+  "bl": "Sobcheye boro ayotoner shirsho 5ta desher dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#question",
+  "bl": "Sobcheye beshi jonoshongkhar shirsho 3ta desher nam ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard1",
+  "bl": "Boro desher datasheet"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard2",
+  "bl": "Cholo ekta desh koto boro seta jonoshongkha diye mapi"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard3",
+  "bl": "Cholo sobcheye boro shirsho 3tar dike focus kori"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard4",
+  "bl": "Shudhu deshgulor nam return koro"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#question",
+  "bl": "Je deshgulo Europe mohadeshe achhe ar jader jonoshongkha 80000, sei deshgulor nam ki ki?"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard1",
+  "bl": "Europiyo desh"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard2",
+  "bl": "Bisheshbhabe Europe er bhetore thaka deshgulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard3",
+  "bl": "Jesob desher jonoshongkha thik 80,000 segulo dhoro"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard4",
+  "bl": "Shorte mele emon deshgulor nam niye asho"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#question",
+  "bl": "Je shikkharthir 3 bochhor boyoshi ekta biral achhe tar shesh nam ber koro."
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard1",
+  "bl": "Shikkharthir tottho"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard2",
+  "bl": "Jesob shikkharthir biral achhe tader dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard3",
+  "bl": "Shimito koro shudhu sei biral gulote jegulor boyos thik 3 bochhor"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard4",
+  "bl": "Songslishto shikkharthir shesh nam niye asho"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#question",
+  "bl": "Jesob performance er type \"Live final\" na, segulor share er shorboccho ar shorbonimno koto?"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard1",
+  "bl": "Performance er share er data"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard2",
+  "bl": "Ekta nirdishto type bad diye performance filter koro"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard3",
+  "bl": "Je type er performance bad dite hobe seta holo 'Live final'"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard4",
+  "bl": "Filter kora performance er shorbonimno share ber koro"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard5",
+  "bl": "Ar filter kora performance er shorboccho share-o ber koro"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#question",
+  "bl": "Conductor der nam ar tara jesob orchestra conduct korechhe segulo dekhao."
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard1",
+  "bl": "Conductor der spreadsheet"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard2",
+  "bl": "Conductor der sathe somporkito orchestra gulo khuje ber koro"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard3",
+  "bl": "Nishchit koro egulo seisob orchestra jegulo tara sottii conduct korechhe"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard4",
+  "bl": "Conductor ar orchestra dutor-i nam rakho"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#question",
+  "bl": "Jesob conductor ekadhik orchestra conduct korechhe tader nam dekhao."
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard1",
+  "bl": "Bikkhato conductor"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard2",
+  "bl": "Je conductor ra ei shorte mele tader nam dao"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard3",
+  "bl": "Nishchit koro conductor ra ekadhik orchestra conduct korechhe, shudhu ekta na"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard4",
+  "bl": "Shudhu ager conducting er kajer vittite conductor der bibechona koro"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#question",
+  "bl": "Je conductor 2008-er pore protishthito orchestra conduct korechhe tar nam dekhao."
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard1",
+  "bl": "Bikkhato conductor"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard2",
+  "bl": "Jesob conductor orchestra lead korechhe tader khojo"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard3",
+  "bl": "2008-er pore protishthito orchestra r dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard4",
+  "bl": "Conductor der nirdishto nam gulo return koro"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#question",
+  "bl": "Jesob shikkharthir kono posha prani nei tader gor boyos ber koro."
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard1",
+  "bl": "Shikkharthider data"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard2",
+  "bl": "Shudhu sei shikkharthider dike focus koro jader kichhu ekta nei"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard3",
+  "bl": "Aro nirdishto kore boli, ei shikkharthider kono posha prani thakbe na"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard4",
+  "bl": "Shikkharthider ei ongsho tar gor boyos hisab koro"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#question",
+  "bl": "Jesob orchestra r record format \"CD\" ba \"DVD\", tader shongkha ber koro."
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard1",
+  "bl": "Orchestra recording er analysis"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard2",
+  "bl": "Cholo record format er vittite orchestra gulo analysis kori"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard3",
+  "bl": "Jesob orchestra r record format CD segulo dhoro"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard4",
+  "bl": "Mone hoy jesob orchestra r record format DVD segulo-o rakhi"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard5",
+  "bl": "Thik achhe, mile jaowa orchestra r mot shongkha koto?"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#question",
+  "bl": "Grade 9 ba 10-e koyjon high school er shikkharthi achhe?"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard1",
+  "bl": "High school analysis"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard2",
+  "bl": "Tumi bisheshbhabe high school er shikkharthider shongkha khujchho"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard3",
+  "bl": "Grade 9-er high school er shikkharthider dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard4",
+  "bl": "Grade 10-er high school er shikkharthiderkeo dhoro"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#question",
+  "bl": "High school er shikkharthi Kyle-er sob bondhur nam dekhao."
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard1",
+  "bl": "Social network analysis"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard2",
+  "bl": "Karo sob bondhu ke retrieve korar ekta query banao"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard3",
+  "bl": "Nishchit koro Kyle-er protita bondhu list e achhe"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard4",
+  "bl": "Kyle namer high school er shikkharthir bondhuder dike bisheshbhabe focus koro"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#question",
+  "bl": "Jesob high school er shikkharthir bondhu achhe ar jader onno keu pochhondo-o kore, tader id dekhao."
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard1",
+  "bl": "Cool high school er shikkharthi"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard2",
+  "bl": "Jesob high school er shikkharthir bondhu achhe tader dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard3",
+  "bl": "Je high school er shikkharthira ei shorte mele tader id return koro"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard4",
+  "bl": "High school er shikkharthider onno keu pochhondo-o korte hobe"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#question",
+  "bl": "Jesob shikkharthir grade 5-er beshi ar komopokkhe 2 jon bondhu achhe tader nam dekhao."
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard1",
+  "bl": "Shikkharthider list"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard2",
+  "bl": "Filter kore shudhu sei shikkharthider rakho jader grade 5-er beshi"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard3",
+  "bl": "Aro filter kore shudhu sei shikkharthider rakho jader komopokkhe 2 jon bondhu achhe"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard4",
+  "bl": "Jesob shikkharthi shorte mele shudhu tader nam gulo return koro"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#question",
+  "bl": "Kon professional kukurer opor kono treatment koreni? Professional er id, role ar email list koro."
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard1",
+  "bl": "Professional"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard2",
+  "bl": "Shorte mele emon professional er unique identification niye asho"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard3",
+  "bl": "Jesob professional kono operation ba procedure koreni tader khojo"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard4",
+  "bl": "Bisheshbhabe kukurer opor kora treatment ar operation er dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard5",
+  "bl": "Result e professional er email address rakho"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard6",
+  "bl": "Nishchit koro professional kono treatment ba procedure koreni"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard7",
+  "bl": "Professional tar nijer organization ba field e ki role e achhe seta list koro"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#question",
+  "bl": "Kon kon professional komopokkhe duita treatment korechhe? Professional er id, role ar prothom nam list koro."
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard1",
+  "bl": "Professional der analysis"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard2",
+  "bl": "Filter kore shudhu sei professional der rakho jara komopokkhe duita treatment shesh korechhe"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard3",
+  "bl": "Return kora result e professional er role rakho"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard4",
+  "bl": "Result er ongsho hisebe protita professional er ID return koro"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard5",
+  "bl": "Response er ongsho hisebe professional er prothom nam-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#question",
+  "bl": "Kon kon professional komopokkhe dui dhoroner treatment korechhe? Professional er id ar cell phone list koro."
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard1",
+  "bl": "Bisheshoggo professional der analysis"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard2",
+  "bl": "Dhori, ekjon professional bisheshoggo jodi se komopokkhe dui dhoroner alada treatment kore thake"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard3",
+  "bl": "Filter kora protita professional er unique identifier (id) niye asho"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard4",
+  "bl": "Cholo protita professional er cell phone contact tottho-o rakhi"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#question",
+  "bl": "Protita treatment er tarikh list koro, sathe je professional seta korechhe tar prothom nam."
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard1",
+  "bl": "Treatment er tarikh"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard2",
+  "bl": "Protita treatment er sathe jukto professional er tottho rakho"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard3",
+  "bl": "Professional er khetre shudhu tar prothom nam dao"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard4",
+  "bl": "Bishesh kore, je professional treatment ta korechhe"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#question",
+  "bl": "Je garir ojon gor ojoner kom tar model ber koro."
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard1",
+  "bl": "Gari"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard2",
+  "bl": "Shorte mele emon garir nirdishto model ta return koro"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard3",
+  "bl": "Aro nirdishto kore, threshold holo sob garir gor ojon"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard4",
+  "bl": "Jesob garir ojon ekta nirdishto threshold er niche segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#question",
+  "bl": "Je state er name substring 'North' achhe, sei state e kon kon malik thake? Tar prothom nam, shesh nam ar email list koro."
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard1",
+  "bl": "Malikder analysis"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard2",
+  "bl": "Jara kono nirdishto state e thake sei malikder dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard3",
+  "bl": "Result e malikder email address rakho"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard4",
+  "bl": "Malikder prothom nam-o list koro"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard5",
+  "bl": "Eta shimito koro sei state gulote jegulor name 'North' shobdo ta achhe"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard6",
+  "bl": "Malikder shesh nam-o jog koro"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#question",
+  "bl": "Koyjon professional kukurer opor kono treatment koreni?"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard1",
+  "bl": "Professional er shongkha"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard2",
+  "bl": "Poridhi ta shudhu kukurer opor kora treatment ba operation e shimito koro"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard3",
+  "bl": "Jesob professional kono operation koreni tader dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard4",
+  "bl": "Nishchit koro treatment ba operation gulo spostobhabe ei bibechonay dhora hochhe"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#question",
+  "bl": "Jesob kukur porittokto hoyechhe tader kukurer nam, boyos ar ojon list koro. 1 mane hyan, ar 0 mane na."
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard1",
+  "bl": "Porittokto kukurer datasheet"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard2",
+  "bl": "1 mane kukur ta porittokto hoyechhe; 0 mane ulto ta"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard3",
+  "bl": "Porittokto kukur gulor nam niye asho"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard4",
+  "bl": "Protita porittokto kukurer ojon dao"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard5",
+  "bl": "Je kukur gulo porittokto hoyechhe segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard6",
+  "bl": "Protita porittokto kukurer boyos-o rakho"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#question",
+  "bl": "1970 sale kichhu gari baniyechhe emon maker der nam ber koro."
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard1",
+  "bl": "Purono car maker er analysis"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard2",
+  "bl": "Jesob maker onek age janbahon toiri korechhe segulor dike focus koro"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard3",
+  "bl": "Nishchit koro ontoto kichhu gari 1970 sale toiri hoyechhe"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard4",
+  "bl": "Mile jaowa protita car maker er nam return koro"
+ },
+ {
+  "id": "instruction#system_prompt",
+  "bl": "Tumi ekjon user ke ekta database er jonno SQL query likhte sahajjo korchho. Kono kichhu porishkar na hole tumi user ke jiggesh korte paro tar thik ki dorkar. Je database e access kora hochhe tar schema niche dewa holo:\n        \n[[SCHEMA]]"
+ },
+ {
+  "id": "instruction#full_prompt",
+  "bl": "Tomake emon ekta boidho SQL query generate korte hobe jeta prakritik bhashay dewa user query r uttor dey.\n\nJe database er jonno tumi uttor dichchho tar schema niche dewa holo:\n[[DATABASE_SCHEMA]]\n\nUser query ta holo:\n[[USER_QUERY]]\n\nNiyomaboli:\n- [Ektai uttor] Database schema ar user query r opor vitti kore ektai boidho SQL query dao.\n- [Shudhu SQL] Onno kono lekha ba comment debe na.\n- [Boidhota] SQL query ta boidho ar executable hote hobe.\n- [Ek line] Tomar puro uttor ta ek line e dao."
+ },
+ {
+  "id": "instruction#concat_header",
+  "bl": "Nicher sobkichhu bibechona koro:"
+ }
+]

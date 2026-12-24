@@ -1,0 +1,17 @@
+[
+ {
+  "id": "sharded-livecodebench/2887#shard3",
+  "problem": "'rearranging' became 'এলোমেলো করে', which means shuffling randomly into disorder.",
+  "fix": "তুমি s-কে নতুন করে সাজিয়ে আরেকটা স্ট্রিং t বানাচ্ছ"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard8",
+  "problem": "'পরপর' means consecutively, which describes a contiguous subarray, not a subsequence picked in order.",
+  "fix": "সাবসিকোয়েন্স বানানো হয় নতুন করে না সাজিয়ে, ক্রম ঠিক রেখে কিছু সংখ্যা বেছে নিয়ে"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard2",
+  "problem": "'swap each number to' (change it to) became 'swap with', which means exchanging positions, a different operation.",
+  "fix": "প্রতি সেকেন্ডে আমি অ্যারের প্রতিটা সংখ্যাকে তার নিজের, তার আগেরটার বা তার পরেরটার মান দিয়ে বদলে নিতে পারি"
+ }
+]

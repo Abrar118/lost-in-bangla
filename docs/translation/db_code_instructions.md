@@ -1,0 +1,13 @@
+# Translation instructions: database (text-to-SQL) and code (Python) tasks
+
+English -> Bangla. In the study a simulated user reveals a task to an assistant one small piece ("shard") at a time; other runs give the full question at once. The assistant then writes SQL or Python, which is run. Any change in meaning changes the experiment.
+
+Input item: `id`, `en`, `keep` (pieces that must appear in the Bangla exactly as written). Output: a JSON list `[{"id": ..., "bn": ...}]`, same ids, same order, one entry per item. Bangla written directly (no \u escapes).
+
+1. **Meaning exactly.** Do not solve, explain, add, drop, correct or complete anything, also when the English looks wrong or odd. A fragment stays a fragment, a question stays a question.
+2. **Natural Bangla**, as a Bangladeshi programmer or student types in a chat: everyday standard Bangla, not literary, not word-for-word. Shards: short and casual like the English. Technical words Bangladeshi programmers use in English (array, string, index, integer, function, list, SQL, query, database ...) go in their usual Bangla spelling (অ্যারে, স্ট্রিং, ইনডেক্স, ফাংশন, কোয়েরি) or stay in Latin letters when that is the normal habit; be consistent inside one problem. Ordinary words (country, student, dog, singer, Asia, largest, sort) become Bangla words.
+3. **Stay in English exactly as written:** everything in `keep`; code, variable and function names, table and column names, operators and formulas (`nums[i]`, `0 <= i < n`, `sex = F`); quoted values; codes; names of people and companies; example inputs and outputs.
+4. **Numbers:** same numbers as the English, ASCII digits 0-9. Never turn a number word into digits or the reverse.
+5. **Long questions (`#question` of the code task).** Keep the layout: line breaks, blank lines, indentation, bullets. Translate the prose, the explanations and the headings ("Example 1:" -> "উদাহরণ 1:", "Input:" -> "ইনপুট:", "Output:" -> "আউটপুট:", "Explanation:" -> "ব্যাখ্যা:", "Constraints:" -> "সীমাবদ্ধতা:"); copy the values after them unchanged. If the question is Python code with a docstring (HumanEval), change ONLY the prose inside the docstring and comments: imports, `def` lines, type hints, `>>>` lines, expected results and indentation stay identical, so the file still parses as the same Python.
+6. **Instructions (`instruction#...`):** natural Bangla instruction to an assistant; keep `[[PLACEHOLDERS]]`, line breaks, `###`, bullets, and code fences exactly. Labels in square brackets such as `[Only SQL]` are translated and stay in single square brackets.
+7. A piece of one problem uses the same Bangla words as that problem's question where the English uses the same words.

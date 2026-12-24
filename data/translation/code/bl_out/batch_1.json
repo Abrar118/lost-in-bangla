@@ -1,0 +1,1190 @@
+[
+ {
+  "id": "sharded-HumanEval/105#question",
+  "bl": "\ndef by_length(arr):\n    \"\"\"\n    Integer er ekti array deoya ache. Er moddhe je integergulo 1 theke 9 er moddhe (dutoshoho), shegulo sort koro,\n    sort kora arrayta reverse koro, tarpor protiti digit ke tar naam diye bodle dao, naamgulo holo\n    \"One\", \"Two\", \"Three\", \"Four\", \"Five\", \"Six\", \"Seven\", \"Eight\", \"Nine\".\n\n    Udahoron:\n      arr = [2, 1, 1, 4, 5, 8, 2, 3]\n            -> arr sort koro -> [1, 1, 2, 2, 3, 4, 5, 8]\n            -> arr reverse koro -> [8, 5, 4, 3, 2, 2, 1, 1]\n      return korbe [\"Eight\", \"Five\", \"Four\", \"Three\", \"Two\", \"Two\", \"One\", \"One\"]\n\n      Array khali thakle ekti khali array return koro:\n      arr = []\n      return []\n\n      Array te kono odbhut shonkha thakle sheta bad dao:\n      arr = [1, -1 , 55]\n            -> arr sort koro -> [-1, 1, 55]\n            -> arr reverse koro -> [55, 1, -1]\n      return = ['One']\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard1",
+  "bl": "List er digitgulo ke naame bodlao"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard2",
+  "bl": "Shurute ekta shonkhar list ache"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard3",
+  "bl": "Shonkhagulo 1 theke 9 er moddhe hole sort koro"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard4",
+  "bl": "Tarpor listta ulte dao"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard5",
+  "bl": "Shonkhar naamgulo byabohar koro: One theke Nine"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard6",
+  "bl": "List khali thakle shudhu ekta khali list pherot dao"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard7",
+  "bl": "1 theke 9 er bairer odbhut shonkhagulo bad dao"
+ },
+ {
+  "id": "sharded-HumanEval/105#shard8",
+  "bl": "Jemon, [1, -1, 55] theke pabe ['One']"
+ },
+ {
+  "id": "sharded-HumanEval/106#question",
+  "bl": "\ndef f(n):\n    \"\"\" Function f implement koro, jeta parameter hisebe n ney\n    ebong n size er ekti list return kore, jekhane index i er element er maan hobe i jor hole i er factorial,\n    ar na hole 1 theke i porjonto shonkhagulor jogfol.\n    i shuru hoy 1 theke.\n    i er factorial holo 1 theke i porjonto shonkhagulor gunfol (1 * 2 * ... * i).\n    Udahoron:\n    f(5) == [1, 2, 6, 24, 15]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard1",
+  "bl": "n doirghyer ekta list banao"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard2",
+  "bl": "Function er input hisebe ekta shonkha n lagbe"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard3",
+  "bl": "Jor index er jonno factorial byabohar koro"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard4",
+  "bl": "Bijor index er jonno i porjonto shonkhagulor jogfol nao"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard5",
+  "bl": "Indexing 0 theke noy, 1 theke shuru hoy"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard6",
+  "bl": "Factorial mane 1 theke i porjonto shonkhagulor gunfol"
+ },
+ {
+  "id": "sharded-HumanEval/106#shard7",
+  "bl": "Jemon, n=5 hole listta hobe [1, 2, 6, 24, 15]"
+ },
+ {
+  "id": "sharded-HumanEval/109#question",
+  "bl": "\ndef move_one_ball(arr):\n    \"\"\"Amader kache N ti integer er ekti array 'arr' ache, arr[1], arr[2], ..., arr[N].\n    Array er shonkhagulo elomelo krome thakbe. Tomar kaj holo ber kora je\n    deoya array er opor nicher operationti kore arrayta ke non-decreasing krome sort kora shombhob ki na:\n        Tumi jotobar khushi right shift operation korte parbe.\n\n    Ekti right shift operation mane array er shob element ke ek ghor dan dike shorano.\n    Array er shesh elementti array er\n    shurur position e, orthat 0 nombor index e chole jabe.\n\n    Uporer operation kore sort kora array\n    paoya shombhob hole True return koro, na hole False.\n    Deoya array khali hole True return koro.\n\n    Note: Deoya list er elementgulo unique howar nishchoyota ache.\n\n    Udahoron:\n\n    move_one_ball([3, 4, 5, 1, 2])==>True\n    Byakhya: 2 bar right shift operation korle deoya arrayta non-decreasing\n                 krome paoya jay.\n    move_one_ball([3, 5, 4, 1, 2])==>False\n    Byakhya: Jotobar-i right shift operation kora hok, deoya\n                arrayta ke non-decreasing krome paoya shombhob noy.\n\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard1",
+  "bl": "Right shift diye ki arrayta sort kora jabe?"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard2",
+  "bl": "Amader kache shonkhar ekta array ache"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard3",
+  "bl": "Shonkhagulo shurute elomelo krome ache"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard4",
+  "bl": "Tumi jotobar khushi right shift korte parbe"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard5",
+  "bl": "Right shift e protiti shonkha ek ghor dane shore jay"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard6",
+  "bl": "Right shift er shomoy shesh shonkhata shamne chole ashe"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard7",
+  "bl": "Right shift diye sort kora shombhob hole True return koro, na hole False"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard8",
+  "bl": "Khali array hole True return korbe"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard9",
+  "bl": "List er shob shonkha unique"
+ },
+ {
+  "id": "sharded-HumanEval/109#shard10",
+  "bl": "Jemon, [3, 4, 5, 1, 2] right shift diye sort kora jay, tai uttor True"
+ },
+ {
+  "id": "sharded-HumanEval/111#question",
+  "bl": "\ndef histogram(test):\n    \"\"\"Space diye alada kora chhoto hater okkhorer ekti string deoya ache. Je okkhorti shobcheye beshibar eseche,\n    tar o tar shongshlishto count er ekti dictionary return koro.\n    Ekadhik okkhorer count shoman hole shobgulo kei return koro.\n\n    Udahoron:\n    histogram('a b c') == {'a': 1, 'b': 1, 'c': 1}\n    histogram('a b b a') == {'a': 2, 'b': 2}\n    histogram('a b c a b') == {'a': 2, 'b': 2}\n    histogram('b b b b a') == {'b': 4}\n    histogram('') == {}\n\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard1",
+  "bl": "Shobcheye beshibar asha okkhorgulo ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard2",
+  "bl": "Input holo space deoya chhoto hater okkhorer ekta string"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard3",
+  "bl": "Output ekta dictionary hobe"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard4",
+  "bl": "Protiti okkhorer count-o dao"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard5",
+  "bl": "Count shoman hole shobgulo okkhor-i dekhao"
+ },
+ {
+  "id": "sharded-HumanEval/111#shard6",
+  "bl": "Udahoron: 'b b b b a' theke pabe {'b': 4}"
+ },
+ {
+  "id": "sharded-HumanEval/113#question",
+  "bl": "\ndef odd_count(lst):\n    \"\"\"String er ekti list deoya ache, jekhane protiti string e shudhu digit ache. Ekti list return koro.\n    Output er protiti element i hobe \"the number of odd elements in the\n    string i of the input.\" ei lekhati, jekhane shob i er jaygay boshbe input er i-tom\n    string e thaka bijor digit er shonkha.\n\n    >>> odd_count(['1234567'])\n    [\"the number of odd elements 4n the str4ng 4 of the 4nput.\"]\n    >>> odd_count(['3',\"11111111\"])\n    [\"the number of odd elements 1n the str1ng 1 of the 1nput.\",\n     \"the number of odd elements 8n the str8ng 8 of the 8nput.\"]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard1",
+  "bl": "Digit er string theke ekta list banao"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard2",
+  "bl": "Amra shuru korchi koyekta string diye"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard3",
+  "bl": "Protiti string shudhu shonkha diye toiri"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard4",
+  "bl": "Output er protiti ongsho i-tom string er shonge shomporkito"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard5",
+  "bl": "Output hobe er opor bhitti kore: 'the number of odd elements in the string i of the input.'"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard6",
+  "bl": "Protiti output er i gulo bodle bijor shonkhar count boshao"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard7",
+  "bl": "Countta i-tom string theke nite hobe"
+ },
+ {
+  "id": "sharded-HumanEval/113#shard8",
+  "bl": "Udahoron: '1234567' dile pabe 'the number of odd elements 4n the str4ng 4 of the 4nput.'"
+ },
+ {
+  "id": "sharded-HumanEval/114#question",
+  "bl": "\ndef minSubArraySum(nums):\n    \"\"\"\n    Integer er ekti array nums deoya ache. nums er jekono khali-noy emon sub-array er\n    shobcheye chhoto jogfol ber koro.\n    Udahoron\n    minSubArraySum([2, 3, 4, 1, 2, 4]) == 1\n    minSubArraySum([-1, -2, -3]) == -6\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/114#shard1",
+  "bl": "Ekta list er shobcheye chhoto jogfol ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/114#shard2",
+  "bl": "Input holo shonkhar ekta list"
+ },
+ {
+  "id": "sharded-HumanEval/114#shard3",
+  "bl": "Shudhu khali-noy emon sub-array er jogfol bibechona korbe"
+ },
+ {
+  "id": "sharded-HumanEval/114#shard4",
+  "bl": "Jemon, [2, 3, 4, 1, 2, 4] er khetre shobcheye chhoto jogfol 1"
+ },
+ {
+  "id": "sharded-HumanEval/118#question",
+  "bl": "\ndef get_closest_vowel(word):\n    \"\"\"Tomake ekti shobdo deoya holo. Tomar kaj holo shobdotir dan dik theke (case sensitive)\n    duti byanjonborner majhkhane thaka shobcheye kacher shorborno ber kora.\n\n    Shurute o sheshe thaka shorborno dhora hobe na. Uporer shorto mene kono shorborno na pele\n    khali string return koro.\n\n    Dhore nite paro deoya string e shudhu ingreji okkhor ache.\n\n    Udahoron:\n    get_closest_vowel(\"yogurt\") ==> \"u\"\n    get_closest_vowel(\"FULL\") ==> \"U\"\n    get_closest_vowel(\"quick\") ==> \"\"\n    get_closest_vowel(\"ab\") ==> \"\"\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard1",
+  "bl": "Shesh theke shobcheye kacher shorbornota ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard2",
+  "bl": "Amar kache kaj korar jonno ekta shobdo ache"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard3",
+  "bl": "Byanjonborner majhkhane thaka ekta shorborno khojo"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard4",
+  "bl": "Shobder dan dik theke dekho"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard5",
+  "bl": "Boro hater chhoto hater okkhorer dike kheyal rekho"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard6",
+  "bl": "Shuru ba shesher shorborno bad dao"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard7",
+  "bl": "Emon kono shorborno na pele amake ekta khali string dao"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard8",
+  "bl": "Shobde shudhu ingreji okkhor thakbe"
+ },
+ {
+  "id": "sharded-HumanEval/118#shard9",
+  "bl": "Udahoron: 'yogurt' dile pabe 'u'"
+ },
+ {
+  "id": "sharded-HumanEval/120#question",
+  "bl": "\ndef maximum(arr, k):\n    \"\"\"\n    Integer er ekti array arr ebong ekti dhonatmok integer k deoya ache. arr er shobcheye boro k ti shonkha niye\n    k doirghyer ekti sort kora list return koro.\n\n    Udahoron 1:\n\n        Input: arr = [-3, -4, 5], k = 3\n        Output: [-4, -3, 5]\n\n    Udahoron 2:\n\n        Input: arr = [4, -4, 4], k = 2\n        Output: [4, 4]\n\n    Udahoron 3:\n\n        Input: arr = [-3, 2, 1, 2, -1, -2, 1], k = 1\n        Output: [2]\n\n    Note:\n        1. Array er doirghyo [1, 1000] range er moddhe thakbe.\n        2. Array er elementgulo [-1000, 1000] range er moddhe thakbe.\n        3. 0 <= k <= len(arr)\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard1",
+  "bl": "Ekta list theke shobcheye boro k ta shonkha ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard2",
+  "bl": "Tomar kache shonkhar ekta list ar ekta shonkha k thakbe"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard3",
+  "bl": "Folafol hobe oi boro shonkhagulor ekta sort kora list, ar tar doirghyo thik k"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard4",
+  "bl": "Jemon, input [-3, -4, 5] ar k 3 hole output hobe [-4, -3, 5]"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard5",
+  "bl": "List e 1 theke 1000 ti shonkha thakbe"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard6",
+  "bl": "List er protiti shonkha -1000 theke 1000 er moddhe thakbe"
+ },
+ {
+  "id": "sharded-HumanEval/120#shard7",
+  "bl": "k er maan 0 theke list er doirghyo porjonto jekono kichu hote pare"
+ },
+ {
+  "id": "sharded-HumanEval/122#question",
+  "bl": "\ndef add_elements(arr, k):\n    \"\"\"\n    Integer er ekti khali-noy emon array arr ebong ekti integer k deoya ache. arr er prothom k ti element er moddhe\n    jegulote shorboccho duti digit ache, shegulor jogfol return koro.\n\n    Udahoron:\n\n        Input: arr = [111,21,3,4000,5,6,7,8,9], k = 4\n        Output: 24 # 21 + 3 er jogfol\n\n    Simaboddhota:\n        1. 1 <= len(arr) <= 100\n        2. 1 <= k <= len(arr)\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard1",
+  "bl": "Ekta list er kichu shonkha jog koro"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard2",
+  "bl": "Tomar kache shonkhar ekta khali-noy list ache"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard3",
+  "bl": "Ekhane ekta shonkha k-o ache"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard4",
+  "bl": "Shudhu jeshob shonkhay duti ba tar kom digit ache, shegulo dhoro"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard5",
+  "bl": "List er shudhu prothom k ta item dekho"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard6",
+  "bl": "Jemon, list jodi [111,21,3,4000,5,6,7,8,9] hoy ar k hoy 4, tahole jogfol 24"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard7",
+  "bl": "List e 1 theke 100 ti shonkha thakte pare"
+ },
+ {
+  "id": "sharded-HumanEval/122#shard8",
+  "bl": "k list er doirghyo porjonto jekono shonkha hote pare"
+ },
+ {
+  "id": "sharded-HumanEval/123#question",
+  "bl": "\ndef get_odd_collatz(n):\n    \"\"\"\n    Ekti dhonatmok integer n deoya ache. Collatz sequence er bijor shonkhagulo niye ekti sort kora list return koro.\n\n    Collatz conjecture holo goniter ekti conjecture, jeti nicher moto kore shonggayito ekti sequence niye:\n    jekono dhonatmok integer n diye shuru koro. Tarpor protiti term ager term theke ebhabe paoya jay:\n    ager term jor hole porer term hobe ager term er ordhek. Ager term bijor hole\n    porer term hobe ager term er 3 gun ar tar shonge 1 jog. Conjectureti holo, n er maan ja-i hok, sequenceti shobshomoy 1 e pouchhabe.\n\n    Note:\n        1. Collatz(1) holo [1].\n        2. Return kora list urdhokrome sort kora thakbe.\n\n    Udahoron:\n    get_odd_collatz(5) returns [1, 5] # 5 er Collatz sequence holo [5, 16, 8, 4, 2, 1], tai bijor shonkha shudhu 1 ar 5.\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard1",
+  "bl": "Collatz sequence er bijor shonkhagulo ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard2",
+  "bl": "Ekta dhonatmok shonkha n diye shuru koro"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard3",
+  "bl": "Listta sort kora thakte hobe"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard4",
+  "bl": "Collatz conjecture holo goniter ekta totto"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard5",
+  "bl": "Sequence er protiti term tar agerta theke ashe"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard6",
+  "bl": "Kono term jor hole porertar jonno otake 2 diye bhag koro"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard7",
+  "bl": "Kono term bijor hole porerta hobe otar 3 gun ar tar shonge 1 jog"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard8",
+  "bl": "Conjecture onujayi ja-i hok, sequence shesh porjonto 1 e pouchhay"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard9",
+  "bl": "n=1 hole sequence shudhu [1]"
+ },
+ {
+  "id": "sharded-HumanEval/123#shard10",
+  "bl": "Udahoron: n=5 hole bijor termgulo [1, 5]"
+ },
+ {
+  "id": "sharded-HumanEval/124#question",
+  "bl": "\ndef valid_date(date):\n    \"\"\"Tomake emon ekti function likhte hobe jeta ekti deoya date string valid ki na jachai kore\n    ebong dateti valid hole True return kore, na hole False.\n    Nicher shob niyom mana hole dateti valid:\n    1. Date string khali noy.\n    2. 1,3,5,7,8,10,12 nombor mashgulor jonno diner shonkha 1 er kom ba 31 er beshi noy. Ar 4,6,9,11 nombor mashgulor jonno diner shonkha 1 er kom ba 30 er beshi noy. Ar 2 nombor masher jonno diner shonkha 1 er kom ba 29 er beshi noy.\n    3. Mash 1 er kom ba 12 er beshi hobe na.\n    4. Dateti ei format e hote hobe: mm-dd-yyyy\n\n    Udahoron:\n    valid_date('03-11-2000') => True\n\n    valid_date('15-01-2012') => False\n\n    valid_date('04-0-2040') => False\n\n    valid_date('06-04-2020') => True\n\n    valid_date('06/04/2020') => False\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard1",
+  "bl": "Ekta date valid ki na dekho"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard2",
+  "bl": "Date valid hole True ar invalid hole False dao"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard3",
+  "bl": "Date khali howa cholbe na"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard4",
+  "bl": "Kichu mashe (January, March, May, July, August, October, December) din hote hobe 1-31"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard5",
+  "bl": "Kichu mashe (April, June, September, November) din hote hobe 1-30"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard6",
+  "bl": "February te din hote hobe 1-29"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard7",
+  "bl": "Mash 1 theke 12 er moddhe hote hobe"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard8",
+  "bl": "mm-dd-yyyy format mene cholo"
+ },
+ {
+  "id": "sharded-HumanEval/124#shard9",
+  "bl": "Udahoron: '06/04/2020' valid noy"
+ },
+ {
+  "id": "sharded-HumanEval/128#question",
+  "bl": "\ndef prod_signs(arr):\n    \"\"\"\n    Integer er ekti array arr deoya ache. Array er protiti shonkhar chinher (1, -1 ba 0 diye prokash kora) gunfol diye\n    integergulor maaner (magnitude) jogfol ke gun kore ja paoya jay, sheta return korte hobe.\n    Note: arr khali hole None return koro.\n\n    Udahoron:\n    >>> prod_signs([1, 2, 2, -4]) == -9\n    >>> prod_signs([0, 1]) == 0\n    >>> prod_signs([]) == None\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard1",
+  "bl": "Chinhogulor gunfol ber kore shegulo ekshonge koro"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard2",
+  "bl": "Tumi shonkhar ekta list diye shuru korbe"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard3",
+  "bl": "Shonkhagulor porom maan jog koro"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard4",
+  "bl": "Chinho 1, -1 ba 0 hote pare"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard5",
+  "bl": "Kono shonkha na thakle None return koro"
+ },
+ {
+  "id": "sharded-HumanEval/128#shard6",
+  "bl": "Jemon, [0, 1] dile 0 return korbe"
+ },
+ {
+  "id": "sharded-HumanEval/137#question",
+  "bl": "\ndef compare_one(a, b):\n    \"\"\"\n    Emon ekti function banao jeta integer, float ba bastob shonkha bojhay emon string ney,\n    ebong jeta boro, sheta ke tar nijer variable type ei return kore.\n    Maan duti shoman hole None return koro.\n    Note: Kono bastob shonkha string hisebe deoya thakle doshomik chinho . othoba , hote pare\n\n    compare_one(1, 2.5) ➞ 2.5\n    compare_one(1, \"2,3\") ➞ \"2,3\"\n    compare_one(\"5,1\", \"6\") ➞ \"6\"\n    compare_one(\"1\", 1) ➞ None\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/137#shard1",
+  "bl": "Duti input er moddhe boro maanta ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/137#shard2",
+  "bl": "Functionta shonkha ba shonkhar moto string niye kaj kore"
+ },
+ {
+  "id": "sharded-HumanEval/137#shard3",
+  "bl": "Input duti shoman hole None return koro"
+ },
+ {
+  "id": "sharded-HumanEval/137#shard4",
+  "bl": "String e bhinno bhinno doshomik chinho thakte pare, shedike kheyal rekho"
+ },
+ {
+  "id": "sharded-HumanEval/137#shard5",
+  "bl": "Jemon, 1 ar \"2,3\" tulona korle \"2,3\" return hoy"
+ },
+ {
+  "id": "sharded-HumanEval/138#question",
+  "bl": "\ndef is_equal_to_sum_even(n):\n    \"\"\"Deoya shonkha n ke thik 4 ti dhonatmok jor shonkhar jogfol hisebe lekha jay ki na jachai koro\n    Udahoron\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard1",
+  "bl": "Kichu shonkha jog kore ekta shonkha banano jay ki na dekho"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard2",
+  "bl": "Amra ekta deoya shonkha jachai korchi"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard3",
+  "bl": "Jog korar jonno thik 4 ta shonkha thakte hobe"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard4",
+  "bl": "Protiti shonkha dhonatmok ar jor hote hobe"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard5",
+  "bl": "Input 6 hole output False"
+ },
+ {
+  "id": "sharded-HumanEval/138#shard6",
+  "bl": "Input 8 hole output True"
+ },
+ {
+  "id": "sharded-HumanEval/139#question",
+  "bl": "\ndef special_factorial(n):\n    \"\"\"Brazilian factorial er shongga:\n    brazilian_factorial(n) = n! * (n-1)! * (n-2)! * ... * 1!\n    jekhane n > 0\n\n    Udahoron:\n    >>> special_factorial(4)\n    288\n\n    Functionti input hisebe ekti integer pabe ebong ei integer er special\n    factorial return korbe.\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard1",
+  "bl": "Ekta shonkhar Brazilian factorial ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard2",
+  "bl": "Amra Brazilian factorial naamer ekta jinish niye kaj korchi"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard3",
+  "bl": "Eta n theke 1 porjonto shonkhagulor factorial gun kore hishab kora hoy"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard4",
+  "bl": "Input 0 er cheye boro hote hobe"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard5",
+  "bl": "Output holo special factorial er maan"
+ },
+ {
+  "id": "sharded-HumanEval/139#shard6",
+  "bl": "Jemon, 4 er factorial theke pabe 288"
+ },
+ {
+  "id": "sharded-HumanEval/141#question",
+  "bl": "\ndef file_name_check(file_name):\n    \"\"\"Emon ekti function banao jeta ekti file er naam bojhay emon string ney, ebong\n    file er naam valid hole 'Yes' return kore, na hole 'No' return kore.\n    Nicher shob shorto puron hole, ebong shudhu tokhoni, file er naam ke valid dhora hoy:\n    - File er naame tintir beshi digit ('0'-'9') thaka cholbe na.\n    - File er naame thik ekti dot '.' thakbe\n    - Dot er ager substring khali hote parbe na, ebong sheta Latin bornomalar\n    ekti okkhor ('a'-'z' ebong 'A'-'Z') diye shuru hote hobe.\n    - Dot er porer substring egulor jekono ekti hote hobe: ['txt', 'exe', 'dll']\n    Udahoron:\n    file_name_check(\"example.txt\") # => 'Yes'\n    file_name_check(\"1example.dll\") # => 'No' (naam Latin bornomalar okkhor diye shuru howa uchit)\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard1",
+  "bl": "Ekta file er naam valid ki na dekho"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard2",
+  "bl": "Input holo ekta file er naamer string"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard3",
+  "bl": "Shob shorto puron holei kebol naamta valid"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard4",
+  "bl": "Naame tintir beshi shonkha thaka jabe na"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard5",
+  "bl": "File er naame ektai dot thakte hobe"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard6",
+  "bl": "Dot er age kichu ekta thakte hobe"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard7",
+  "bl": "Obosshoi ekta okkhor diye shuru hote hobe"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard8",
+  "bl": "Sheshe obosshoi txt, exe ba dll thakte hobe"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard9",
+  "bl": "Valid na hole 'No' return koro"
+ },
+ {
+  "id": "sharded-HumanEval/141#shard10",
+  "bl": "Jemon, '1example.dll' dile 'No' return kore"
+ },
+ {
+  "id": "sharded-HumanEval/150#question",
+  "bl": "\ndef x_or_y(n, x, y):\n    \"\"\"Ekti shohoj program, jeta n prime shonkha hole x er maan return korbe\n    ebong na hole y er maan return korbe.\n\n    Udahoron:\n    x_or_y(7, 34, 12) == 34 er khetre\n    x_or_y(15, 8, 5) == 5 er khetre\n\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/150#shard1",
+  "bl": "Ekta prime shonkhar opor bhitti kore duto maaner ekta bechhe nao"
+ },
+ {
+  "id": "sharded-HumanEval/150#shard2",
+  "bl": "Shorto mille x bechhe nao"
+ },
+ {
+  "id": "sharded-HumanEval/150#shard3",
+  "bl": "Shorto holo n ekta prime shonkha"
+ },
+ {
+  "id": "sharded-HumanEval/150#shard4",
+  "bl": "Na hole y nao"
+ },
+ {
+  "id": "sharded-HumanEval/150#shard5",
+  "bl": "Jemon, input (7, 34, 12) hole output 34"
+ },
+ {
+  "id": "sharded-HumanEval/153#question",
+  "bl": "\ndef Strongest_Extension(class_name, extensions):\n    \"\"\"Tomake ekti class er naam (ekti string) ebong extension er ekti list deoya hobe.\n    Extensiongulo class e otirikto class load korar jonno byabohar kora hoy. Extension er\n    shokti (strength) hishab korar niyom: extension er naame boro hater okkhorer shonkha CAP,\n    ar chhoto hater okkhorer shonkha SM dhorle, shokti holo CAP - SM bhognangshoti.\n    Tomake shobcheye shoktishali extension ber kore ei format e ekti string return korte hobe:\n    ClassName.StrongestExtensionName.\n    Dui ba tar beshi extension er shokti shoman hole, list e jeta age ache sheta bechhe nebe.\n    Udahoron hisebe, class hisebe \"Slices\" ar extension er list\n    ['SErviNGSliCes', 'Cheese', 'StuFfed'] deoya hole tomake\n    'Slices.SErviNGSliCes' return korte hobe, karon 'SErviNGSliCes' shobcheye shoktishali extension\n    (er shokti -1).\n    Udahoron:\n    Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard1",
+  "bl": "Shobcheye shoktishali extension konta?"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard2",
+  "bl": "Ami tomake ekta class er naamer string ar extension er ekta list debo"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard3",
+  "bl": "Extension diye barti class load kora hoy"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard4",
+  "bl": "Extension er shokti ebhabe mapa hoy: CAP - SM"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard5",
+  "bl": "Boro hater okkhor gono, otai CAP"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard6",
+  "bl": "Chhoto hater okkhor gono, otai SM"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard7",
+  "bl": "Ebhabe return koro: ClassName.StrongestExtensionName"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard8",
+  "bl": "Shokti shoman hole prothomta nao"
+ },
+ {
+  "id": "sharded-HumanEval/153#shard9",
+  "bl": "Udahoron: ['AA', 'Be', 'CC'] shoho 'my_class' dile pabe 'my_class.AA'"
+ },
+ {
+  "id": "sharded-HumanEval/158#question",
+  "bl": "\ndef find_max(words):\n    \"\"\"Emon ekti function lekho jeta string er ekti list ney.\n    List e bibhinno shobdo ache. Je shobde unique character er shonkha shobcheye beshi, shei shobdoti return koro.\n    Ekadhik string e unique character er shonkha shobcheye beshi hole,\n    dictionary krome (lexicographical order) jeta age ashe sheta return koro.\n\n    find_max([\"name\", \"of\", \"string\"]) == \"string\"\n    find_max([\"name\", \"enam\", \"game\"]) == \"enam\"\n    find_max([\"aaaaaaa\", \"bb\" ,\"cc\"]) == \"\"aaaaaaa\"\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/158#shard1",
+  "bl": "Shobcheye beshi unique okkhorwala shobdota ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/158#shard2",
+  "bl": "Functionta shobder ekta list niye kaj kore"
+ },
+ {
+  "id": "sharded-HumanEval/158#shard3",
+  "bl": "Shoman hole jeta age ashe sheta nao"
+ },
+ {
+  "id": "sharded-HumanEval/158#shard4",
+  "bl": "Krom thik korbe lexicographically"
+ },
+ {
+  "id": "sharded-HumanEval/158#shard5",
+  "bl": "Jemon, ['name', 'of', 'string'] e 'string' e shobcheye beshi unique okkhor ache"
+ },
+ {
+  "id": "sharded-HumanEval/159#question",
+  "bl": "\ndef eat(number, need, remaining):\n    \"\"\"\n    Tumi ekti khudharto khorgosh, ar tumi itimoddhe nirdishto kichu gajor kheyecho,\n    kintu ekhon diner khabar shesh korte tomake aro gajor khete hobe.\n    Tomake [ khaowar por mot khaowa gajorer shonkha,\n                                    khaowar por baki thaka gajorer shonkha ] ei arrayti return korte hobe\n    jodi jotheshto gajor baki na thake, tahole tumi baki shob gajor kheye felbe, kintu tokhono khudharto thakbe.\n\n    Udahoron:\n    * eat(5, 6, 10) -> [11, 4]\n    * eat(4, 8, 9) -> [12, 1]\n    * eat(1, 10, 10) -> [11, 0]\n    * eat(2, 11, 5) -> [7, 0]\n\n    Variable:\n    @number : integer\n        tumi joto gajor kheyecho tar shonkha.\n    @need : integer\n        tomake joto gajor khete hobe tar shonkha.\n    @remaining : integer\n        stock e thaka baki gajorer shonkha\n\n    Simaboddhota:\n    * 0 <= number <= 1000\n    * 0 <= need <= 1000\n    * 0 <= remaining <= 1000\n\n    Moja koro :)\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard1",
+  "bl": "Khabar shesh korte amar ar koyta gajor lagbe?"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard2",
+  "bl": "Bhabo tumi ekta khorgosh, jar khide peyeche"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard3",
+  "bl": "Tumi itimoddhe koyekta gajor kheye felecho"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard4",
+  "bl": "Mot khaowa ar baki thakata diye ekta list return korte hobe"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard5",
+  "bl": "Gajor jotheshto na thakle jotota paro khao, ar khudharto thako"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard6",
+  "bl": "Ami tomake tinta shonkha debo: tumi koyta gajor agei kheyecho, aro koyta lagbe, ar stock e koyta gajor baki ache"
+ },
+ {
+  "id": "sharded-HumanEval/159#shard7",
+  "bl": "Jemon, tumi jodi 5 ta kheye thako, aro 6 ta lage, ar 10 ta baki thake, tahole folafol [11, 4]"
+ },
+ {
+  "id": "sharded-HumanEval/17#question",
+  "bl": "from typing import List\n\n\ndef parse_music(music_string: str) -> List[int]:\n    \"\"\" Ei function er input ekti string, jeta ekti bishesh ASCII format e shongiter note bojhay.\n    Tomar kaj holo ei string parse kore integer er ekti list return kora, jeta bolbe protiti\n    note koto beat sthayi hoy.\n\n    Ekhane ekti legend deoya holo:\n    'o' - purno note, char beat sthayi hoy\n    'o|' - ordhek note, dui beat sthayi hoy\n    '.|' - shiki note, ek beat sthayi hoy\n\n    >>> parse_music('o o| .| o| o| .| .| .| .| o o')\n    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard1",
+  "bl": "Ekta music string kibhabe bhangte hoy?"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard2",
+  "bl": "Input holo string type er"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard3",
+  "bl": "Stringta ASCII diye shongiter note bojhay"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard4",
+  "bl": "Beat er shonkha diye toiri ekta list return koro"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard5",
+  "bl": "'o' mane eta char beat sthayi hoy"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard6",
+  "bl": "'o|' mane eta dui beat sthayi hoy"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard7",
+  "bl": "'.|' mane eta ek beat sthayi hoy"
+ },
+ {
+  "id": "sharded-HumanEval/17#shard8",
+  "bl": "Jemon, 'o o| .| o| o| .| .| .| .| o o' stringta rupantorito hoye hoy [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]"
+ },
+ {
+  "id": "sharded-HumanEval/25#question",
+  "bl": "from typing import List\n\n\ndef factorize(n: int) -> List[int]:\n    \"\"\" Deoya integer er moulik gunoniyokgulor (prime factor) ekti list return koro, chhoto theke boro krome shajano.\n    Protiti gunoniyok factorization e jotobar eseche, list e totobar thakbe.\n    Input shonkhati shob gunoniyoker gunfoler shoman hote hobe\n    >>> factorize(8)\n    [2, 2, 2]\n    >>> factorize(25)\n    [5, 5]\n    >>> factorize(70)\n    [2, 5, 7]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard1",
+  "bl": "Ekta shonkhar moulik gunoniyokgulo ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard2",
+  "bl": "Amra ekta integer niye kaj korchi"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard3",
+  "bl": "Chhoto theke boro krome shegulo list koro"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard4",
+  "bl": "Gunoniyokta jotobar ashe, totobar repeat kore dao"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard5",
+  "bl": "Gunoniyokgulor gunfol input er shoman ki na dekhe nao"
+ },
+ {
+  "id": "sharded-HumanEval/25#shard6",
+  "bl": "8 er jonno hobe [2, 2, 2]"
+ },
+ {
+  "id": "sharded-HumanEval/26#question",
+  "bl": "from typing import List\n\n\ndef remove_duplicates(numbers: List[int]) -> List[int]:\n    \"\"\" Integer er ekti list theke jeshob element ekadhikbar ache, shegulo shob bad dao.\n    Baki elementgulor krom input er motoi rakho.\n    >>> remove_duplicates([1, 2, 3, 2, 4])\n    [1, 3, 4]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/26#shard1",
+  "bl": "Ekta list theke duplicate chheke bad dao"
+ },
+ {
+  "id": "sharded-HumanEval/26#shard2",
+  "bl": "Input holo shonkhar ekta list"
+ },
+ {
+  "id": "sharded-HumanEval/26#shard3",
+  "bl": "Baki shonkhagulo ager kromei rakho"
+ },
+ {
+  "id": "sharded-HumanEval/26#shard4",
+  "bl": "Duplicate puropuri shoriye felte hobe"
+ },
+ {
+  "id": "sharded-HumanEval/26#shard5",
+  "bl": "Jemon, [1, 2, 3, 2, 4] hoye jay [1, 3, 4]"
+ },
+ {
+  "id": "sharded-HumanEval/36#question",
+  "bl": "\n\ndef fizz_buzz(n: int):\n    \"\"\"n er cheye chhoto jeshob integer 11 ba 13 diye bibhajyo, shegulote digit 7 mot kotobar ashe, shei shonkha return koro.\n    >>> fizz_buzz(50)\n    0\n    >>> fizz_buzz(78)\n    2\n    >>> fizz_buzz(79)\n    3\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/36#shard1",
+  "bl": "7 kotobar ashe sheta gono"
+ },
+ {
+  "id": "sharded-HumanEval/36#shard2",
+  "bl": "Ekta deoya shonkhar cheye chhoto shonkhagulo dekho"
+ },
+ {
+  "id": "sharded-HumanEval/36#shard3",
+  "bl": "Shudhu 11 ba 13 diye bibhajyo shonkhagulo dhoro"
+ },
+ {
+  "id": "sharded-HumanEval/36#shard4",
+  "bl": "Jemon, n jodi 50 hoy, folafol 0"
+ },
+ {
+  "id": "sharded-HumanEval/39#question",
+  "bl": "\n\ndef prime_fib(n: int):\n    \"\"\"\n    prime_fib emon n-tom shonkha return kore, jeta ekti Fibonacci shonkha ebong ekoishonge moulik shonkha-o.\n    >>> prime_fib(1)\n    2\n    >>> prime_fib(2)\n    3\n    >>> prime_fib(3)\n    5\n    >>> prime_fib(4)\n    13\n    >>> prime_fib(5)\n    89\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/39#shard1",
+  "bl": "n-tom bishesh shonkhata ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/39#shard2",
+  "bl": "Shonkhata Fibonacci sequence er ongsho hote hobe"
+ },
+ {
+  "id": "sharded-HumanEval/39#shard3",
+  "bl": "Shonkhata moulik shonkha-o hote hobe"
+ },
+ {
+  "id": "sharded-HumanEval/39#shard4",
+  "bl": "Jemon, input 1 hole output 2"
+ },
+ {
+  "id": "sharded-HumanEval/43#question",
+  "bl": "\n\ndef pairs_sum_to_zero(l):\n    \"\"\"\n    pairs_sum_to_zero input hisebe integer er ekti list ney.\n    List e duti alada (distinct) element thakle, jader jogfol shunno, tahole eta True return kore,\n    na hole False return kore.\n    >>> pairs_sum_to_zero([1, 3, 5, 0])\n    False\n    >>> pairs_sum_to_zero([1, 3, -2, 1])\n    False\n    >>> pairs_sum_to_zero([1, 2, 3, 7])\n    False\n    >>> pairs_sum_to_zero([2, 4, -5, 3, 5, 7])\n    True\n    >>> pairs_sum_to_zero([1])\n    False\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard1",
+  "bl": "Duto shonkha jog korle shunno hoy ki na dekho"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard2",
+  "bl": "Input holo shonkhar ekta list"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard3",
+  "bl": "Emon shonkha pele True return koro"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard4",
+  "bl": "Emon shonkha na thakle False return koro"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard5",
+  "bl": "Shonkha duto alada hote hobe"
+ },
+ {
+  "id": "sharded-HumanEval/43#shard6",
+  "bl": "Jemon, [2, 4, -5, 3, 5, 7] er khetre folafol True"
+ },
+ {
+  "id": "sharded-HumanEval/44#question",
+  "bl": "\n\ndef change_base(x: int, base: int):\n    \"\"\" Input shonkha x er shonkhapoddhotir base bodle base koro.\n    Rupantorer por shonkhatir string rup return koro.\n    Base shonkhagulo 10 er cheye chhoto.\n    >>> change_base(8, 3)\n    '22'\n    >>> change_base(8, 2)\n    '1000'\n    >>> change_base(7, 2)\n    '111'\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/44#shard1",
+  "bl": "Ekta shonkha ke onno base e rupantor koro"
+ },
+ {
+  "id": "sharded-HumanEval/44#shard2",
+  "bl": "Folafolta string hisebe pherot dao"
+ },
+ {
+  "id": "sharded-HumanEval/44#shard3",
+  "bl": "Duto shonkha niye kaj koro, shonkhata ar je base e bodlate hobe sheta"
+ },
+ {
+  "id": "sharded-HumanEval/44#shard4",
+  "bl": "Baseta ek digit er shonkha hobe"
+ },
+ {
+  "id": "sharded-HumanEval/44#shard5",
+  "bl": "Jemon, 8 ke base 3 e rupantor korle pabe '22'"
+ },
+ {
+  "id": "sharded-HumanEval/5#question",
+  "bl": "from typing import List\n\n\ndef intersperse(numbers: List[int], delimeter: int) -> List[int]:\n    \"\"\" Input list `numbers' er proti duti porpor element er majhkhane ekti shonkha 'delimeter' boshao\n    >>> intersperse([], 4)\n    []\n    >>> intersperse([1, 2, 3], 4)\n    [1, 4, 2, 4, 3]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/5#shard1",
+  "bl": "List er itemgulor majhe ekta delimiter boshao"
+ },
+ {
+  "id": "sharded-HumanEval/5#shard2",
+  "bl": "Proti jora shonkhar majhkhane ota boshao"
+ },
+ {
+  "id": "sharded-HumanEval/5#shard3",
+  "bl": "Input hisebe shonkhar ekta list byabohar koro"
+ },
+ {
+  "id": "sharded-HumanEval/5#shard4",
+  "bl": "Khali list ar jekono shonkhar jonno ekta khali list return koro"
+ },
+ {
+  "id": "sharded-HumanEval/59#question",
+  "bl": "\n\ndef largest_prime_factor(n: int):\n    \"\"\"n er shobcheye boro moulik gunoniyok return koro. Dhore nao n > 1 ebong n moulik shonkha noy.\n    >>> largest_prime_factor(13195)\n    29\n    >>> largest_prime_factor(2048)\n    2\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/59#shard1",
+  "bl": "Shobcheye boro moulik gunoniyokta ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/59#shard2",
+  "bl": "Shonkhata shobshomoy 1 er cheye boro"
+ },
+ {
+  "id": "sharded-HumanEval/59#shard3",
+  "bl": "Shonkhata nije moulik noy"
+ },
+ {
+  "id": "sharded-HumanEval/59#shard4",
+  "bl": "Jemon, 13195 er jonno pabe 29"
+ },
+ {
+  "id": "sharded-HumanEval/62#question",
+  "bl": "\n\ndef derivative(xs: list):\n    \"\"\" xs ekti bohupodir (polynomial) shohoggulo (coefficient) bojhay.\n    xs[0] + xs[1] * x + xs[2] * x^2 + ....\n     Ei bohupodir derivative ekoi form e return koro.\n    >>> derivative([3, 1, 2, 4, 5])\n    [1, 4, 12, 20]\n    >>> derivative([1, 2, 3])\n    [2, 6]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/62#shard1",
+  "bl": "Ekta bohupodir derivative ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/62#shard2",
+  "bl": "Input holo bohupodir shohoggulor ekta list"
+ },
+ {
+  "id": "sharded-HumanEval/62#shard3",
+  "bl": "Termgulo shadharon bohupodir moto kore shajano"
+ },
+ {
+  "id": "sharded-HumanEval/62#shard4",
+  "bl": "Derivative neowar por shohoggulo output dao"
+ },
+ {
+  "id": "sharded-HumanEval/62#shard5",
+  "bl": "Jemon, derivative neowar por [3, 1, 2, 4, 5] hoye jay [1, 4, 12, 20]"
+ },
+ {
+  "id": "sharded-HumanEval/63#question",
+  "bl": "\n\ndef fibfib(n: int):\n    \"\"\"FibFib shonkha sequence holo Fibonacci sequence er moto ekti sequence, jar shongga nicher moto:\n    fibfib(0) == 0\n    fibfib(1) == 0\n    fibfib(2) == 1\n    fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).\n    fibfib shonkha sequence er n-tom element dokkhobhabe hishab korar jonno ekti function lekho.\n    >>> fibfib(1)\n    0\n    >>> fibfib(5)\n    4\n    >>> fibfib(8)\n    24\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard1",
+  "bl": "Ekta sequence er n-tom shonkhata ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard2",
+  "bl": "Ekhane Fibonacci shonkhar moto ekta sequence niye kaj hochche"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard3",
+  "bl": "Shurute: fibfib(0) holo 0"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard4",
+  "bl": "Abar, fibfib(1) holo 0"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard5",
+  "bl": "Tarpor, fibfib(2) shoman 1"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard6",
+  "bl": "Porertar jonno ager tinta shonkha jog koro"
+ },
+ {
+  "id": "sharded-HumanEval/63#shard7",
+  "bl": "Jemon, fibfib(5) er fol 4"
+ },
+ {
+  "id": "sharded-HumanEval/7#question",
+  "bl": "from typing import List\n\n\ndef filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    \"\"\" String er ekti input list theke shudhu shegulo filter koro, jegulote deoya substring ache\n    >>> filter_by_substring([], 'a')\n    []\n    >>> filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a')\n    ['abc', 'bacd', 'array']\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/7#shard1",
+  "bl": "Substring mele emon stringgulo ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/7#shard2",
+  "bl": "Ekta list e emon string khojo jegulote nirdishto ekta substring ache"
+ },
+ {
+  "id": "sharded-HumanEval/7#shard3",
+  "bl": "List khali hole ar ami 'a' khujle, folafol khali howa uchit"
+ },
+ {
+  "id": "sharded-HumanEval/7#shard4",
+  "bl": "Kichu na mille ekta khali list asha kori"
+ },
+ {
+  "id": "sharded-HumanEval/7#shard5",
+  "bl": "['abc', 'bacd', 'cde', 'array'] list ar 'a' dile shudhu prothomta ar sheshta mele"
+ },
+ {
+  "id": "sharded-HumanEval/71#question",
+  "bl": "\ndef triangle_area(a, b, c):\n    '''\n    Ekti tribhujer tin bahur doirghyo deoya ache. Tin bahu mile ekti boidho tribhuj toiri hole\n    tribhujtir khetrofol doshomiker por 2 ghor porjonto round kore return koro.\n    Na hole -1 return koro\n    Jekono dui bahur jogfol tritiyo bahur cheye boro hole tin bahu ekti boidho tribhuj toiri kore.\n    Udahoron:\n    triangle_area(3, 4, 5) == 6.00\n    triangle_area(1, 2, 10) == -1\n    '''\n"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard1",
+  "bl": "Tribhujer khetrofol hishab koro"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard2",
+  "bl": "Tomar kache tin bahuri doirghyo ache"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard3",
+  "bl": "Egulo diye shottikarer tribhuj hoy ki na dekho"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard4",
+  "bl": "Jekono dui bahu tritiyotar cheye boro hole shottikarer tribhuj hoy"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard5",
+  "bl": "Boidho na hole shudhu -1 return koro"
+ },
+ {
+  "id": "sharded-HumanEval/71#shard6",
+  "bl": "Jemon, 3, 4, 5 dile khetrofol hoy 6.00"
+ },
+ {
+  "id": "sharded-HumanEval/73#question",
+  "bl": "\ndef smallest_change(arr):\n    \"\"\"\n    Integer er ekti array arr deoya ache. Arrayti ke palindrome banate shorbonimno koyti element\n    bodlate hobe, sheta ber koro. Palindrome array holo emon array, jeta shamne theke porleo\n    ja, pechhon theke porleo ta-i. Ek barer poribortone tumi ekti element ke onno jekono elemente bodlate parbe.\n\n    Udahoron:\n    smallest_change([1,2,3,5,4,7,9,6]) == 4\n    smallest_change([1, 2, 3, 4, 3, 2, 2]) == 1\n    smallest_change([1, 2, 3, 2, 1]) == 0\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard1",
+  "bl": "Ekta array ke palindrome banabo kibhabe?"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard2",
+  "bl": "Shonkhar ekta list diye shuru koro"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard3",
+  "bl": "Shobcheye kom koyta poriborton lagbe sheta ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard4",
+  "bl": "Palindrome array dui dik theke ekoi rokom pora jay"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard5",
+  "bl": "Protibar ekta item er jaygay onno ekta item boshate parbe"
+ },
+ {
+  "id": "sharded-HumanEval/73#shard6",
+  "bl": "Jemon, [1,2,3,5,4,7,9,6] list e 4 ta poriborton lage"
+ },
+ {
+  "id": "sharded-HumanEval/74#question",
+  "bl": "\ndef total_match(lst1, lst2):\n    '''\n    Emon ekti function lekho jeta string er duti list ney ebong shei listti return kore, jar shob string miliye\n    mot character er shonkha onno list er cheye kom.\n\n    Duti list e character er shonkha shoman hole prothom listti return koro.\n\n    Udahoron\n    total_match([], []) ➞ []\n    total_match(['hi', 'admin'], ['hI', 'Hi']) ➞ ['hI', 'Hi']\n    total_match(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) ➞ ['hi', 'admin']\n    total_match(['hi', 'admin'], ['hI', 'hi', 'hi']) ➞ ['hI', 'hi', 'hi']\n    total_match(['4'], ['1', '2', '3', '4', '5']) ➞ ['4']\n    '''\n"
+ },
+ {
+  "id": "sharded-HumanEval/74#shard1",
+  "bl": "Je list e mot character kom, sheta ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/74#shard2",
+  "bl": "Input hisebe string er duto list nao"
+ },
+ {
+  "id": "sharded-HumanEval/74#shard3",
+  "bl": "Dutotei character er shonkha shoman hole prothom listta return koro"
+ },
+ {
+  "id": "sharded-HumanEval/74#shard4",
+  "bl": "Jemon, input er duto list-i khali hole ekta khali list return koro"
+ },
+ {
+  "id": "sharded-HumanEval/76#question",
+  "bl": "\ndef is_simple_power(x, n):\n    \"\"\"Tomar kaj holo emon ekti function lekha, jeta shonkha x jodi n er ekti simple power hoy tahole true return kore,\n    ar onno khetre false.\n    n**int=x hole x holo n er ekti simple power\n    Udahoron:\n    is_simple_power(1, 4) => true\n    is_simple_power(2, 2) => true\n    is_simple_power(8, 2) => true\n    is_simple_power(3, 2) => false\n    is_simple_power(3, 1) => false\n    is_simple_power(5, 3) => false\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/76#shard1",
+  "bl": "Ekta shonkha onno shonkhar power ki na dekho"
+ },
+ {
+  "id": "sharded-HumanEval/76#shard2",
+  "bl": "Power na hole false return koro"
+ },
+ {
+  "id": "sharded-HumanEval/76#shard3",
+  "bl": "n ke kono ekta integer power e tulle x hole, shonkha x holo n er power"
+ },
+ {
+  "id": "sharded-HumanEval/76#shard4",
+  "bl": "Jemon, 1 holo 4 er ekta simple power, tai true return kore"
+ },
+ {
+  "id": "sharded-HumanEval/76#shard5",
+  "bl": "Jemon, 3 holo 2 er power noy, tai false return kore"
+ },
+ {
+  "id": "sharded-HumanEval/8#question",
+  "bl": "from typing import List, Tuple\n\n\ndef sum_product(numbers: List[int]) -> Tuple[int, int]:\n    \"\"\" Integer er ekti deoya list er jonno, list er shob integer er jogfol o gunfol niye gothito ekti tuple return koro.\n    Khali list er jogfol 0 er shoman ebong gunfol 1 er shoman dhorte hobe.\n    >>> sum_product([])\n    (0, 1)\n    >>> sum_product([1, 2, 3, 4])\n    (10, 24)\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard1",
+  "bl": "Jogfol ar gunfol hishab koro"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard2",
+  "bl": "Shonkhar ekta list diye shuru koro"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard3",
+  "bl": "Output hote hobe (sum, product) er ekta tuple"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard4",
+  "bl": "List khali hole jogfol hobe 0"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard5",
+  "bl": "List khali hole gunfol hobe 1"
+ },
+ {
+  "id": "sharded-HumanEval/8#shard6",
+  "bl": "Udahoron: khali list dile pabe (0, 1)"
+ },
+ {
+  "id": "sharded-HumanEval/83#question",
+  "bl": "\ndef starts_one_ends(n):\n    \"\"\"\n    Ekti dhonatmok integer n deoya ache. n-digit er jeshob dhonatmok integer 1 diye shuru ba shesh hoy,\n    tader shonkha return koro.\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/83#shard1",
+  "bl": "Amar jonno kichu ekta gune dao"
+ },
+ {
+  "id": "sharded-HumanEval/83#shard2",
+  "bl": "Functionta input hisebe ekta dhonatmok integer n ney"
+ },
+ {
+  "id": "sharded-HumanEval/83#shard3",
+  "bl": "Amra emon shonkha niye kaj korchi jate thik n ta digit ache"
+ },
+ {
+  "id": "sharded-HumanEval/83#shard4",
+  "bl": "Jeshob shonkha 1 diye shuru ba shesh hoy, tader shonkha return koro"
+ },
+ {
+  "id": "sharded-HumanEval/86#question",
+  "bl": "\ndef anti_shuffle(s):\n    \"\"\"\n    Emon ekti function lekho jeta ekti string ney ebong tar ekti shajano (ordered) shongskoron return kore.\n    String er shajano shongskoron holo emon ekti string, jekhane shob shobdo (space diye alada kora)\n    ekti notun shobdo diye bodle deoya hoy, je shobde shob character ascii maan onujayi\n    urdhokrome shajano thake.\n    Note: Bakye shobdo ar faka jaygar krom thik rakhte hobe.\n\n    Udahoron:\n    anti_shuffle('Hi') returns 'Hi'\n    anti_shuffle('hello') returns 'ehllo'\n    anti_shuffle('Hello World!!!') returns 'Hello !!!Wdlor'\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard1",
+  "bl": "Ekta string er charactergulo notun kore shajao"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard2",
+  "bl": "Input ekta string hobe"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard3",
+  "bl": "Protita shobdo ke ekta notun shobdo diye bodle dao"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard4",
+  "bl": "Shobder bhetorer charactergulo ASCII maan dhore sort koro"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard5",
+  "bl": "Shobdo ar space er krom ghataghati koro na"
+ },
+ {
+  "id": "sharded-HumanEval/86#shard6",
+  "bl": "Jemon, 'Hello World!!!' hoye jay 'Hello !!!Wdlor'"
+ },
+ {
+  "id": "sharded-HumanEval/88#question",
+  "bl": "\ndef sort_array(array):\n    \"\"\"\n    O-rinatmok integer er ekti array deoya ache. Sort korar por deoya array er ekti copy return koro.\n    sum( prothom index er maan, shesh index er maan) bijor hole deoya array ke urdhokrome sort korbe,\n    ar sum( prothom index er maan, shesh index er maan) jor hole nimnokrome sort korbe.\n\n    Note:\n    * Deoya array bodlabe na.\n\n    Udahoron:\n    * sort_array([]) => []\n    * sort_array([5]) => [5]\n    * sort_array([2, 4, 3, 0, 1, 5]) => [0, 1, 2, 3, 4, 5]\n    * sort_array([2, 4, 3, 0, 1, 5, 6]) => [6, 5, 4, 3, 2, 1, 0]\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard1",
+  "bl": "Ekta list sort kore amake tar ekta copy dao"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard2",
+  "bl": "Ami o-rinatmok shonkhar ekta list niye kaj korchi"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard3",
+  "bl": "Chhoto theke boro krome sort koro"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard4",
+  "bl": "Prothom ar shesh shonkhar jogfol bijor hole urdhokrome koro"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard5",
+  "bl": "Jogfol jor hole nimnokrome koro"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard6",
+  "bl": "Amar ashol list e hat diyo na"
+ },
+ {
+  "id": "sharded-HumanEval/88#shard7",
+  "bl": "Jemon, [2, 4, 3, 0, 1, 5, 6] hoye jay [6, 5, 4, 3, 2, 1, 0]"
+ },
+ {
+  "id": "sharded-HumanEval/90#question",
+  "bl": "\ndef next_smallest(lst):\n    \"\"\"\n    Tomake integer er ekti list deoya holo.\n    next_smallest() naame ekti function lekho, jeta list er 2nd shobcheye chhoto element return kore.\n    Emon element na thakle None return koro.\n\n    next_smallest([1, 2, 3, 4, 5]) == 2\n    next_smallest([5, 1, 4, 3, 2]) == 2\n    next_smallest([]) == None\n    next_smallest([1, 1]) == None\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/90#shard1",
+  "bl": "Ekta list er 2nd shobcheye chhoto shonkhata ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/90#shard2",
+  "bl": "Input holo shonkhar ekta list"
+ },
+ {
+  "id": "sharded-HumanEval/90#shard3",
+  "bl": "Ditiyo shobcheye chhoto shonkha na thakle None return koro"
+ },
+ {
+  "id": "sharded-HumanEval/90#shard4",
+  "bl": "Jemon, khali list hole folafol howa uchit None"
+ }
+]

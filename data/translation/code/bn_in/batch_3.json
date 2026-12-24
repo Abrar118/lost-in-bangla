@@ -1,0 +1,1078 @@
+[
+ {
+  "id": "sharded-livecodebench/2828#question",
+  "en": "You are given a string s consisting of only lowercase English letters. In one operation, you can do the following:\n\nSelect any non-empty substring of s, possibly the entire string, then replace each one of its characters with the previous character of the English alphabet. For example, 'b' is converted to 'a', and 'a' is converted to 'z'.\n\nReturn the lexicographically smallest string you can obtain after performing the above operation exactly once.\nA substring is a contiguous sequence of characters in a string.\nA string x is lexicographically smaller than a string y of the same length if x[i] comes before y[i] in alphabetic order for the first position i such that x[i] != y[i].\n \nExample 1:\n\nInput: s = \"cbabc\"\nOutput: \"baabc\"\nExplanation: We apply the operation on the substring starting at index 0, and ending at index 1 inclusive. \nIt can be proven that the resulting string is the lexicographically smallest. \n\nExample 2:\n\nInput: s = \"acbbc\"\nOutput: \"abaab\"\nExplanation: We apply the operation on the substring starting at index 1, and ending at index 4 inclusive. \nIt can be proven that the resulting string is the lexicographically smallest. \n\nExample 3:\n\nInput: s = \"leetcode\"\nOutput: \"kddsbncd\"\nExplanation: We apply the operation on the entire string. \nIt can be proven that the resulting string is the lexicographically smallest. \n\n \nConstraints:\n\n1 <= s.length <= 3 * 10^5\ns consists of lowercase English letters",
+  "keep": [
+   "\"abaab\"",
+   "\"baabc\"",
+   "\"kddsbncd\"",
+   "'a'",
+   "'b'",
+   "'z'",
+   "1 <= s.length <= 3 * 10^5",
+   "s = \"acbbc\"",
+   "s = \"cbabc\"",
+   "s = \"leetcode\"",
+   "x[i]",
+   "y[i]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard1",
+  "en": "smallest lexicographical string after one operation?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard2",
+  "en": "I can pick a substring and change each character to the one before it in the alphabet",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard3",
+  "en": "like converting 'b' to 'a', or 'a' to 'z'",
+  "keep": [
+   "'a'",
+   "'b'",
+   "'z'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard4",
+  "en": "input s is just a string with lowercase letters",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard5",
+  "en": "substrings are just a part of the string all in a row",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard6",
+  "en": "lexicographically smaller means it comes first alphabetically at the first difference in the strings",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard7",
+  "en": "s can be pretty long, up to 300,000 characters",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard8",
+  "en": "only lowercase English letters are in s",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard9",
+  "en": "for example: 'cbabc' can become 'baabc' by changing the first part",
+  "keep": [
+   "'baabc'",
+   "'cbabc'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2831#question",
+  "en": "You are given a 0-indexed integer array nums. A pair of indices i, j where 0 <= i < j < nums.length is called beautiful if the first digit of nums[i] and the last digit of nums[j] are coprime.\nReturn the total number of beautiful pairs in nums.\nTwo integers x and y are coprime if there is no integer greater than 1 that divides both of them. In other words, x and y are coprime if gcd(x, y) == 1, where gcd(x, y) is the greatest common divisor of x and y.\n \nExample 1:\n\nInput: nums = [2,5,1,4]\nOutput: 5\nExplanation: There are 5 beautiful pairs in nums:\nWhen i = 0 and j = 1: the first digit of nums[0] is 2, and the last digit of nums[1] is 5. We can confirm that 2 and 5 are coprime, since gcd(2,5) == 1.\nWhen i = 0 and j = 2: the first digit of nums[0] is 2, and the last digit of nums[2] is 1. Indeed, gcd(2,1) == 1.\nWhen i = 1 and j = 2: the first digit of nums[1] is 5, and the last digit of nums[2] is 1. Indeed, gcd(5,1) == 1.\nWhen i = 1 and j = 3: the first digit of nums[1] is 5, and the last digit of nums[3] is 4. Indeed, gcd(5,4) == 1.\nWhen i = 2 and j = 3: the first digit of nums[2] is 1, and the last digit of nums[3] is 4. Indeed, gcd(1,4) == 1.\nThus, we return 5.\n\nExample 2:\n\nInput: nums = [11,21,12]\nOutput: 2\nExplanation: There are 2 beautiful pairs:\nWhen i = 0 and j = 1: the first digit of nums[0] is 1, and the last digit of nums[1] is 1. Indeed, gcd(1,1) == 1.\nWhen i = 0 and j = 2: the first digit of nums[0] is 1, and the last digit of nums[2] is 2. Indeed, gcd(1,2) == 1.\nThus, we return 2.\n\n \nConstraints:\n\n2 <= nums.length <= 100\n1 <= nums[i] <= 9999\nnums[i] % 10 != 0",
+  "keep": [
+   "1 <= nums[i] <= 9999",
+   "2 <= nums.length <= 100",
+   "nums = [11,21,12]",
+   "nums = [2,5,1,4]",
+   "nums[0]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[j]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard1",
+  "en": "how many beautiful pairs are there in an array?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard2",
+  "en": "a pair of indices i, j is 'beautiful' if the first digit of the i-th number and the last digit of j-th number are coprime",
+  "keep": [
+   "'beautiful'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard3",
+  "en": "two numbers are coprime if their gcd is 1",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard4",
+  "en": "we're dealing with a 0-indexed integer array called nums",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard5",
+  "en": "nums can have between 2 and 100 elements",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard6",
+  "en": "every element in nums is between 1 and 9999",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard7",
+  "en": "no element in nums ends with a zero",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard8",
+  "en": "in example [2,5,1,4], there are 5 beautiful pairs",
+  "keep": [
+   "[2,5,1,4]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2837#question",
+  "en": "You are given two integers num1 and num2.\nIn one operation, you can choose integer i in the range [0, 60] and subtract 2^i + num2 from num1.\nReturn the integer denoting the minimum number of operations needed to make num1 equal to 0.\nIf it is impossible to make num1 equal to 0, return -1.\n \nExample 1:\n\nInput: num1 = 3, num2 = -2\nOutput: 3\nExplanation: We can make 3 equal to 0 with the following operations:\n- We choose i = 2 and substract 2^2 + (-2) from 3, 3 - (4 + (-2)) = 1.\n- We choose i = 2 and substract 2^2 + (-2) from 1, 1 - (4 + (-2)) = -1.\n- We choose i = 0 and substract 2^0 + (-2) from -1, (-1) - (1 + (-2)) = 0.\nIt can be proven, that 3 is the minimum number of operations that we need to perform.\n\nExample 2:\n\nInput: num1 = 5, num2 = 7\nOutput: -1\nExplanation: It can be proven, that it is impossible to make 5 equal to 0 with the given operation.\n\n \nConstraints:\n\n1 <= num1 <= 10^9\n-10^9 <= num2 <= 10^9",
+  "keep": [
+   "-10^9 <= num2 <= 10^9",
+   "1 <= num1 <= 10^9",
+   "[0, 60]",
+   "num1 = 3, num2 = -2",
+   "num1 = 5, num2 = 7"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard1",
+  "en": "min steps to make num1 zero with some operations?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard2",
+  "en": "I can pick an i between 0 and 60, then subtract 2^i + num2 from num1 in each operation",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard3",
+  "en": "if it's not possible to hit zero, I need to return -1",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard4",
+  "en": "the input is two numbers: num1 and num2",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard5",
+  "en": "num1 is between 1 and a billion",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard6",
+  "en": "num2 ranges from negative a billion to positive a billion",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard7",
+  "en": "example: with num1=3 and num2=-2, answer is 3",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2844#question",
+  "en": "You are given a 1-indexed integer array nums of length n.\nAn element nums[i] of nums is called special if i divides n, i.e. n % i == 0.\nReturn the sum of the squares of all special elements of nums.\n \nExample 1:\n\nInput: nums = [1,2,3,4]\nOutput: 21\nExplanation: There are exactly 3 special elements in nums: nums[1] since 1 divides 4, nums[2] since 2 divides 4, and nums[4] since 4 divides 4. \nHence, the sum of the squares of all special elements of nums is nums[1] * nums[1] + nums[2] * nums[2] + nums[4] * nums[4] = 1 * 1 + 2 * 2 + 4 * 4 = 21.  \n\nExample 2:\n\nInput: nums = [2,7,1,19,18,3]\nOutput: 63\nExplanation: There are exactly 4 special elements in nums: nums[1] since 1 divides 6, nums[2] since 2 divides 6, nums[3] since 3 divides 6, and nums[6] since 6 divides 6. \nHence, the sum of the squares of all special elements of nums is nums[1] * nums[1] + nums[2] * nums[2] + nums[3] * nums[3] + nums[6] * nums[6] = 2 * 2 + 7 * 7 + 1 * 1 + 3 * 3 = 63. \n\n \nConstraints:\n\n1 <= nums.length == n <= 50\n1 <= nums[i] <= 50",
+  "keep": [
+   "1 <= nums.length == n <= 50",
+   "1 <= nums[i] <= 50",
+   "21",
+   "63",
+   "nums = [1,2,3,4]",
+   "nums = [2,7,1,19,18,3]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[4]",
+   "nums[6]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard1",
+  "en": "sum of squares of special nums elements?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard2",
+  "en": "an element is special if its index divides the length of nums without a remainder",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard3",
+  "en": "nums is 1-indexed and has n elements",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard4",
+  "en": "check out this example: for nums [1,2,3,4], the output is 21",
+  "keep": [
+   "[1,2,3,4]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard5",
+  "en": "another example: for nums [2,7,1,19,18,3], the output is 63",
+  "keep": [
+   "[2,7,1,19,18,3]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard6",
+  "en": "length of nums is between 1 and 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard7",
+  "en": "each element in nums is between 1 and 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2845#question",
+  "en": "You are given a positive integer array nums.\nPartition nums into two arrays, nums1 and nums2, such that:\n\nEach element of the array nums belongs to either the array nums1 or the array nums2.\nBoth arrays are non-empty.\nThe value of the partition is minimized.\n\nThe value of the partition is |max(nums1) - min(nums2)|.\nHere, max(nums1) denotes the maximum element of the array nums1, and min(nums2) denotes the minimum element of the array nums2.\nReturn the integer denoting the value of such partition.\n \nExample 1:\n\nInput: nums = [1,3,2,4]\nOutput: 1\nExplanation: We can partition the array nums into nums1 = [1,2] and nums2 = [3,4].\n- The maximum element of the array nums1 is equal to 2.\n- The minimum element of the array nums2 is equal to 3.\nThe value of the partition is |2 - 3| = 1. \nIt can be proven that 1 is the minimum value out of all partitions.\n\nExample 2:\n\nInput: nums = [100,1,10]\nOutput: 9\nExplanation: We can partition the array nums into nums1 = [10] and nums2 = [100,1].\n- The maximum element of the array nums1 is equal to 10.\n- The minimum element of the array nums2 is equal to 1.\nThe value of the partition is |10 - 1| = 9.\nIt can be proven that 9 is the minimum value out of all partitions.\n\n \nConstraints:\n\n2 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9",
+  "keep": [
+   "1 <= nums[i] <= 10^9",
+   "2 <= nums.length <= 10^5",
+   "[1,2]",
+   "[100,1]",
+   "[10]",
+   "[3,4]",
+   "nums = [1,3,2,4]",
+   "nums = [100,1,10]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard1",
+  "en": "what's the smallest partition value?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard2",
+  "en": "split the numbers into two non-empty groups to minimize the partition value",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard3",
+  "en": "measure partition value by the difference between the biggest in one group and the smallest in the other",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard4",
+  "en": "the array can have a big range of numbers, from 2 to 100,000 elements each between 1 and a billion",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard5",
+  "en": "input is a positive integer array that needs to be split",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard6",
+  "en": "example: split [1,3,2,4] into [1,2] and [3,4] gives a value of 1",
+  "keep": [
+   "[1,2]",
+   "[1,3,2,4]",
+   "[3,4]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2847#question",
+  "en": "You are given a 0-indexed array words consisting of distinct strings.\nThe string words[i] can be paired with the string words[j] if:\n\nThe string words[i] is equal to the reversed string of words[j].\n0 <= i < j < words.length.\n\nReturn the maximum number of pairs that can be formed from the array words.\nNote that each string can belong in at most one pair.\n \nExample 1:\n\nInput: words = [\"cd\",\"ac\",\"dc\",\"ca\",\"zz\"]\nOutput: 2\nExplanation: In this example, we can form 2 pair of strings in the following way:\n- We pair the 0^th string with the 2^nd string, as the reversed string of word[0] is \"dc\" and is equal to words[2].\n- We pair the 1^st string with the 3^rd string, as the reversed string of word[1] is \"ca\" and is equal to words[3].\nIt can be proven that 2 is the maximum number of pairs that can be formed.\nExample 2:\n\nInput: words = [\"ab\",\"ba\",\"cc\"]\nOutput: 1\nExplanation: In this example, we can form 1 pair of strings in the following way:\n- We pair the 0^th string with the 1^st string, as the reversed string of words[1] is \"ab\" and is equal to words[0].\nIt can be proven that 1 is the maximum number of pairs that can be formed.\n\nExample 3:\n\nInput: words = [\"aa\",\"ab\"]\nOutput: 0\nExplanation: In this example, we are unable to form any pair of strings.\n\n \nConstraints:\n\n1 <= words.length <= 50\nwords[i].length == 2\nwords consists of distinct strings.\nwords[i] contains only lowercase English letters.",
+  "keep": [
+   "0 <= i < j < words.length.",
+   "1 <= words.length <= 50",
+   "word[0]",
+   "word[1]",
+   "words = [\"aa\",\"ab\"]",
+   "words = [\"ab\",\"ba\",\"cc\"]",
+   "words = [\"cd\",\"ac\",\"dc\",\"ca\",\"zz\"]",
+   "words[0]",
+   "words[1]",
+   "words[2]",
+   "words[3]",
+   "words[i]",
+   "words[j]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard1",
+  "en": "what's the max number of reversible string pairs in the array?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard2",
+  "en": "a pair is valid if one string is the reverse of the other",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard3",
+  "en": "each string can only be in one pair",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard4",
+  "en": "pairs must be made with indexes where i is less than j",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard5",
+  "en": "example: ['cd', 'ac', 'dc', 'ca', 'zz'] gives 2 pairs",
+  "keep": [
+   "'ac'",
+   "'ca'",
+   "'cd'",
+   "'dc'",
+   "'zz'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard6",
+  "en": "the array has distinct strings",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard7",
+  "en": "each string has exactly 2 characters",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard8",
+  "en": "array length is between 1 and 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2850#question",
+  "en": "You are given three integers x, y, and z.\nYou have x strings equal to \"AA\", y strings equal to \"BB\", and z strings equal to \"AB\". You want to choose some (possibly all or none) of these strings and concatenate them in some order to form a new string. This new string must not contain \"AAA\" or \"BBB\" as a substring.\nReturn the maximum possible length of the new string.\nA substring is a contiguous non-empty sequence of characters within a string.\n \nExample 1:\n\nInput: x = 2, y = 5, z = 1\nOutput: 12\nExplanation: We can concactenate the strings \"BB\", \"AA\", \"BB\", \"AA\", \"BB\", and \"AB\" in that order. Then, our new string is \"BBAABBAABBAB\". \nThat string has length 12, and we can show that it is impossible to construct a string of longer length.\n\nExample 2:\n\nInput: x = 3, y = 2, z = 2\nOutput: 14\nExplanation: We can concactenate the strings \"AB\", \"AB\", \"AA\", \"BB\", \"AA\", \"BB\", and \"AA\" in that order. Then, our new string is \"ABABAABBAABBAA\". \nThat string has length 14, and we can show that it is impossible to construct a string of longer length.\n\n \nConstraints:\n\n1 <= x, y, z <= 50",
+  "keep": [
+   "\"AA\"",
+   "\"AAA\"",
+   "\"AB\"",
+   "\"ABABAABBAABBAA\"",
+   "\"BB\"",
+   "\"BBAABBAABBAB\"",
+   "\"BBB\"",
+   "1 <= x, y, z <= 50",
+   "12",
+   "14",
+   "x = 2, y = 5, z = 1",
+   "x = 3, y = 2, z = 2"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard1",
+  "en": "how long can the string be without AAA or BBB?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard2",
+  "en": "can't have 'AAA' or 'BBB' in the string",
+  "keep": [
+   "'AAA'",
+   "'BBB'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard3",
+  "en": "got 'AA', 'BB', and 'AB' strings to work with",
+  "keep": [
+   "'AA'",
+   "'AB'",
+   "'BB'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard4",
+  "en": "x, y, z tell me how many of each string type I start with",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard5",
+  "en": "x, y, z can be between 1 and 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard6",
+  "en": "for example, with x=2 and y=5 and z=1, the max length is 12",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2855#question",
+  "en": "You are given a 0-indexed array nums of n integers and an integer target.\nYou are initially positioned at index 0. In one step, you can jump from index i to any index j such that:\n\n0 <= i < j < n\n-target <= nums[j] - nums[i] <= target\n\nReturn the maximum number of jumps you can make to reach index n - 1.\nIf there is no way to reach index n - 1, return -1.\n \nExample 1:\n\nInput: nums = [1,3,6,4,1,2], target = 2\nOutput: 3\nExplanation: To go from index 0 to index n - 1 with the maximum number of jumps, you can perform the following jumping sequence:\n- Jump from index 0 to index 1. \n- Jump from index 1 to index 3.\n- Jump from index 3 to index 5.\nIt can be proven that there is no other jumping sequence that goes from 0 to n - 1 with more than 3 jumps. Hence, the answer is 3. \nExample 2:\n\nInput: nums = [1,3,6,4,1,2], target = 3\nOutput: 5\nExplanation: To go from index 0 to index n - 1 with the maximum number of jumps, you can perform the following jumping sequence:\n- Jump from index 0 to index 1.\n- Jump from index 1 to index 2.\n- Jump from index 2 to index 3.\n- Jump from index 3 to index 4.\n- Jump from index 4 to index 5.\nIt can be proven that there is no other jumping sequence that goes from 0 to n - 1 with more than 5 jumps. Hence, the answer is 5. \nExample 3:\n\nInput: nums = [1,3,6,4,1,2], target = 0\nOutput: -1\nExplanation: It can be proven that there is no jumping sequence that goes from 0 to n - 1. Hence, the answer is -1. \n\n \nConstraints:\n\n2 <= nums.length == n <= 1000\n-10^9 <= nums[i] <= 10^9\n0 <= target <= 2 * 10^9",
+  "keep": [
+   "-10^9 <= nums[i] <= 10^9",
+   "-target <= nums[j] - nums[i] <= target",
+   "0 <= i < j < n",
+   "0 <= target <= 2 * 10^9",
+   "2 <= nums.length == n <= 1000",
+   "5",
+   "nums = [1,3,6,4,1,2], target = 0",
+   "nums = [1,3,6,4,1,2], target = 2",
+   "nums = [1,3,6,4,1,2], target = 3"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard1",
+  "en": "max jumps to reach the last index? ",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard2",
+  "en": "got an array and a target integer",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard3",
+  "en": "I can jump from index i to j if the difference of two numbers in those positions are within -target and target",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard4",
+  "en": "I start jumping from index 0",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard5",
+  "en": "if I can't reach the last index, just return -1",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard6",
+  "en": "array length is between 2 and 1000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard7",
+  "en": "array values can go from -10^9 to 10^9",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard8",
+  "en": "target can be anywhere from 0 to 2 billion",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard9",
+  "en": "example: can't make it with [1,3,6,4,1,2] when target is 0",
+  "keep": [
+   "[1,3,6,4,1,2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2856#question",
+  "en": "You are given an array nums consisting of positive integers.\nWe call a subarray of an array complete if the following condition is satisfied:\n\nThe number of distinct elements in the subarray is equal to the number of distinct elements in the whole array.\n\nReturn the number of complete subarrays.\nA subarray is a contiguous non-empty part of an array.\n \nExample 1:\n\nInput: nums = [1,3,1,2,2]\nOutput: 4\nExplanation: The complete subarrays are the following: [1,3,1,2], [1,3,1,2,2], [3,1,2] and [3,1,2,2].\n\nExample 2:\n\nInput: nums = [5,5,5,5]\nOutput: 10\nExplanation: The array consists only of the integer 5, so any subarray is complete. The number of subarrays that we can choose is 10.\n\n \nConstraints:\n\n1 <= nums.length <= 1000\n1 <= nums[i] <= 2000",
+  "keep": [
+   "1 <= nums.length <= 1000",
+   "1 <= nums[i] <= 2000",
+   "4",
+   "[1,3,1,2]",
+   "[3,1,2,2]",
+   "[3,1,2]",
+   "nums = [1,3,1,2,2]",
+   "nums = [5,5,5,5]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard1",
+  "en": "how many complete subarrays in the array?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard2",
+  "en": "a complete subarray has the same distinct element count as the whole array",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard3",
+  "en": "starting with a positive integer array",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard4",
+  "en": "subarray means a continuous chunk of the array",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard5",
+  "en": "array length is between 1 and 1000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard6",
+  "en": "each number in the array ranges from 1 to 2000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard7",
+  "en": "example: the array [1,3,1,2,2] has 4 complete subarrays",
+  "keep": [
+   "[1,3,1,2,2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2857#question",
+  "en": "A truck has two fuel tanks. You are given two integers, mainTank representing the fuel present in the main tank in liters and additionalTank representing the fuel present in the additional tank in liters.\nThe truck has a mileage of 10 km per liter. Whenever 5 liters of fuel get used up in the main tank, if the additional tank has at least 1 liters of fuel, 1 liters of fuel will be transferred from the additional tank to the main tank.\nReturn the maximum distance which can be traveled.\nNote: Injection from the additional tank is not continuous. It happens suddenly and immediately for every 5 liters consumed.\n \nExample 1:\n\nInput: mainTank = 5, additionalTank = 10\nOutput: 60\nExplanation: \nAfter spending 5 litre of fuel, fuel remaining is (5 - 5 + 1) = 1 litre and distance traveled is 50km.\nAfter spending another 1 litre of fuel, no fuel gets injected in the main tank and the main tank becomes empty.\nTotal distance traveled is 60km.\n\nExample 2:\n\nInput: mainTank = 1, additionalTank = 2\nOutput: 10\nExplanation: \nAfter spending 1 litre of fuel, the main tank becomes empty.\nTotal distance traveled is 10km.\n\n\n \nConstraints:\n\n1 <= mainTank, additionalTank <= 100",
+  "keep": [
+   "1 <= mainTank, additionalTank <= 100",
+   "60",
+   "mainTank = 1, additionalTank = 2",
+   "mainTank = 5, additionalTank = 10"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard1",
+  "en": "what's the max distance the truck can travel?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard2",
+  "en": "every time the main tank uses up 5 liters, you can transfer 1 liter from the additional tank if there's enough left",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard3",
+  "en": "the truck travels 10 km for every liter of fuel used",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard4",
+  "en": "the truck's got two tanks for fuel",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard5",
+  "en": "you start with a certain amount of fuel in both the main and additional tanks",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard6",
+  "en": "fuel jumps from the additional tank to the main tank in a quick burst, not in a steady stream",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard7",
+  "en": "the fuel in either tank is between 1 and 100 liters",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard8",
+  "en": "a case: with 5 in the main and 10 in the additional, you can go 60 km",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2866#question",
+  "en": "You are given a 0-indexed integer array nums and an integer threshold.\nFind the length of the longest subarray of nums starting at index l and ending at index r (0 <= l <= r < nums.length) that satisfies the following conditions:\n\nnums[l] % 2 == 0\nFor all indices i in the range [l, r - 1], nums[i] % 2 != nums[i + 1] % 2\nFor all indices i in the range [l, r], nums[i] <= threshold\n\nReturn an integer denoting the length of the longest such subarray.\nNote: A subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [3,2,5,4], threshold = 5\nOutput: 3\nExplanation: In this example, we can select the subarray that starts at l = 1 and ends at r = 3 => [2,5,4]. This subarray satisfies the conditions.\nHence, the answer is the length of the subarray, 3. We can show that 3 is the maximum possible achievable length.\nExample 2:\n\nInput: nums = [1,2], threshold = 2\nOutput: 1\nExplanation: In this example, we can select the subarray that starts at l = 1 and ends at r = 1 => [2]. \nIt satisfies all the conditions and we can show that 1 is the maximum possible achievable length.\n\nExample 3:\n\nInput: nums = [2,3,4,5], threshold = 4\nOutput: 3\nExplanation: In this example, we can select the subarray that starts at l = 0 and ends at r = 2 => [2,3,4]. \nIt satisfies all the conditions.\nHence, the answer is the length of the subarray, 3. We can show that 3 is the maximum possible achievable length.\n\n \nConstraints:\n\n1 <= nums.length <= 100 \n1 <= nums[i] <= 100 \n1 <= threshold <= 100",
+  "keep": [
+   "1 <= nums.length <= 100",
+   "1 <= nums[i] <= 100",
+   "1 <= threshold <= 100",
+   "[2,3,4]",
+   "[2,5,4]",
+   "[2]",
+   "[i + 1]",
+   "[l, r - 1]",
+   "nums = [1,2], threshold = 2",
+   "nums = [2,3,4,5], threshold = 4",
+   "nums = [3,2,5,4], threshold = 5",
+   "nums[l]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard1",
+  "en": "longest subarray meeting conditions?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard2",
+  "en": "subarray needs to start with an even number",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard3",
+  "en": "numbers in the subarray should alternate between even and odd",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard4",
+  "en": "each number in the subarray has to be less than or equal to threshold",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard5",
+  "en": "output the length of the longest subarray that fits",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard6",
+  "en": "the setup gives you an array and a threshold number",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard7",
+  "en": "array length can be up to 100",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard8",
+  "en": "example: for nums [3,2,5,4] with threshold 5, the longest valid subarray length is 3",
+  "keep": [
+   "[3,2,5,4]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2867#question",
+  "en": "You are given a binary array nums.\nA subarray of an array is good if it contains exactly one element with the value 1.\nReturn an integer denoting the number of ways to split the array nums into good subarrays. As the number may be too large, return it modulo 10^9 + 7.\nA subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [0,1,0,0,1]\nOutput: 3\nExplanation: There are 3 ways to split nums into good subarrays:\n- [0,1] [0,0,1]\n- [0,1,0] [0,1]\n- [0,1,0,0] [1]\n\nExample 2:\n\nInput: nums = [0,1,0]\nOutput: 1\nExplanation: There is 1 way to split nums into good subarrays:\n- [0,1,0]\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n0 <= nums[i] <= 1",
+  "keep": [
+   "0 <= nums[i] <= 1",
+   "1 <= nums.length <= 10^5",
+   "3",
+   "[0,0,1]",
+   "[0,1,0,0]",
+   "[0,1]",
+   "[1]",
+   "nums = [0,1,0,0,1]",
+   "nums = [0,1,0]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard1",
+  "en": "how many ways to split array into subarrays with exactly one '1'?",
+  "keep": [
+   "'1'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard2",
+  "en": "A good subarray has just one '1' in it",
+  "keep": [
+   "'1'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard3",
+  "en": "If the number is huge, just return the result modulo 10^9 + 7",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard4",
+  "en": "The input is a binary array",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard5",
+  "en": "Oh, and subarrays are basically any block of the array",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard6",
+  "en": "The array's length is between 1 and 100,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard7",
+  "en": "Elements in the array are either 0 or 1",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard8",
+  "en": "For example, [0,1,0,0,1] can be split into good subarrays in 3 ways",
+  "keep": [
+   "[0,1,0,0,1]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2868#question",
+  "en": "You are given a 0-indexed integer array nums. A subarray of nums is called continuous if:\n\nLet i, i + 1, ..., j_ be the indices in the subarray. Then, for each pair of indices i <= i_1, i_2 <= j, 0 <= |nums[i_1] - nums[i_2]| <= 2.\n\nReturn the total number of continuous subarrays.\nA subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [5,4,2,4]\nOutput: 8\nExplanation: \nContinuous subarray of size 1: [5], [4], [2], [4].\nContinuous subarray of size 2: [5,4], [4,2], [2,4].\nContinuous subarray of size 3: [4,2,4].\nThereare no subarrys of size 4.\nTotal continuous subarrays = 4 + 3 + 1 = 8.\nIt can be shown that there are no more continuous subarrays.\n\n \nExample 2:\n\nInput: nums = [1,2,3]\nOutput: 6\nExplanation: \nContinuous subarray of size 1: [1], [2], [3].\nContinuous subarray of size 2: [1,2], [2,3].\nContinuous subarray of size 3: [1,2,3].\nTotal continuous subarrays = 3 + 2 + 1 = 6.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9",
+  "keep": [
+   "1 <= nums.length <= 10^5",
+   "1 <= nums[i] <= 10^9",
+   "6",
+   "8",
+   "[1,2]",
+   "[1]",
+   "[2,3]",
+   "[2,4]",
+   "[2]",
+   "[3]",
+   "[4,2,4]",
+   "[4,2]",
+   "[4]",
+   "[5,4]",
+   "[5]",
+   "nums = [1,2,3]",
+   "nums = [5,4,2,4]",
+   "nums[i_1]",
+   "nums[i_2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard1",
+  "en": "how many continuous subarrays in nums?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard2",
+  "en": "a subarray is continuous if the difference between any two numbers in it is 2 or less",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard3",
+  "en": "working with a 0-indexed integer array called nums",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard4",
+  "en": "subarrays have to be contiguous and non-empty",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard5",
+  "en": "example with nums as [5,4,2,4] gives us a total of 8 continuous subarrays",
+  "keep": [
+   "[5,4,2,4]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard6",
+  "en": "another example with nums as [1,2,3] totals 6 continuous subarrays",
+  "keep": [
+   "[1,2,3]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard7",
+  "en": "nums length can be from 1 to 100,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard8",
+  "en": "each element in nums can be between 1 and 1,000,000,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2869#question",
+  "en": "You are given two 0-indexed integer arrays nums1 and nums2 of length n.\nLet's define another 0-indexed integer array, nums3, of length n. For each index i in the range [0, n - 1], you can assign either nums1[i] or nums2[i] to nums3[i].\nYour task is to maximize the length of the longest non-decreasing subarray in nums3 by choosing its values optimally.\nReturn an integer representing the length of the longest non-decreasing subarray in nums3.\nNote: A subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums1 = [2,3,1], nums2 = [1,2,1]\nOutput: 2\nExplanation: One way to construct nums3 is: \nnums3 = [nums1[0], nums2[1], nums2[2]] => [2,2,1]. \nThe subarray starting from index 0 and ending at index 1, [2,2], forms a non-decreasing subarray of length 2. \nWe can show that 2 is the maximum achievable length.\nExample 2:\n\nInput: nums1 = [1,3,2,1], nums2 = [2,2,3,4]\nOutput: 4\nExplanation: One way to construct nums3 is: \nnums3 = [nums1[0], nums2[1], nums2[2], nums2[3]] => [1,2,3,4]. \nThe entire array forms a non-decreasing subarray of length 4, making it the maximum achievable length.\n\nExample 3:\n\nInput: nums1 = [1,1], nums2 = [2,2]\nOutput: 2\nExplanation: One way to construct nums3 is: \nnums3 = [nums1[0], nums1[1]] => [1,1]. \nThe entire array forms a non-decreasing subarray of length 2, making it the maximum achievable length.\n\n \nConstraints:\n\n1 <= nums1.length == nums2.length == n <= 10^5\n1 <= nums1[i], nums2[i] <= 10^9",
+  "keep": [
+   "1 <= nums1.length == nums2.length == n <= 10^5",
+   "1 <= nums1[i], nums2[i] <= 10^9",
+   "[0, n - 1]",
+   "[1,2,3,4]",
+   "[2,2,1]",
+   "nums1 = [1,1], nums2 = [2,2]",
+   "nums1 = [1,3,2,1], nums2 = [2,2,3,4]",
+   "nums1 = [2,3,1], nums2 = [1,2,1]",
+   "nums1[0]",
+   "nums1[1]",
+   "nums2[1]",
+   "nums2[2]",
+   "nums2[3]",
+   "nums3[i]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard1",
+  "en": "how to maximize longest non-decreasing subarray from 2 arrays?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard2",
+  "en": "for each spot in the new array, I pick either the element at corresponding indices from nums1 or nums2",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard3",
+  "en": "so, I have two integer arrays, nums1 and nums2, both the same length",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard4",
+  "en": "need to return the length of that longest non-decreasing subarray",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard5",
+  "en": "array length can be as big as 100,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard6",
+  "en": "values in nums1 and nums2 can go up to 10^9",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard7",
+  "en": "like in this example: nums1 = [1,3,2,1], nums2 = [2,2,3,4] gives 4",
+  "keep": [
+   "[1,3,2,1]",
+   "[2,2,3,4]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2872#question",
+  "en": "You are given a 0-indexed array nums consisting of positive integers.\nYou can do the following operation on the array any number of times:\n\nChoose an integer i such that 0 <= i < nums.length - 1 and nums[i] <= nums[i + 1]. Replace the element nums[i + 1] with nums[i] + nums[i + 1] and delete the element nums[i] from the array.\n\nReturn the value of the largest element that you can possibly obtain in the final array.\n \nExample 1:\n\nInput: nums = [2,3,7,9,3]\nOutput: 21\nExplanation: We can apply the following operations on the array:\n- Choose i = 0. The resulting array will be nums = [5,7,9,3].\n- Choose i = 1. The resulting array will be nums = [5,16,3].\n- Choose i = 0. The resulting array will be nums = [21,3].\nThe largest element in the final array is 21. It can be shown that we cannot obtain a larger element.\n\nExample 2:\n\nInput: nums = [5,3,3]\nOutput: 11\nExplanation: We can do the following operations on the array:\n- Choose i = 1. The resulting array will be nums = [5,6].\n- Choose i = 0. The resulting array will be nums = [11].\nThere is only one element in the final array, which is 11.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^6",
+  "keep": [
+   "1 <= nums.length <= 10^5",
+   "1 <= nums[i] <= 10^6",
+   "[11]",
+   "[21,3]",
+   "[5,16,3]",
+   "[5,6]",
+   "[5,7,9,3]",
+   "[i + 1]",
+   "nums = [2,3,7,9,3]",
+   "nums = [5,3,3]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard1",
+  "en": "what's the biggest number I can get from the array after operations?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard2",
+  "en": "I can keep merging numbers where one is less than or equal to the next by adding them and removing the first one",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard3",
+  "en": "the input is a list of positive numbers",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard4",
+  "en": "the array can be pretty long, up to 100,000 numbers",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard5",
+  "en": "each number in the array is between 1 and 1,000,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard6",
+  "en": "like if the array is [2,3,7,9,3], you can end up with 21 as the biggest number",
+  "keep": [
+   "[2,3,7,9,3]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2873#question",
+  "en": "You are given an integer n. We say that two integers x and y form a prime number pair if:\n\n1 <= x <= y <= n\nx + y == n\nx and y are prime numbers\n\nReturn the 2D sorted list of prime number pairs [x_i, y_i]. The list should be sorted in increasing order of x_i. If there are no prime number pairs at all, return an empty array.\nNote: A prime number is a natural number greater than 1 with only two factors, itself and 1.\n \nExample 1:\n\nInput: n = 10\nOutput: [[3,7],[5,5]]\nExplanation: In this example, there are two prime pairs that satisfy the criteria. \nThese pairs are [3,7] and [5,5], and we return them in the sorted order as described in the problem statement.\n\nExample 2:\n\nInput: n = 2\nOutput: []\nExplanation: We can show that there is no prime number pair that gives a sum of 2, so we return an empty array. \n\n \nConstraints:\n\n1 <= n <= 10^6",
+  "keep": [
+   "1 <= n <= 10^6",
+   "1 <= x <= y <= n",
+   "[[3,7],[5,5]]",
+   "[]",
+   "n = 10",
+   "n = 2",
+   "x_i",
+   "y_i"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard1",
+  "en": "find all prime pairs that sum up to n",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard2",
+  "en": "prime pairs need to be within 1 to n, and their sum should be n",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard3",
+  "en": "sort the result by the first number in each pair",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard4",
+  "en": "remember, a prime number is more than 1 and divisible by only 1 and itself",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard5",
+  "en": "return an empty array if you can't find any valid prime pairs",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard6",
+  "en": "the input is a single integer n",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard7",
+  "en": "n can go as high as 10^6, so be ready for big numbers",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard8",
+  "en": "like, for n equal to 2, there are no such prime pairs",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2876#question",
+  "en": "There are n employees in a company, numbered from 0 to n - 1. Each employee i has worked for hours[i] hours in the company.\nThe company requires each employee to work for at least target hours.\nYou are given a 0-indexed array of non-negative integers hours of length n and a non-negative integer target.\nReturn the integer denoting the number of employees who worked at least target hours.\n \nExample 1:\n\nInput: hours = [0,1,2,3,4], target = 2\nOutput: 3\nExplanation: The company wants each employee to work for at least 2 hours.\n- Employee 0 worked for 0 hours and didn't meet the target.\n- Employee 1 worked for 1 hours and didn't meet the target.\n- Employee 2 worked for 2 hours and met the target.\n- Employee 3 worked for 3 hours and met the target.\n- Employee 4 worked for 4 hours and met the target.\nThere are 3 employees who met the target.\n\nExample 2:\n\nInput: hours = [5,1,4,2,2], target = 6\nOutput: 0\nExplanation: The company wants each employee to work for at least 6 hours.\nThere are 0 employees who met the target.\n\n \nConstraints:\n\n1 <= n == hours.length <= 50\n0 <= hours[i], target <= 10^5",
+  "keep": [
+   "0 <= hours[i], target <= 10^5",
+   "1 <= n == hours.length <= 50",
+   "hours = [0,1,2,3,4], target = 2",
+   "hours = [5,1,4,2,2], target = 6"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard1",
+  "en": "how many employees hit target hours?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard2",
+  "en": "each employee needs to work at least a specific number of hours",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard3",
+  "en": "I'm working with a list of hours worked by each employee and a target",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard4",
+  "en": "hours[i] tells you how many hours employee i has worked",
+  "keep": [
+   "hours[i]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard5",
+  "en": "employees are numbered 0 through n-1",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard6",
+  "en": "the number of employees is between 1 and 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard7",
+  "en": "hours and the target range between 0 and 100,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard8",
+  "en": "for example, with hours [0,1,2,3,4] and target 2, there are 3 employees meeting the target",
+  "keep": [
+   "[0,1,2,3,4]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2877#question",
+  "en": "Given three strings a, b, and c, your task is to find a string that has the minimum length and contains all three strings as substrings.\nIf there are multiple such strings, return the lexicographically smallest one.\nReturn a string denoting the answer to the problem.\nNotes\n\nA string a is lexicographically smaller than a string b (of the same length) if in the first position where a and b differ, string a has a letter that appears earlier in the alphabet than the corresponding letter in b.\nA substring is a contiguous sequence of characters within a string.\n\n \nExample 1:\n\nInput: a = \"abc\", b = \"bca\", c = \"aaa\"\nOutput: \"aaabca\"\nExplanation:  We show that \"aaabca\" contains all the given strings: a = ans[2...4], b = ans[3..5], c = ans[0..2]. It can be shown that the length of the resulting string would be at least 6 and \"aaabca\" is the lexicographically smallest one.\nExample 2:\n\nInput: a = \"ab\", b = \"ba\", c = \"aba\"\nOutput: \"aba\"\nExplanation: We show that the string \"aba\" contains all the given strings: a = ans[0..1], b = ans[1..2], c = ans[0..2]. Since the length of c is 3, the length of the resulting string would be at least 3. It can be shown that \"aba\" is the lexicographically smallest one.\n\n \nConstraints:\n\n1 <= a.length, b.length, c.length <= 100\na, b, c consist only of lowercase English letters.",
+  "keep": [
+   "\"aaabca\"",
+   "1 <= a.length, b.length, c.length <= 100",
+   "[0..1]",
+   "[0..2]",
+   "[1..2]",
+   "[2...4]",
+   "[3..5]",
+   "a = \"ab\", b = \"ba\", c = \"aba\"",
+   "a = \"abc\", b = \"bca\", c = \"aaa\""
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard1",
+  "en": "shortest string containing 3 specific strings?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard2",
+  "en": "if there's a tie, pick the lexicographically smallest one",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard3",
+  "en": "lexicographically smaller means it comes first alphabetically where letters differ",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard4",
+  "en": "substring means the characters are all together in the same order",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard5",
+  "en": "each string is between 1 and 100 characters long",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard6",
+  "en": "strings only have lowercase English letters",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard7",
+  "en": "example: 'abc', 'bca', 'aaa' gives 'aaabca'",
+  "keep": [
+   "'aaa'",
+   "'aaabca'",
+   "'abc'",
+   "'bca'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2878#question",
+  "en": "You are given a 0-indexed integer array nums and a positive integer k.\nYou can apply the following operation on the array any number of times:\n\nChoose any subarray of size k from the array and decrease all its elements by 1.\n\nReturn true if you can make all the array elements equal to 0, or false otherwise.\nA subarray is a contiguous non-empty part of an array.\n \nExample 1:\n\nInput: nums = [2,2,3,1,1,0], k = 3\nOutput: true\nExplanation: We can do the following operations:\n- Choose the subarray [2,2,3]. The resulting array will be nums = [1,1,2,1,1,0].\n- Choose the subarray [2,1,1]. The resulting array will be nums = [1,1,1,0,0,0].\n- Choose the subarray [1,1,1]. The resulting array will be nums = [0,0,0,0,0,0].\n\nExample 2:\n\nInput: nums = [1,3,1,1], k = 2\nOutput: false\nExplanation: It is not possible to make all the array elements equal to 0.\n\n \nConstraints:\n\n1 <= k <= nums.length <= 10^5\n0 <= nums[i] <= 10^6",
+  "keep": [
+   "0 <= nums[i] <= 10^6",
+   "1 <= k <= nums.length <= 10^5",
+   "[0,0,0,0,0,0]",
+   "[1,1,1,0,0,0]",
+   "[1,1,1]",
+   "[1,1,2,1,1,0]",
+   "[2,1,1]",
+   "[2,2,3]",
+   "false",
+   "nums = [1,3,1,1], k = 2",
+   "nums = [2,2,3,1,1,0], k = 3",
+   "true"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard1",
+  "en": "can I turn all nums to zero with some operations?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard2",
+  "en": "I can pick any subarray of size k and decrease each element by 1 as many times as I want",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard3",
+  "en": "dealing with a 0-indexed array and a positive integer k",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard4",
+  "en": "a subarray means a continuous part of the array, not empty",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard5",
+  "en": "like if nums = [2,2,3,1,1,0] and k = 3, I can indeed make all zeros",
+  "keep": [
+   "[2,2,3,1,1,0]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard6",
+  "en": "k is between 1 and the length of nums, which can be up to 10^5",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard7",
+  "en": "each number in nums is between 0 and a million",
+  "keep": []
+ }
+]

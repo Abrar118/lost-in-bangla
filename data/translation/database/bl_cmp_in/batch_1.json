@@ -1,0 +1,4134 @@
+[
+ {
+  "id": "sharded-spider-val-1008-medium#question",
+  "en": "Show the name of singers whose birth year is either 1948 or 1949?",
+  "keep": [],
+  "bl": "Jesob gayoker jonmosal 1948 othoba 1949, tader nam dekhao.",
+  "en_bt": "Show the names of the singers whose birth is 1948 or 1949."
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard1",
+  "en": "singers age analysis",
+  "keep": [],
+  "bl": "Gayokder boyos niye analysis",
+  "en_bt": "Analysis about singers' ages"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard2",
+  "en": "the singers should be filtered by their birth year",
+  "keep": [],
+  "bl": "Gayokder jonmosal diye filter korte hobe",
+  "en_bt": "Have to filter by the singers' birth"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard3",
+  "en": "the singer's birth year should be 1948",
+  "keep": [],
+  "bl": "Gayoker jonmosal hote hobe 1948",
+  "en_bt": "The singer's birth has to be 1948"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard4",
+  "en": "alternatively, the singer's birth year can also be 1949",
+  "keep": [],
+  "bl": "Othoba gayoker jonmosal 1949-o hote pare",
+  "en_bt": "Or the singer's birth can also be 1949"
+ },
+ {
+  "id": "sharded-spider-val-1008-medium#shard5",
+  "en": "only return the names of the singers",
+  "keep": [],
+  "bl": "Shudhu gayokder nam return koro",
+  "en_bt": "Return only the singers' names"
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#question",
+  "en": "Show different citizenship of singers and the number of singers of each citizenship.",
+  "keep": [],
+  "bl": "Gayokder alada alada nagorikotto ar protiti nagorikotter gayoker shongkha dekhao.",
+  "en_bt": "Show the singers' different citizenships and the number of singers of each citizenship."
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard1",
+  "en": "singers and their origins analysis",
+  "keep": [],
+  "bl": "Gayok ar tader utsho niye analysis",
+  "en_bt": "Analysis about singers and their origins"
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard2",
+  "en": "let's group singers based on what their nationality is",
+  "keep": [],
+  "bl": "Cholo gayokder jatiyota onujayi group kori",
+  "en_bt": "Let's group the singers by nationality"
+ },
+ {
+  "id": "sharded-spider-val-1012-medium#shard3",
+  "en": "ok, I just need the count per citizenship",
+  "keep": [],
+  "bl": "Thik achhe, amar shudhu proti nagorikotter count ta lagbe",
+  "en_bt": "Okay, I only need the count per citizenship"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#question",
+  "en": "Show distinct names of singers that have songs with sales more than 300000.",
+  "keep": [],
+  "bl": "Jesob gayoker ganer sales 300000-er beshi, tader alada alada nam dekhao.",
+  "en_bt": "Show the different names of the singers whose song sales are more than 300000."
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard1",
+  "en": "popular singers analysis",
+  "keep": [],
+  "bl": "Jonopriyo gayokder analysis",
+  "en_bt": "Analysis of popular singers"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard2",
+  "en": "only show unique names of the singers",
+  "keep": [],
+  "bl": "Shudhu gayokder unique nam gulo dekhao",
+  "en_bt": "Show only the unique names of the singers"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard3",
+  "en": "let's define popular as having songs with sales above a threshold",
+  "keep": [],
+  "bl": "Cholo dhori, ekta threshold er cheye beshi sales er gan thaklei jonopriyo",
+  "en_bt": "Let's assume that having a song with sales above a threshold means being popular"
+ },
+ {
+  "id": "sharded-spider-val-1020-medium#shard4",
+  "en": "let's make the sales song threshold greater than 300k",
+  "keep": [],
+  "bl": "Cholo ganer sales er threshold dhori 300k-er beshi",
+  "en_bt": "Let's take the threshold of song sales as more than 300k"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#question",
+  "en": "What are the countries having at least one car maker? List name and id.",
+  "keep": [],
+  "bl": "Kon kon deshe komopokkhe ekta car maker achhe? Nam ar id dao.",
+  "en_bt": "Which countries have at least one car maker? Give the name and id."
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard1",
+  "en": "list of manufacturing countries",
+  "keep": [],
+  "bl": "Manufacturing deshgulor list",
+  "en_bt": "List of manufacturing countries"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard2",
+  "en": "filter the countries to include only those that have at least one car maker",
+  "keep": [],
+  "bl": "Shudhu seisob desh rakho jegulote komopokkhe ekta car maker achhe",
+  "en_bt": "Keep only those countries that have at least one car maker"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard3",
+  "en": "for each country, also include its id in the result",
+  "keep": [],
+  "bl": "Protita desher jonno tar id-o result e dao",
+  "en_bt": "For each country, give its id in the result too"
+ },
+ {
+  "id": "sharded-spider-val-123-medium#shard4",
+  "en": "return the name of each country in the result",
+  "keep": [],
+  "bl": "Result e protita desher nam return koro",
+  "en_bt": "Return the name of each country in the result"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#question",
+  "en": "Which countries in europe have at least 3 car manufacturers?",
+  "keep": [],
+  "bl": "Europe er kon kon deshe komopokkhe 3ta garir prostutkarok achhe?",
+  "en_bt": "Which countries of Europe have at least 3 car manufacturers?"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard1",
+  "en": "countries with manufacturing industries",
+  "keep": [],
+  "bl": "Manufacturing shilpo achhe emon desh",
+  "en_bt": "Countries that have a manufacturing industry"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard2",
+  "en": "focus only on countries located in Europe",
+  "keep": [],
+  "bl": "Shudhu Europe e thaka deshgulor dike focus koro",
+  "en_bt": "Focus only on the countries in Europe"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard3",
+  "en": "identify countries that have a minimum of 3 manufacturers",
+  "keep": [],
+  "bl": "Jesob deshe komopokkhe 3ta prostutkarok achhe segulo ber koro",
+  "en_bt": "Find the countries that have at least 3 manufacturers"
+ },
+ {
+  "id": "sharded-spider-val-129-extra#shard4",
+  "en": "specifically look for car manufacturers in those countries",
+  "keep": [],
+  "bl": "Oi deshgulote bishesh kore garir prostutkarok khujo",
+  "en_bt": "In those countries, look especially for car manufacturers"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#question",
+  "en": "Show location and name for all stadiums with a capacity between 5000 and 10000.",
+  "keep": [],
+  "bl": "Jesob stadium er capacity 5000 theke 10000-er moddhe, tader sobar location ar nam dekhao.",
+  "en_bt": "Show the location and name of all stadiums whose capacity is between 5000 and 10000."
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard1",
+  "en": "list of medium-sized stadiums",
+  "keep": [],
+  "bl": "Majhari size er stadium er list",
+  "en_bt": "List of medium-sized stadiums"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard2",
+  "en": "the stadiums should have a seating capacity of at most 10k",
+  "keep": [],
+  "bl": "Stadium e boshar capacity shorboccho 10k hote hobe",
+  "en_bt": "The seating capacity in the stadium has to be at most 10k"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard3",
+  "en": "but it should also have at least 5k seats",
+  "keep": [],
+  "bl": "Kintu komopokkhe 5k seat-o thakte hobe",
+  "en_bt": "But there also have to be at least 5k seats"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard4",
+  "en": "include the location of each stadium in the results",
+  "keep": [],
+  "bl": "Result e protita stadium er location rakho",
+  "en_bt": "Keep the location of each stadium in the result"
+ },
+ {
+  "id": "sharded-spider-val-14-medium#shard5",
+  "en": "include the name of each stadium in the results",
+  "keep": [],
+  "bl": "Result e protita stadium er nam rakho",
+  "en_bt": "Keep the name of each stadium in the result"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#question",
+  "en": "How many car models were produced by the maker with full name American Motor Company?",
+  "keep": [
+   "American Motor Company"
+  ],
+  "bl": "Puro nam American Motor Company emon maker er banano car model koyta?",
+  "en_bt": "How many car models are made by the maker whose full name is American Motor Company?"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard1",
+  "en": "American Motor Company cars",
+  "keep": [
+   "American Motor Company"
+  ],
+  "bl": "American Motor Company-r gari",
+  "en_bt": "American Motor Company's cars"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard2",
+  "en": "ensure the maker is identified by their full name, American Motor Company",
+  "keep": [
+   "American Motor Company"
+  ],
+  "bl": "Nishchit koro maker ke tar puro nam American Motor Company diye chena hochhe",
+  "en_bt": "Make sure the maker is being identified by its full name American Motor Company"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard3",
+  "en": "the query is specifically about the maker of the cars, not any other entity",
+  "keep": [],
+  "bl": "Query ta bisheshbhabe garir maker niye, onno kono entity niye na",
+  "en_bt": "The query is specifically about the car maker, not about any other entity"
+ },
+ {
+  "id": "sharded-spider-val-147-medium#shard4",
+  "en": "focus on determining the exact number of car models related to the company",
+  "keep": [],
+  "bl": "Company tar sathe somporkito car model er sothik shongkha ber korar dike focus koro",
+  "en_bt": "Focus on finding the correct number of car models associated with the company"
+ },
+ {
+  "id": "sharded-spider-val-149-medium#question",
+  "en": "Which makers designed more than 3 car models? List full name and the id.",
+  "keep": [],
+  "bl": "Kon kon maker 3tar beshi car model design korechhe? Puro nam ar id dao.",
+  "en_bt": "Which makers have designed more than 3 car models? Give the full name and id."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard1",
+  "en": "car makers",
+  "keep": [],
+  "bl": "Car maker",
+  "en_bt": "Car makers"
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard2",
+  "en": "the query is about car makers that designed cars, not just manufacturers or sellers.",
+  "keep": [],
+  "bl": "Query ta seisob car maker niye jara gari design korechhe, shudhu prostutkarok ba bikreta na.",
+  "en_bt": "The query is about those car makers who have designed cars, not just manufacturers or sellers."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard3",
+  "en": "filter for only those makers that have designed more than 3 car models.",
+  "keep": [],
+  "bl": "Shudhu seisob maker filter koro jara 3tar beshi car model design korechhe.",
+  "en_bt": "Filter only those makers who have designed more than 3 car models."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard4",
+  "en": "retrieve the full name of the car maker.",
+  "keep": [],
+  "bl": "Car maker er puro nam ta niye asho.",
+  "en_bt": "Bring the car maker's full name."
+ },
+ {
+  "id": "sharded-spider-val-149-medium#shard5",
+  "en": "also include the unique id for each car maker in the result.",
+  "keep": [],
+  "bl": "Result e protita car maker er unique id-o dao.",
+  "en_bt": "Give the unique id of each car maker in the result too."
+ },
+ {
+  "id": "sharded-spider-val-2-medium#question",
+  "en": "Show name, country, age for all singers ordered by age from the oldest to the youngest.",
+  "keep": [],
+  "bl": "Sob gayoker nam, desh, boyos dekhao, boyos onujayi sobcheye boro theke sobcheye chhoto krome shajiye.",
+  "en_bt": "Show the name, country, and age of all singers, ordered by age from oldest to youngest."
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard1",
+  "en": "datasheet of singers",
+  "keep": [],
+  "bl": "Gayokder datasheet",
+  "en_bt": "Singers' datasheet"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard2",
+  "en": "ensure the list is ordered by their age",
+  "keep": [],
+  "bl": "Nishchit koro list ta tader boyos onujayi shajano",
+  "en_bt": "Make sure the list is sorted by their age"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard3",
+  "en": "start ordering the singers with the oldest first",
+  "keep": [],
+  "bl": "Sobcheye boyoshko gayok ke age rekhe shajano shuru koro",
+  "en_bt": "Start sorting by putting the oldest singer first"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard4",
+  "en": "include the singers' countries in the details",
+  "keep": [],
+  "bl": "Details e gayokder desh-o rakho",
+  "en_bt": "Keep the singers' country in the details too"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard5",
+  "en": "include the names of the singers as part of the details",
+  "keep": [],
+  "bl": "Details er ongsho hisebe gayokder nam rakho",
+  "en_bt": "Keep the singers' names as part of the details"
+ },
+ {
+  "id": "sharded-spider-val-2-medium#shard6",
+  "en": "include the ages of the singers in the list",
+  "keep": [],
+  "bl": "List e gayokder boyos-o rakho",
+  "en_bt": "Keep the singers' age in the list too"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#question",
+  "en": "How many 'United Airlines' flights go to Airport 'ASY'?",
+  "keep": [
+   "'ASY'",
+   "'United Airlines'"
+  ],
+  "bl": "'United Airlines'-er koyta flight Airport 'ASY'-te jay?",
+  "en_bt": "How many flights of 'United Airlines' go to Airport 'ASY'?"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard1",
+  "en": "flight pattern analysis",
+  "keep": [],
+  "bl": "Flight pattern analysis",
+  "en_bt": "Flight pattern analysis"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard2",
+  "en": "specifically consider flights traveling to a destination",
+  "keep": [],
+  "bl": "Bisheshbhabe gontobber dike jachhe emon flight gulo dhoro",
+  "en_bt": "Take the flights that are specifically going towards the destination"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard3",
+  "en": "I just need the total count of these flights",
+  "keep": [],
+  "bl": "Amar shudhu ei flight gulor mot count lagbe",
+  "en_bt": "I only need the total count of these flights"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard4",
+  "en": "focus on flights specifically arriving at Airport 'ASY'",
+  "keep": [
+   "'ASY'"
+  ],
+  "bl": "Bisheshbhabe Airport 'ASY'-te pouchhano flight gulor dike focus koro",
+  "en_bt": "Focus specifically on the flights arriving at Airport 'ASY'"
+ },
+ {
+  "id": "sharded-spider-val-215-medium#shard5",
+  "en": "ok, let's focus on flights from United Airlines",
+  "keep": [
+   "United Airlines"
+  ],
+  "bl": "Thik achhe, cholo United Airlines-er flight gulor dike focus kori",
+  "en_bt": "Okay, let's focus on United Airlines' flights"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#question",
+  "en": "How many 'United Airlines' flights depart from Airport 'AHD'?",
+  "keep": [
+   "'AHD'",
+   "'United Airlines'"
+  ],
+  "bl": "'United Airlines'-er koyta flight Airport 'AHD' theke chhare?",
+  "en_bt": "How many flights of 'United Airlines' depart from Airport 'AHD'?"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard1",
+  "en": "United Airlines flights analysis",
+  "keep": [
+   "United Airlines"
+  ],
+  "bl": "United Airlines flight analysis",
+  "en_bt": "United Airlines flight analysis"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard2",
+  "en": "ensure the flights in question are departing flights",
+  "keep": [],
+  "bl": "Nishchit koro je flight gulo chhere jachhe segulo-i dhora hochhe",
+  "en_bt": "Make sure that only the departing flights are being taken"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard3",
+  "en": "just return the total number of such flights",
+  "keep": [],
+  "bl": "Shudhu emon flight er mot shongkha return koro",
+  "en_bt": "Return only the total number of such flights"
+ },
+ {
+  "id": "sharded-spider-val-217-medium#shard4",
+  "en": "focus on flights that depart from Airport 'AHD' specifically",
+  "keep": [
+   "'AHD'"
+  ],
+  "bl": "Bisheshbhabe Airport 'AHD' theke chhara flight gulor dike focus koro",
+  "en_bt": "Focus specifically on the flights departing from Airport 'AHD'"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#question",
+  "en": "What are airlines that have flights arriving at airport 'AHD'?",
+  "keep": [
+   "'AHD'"
+  ],
+  "bl": "Kon kon airline er flight airport 'AHD'-te pouchhay?",
+  "en_bt": "Which airlines' flights arrive at airport 'AHD'?"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard1",
+  "en": "help me find the right airlines",
+  "keep": [],
+  "bl": "Sothik airline gulo khuje pete amake help koro",
+  "en_bt": "Help me find the correct airlines"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard2",
+  "en": "the flights should be arriving rather than departing or connecting",
+  "keep": [],
+  "bl": "Flight gulo pouchhanor hote hobe, chhere jaowa ba connecting na",
+  "en_bt": "The flights have to be arriving, not departing or connecting"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard3",
+  "en": "focus on airlines that operate flights",
+  "keep": [],
+  "bl": "Jesob airline flight operate kore segulor dike focus koro",
+  "en_bt": "Focus on the airlines that operate flights"
+ },
+ {
+  "id": "sharded-spider-val-235-medium#shard4",
+  "en": "ensure the flights are arriving specifically at airport 'AHD'",
+  "keep": [
+   "'AHD'"
+  ],
+  "bl": "Nishchit koro flight gulo bisheshbhabe airport 'AHD'-te pouchhachhe",
+  "en_bt": "Make sure the flights are specifically arriving at airport 'AHD'"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#question",
+  "en": "What are flight numbers of flights departing from City \"Aberdeen \"?",
+  "keep": [
+   "\"Aberdeen \""
+  ],
+  "bl": "Shohor \"Aberdeen \" theke chhara flight gulor flight number ki ki?",
+  "en_bt": "What are the flight numbers of the flights departing from city \"Aberdeen \"?"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard1",
+  "en": "search for specific flights",
+  "keep": [],
+  "bl": "Nirdishto flight khojo",
+  "en_bt": "Search for specific flights"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard2",
+  "en": "narrow the search to flights departing from a specific location",
+  "keep": [],
+  "bl": "Search ta emon flight e shimito koro jegulo ekta nirdishto jayga theke chhare",
+  "en_bt": "Limit the search to flights that depart from a specific place"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard3",
+  "en": "ensure the departure city is Aberdeen",
+  "keep": [
+   "Aberdeen"
+  ],
+  "bl": "Nishchit koro chharar shohor Aberdeen",
+  "en_bt": "Make sure the departure city is Aberdeen"
+ },
+ {
+  "id": "sharded-spider-val-251-medium#shard4",
+  "en": "retrieve only the flight numbers for the results",
+  "keep": [],
+  "bl": "Result e shudhu flight number gulo return koro",
+  "en_bt": "Return only the flight numbers in the result"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#question",
+  "en": "What are flight numbers of flights arriving at City \"Aberdeen\"?",
+  "keep": [
+   "\"Aberdeen\""
+  ],
+  "bl": "Shohor \"Aberdeen\"-e pouchhano flight gulor flight number ki ki?",
+  "en_bt": "What are the flight numbers of the flights arriving at city \"Aberdeen\"?"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard1",
+  "en": "flights lookup",
+  "keep": [],
+  "bl": "Flight lookup",
+  "en_bt": "Flight lookup"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard2",
+  "en": "the destination city should specifically be Aberdeen",
+  "keep": [
+   "Aberdeen"
+  ],
+  "bl": "Gontobbo shohor bisheshbhabe Aberdeen hote hobe",
+  "en_bt": "The destination city specifically has to be Aberdeen"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard3",
+  "en": "filter the flights to include only those that are arriving at that destination",
+  "keep": [],
+  "bl": "Flight gulo filter kore shudhu segulo rakho jegulo oi gontobbe pouchhachhe",
+  "en_bt": "Filter the flights and keep only those that are arriving at that destination"
+ },
+ {
+  "id": "sharded-spider-val-253-medium#shard4",
+  "en": "return the flight numbers for the filtered flights",
+  "keep": [],
+  "bl": "Filter kora flight gulor flight number return koro",
+  "en_bt": "Return the flight numbers of the filtered flights"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#question",
+  "en": "Find the name of airports which do not have any flight in and out.",
+  "keep": [],
+  "bl": "Jesob airport e kono flight asha-jaowa kore na, segulor nam ber koro.",
+  "en_bt": "Find the names of the airports where no flights come or go."
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard1",
+  "en": "list of stranded airports",
+  "keep": [],
+  "bl": "Stranded airport er list",
+  "en_bt": "List of stranded airports"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard2",
+  "en": "let's say a stranded airports should not have any outgoing flights eithe",
+  "keep": [],
+  "bl": "Dhori, ekta stranded airport e kono outgoing flight-o thaka cholbe na",
+  "en_bt": "Suppose a stranded airport must not have any outgoing flight"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard3",
+  "en": "and it should also not have any incoming flights",
+  "keep": [],
+  "bl": "Ar sekhane kono incoming flight-o thaka cholbe na",
+  "en_bt": "And it must not have any incoming flight there either"
+ },
+ {
+  "id": "sharded-spider-val-257-hard#shard4",
+  "en": "provide the names of such airports",
+  "keep": [],
+  "bl": "Emon airport gulor nam dao",
+  "en_bt": "Give the names of such airports"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#question",
+  "en": "Which cities do more than one employee under age 30 come from?",
+  "keep": [],
+  "bl": "Boyos 30-er niche emon ekadhik kormochari kon kon shohor theke esechhe?",
+  "en_bt": "Which cities do more than one employee under age 30 come from?"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard1",
+  "en": "cities with young employees",
+  "keep": [],
+  "bl": "Kom boyoshi kormochari achhe emon shohor",
+  "en_bt": "Cities that have young employees"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard2",
+  "en": "focus on cities where there are multiple employees meeting the criteria",
+  "keep": [],
+  "bl": "Jesob shohore shorte mele emon ekadhik kormochari achhe, segulor dike focus koro",
+  "en_bt": "Focus on the cities that have more than one employee matching the condition"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard3",
+  "en": "determine which cities the employees originate from",
+  "keep": [],
+  "bl": "Kormochari-ra kon kon shohor theke esechhe seta ber koro",
+  "en_bt": "Find which cities the employees come from"
+ },
+ {
+  "id": "sharded-spider-val-265-medium#shard4",
+  "en": "the employees in question should be under the age of 30",
+  "keep": [],
+  "bl": "Songslishto kormocharider boyos 30-er niche hote hobe",
+  "en_bt": "The age of the relevant employees has to be under 30"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#question",
+  "en": "Find the names of stores whose number products is more than the average number of products.",
+  "keep": [],
+  "bl": "Jesob store er product er shongkha gor product shongkhar cheye beshi, segulor nam ber koro.",
+  "en_bt": "Find the names of the stores whose number of products is more than the average number of products."
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard1",
+  "en": "stores with many products",
+  "keep": [],
+  "bl": "Onek product achhe emon store",
+  "en_bt": "Stores that have many products"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard2",
+  "en": "consider stores that have a higher count than a specific threshold",
+  "keep": [],
+  "bl": "Jesob store er count ekta nirdishto threshold er cheye beshi segulo dhoro",
+  "en_bt": "Take the stores whose count is more than a specific threshold"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard3",
+  "en": "retrieve the names of the qualifying stores",
+  "keep": [],
+  "bl": "Joggo store gulor nam niye asho",
+  "en_bt": "Bring the names of the eligible stores"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard4",
+  "en": "focus on the number of products each store has",
+  "keep": [],
+  "bl": "Protita store er kotogulo kore product achhe sei shongkhar dike focus koro",
+  "en_bt": "Focus on the number of how many products each store has"
+ },
+ {
+  "id": "sharded-spider-val-275-hard#shard5",
+  "en": "let's say many products is more than the average number of products across all stores",
+  "keep": [],
+  "bl": "Dhora jak, onek product mane sob store miliye gor product shongkhar cheye beshi",
+  "en_bt": "Let's say many products means more than the average number of products across all stores"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#question",
+  "en": "Find the name of the employee who got the highest one time bonus.",
+  "keep": [],
+  "bl": "Je kormochari sobcheye beshi ekkalin bonus peyechhe tar nam ber koro.",
+  "en_bt": "Find the name of the employee who got the largest one-time bonus."
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard1",
+  "en": "hard-working employee information",
+  "keep": [],
+  "bl": "Porishromi kormocharider tottho",
+  "en_bt": "Information about hardworking employees"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard2",
+  "en": "return the name of the selected employee who fits the criteria",
+  "keep": [],
+  "bl": "Shorte mele emon je kormochari ke bechhe neowa hoyechhe, tar nam return koro",
+  "en_bt": "Return the name of the employee chosen as matching the condition"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard3",
+  "en": "pay attention to the one-time bonus category for the employee in question",
+  "keep": [],
+  "bl": "Songslishto kormocharir ekkalin bonus er category r dike kheyal rakho",
+  "en_bt": "Pay attention to the one-time bonus category of the relevant employee"
+ },
+ {
+  "id": "sharded-spider-val-279-hard#shard4",
+  "en": "focus on the employee who received the highest amount in that category",
+  "keep": [],
+  "bl": "Oi category te je kormochari sobcheye beshi amount peyechhe tar dike focus koro",
+  "en_bt": "Focus on the employee who got the largest amount in that category"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#question",
+  "en": "Find the names of employees who never won any award in the evaluation.",
+  "keep": [],
+  "bl": "Jesob kormochari evaluation e kokhono kono award jeteni tader nam ber koro.",
+  "en_bt": "Find the names of the employees who never won any award in evaluation."
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard1",
+  "en": "analysis of our employees",
+  "keep": [],
+  "bl": "Amader kormocharider analysis",
+  "en_bt": "Analysis of our employees"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard2",
+  "en": "specifically let's bring in award information from their evaluation",
+  "keep": [],
+  "bl": "Bishesh kore oder evaluation theke award er tottho ta niye ashi",
+  "en_bt": "Let's specifically bring the award information from their evaluations"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard3",
+  "en": "let's filter to only employees who have never won any awards",
+  "keep": [],
+  "bl": "Filter kore shudhu sei kormocharider rakhi jara kokhono kono award jeteni",
+  "en_bt": "Let's filter and keep only those employees who never won any award"
+ },
+ {
+  "id": "sharded-spider-val-281-hard#shard4",
+  "en": "I just need the names of these employees",
+  "keep": [],
+  "bl": "Amar shudhu ei kormocharider nam gulo lagbe",
+  "en_bt": "I only need the names of these employees"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#question",
+  "en": "Find the name of the shops that do not hire any employee.",
+  "keep": [],
+  "bl": "Jesob dokan kono kormochari niyog dey na tader nam ber koro.",
+  "en_bt": "Find the names of the shops that do not hire any employee."
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard1",
+  "en": "shops",
+  "keep": [],
+  "bl": "Dokan",
+  "en_bt": "Shops"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard2",
+  "en": "return the names of these shops",
+  "keep": [],
+  "bl": "Ei dokan gulor nam return koro",
+  "en_bt": "Return the names of these shops"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard3",
+  "en": "ensure that no employees are hired by these shops",
+  "keep": [],
+  "bl": "Nishchit koro ei dokan gulo kono kormochari niyog deyni",
+  "en_bt": "Make sure these shops have not hired any employee"
+ },
+ {
+  "id": "sharded-spider-val-285-hard#shard4",
+  "en": "find shops that do not hire staff or workers",
+  "keep": [],
+  "bl": "Jesob dokan staff ba kormi niyog dey na segulo khuje ber koro",
+  "en_bt": "Find the shops that do not hire staff or workers"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#question",
+  "en": "How many documents are using the template with type code 'PPT'?",
+  "keep": [
+   "'PPT'"
+  ],
+  "bl": "Type code 'PPT' emon template bebohar korchhe koyta document?",
+  "en_bt": "How many documents are using a template with type code 'PPT'?"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard1",
+  "en": "analysis of template usage",
+  "keep": [],
+  "bl": "Template bebohar er analysis",
+  "en_bt": "Analysis of template usage"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard2",
+  "en": "the documents should be those that are specifically using a template",
+  "keep": [],
+  "bl": "Document gulo emon hote hobe jegulo bisheshbhabe ekta template bebohar korchhe",
+  "en_bt": "The documents have to be ones that are specifically using a template"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard3",
+  "en": "the type code for the template should be 'PPT'",
+  "keep": [
+   "'PPT'"
+  ],
+  "bl": "Template er type code hote hobe 'PPT'",
+  "en_bt": "The template's type code has to be 'PPT'"
+ },
+ {
+  "id": "sharded-spider-val-307-medium#shard4",
+  "en": "I just need the total of documents that use these templates",
+  "keep": [],
+  "bl": "Amar shudhu ei template gulo bebohar kora document er mot shongkha lagbe",
+  "en_bt": "I only need the total number of documents that used these templates"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#question",
+  "en": "Show ids for all templates not used by any document.",
+  "keep": [],
+  "bl": "Kono document e bebohar hoyni emon sob template er id dekhao.",
+  "en_bt": "Show the ids of all templates that have not been used in any document."
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard1",
+  "en": "find useless templates",
+  "keep": [],
+  "bl": "Okejo template khuje ber koro",
+  "en_bt": "Find useless templates"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard2",
+  "en": "let's say a template is useful based on how often it's used in docs",
+  "keep": [],
+  "bl": "Dhori, ekta template kajer ki na seta nirbhor kore docs e kotobar bebohar hoy tar opor",
+  "en_bt": "Suppose whether a template is useful or not depends on how many times it is used in docs"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard3",
+  "en": "so a useless template is used in no document",
+  "keep": [],
+  "bl": "Tahole okejo template mane jeta kono document e bebohar hoy na",
+  "en_bt": "Then a useless template means one that is not used in any document"
+ },
+ {
+  "id": "sharded-spider-val-315-hard#shard4",
+  "en": "return all the IDs of the useless templates",
+  "keep": [],
+  "bl": "Okejo template gulor sob ID return koro",
+  "en_bt": "Return all IDs of the useless templates"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#question",
+  "en": "What are the ids of templates with template type code PP or PPT?",
+  "keep": [
+   "PPT"
+  ],
+  "bl": "Template type code PP ba PPT, emon template gulor id ki ki?",
+  "en_bt": "Template type code PP or PPT, what are the ids of such templates?"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard1",
+  "en": "retrieving valuable templates",
+  "keep": [],
+  "bl": "Mulyoban template khuje ber kora",
+  "en_bt": "Finding valuable templates"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard2",
+  "en": "include templates with the type code PPT",
+  "keep": [
+   "PPT"
+  ],
+  "bl": "Type code PPT achhe emon template rakho",
+  "en_bt": "Keep the templates that have type code PPT"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard3",
+  "en": "also focus on templates that have the type code PP",
+  "keep": [
+   "PP"
+  ],
+  "bl": "Type code PP achhe emon template er dike-o focus koro",
+  "en_bt": "Also focus on templates that have type code PP"
+ },
+ {
+  "id": "sharded-spider-val-323-medium#shard4",
+  "en": "I just need the matching template IDs, nothing else",
+  "keep": [],
+  "bl": "Amar shudhu mile jaowa template ID gulo lagbe, ar kichhu na",
+  "en_bt": "I only need the matching template IDs, nothing else"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#question",
+  "en": "Show the name of teachers aged either 32 or 33?",
+  "keep": [],
+  "bl": "Jesob shikkhoker boyos 32 othoba 33, tader nam dekhao.",
+  "en_bt": "Show the names of the teachers whose age is 32 or 33."
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard1",
+  "en": "list of pretty young teachers",
+  "keep": [],
+  "bl": "Besh kom boyoshi shikkhokder list",
+  "en_bt": "List of fairly young teachers"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard2",
+  "en": "make sure to include only the names of the teachers",
+  "keep": [],
+  "bl": "Nishchit koro shudhu shikkhokder nam gulo thake",
+  "en_bt": "Make sure only the teachers' names are there"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard3",
+  "en": "consider teachers who are aged 33 as well",
+  "keep": [],
+  "bl": "Je shikkhokder boyos 33 taderkeo dhoro",
+  "en_bt": "Take the teachers whose age is 33 too"
+ },
+ {
+  "id": "sharded-spider-val-389-medium#shard4",
+  "en": "focus on teachers who are aged 32",
+  "keep": [],
+  "bl": "Je shikkhokder boyos 32 tader dike focus koro",
+  "en_bt": "Focus on the teachers whose age is 32"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#question",
+  "en": "Show different hometown of teachers and the number of teachers from each hometown.",
+  "keep": [],
+  "bl": "Shikkhokder alada alada hometown ar protiti hometown theke kotojon shikkhok ta dekhao.",
+  "en_bt": "Show the teachers' different hometowns and how many teachers are from each hometown."
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard1",
+  "en": "teacher cultural analysis",
+  "keep": [],
+  "bl": "Shikkhokder sangskritik analysis",
+  "en_bt": "Cultural analysis of teachers"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard2",
+  "en": "let's list out the hometown of each teacher",
+  "keep": [],
+  "bl": "Cholo protita shikkhoker hometown list kori",
+  "en_bt": "Let's list each teacher's hometown"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard3",
+  "en": "ok now let's group teachers by hometown",
+  "keep": [],
+  "bl": "Thik achhe, ebar shikkhokder hometown onujayi group kori",
+  "en_bt": "Okay, now let's group by the teachers' hometown"
+ },
+ {
+  "id": "sharded-spider-val-393-medium#shard4",
+  "en": "for each hometown, let's jsut return the number of teachers that come from there",
+  "keep": [],
+  "bl": "Protita hometown er jonno shudhu sekhan theke asha shikkhoker shongkha return kori",
+  "en_bt": "For each hometown, let's return only the number of teachers coming from there"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#question",
+  "en": "What is the average, minimum, and maximum age of all singers from France?",
+  "keep": [],
+  "bl": "France er sob gayoker gor, shorbonimno ar shorboccho boyos koto?",
+  "en_bt": "What are the average, minimum, and maximum age of all singers of France?"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard1",
+  "en": "popular singers",
+  "keep": [],
+  "bl": "Jonopriyo gayok",
+  "en_bt": "Popular singers"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard2",
+  "en": "focus on singers who are from France",
+  "keep": [],
+  "bl": "France er gayokder dike focus koro",
+  "en_bt": "Focus on the singers of France"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard3",
+  "en": "provide the average age of these singers",
+  "keep": [],
+  "bl": "Ei gayokder gor boyos dao",
+  "en_bt": "Give the average age of these singers"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard4",
+  "en": "also include the minimum age of the singers",
+  "keep": [],
+  "bl": "Gayokder shorbonimno boyos-o dao",
+  "en_bt": "Give the singers' minimum age too"
+ },
+ {
+  "id": "sharded-spider-val-4-medium#shard5",
+  "en": "don't forget to include the maximum age of the singers",
+  "keep": [],
+  "bl": "Gayokder shorboccho boyos-o dite bhulo na",
+  "en_bt": "Don't forget to give the singers' maximum age too"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#question",
+  "en": "Show names of teachers and the courses they are arranged to teach in ascending alphabetical order of the teacher's name.",
+  "keep": [],
+  "bl": "Shikkhokder nam ar tara jesob course poranor jonno nirdharito, segulo dekhao, shikkhoker namer bornanukrome urdhokrome shajiye.",
+  "en_bt": "Show the teachers' names and the courses they are assigned to teach, sorted in ascending alphabetical order of the teacher's name."
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard1",
+  "en": "course schedule datasheet",
+  "keep": [],
+  "bl": "Course schedule er datasheet",
+  "en_bt": "Course schedule datasheet"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard2",
+  "en": "ensure the list specifies the courses each teacher is responsible for teaching",
+  "keep": [],
+  "bl": "Nishchit koro list e protita shikkhok kon kon course poranor dayitte achhen seta thake",
+  "en_bt": "Make sure the list shows which courses each teacher is responsible for teaching"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard3",
+  "en": "you should include just the teacher name and the course",
+  "keep": [],
+  "bl": "Shudhu shikkhoker nam ar course rakhbe",
+  "en_bt": "Keep only the teacher's name and course"
+ },
+ {
+  "id": "sharded-spider-val-401-hard#shard4",
+  "en": "sort the list alphabetically on the teachers' names ",
+  "keep": [],
+  "bl": "List ta shikkhokder namer bornanukrome shajao",
+  "en_bt": "Sort the list in alphabetical order of the teachers' names"
+ },
+ {
+  "id": "sharded-spider-val-409-hard#question",
+  "en": "List the names of teachers who have not been arranged to teach courses.",
+  "keep": [],
+  "bl": "Jesob shikkhok ke kono course poranor jonno thik kora hoyni tader nam dao.",
+  "en_bt": "Give the names of the teachers who have not been set to teach any course."
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard1",
+  "en": "inactive teachers analysis",
+  "keep": [],
+  "bl": "Nishkriyo shikkhokder analysis",
+  "en_bt": "Analysis of inactive teachers"
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard2",
+  "en": "let's say a teacher is inactive if they've not been assigned or scheduled to teach",
+  "keep": [],
+  "bl": "Dhori, ekjon shikkhok nishkriyo jodi take poranor jonno assign ba schedule kora na hoye thake",
+  "en_bt": "Suppose a teacher is inactive if they have not been assigned or scheduled to teach"
+ },
+ {
+  "id": "sharded-spider-val-409-hard#shard3",
+  "en": "provide the names of these teachers",
+  "keep": [],
+  "bl": "Ei shikkhokder nam gulo dao",
+  "en_bt": "Give the names of these teachers"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#question",
+  "en": "Find the names of the visitors whose membership level is higher than 4, and order the results by the level from high to low.",
+  "keep": [],
+  "bl": "Jesob visitor er membership level 4-er beshi tader nam ber koro, ar result level onujayi beshi theke kom krome shajao.",
+  "en_bt": "Find the names of the visitors whose membership level is more than 4, and sort the result by level from high to low."
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard1",
+  "en": "list of vip visitors",
+  "keep": [],
+  "bl": "VIP visitor der list",
+  "en_bt": "List of VIP visitors"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard2",
+  "en": "retrieve only the names of the filtered visitors",
+  "keep": [],
+  "bl": "Filter kora visitor der shudhu nam gulo niye asho",
+  "en_bt": "Bring only the names of the filtered visitors"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard3",
+  "en": "ensure the results are sorted in a specific way",
+  "keep": [],
+  "bl": "Nishchit koro result ekta nirdishto upaye shajano thakbe",
+  "en_bt": "Make sure the result will be sorted in a specific way"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard4",
+  "en": "filter the visitors whose membership level is greater than 4",
+  "keep": [],
+  "bl": "Jesob visitor er membership level 4-er beshi tader filter koro",
+  "en_bt": "Filter the visitors whose membership level is more than 4"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard5",
+  "en": "make sure to sort from high to low",
+  "keep": [],
+  "bl": "Nishchit koro beshi theke kom krome shajano hoy",
+  "en_bt": "Make sure it is sorted from high to low"
+ },
+ {
+  "id": "sharded-spider-val-412-medium#shard6",
+  "en": "sort the results by their membership level value",
+  "keep": [],
+  "bl": "Result tader membership level er value diye shajao",
+  "en_bt": "Sort the result by the value of their membership level"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#question",
+  "en": "find the id, name and age for visitors who visited some museums more than once.",
+  "keep": [],
+  "bl": "Jesob visitor kichhu museum e ekbarer beshi giyechhe tader id, nam ar boyos ber koro.",
+  "en_bt": "Find the id, name, and age of the visitors who have gone to some museum more than once."
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard1",
+  "en": "frequent museum visitors",
+  "keep": [],
+  "bl": "Ghono ghono museum e jaowa visitor",
+  "en_bt": "Visitors who go to museums frequently"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard2",
+  "en": "consider people who have visited these museums",
+  "keep": [],
+  "bl": "Jara ei museum gulote giyechhe tader dhoro",
+  "en_bt": "Take those who have gone to these museums"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard3",
+  "en": "look for visitors who have visited museums multiple times",
+  "keep": [],
+  "bl": "Jesob visitor museum e ekadhikbar giyechhe tader khojo",
+  "en_bt": "Look for the visitors who have gone to a museum more than once"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard4",
+  "en": "retrieve the unique ID of these visitors",
+  "keep": [],
+  "bl": "Ei visitor der unique ID niye asho",
+  "en_bt": "Bring the unique IDs of these visitors"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard5",
+  "en": "focus on visitors to museums specifically",
+  "keep": [],
+  "bl": "Bishesh kore museum er visitor der dike focus koro",
+  "en_bt": "Focus especially on the museum's visitors"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard6",
+  "en": "retrieve the names of these visitors",
+  "keep": [],
+  "bl": "Ei visitor der nam niye asho",
+  "en_bt": "Bring the names of these visitors"
+ },
+ {
+  "id": "sharded-spider-val-419-medium#shard7",
+  "en": "return the ages of the visitors along with other details",
+  "keep": [],
+  "bl": "Onno details er sathe visitor der boyos-o return koro",
+  "en_bt": "Along with the other details, return the visitors' age too"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#question",
+  "en": "What is the name of the museum that had no visitor yet?",
+  "keep": [],
+  "bl": "Kon museum e ekhono kono visitor aseni tar nam ki?",
+  "en_bt": "What is the name of the museum where no visitor has come yet?"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard1",
+  "en": "unpopular museum analysis",
+  "keep": [],
+  "bl": "Ojonopriyo museum er analysis",
+  "en_bt": "Analysis of unpopular museums"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard2",
+  "en": "focus on museums that have not had any visitors at all",
+  "keep": [],
+  "bl": "Jesob museum e ekjon visitor-o aseni segulor dike focus koro",
+  "en_bt": "Focus on the museums where not even one visitor has come"
+ },
+ {
+  "id": "sharded-spider-val-422-hard#shard3",
+  "en": "return the name of the museum that meets the criteria",
+  "keep": [],
+  "bl": "Shorte mele emon museum er nam return koro",
+  "en_bt": "Return the names of the museums that match the condition"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#question",
+  "en": "Find the name and age of the visitor who bought the most tickets at once.",
+  "keep": [],
+  "bl": "Je visitor eksathe sobcheye beshi ticket kinechhe tar nam ar boyos ber koro.",
+  "en_bt": "Find the name and age of the visitor who bought the most tickets at once."
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard1",
+  "en": "details about rich visitor",
+  "keep": [],
+  "bl": "Dhoni visitor somporke details",
+  "en_bt": "Details about rich visitors"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard2",
+  "en": "focus on the visitor who purchased the maximum number of tickets",
+  "keep": [],
+  "bl": "Je visitor shorboccho shongkhok ticket kinechhe tar dike focus koro",
+  "en_bt": "Focus on the visitor who bought the highest number of tickets"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard3",
+  "en": "retrieve the visitor's name as part of the details",
+  "keep": [],
+  "bl": "Details er ongsho hisebe visitor er nam niye asho",
+  "en_bt": "Bring the visitor's name as part of the details"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard4",
+  "en": "ensure the ticket purchase was all in a single transaction",
+  "keep": [],
+  "bl": "Nishchit koro ticket kena puro ta ektai transaction e hoyechhe",
+  "en_bt": "Make sure the whole ticket purchase happened in a single transaction"
+ },
+ {
+  "id": "sharded-spider-val-423-hard#shard5",
+  "en": "retrieve the visitor's age along with the name",
+  "keep": [],
+  "bl": "Namer sathe visitor er boyos-o niye asho",
+  "en_bt": "Along with the name, bring the visitor's age too"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#question",
+  "en": "What is the total ticket expense of the visitors whose membership level is 1?",
+  "keep": [],
+  "bl": "Jesob visitor er membership level 1 tader mot ticket khoroch koto?",
+  "en_bt": "What is the total ticket spending of the visitors whose membership level is 1?"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard1",
+  "en": "analysis of revenue",
+  "keep": [],
+  "bl": "Revenue analysis",
+  "en_bt": "Revenue analysis"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard2",
+  "en": "narrow down to the membership level criterion for the visitors",
+  "keep": [],
+  "bl": "Visitor der jonno membership level er shorte shimito koro",
+  "en_bt": "Limit by the membership level condition for visitors"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard3",
+  "en": "focus only on visitors, not other categories like staff or members",
+  "keep": [],
+  "bl": "Shudhu visitor der dike focus koro, staff ba member der moto onno category r dike na",
+  "en_bt": "Focus only on visitors, not on other categories like staff or members"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard4",
+  "en": "filter the visitors to only those whose membership level equals 1",
+  "keep": [],
+  "bl": "Shudhu sei visitor der filter koro jader membership level 1-er shoman",
+  "en_bt": "Filter only those visitors whose membership level is equal to 1"
+ },
+ {
+  "id": "sharded-spider-val-425-medium#shard5",
+  "en": "now calculate the total ticket expense for all the matching visitors",
+  "keep": [],
+  "bl": "Ebar mile jaowa sob visitor er mot ticket khoroch hisab koro",
+  "en_bt": "Now calculate the total ticket spending of all matching visitors"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#question",
+  "en": "Find the number of concerts happened in the stadium with the highest capacity .",
+  "keep": [],
+  "bl": "Sobcheye beshi capacity r stadium e kotogulo concert hoyechhe tar shongkha ber koro.",
+  "en_bt": "Find the number of how many concerts have happened in the stadium with the highest capacity."
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard1",
+  "en": "big stadium analysis",
+  "keep": [],
+  "bl": "Boro stadium er analysis",
+  "en_bt": "Analysis of large stadiums"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard2",
+  "en": "the query should return the number of concerts that occurred in the stadium",
+  "keep": [],
+  "bl": "Query ta stadium e jotogulo concert hoyechhe tar shongkha return korbe",
+  "en_bt": "The query will return the number of concerts that have happened in the stadium"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard3",
+  "en": "focus on events that actually took place in the stadium",
+  "keep": [],
+  "bl": "Jesob event asholei oi stadium e hoyechhe segulor dike focus koro",
+  "en_bt": "Focus on the events that actually happened in that stadium"
+ },
+ {
+  "id": "sharded-spider-val-43-hard#shard4",
+  "en": "the stadium should be the one with the highest seating capacity",
+  "keep": [],
+  "bl": "Stadium ta hote hobe jetar boshar capacity sobcheye beshi",
+  "en_bt": "The stadium has to be the one whose seating capacity is the highest"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#question",
+  "en": "List the first name and birth date of all players from the country with code USA.",
+  "keep": [
+   "USA"
+  ],
+  "bl": "Country code USA emon desher sob kheloyarer prothom nam ar jonmotarikh list koro.",
+  "en_bt": "List the first name and birth date of all players of the country with country code USA."
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard1",
+  "en": "datasheet on specific players",
+  "keep": [],
+  "bl": "Nirdishto kheloyarder datasheet",
+  "en_bt": "Datasheet of specific players"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard2",
+  "en": "let's focus on players from a specific country",
+  "keep": [],
+  "bl": "Cholo ekta nirdishto desher kheloyarder dike focus kori",
+  "en_bt": "Let's focus on the players of a specific country"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard3",
+  "en": "let's say the country identified by the code USA",
+  "keep": [
+   "USA"
+  ],
+  "bl": "Dhori, desh ta holo jetar code USA",
+  "en_bt": "Suppose the country is the one whose code is USA"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard4",
+  "en": "return the first name of each player",
+  "keep": [],
+  "bl": "Protita kheloyarer prothom nam return koro",
+  "en_bt": "Return the first name of each player"
+ },
+ {
+  "id": "sharded-spider-val-433-medium#shard5",
+  "en": "also include the birth date of each player in the results",
+  "keep": [],
+  "bl": "Result e protita kheloyarer jonmotarikh-o rakho",
+  "en_bt": "Keep each player's birth date in the result too"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#question",
+  "en": "List the first and last name of all players in the order of birth date.",
+  "keep": [],
+  "bl": "Jonmotarikher krome sob kheloyarer prothom ar shesh nam list koro.",
+  "en_bt": "List the first and last names of all players in order of birth date."
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard1",
+  "en": "list of players",
+  "keep": [],
+  "bl": "Kheloyarder list",
+  "en_bt": "List of players"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard2",
+  "en": "include each player's last name in the results",
+  "keep": [],
+  "bl": "Result e protita kheloyarer shesh nam rakho",
+  "en_bt": "Keep the last name of each player in the result"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard3",
+  "en": "include each player's first name in the results",
+  "keep": [],
+  "bl": "Result e protita kheloyarer prothom nam rakho",
+  "en_bt": "Keep the first name of each player in the result"
+ },
+ {
+  "id": "sharded-spider-val-455-medium#shard4",
+  "en": "the players should be listed by their birth date, starting from the earliest",
+  "keep": [],
+  "bl": "Kheloyarder jonmotarikh onujayi list koro, sobcheye ager tarikh theke shuru kore",
+  "en_bt": "List the players by birth date, starting from the earliest date"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#question",
+  "en": "List the first and last name of all players who are left / L hand in the order of birth date.",
+  "keep": [],
+  "bl": "Jesob kheloyar bam-hati / L hand er, jonmotarikher krome tader sobar prothom ar shesh nam list koro.",
+  "en_bt": "List the first and last names of all players who are left-handed / L hand, in order of birth date."
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard1",
+  "en": "list of all players",
+  "keep": [],
+  "bl": "Sob kheloyarer list",
+  "en_bt": "List of all players"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard2",
+  "en": "for each player, also include their last name in the result",
+  "keep": [],
+  "bl": "Protita kheloyarer jonno result e tar shesh nam-o rakho",
+  "en_bt": "For each player, keep their last name in the result too"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard3",
+  "en": "filter the players to only include those who are left-handed or L hand",
+  "keep": [],
+  "bl": "Shudhu bam-hati ba L hand er kheloyar rakhte kheloyarder filter koro",
+  "en_bt": "Filter the players to keep only left-handed or L hand players"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard4",
+  "en": "for each player, include their first name in the result",
+  "keep": [],
+  "bl": "Protita kheloyarer jonno result e tar prothom nam rakho",
+  "en_bt": "For each player, keep their first name in the result"
+ },
+ {
+  "id": "sharded-spider-val-457-medium#shard5",
+  "en": "arrange the players in the order of their birth dates",
+  "keep": [],
+  "bl": "Kheloyarder jonmotarikher krome shajao",
+  "en_bt": "Sort in order of the players' birth date"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#question",
+  "en": "find the names of loser and winner who played in the match with greatest number of minutes.",
+  "keep": [],
+  "bl": "Sobcheye beshi minute er match e khela porajito ar bijoyi kheloyarer nam ber koro.",
+  "en_bt": "Find the names of the losing and winning players who played in the match with the most minutes."
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard1",
+  "en": "match with longest duration",
+  "keep": [],
+  "bl": "Sobcheye lomba somoyer match",
+  "en_bt": "The longest match"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard2",
+  "en": "one of the names should be the player who won the match",
+  "keep": [],
+  "bl": "Nam gulor ekta hobe match ta je kheloyar jitechhe tar",
+  "en_bt": "One of the names will be of the player who won the match"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard3",
+  "en": "focus on the players who participated in this match",
+  "keep": [],
+  "bl": "Ei match e jara ongsho niyechhe sei kheloyarder dike focus koro",
+  "en_bt": "Focus on the players who took part in this match"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard4",
+  "en": "find the names of individuals involved in the match",
+  "keep": [],
+  "bl": "Match e jorito byaktider nam ber koro",
+  "en_bt": "Find the names of the persons involved in the match"
+ },
+ {
+  "id": "sharded-spider-val-467-medium#shard5",
+  "en": "one of the names should be the player who lost the match",
+  "keep": [],
+  "bl": "Nam gulor ekta hobe match ta je kheloyar herechhe tar",
+  "en_bt": "One of the names will be of the player who lost the match"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#question",
+  "en": "find the code of the country where has the greatest number of players.",
+  "keep": [],
+  "bl": "Je deshe sobcheye beshi kheloyar achhe tar code ber koro.",
+  "en_bt": "Find the code of the country that has the most players."
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard1",
+  "en": "analysis of player origin",
+  "keep": [],
+  "bl": "Kheloyarder utsher analysis",
+  "en_bt": "Analysis of players' origins"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard2",
+  "en": "focus on countries with data on players",
+  "keep": [],
+  "bl": "Jesob desher kheloyar somporke data achhe segulor dike focus koro",
+  "en_bt": "Focus on the countries about whose players there is data"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard3",
+  "en": "consider the country with the highest count of players",
+  "keep": [],
+  "bl": "Je deshe kheloyarer shongkha sobcheye beshi seta dhoro",
+  "en_bt": "Take the country in which the number of players is the highest"
+ },
+ {
+  "id": "sharded-spider-val-475-hard#shard4",
+  "en": "just return that country's code, nothing else",
+  "keep": [],
+  "bl": "Shudhu oi desher code ta return koro, ar kichhu na",
+  "en_bt": "Return only that country's code, nothing else"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#question",
+  "en": "List the name and tonnage ordered by in descending alphaetical order for the names.",
+  "keep": [],
+  "bl": "Nam ar tonnage list koro, nam gulo bornanukrome oborohi krome shajiye.",
+  "en_bt": "List the name and tonnage, sorting the names in descending alphabetical order."
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard1",
+  "en": "order spreadsheet",
+  "keep": [],
+  "bl": "Order er spreadsheet",
+  "en_bt": "Spreadsheet of orders"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard2",
+  "en": "provide the tonnage associated with each name",
+  "keep": [],
+  "bl": "Protita namer sathe somporkito tonnage dao",
+  "en_bt": "Give the tonnage associated with each name"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard3",
+  "en": "ensure the data is organized in a specific order",
+  "keep": [],
+  "bl": "Nishchit koro data ekta nirdishto krome shajano",
+  "en_bt": "Make sure the data is sorted in a specific order"
+ },
+ {
+  "id": "sharded-spider-val-492-medium#shard4",
+  "en": "sort the names in descending alphabetical order",
+  "keep": [],
+  "bl": "Nam gulo bornanukrome oborohi krome shajao",
+  "en_bt": "Sort the names in descending alphabetical order"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#question",
+  "en": "What is maximum and minimum death toll caused each time?",
+  "keep": [],
+  "bl": "Protibare je mriter shongkha hoyechhe tar shorboccho ar shorbonimno koto?",
+  "en_bt": "What are the maximum and minimum of the number of dead that occurred each time?"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard1",
+  "en": "death toll data",
+  "keep": [],
+  "bl": "Mriter shongkhar data",
+  "en_bt": "Data on the number of dead"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard2",
+  "en": "ensure the death toll is considered for each specific event or instance",
+  "keep": [],
+  "bl": "Nishchit koro mriter shongkha protita nirdishto ghotona ba instance dhore dhora hochhe",
+  "en_bt": "Make sure the number of dead is being taken per specific event or instance"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard3",
+  "en": "also find the minimum death toll recorded for any given instance",
+  "keep": [],
+  "bl": "Jekono ekta instance e record howa shorbonimno mriter shongkha-o ber koro",
+  "en_bt": "Also find the minimum number of dead recorded in any one instance"
+ },
+ {
+  "id": "sharded-spider-val-494-medium#shard4",
+  "en": "retrieve the maximum death toll recorded for any given instance",
+  "keep": [],
+  "bl": "Jekono ekta instance e record howa shorboccho mriter shongkha niye asho",
+  "en_bt": "Bring the maximum number of dead recorded in any one instance"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#question",
+  "en": "What are the name and results of the battles when the bulgarian commander is not 'Boril'",
+  "keep": [
+   "'Boril'"
+  ],
+  "bl": "Bulgarian commander 'Boril' na emon juddho gulor nam ar folafol ki ki?",
+  "en_bt": "What are the names and results of the battles where the Bulgarian commander is not 'Boril'?"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard1",
+  "en": "historical battles",
+  "keep": [],
+  "bl": "Oitihashik juddho",
+  "en_bt": "Historical battles"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard2",
+  "en": "but the commander should not be 'Boril'",
+  "keep": [
+   "'Boril'"
+  ],
+  "bl": "Kintu commander 'Boril' hote parbe na",
+  "en_bt": "But the commander cannot be 'Boril'"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard3",
+  "en": "also include the outcomes or results of these battles",
+  "keep": [],
+  "bl": "Ei juddho gulor outcome ba folafol-o dao",
+  "en_bt": "Give the outcome or result of these battles too"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard4",
+  "en": "provide the names of these battles",
+  "keep": [],
+  "bl": "Ei juddho gulor nam dao",
+  "en_bt": "Give the names of these battles"
+ },
+ {
+  "id": "sharded-spider-val-497-medium#shard5",
+  "en": "focus on battles involving Bulgarian commanders",
+  "keep": [],
+  "bl": "Bulgarian commander ra jesob juddhe chhilo segulor dike focus koro",
+  "en_bt": "Focus on the battles that the Bulgarian commanders were in"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#question",
+  "en": "What are the different ids and names of the battles that lost any 'Brig' type shipes?",
+  "keep": [
+   "'Brig'"
+  ],
+  "bl": "Jesob juddhe 'Brig' type er kono jahaj hariye gechhe, segulor alada alada id ar nam ki ki?",
+  "en_bt": "What are the different ids and names of the battles in which some ship of type 'Brig' was lost?"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard1",
+  "en": "battles with specific losses",
+  "keep": [],
+  "bl": "Nirdishto khoti hoyechhe emon juddho",
+  "en_bt": "Battles in which specific losses occurred"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard2",
+  "en": "the losses should specifically include 'Brig' type ships",
+  "keep": [
+   "'Brig'"
+  ],
+  "bl": "Khotir moddhe bisheshbhabe 'Brig' type er jahaj thakte hobe",
+  "en_bt": "The losses specifically have to include a ship of type 'Brig'"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard3",
+  "en": "return the unique identifiers for these battles",
+  "keep": [],
+  "bl": "Ei juddho gulor unique identifier return koro",
+  "en_bt": "Return the unique identifiers of these battles"
+ },
+ {
+  "id": "sharded-spider-val-498-medium#shard4",
+  "en": "also include the names of the battles in the results",
+  "keep": [],
+  "bl": "Result e juddho gulor nam-o dao",
+  "en_bt": "Give the names of the battles in the result too"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#question",
+  "en": "What are the ids and names of the battles that led to more than 10 people killed in total.",
+  "keep": [],
+  "bl": "Jesob juddhe mot 10 joner beshi manush mara gechhe, tader id ar nam ki ki?",
+  "en_bt": "What are the ids and names of the battles in which a total of more than 10 people died?"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard1",
+  "en": "historical battles",
+  "keep": [],
+  "bl": "Oitihashik juddho",
+  "en_bt": "Historical battles"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard2",
+  "en": "focus on battles that resulted in more than 10 people being killed",
+  "keep": [],
+  "bl": "Jesob juddhe 10 joner beshi manush mara gechhe segulor dike focus koro",
+  "en_bt": "Focus on the battles in which more than 10 people died"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard3",
+  "en": "the total number of deaths should exceed 10 across all participants",
+  "keep": [],
+  "bl": "Sob pokkho miliye mot mriter shongkha 10-er beshi hote hobe",
+  "en_bt": "The total number of dead across all sides has to be more than 10"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard4",
+  "en": "also include the names of the battles with their IDs",
+  "keep": [],
+  "bl": "Juddho gulor nam-o tader ID r sathe dao",
+  "en_bt": "Give the names of the battles too along with their IDs"
+ },
+ {
+  "id": "sharded-spider-val-499-hard#shard5",
+  "en": "provide the unique identifiers for the battles",
+  "keep": [],
+  "bl": "Juddho gulor unique identifier dao",
+  "en_bt": "Give the unique identifiers of the battles"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#question",
+  "en": "Find the number of dog pets that are raised by female students (with sex F).",
+  "keep": [
+   "sex F"
+  ],
+  "bl": "Meye shikkharthira (sex F) jesob posha kukur palon kore, segulor shongkha ber koro.",
+  "en_bt": "Find the number of pet dogs that female students (sex F) keep."
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard1",
+  "en": "dog pets owned by students",
+  "keep": [],
+  "bl": "Shikkharthider malikanay thaka posha kukur",
+  "en_bt": "Pet dogs owned by students"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard2",
+  "en": "return a count or the number of such dog pets",
+  "keep": [],
+  "bl": "Emon posha kukurer count ba shongkha return koro",
+  "en_bt": "Return the count or number of such pet dogs"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard3",
+  "en": "focus on dog pets raised or cared for by someone, in this case students",
+  "keep": [],
+  "bl": "Karo palon kora ba dekhashona kora posha kukurer dike focus koro, ei khetre shikkharthira",
+  "en_bt": "Focus on pet dogs that someone keeps or looks after, in this case the students"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard4",
+  "en": "ensure the students raising the dogs are female only",
+  "keep": [],
+  "bl": "Nishchit koro kukur palon kora shikkharthira shudhu meye",
+  "en_bt": "Make sure the students who keep dogs are only female"
+ },
+ {
+  "id": "sharded-spider-val-53-hard#shard5",
+  "en": "consider only students explicitly marked as female (sex = F)",
+  "keep": [
+   "sex = F"
+  ],
+  "bl": "Shudhu sei shikkharthider dhoro jader spostobhabe meye hisebe mark kora achhe (sex = F)",
+  "en_bt": "Take only those students who are clearly marked as female (sex = F)"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#question",
+  "en": "What is the description of the department whose name has the substring the computer?",
+  "keep": [
+   "computer"
+  ],
+  "bl": "Je department er name the computer substring achhe tar description ki?",
+  "en_bt": "What is the description of the department whose name has the substring the computer?"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard1",
+  "en": "information about departments",
+  "keep": [],
+  "bl": "Department somporke tottho",
+  "en_bt": "Information about departments"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard2",
+  "en": "focus on departments based on their names",
+  "keep": [],
+  "bl": "Department er namer vittite department gulor dike focus koro",
+  "en_bt": "Focus on the departments based on the department's name"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard3",
+  "en": "the department name should contain the substring 'the computer'",
+  "keep": [
+   "'the computer'"
+  ],
+  "bl": "Department er name substring 'the computer' thakte hobe",
+  "en_bt": "The department's name must have the substring 'the computer'"
+ },
+ {
+  "id": "sharded-spider-val-531-medium#shard4",
+  "en": "retrieve the description of the matching department",
+  "keep": [],
+  "bl": "Mile jaowa department er description niye asho",
+  "en_bt": "Bring the description of the matching department"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#question",
+  "en": "Show the date and id of the transcript with at least 2 course results.",
+  "keep": [],
+  "bl": "Je transcript e komopokkhe 2ta course result achhe tar tarikh ar id dekhao.",
+  "en_bt": "Show the date and id of the transcript that has at least 2 course results."
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard1",
+  "en": "transcripts info gathering",
+  "keep": [],
+  "bl": "Transcript er tottho jogar kora",
+  "en_bt": "Gathering transcript information"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard2",
+  "en": "look for transcripts that have at least 2 course results",
+  "keep": [],
+  "bl": "Komopokkhe 2ta course result achhe emon transcript khojo",
+  "en_bt": "Look for transcripts that have at least 2 course results"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard3",
+  "en": "include the date associated with each transcript",
+  "keep": [],
+  "bl": "Protita transcript er sathe jukto tarikh rakho",
+  "en_bt": "Keep the date attached to each transcript"
+ },
+ {
+  "id": "sharded-spider-val-551-medium#shard4",
+  "en": "also include the id of each transcript",
+  "keep": [],
+  "bl": "Protita transcript er id-o rakho",
+  "en_bt": "Keep the id of each transcript too"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#question",
+  "en": "Who is the first student to register? List the first name, middle name and last name.",
+  "keep": [],
+  "bl": "Prothom je shikkharthi register korechhe se ke? Prothom nam, majher nam ar shesh nam dao.",
+  "en_bt": "Who is the student who registered first? Give the first name, middle name, and last name."
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard1",
+  "en": "first student to register",
+  "keep": [],
+  "bl": "Register kora prothom shikkharthi",
+  "en_bt": "The first registered student"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard2",
+  "en": "include the middle name of the first registered student as well",
+  "keep": [],
+  "bl": "Prothom register kora shikkharthir majher nam-o rakho",
+  "en_bt": "Keep the middle name of the first registered student too"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard3",
+  "en": "provide the first name of the first registered student",
+  "keep": [],
+  "bl": "Prothom register kora shikkharthir prothom nam dao",
+  "en_bt": "Give the first name of the first registered student"
+ },
+ {
+  "id": "sharded-spider-val-555-medium#shard4",
+  "en": "also provide the last name of the first registered student",
+  "keep": [],
+  "bl": "Prothom register kora shikkharthir shesh nam-o dao",
+  "en_bt": "Give the last name of the first registered student too"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#question",
+  "en": "Find the first name of students who have cat or dog pet.",
+  "keep": [],
+  "bl": "Jesob shikkharthir biral ba kukur posha prani achhe tader prothom nam ber koro.",
+  "en_bt": "Find the first names of the students who have cat or dog pets."
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard1",
+  "en": "students",
+  "keep": [],
+  "bl": "Shikkharthi",
+  "en_bt": "Students"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard2",
+  "en": "focus on students who have a cat as a pet",
+  "keep": [],
+  "bl": "Jesob shikkharthir posha prani hisebe biral achhe tader dike focus koro",
+  "en_bt": "Focus on the students who have a cat as a pet"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard3",
+  "en": "also include students who have a dog as a pet",
+  "keep": [],
+  "bl": "Jesob shikkharthir posha prani hisebe kukur achhe taderkeo rakho",
+  "en_bt": "Keep the students who have a dog as a pet too"
+ },
+ {
+  "id": "sharded-spider-val-57-extra#shard4",
+  "en": "only return the first name of the students",
+  "keep": [],
+  "bl": "Shudhu shikkharthider prothom nam return koro",
+  "en_bt": "Return only the students' first names"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#question",
+  "en": "How many times at most can a course enrollment result show in different transcripts? Also show the course enrollment id.",
+  "keep": [],
+  "bl": "Ekta course enrolment result alada alada transcript e shorboccho kotobar dekha jete pare? Course enrolment id-o dekhao.",
+  "en_bt": "At most how many times can one course enrolment result appear in different transcripts? Show the course enrolment id too."
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard1",
+  "en": "course enrollment result",
+  "keep": [],
+  "bl": "Course enrolment result",
+  "en_bt": "Course enrolment results"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard2",
+  "en": "focus on different transcripts where the enrollment result is recorded",
+  "keep": [],
+  "bl": "Jesob alada alada transcript e enrolment result record kora achhe segulor dike focus koro",
+  "en_bt": "Focus on the different transcripts in which enrolment results are recorded"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard3",
+  "en": "include the course enrollment IDs in the result",
+  "keep": [],
+  "bl": "Result e course enrolment ID gulo-o rakho",
+  "en_bt": "Keep the course enrolment IDs in the result too"
+ },
+ {
+  "id": "sharded-spider-val-571-hard#shard4",
+  "en": "determine the maximum number of times a course enrollment result appears",
+  "keep": [],
+  "bl": "Ekta course enrolment result shorboccho kotobar ase ta ber koro",
+  "en_bt": "Find at most how many times one course enrolment result is there"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#question",
+  "en": "List the title of all cartoon directed by \"Ben Jones\" or \"Brandon Vietti\".",
+  "keep": [
+   "\"Ben Jones\"",
+   "\"Brandon Vietti\""
+  ],
+  "bl": "\"Ben Jones\" othoba \"Brandon Vietti\"-r porichalona kora sob cartoon er title list koro.",
+  "en_bt": "List the titles of all cartoons directed by \"Ben Jones\" or \"Brandon Vietti\"."
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard1",
+  "en": "list of cartoons",
+  "keep": [],
+  "bl": "Cartoon er list",
+  "en_bt": "List of cartoons"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard2",
+  "en": "focus only on cartoons that were specifically directed by someone",
+  "keep": [],
+  "bl": "Shudhu seisob cartoon er dike focus koro jegulo bisheshbhabe karo porichalonay banano",
+  "en_bt": "Focus only on those cartoons that are specifically made under someone's direction"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard3",
+  "en": "specifically look for cartoons directed by Ben Jones",
+  "keep": [
+   "Ben Jones"
+  ],
+  "bl": "Bishesh kore Ben Jones-er porichalona kora cartoon khojo",
+  "en_bt": "Look especially for cartoons directed by Ben Jones"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard4",
+  "en": "alternatively, look for cartoons directed by Brandon Vietti as well",
+  "keep": [
+   "Brandon Vietti"
+  ],
+  "bl": "Othoba Brandon Vietti-r porichalona kora cartoon-o khojo",
+  "en_bt": "Or look for cartoons directed by Brandon Vietti too"
+ },
+ {
+  "id": "sharded-spider-val-593-medium#shard5",
+  "en": "make sure to include only the titles of these cartoons in the response",
+  "keep": [],
+  "bl": "Response e shudhu ei cartoon gulor title rakhbe",
+  "en_bt": "Keep only the titles of these cartoons in the response"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#question",
+  "en": "Which country has the most of TV Channels? List the country and number of TV Channels it has.",
+  "keep": [],
+  "bl": "Kon desher TV channel sobcheye beshi? Desh ar tar TV channel er shongkha dao.",
+  "en_bt": "Which country has the most TV channels? Give the country and the number of its TV channels."
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard1",
+  "en": "tv channel analysis",
+  "keep": [],
+  "bl": "TV channel analysis",
+  "en_bt": "TV channel analysis"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard2",
+  "en": "focus on identifying which country has the greatest number of TV channels",
+  "keep": [],
+  "bl": "Kon desher TV channel er shongkha sobcheye beshi seta ber korar dike focus koro",
+  "en_bt": "Focus on finding which country's number of TV channels is the highest"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard3",
+  "en": "ensure that the name of the country is explicitly listed in the response",
+  "keep": [],
+  "bl": "Nishchit koro response e desher nam ta spostobhabe list kora achhe",
+  "en_bt": "Make sure the country's name is clearly listed in the response"
+ },
+ {
+  "id": "sharded-spider-val-595-hard#shard4",
+  "en": "and for that country also return the number of channels",
+  "keep": [],
+  "bl": "Ar oi desher channel er shongkha-o return koro",
+  "en_bt": "And return the number of that country's channels too"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#question",
+  "en": "List the language used least number of TV Channel. List language and number of TV Channel.",
+  "keep": [],
+  "bl": "Je bhasha sobcheye kom TV channel e bebohar hoy seta list koro. Bhasha ar TV channel er shongkha dao.",
+  "en_bt": "List the language that is used in the fewest TV channels. Give the language and the number of TV channels."
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard1",
+  "en": "least popular languages",
+  "keep": [],
+  "bl": "Sobcheye kom jonopriyo bhasha",
+  "en_bt": "The least popular language"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard2",
+  "en": "measure popularity based on number of TV channels that use the language",
+  "keep": [],
+  "bl": "Bhasha ta kotogulo TV channel e bebohar hoy tar shongkha diye jonopriyota mapo",
+  "en_bt": "Measure popularity by the number of TV channels in which the language is used"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard3",
+  "en": "I just need the least popular one",
+  "keep": [],
+  "bl": "Amar shudhu sobcheye kom jonopriyo ta lagbe",
+  "en_bt": "I only need the least popular one"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard4",
+  "en": "make sure to include the name of the language in the response",
+  "keep": [],
+  "bl": "Nishchit koro response e bhashar nam achhe",
+  "en_bt": "Make sure the language's name is in the response"
+ },
+ {
+  "id": "sharded-spider-val-605-hard#shard5",
+  "en": "let's also include the actual count of TV channels for the language",
+  "keep": [],
+  "bl": "Cholo oi bhashar TV channel er ashol count-o rakhi",
+  "en_bt": "Let's also keep the actual count of TV channels of that language"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#question",
+  "en": "List the title of all  Cartoons showed on TV Channel with series name \"Sky Radio\".",
+  "keep": [
+   "\"Sky Radio\""
+  ],
+  "bl": "Series er nam \"Sky Radio\" emon TV channel e dekhano sob cartoon er title list koro.",
+  "en_bt": "List the titles of all cartoons shown on the TV channel whose series name is \"Sky Radio\"."
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard1",
+  "en": "popular cartoons",
+  "keep": [],
+  "bl": "Jonopriyo cartoon",
+  "en_bt": "Popular cartoons"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard2",
+  "en": "ensure the series name is specifically 'Sky Radio'",
+  "keep": [
+   "'Sky Radio'"
+  ],
+  "bl": "Nishchit koro series er nam bisheshbhabe 'Sky Radio'",
+  "en_bt": "Make sure the series name is specifically 'Sky Radio'"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard3",
+  "en": "filter for cartoons that were aired on a TV channel",
+  "keep": [],
+  "bl": "Jesob cartoon kono TV channel e prochar hoyechhe segulo filter koro",
+  "en_bt": "Filter the cartoons that have been broadcast on some TV channel"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard4",
+  "en": "return only the title of the cartoons",
+  "keep": [],
+  "bl": "Shudhu cartoon gulor title return koro",
+  "en_bt": "Return only the cartoons' titles"
+ },
+ {
+  "id": "sharded-spider-val-611-medium#shard5",
+  "en": "focus on cartoons that have a specific series name",
+  "keep": [],
+  "bl": "Jesob cartoon er ekta nirdishto series er nam achhe segulor dike focus koro",
+  "en_bt": "Focus on the cartoons that have the name of a specific series"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#question",
+  "en": "What is minimum and maximum share of TV series?",
+  "keep": [],
+  "bl": "TV series er share er shorbonimno ar shorboccho koto?",
+  "en_bt": "What are the minimum and maximum of the share of TV series?"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard1",
+  "en": "tv series popularity analysis",
+  "keep": [],
+  "bl": "TV series er jonopriyotar analysis",
+  "en_bt": "Analysis of the popularity of TV series"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard2",
+  "en": "identify the minimum share of all TV series",
+  "keep": [],
+  "bl": "Sob TV series er shorbonimno share ber koro",
+  "en_bt": "Find the minimum share of all TV series"
+ },
+ {
+  "id": "sharded-spider-val-617-medium#shard3",
+  "en": "and also identify the maximum share of all TV series",
+  "keep": [],
+  "bl": "Ar sob TV series er shorboccho share-o ber koro",
+  "en_bt": "And find the maximum share of all TV series too"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#question",
+  "en": "Find the id of students who do not have a cat pet.",
+  "keep": [],
+  "bl": "Jesob shikkharthir posha biral nei tader id ber koro.",
+  "en_bt": "Find the ids of the students who do not have a pet cat."
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard1",
+  "en": "list of students analysis",
+  "keep": [],
+  "bl": "Shikkharthider list er analysis",
+  "en_bt": "Analysis of the list of students"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard2",
+  "en": "focus only on students who do not have a specific type of pet",
+  "keep": [],
+  "bl": "Shudhu sei shikkharthider dike focus koro jader ekta nirdishto dhoroner posha prani nei",
+  "en_bt": "Focus only on those students who do not have a specific kind of pet"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard3",
+  "en": "ok let's focus on cats, and students who don't own any",
+  "keep": [],
+  "bl": "Thik achhe, cholo biraler dike focus kori, ar jesob shikkharthir ekta-o nei tader dhori",
+  "en_bt": "Okay, let's focus on cats, and take the students who do not have even one"
+ },
+ {
+  "id": "sharded-spider-val-63-hard#shard4",
+  "en": "I don't want student names, for privacy purpose just give me student ids",
+  "keep": [],
+  "bl": "Amar shikkharthider nam chai na, privacy r jonno shudhu shikkharthider id dao",
+  "en_bt": "I don't want the students' names; for privacy give only the students' ids"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#question",
+  "en": "which countries' tv channels are playing some cartoon written by Todd Casey?",
+  "keep": [
+   "Todd Casey"
+  ],
+  "bl": "Todd Casey-r lekha kono cartoon kon kon desher TV channel e cholchhe?",
+  "en_bt": "Which countries' TV channels are running some cartoon written by Todd Casey?"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard1",
+  "en": "tv channels airing cartoons",
+  "keep": [],
+  "bl": "Cartoon prochar kora TV channel",
+  "en_bt": "TV channels that broadcast cartoons"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard2",
+  "en": "determine which countries these tv channels belong to",
+  "keep": [],
+  "bl": "Ei TV channel gulo kon kon desher seta ber koro",
+  "en_bt": "Find which countries these TV channels are of"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard3",
+  "en": "ensure the tv channels are actively playing the relevant cartoons",
+  "keep": [],
+  "bl": "Nishchit koro TV channel gulo sottii oi cartoon gulo chalachhe",
+  "en_bt": "Make sure the TV channels are really running those cartoons"
+ },
+ {
+  "id": "sharded-spider-val-633-medium#shard4",
+  "en": "make sure the cartoons being aired are specifically written by Todd Casey",
+  "keep": [
+   "Todd Casey"
+  ],
+  "bl": "Nishchit koro jesob cartoon prochar hochhe segulo bisheshbhabe Todd Casey-r lekha",
+  "en_bt": "Make sure the cartoons being broadcast are specifically written by Todd Casey"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#question",
+  "en": "What are the names of poker players whose earnings is higher than 300000?",
+  "keep": [],
+  "bl": "Jesob poker player er ay 300000-er beshi tader nam ki ki?",
+  "en_bt": "What are the names of the poker players whose earnings are more than 300000?"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard1",
+  "en": "famous poker players",
+  "keep": [],
+  "bl": "Bikkhato poker player",
+  "en_bt": "Famous poker players"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard2",
+  "en": "only consider poker players whose earnings are above 300,000",
+  "keep": [],
+  "bl": "Shudhu seisob poker player dhoro jader ay 300,000-er opore",
+  "en_bt": "Take only those poker players whose earnings are above 300,000"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard3",
+  "en": "return the names of these poker players",
+  "keep": [],
+  "bl": "Ei poker player der nam return koro",
+  "en_bt": "Return the names of these poker players"
+ },
+ {
+  "id": "sharded-spider-val-661-medium#shard4",
+  "en": "focus on the earnings of the poker players",
+  "keep": [],
+  "bl": "Poker player der ayer dike focus koro",
+  "en_bt": "Focus on the poker players' earnings"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#question",
+  "en": "What are the names of poker players in descending order of earnings?",
+  "keep": [],
+  "bl": "Poker player der nam ayer oborohi krome ki ki?",
+  "en_bt": "What are the names of the poker players in descending order of earnings?"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard1",
+  "en": "famous poker players",
+  "keep": [],
+  "bl": "Bikkhato poker player",
+  "en_bt": "Famous poker players"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard2",
+  "en": "rank the earnings in descending order from highest to lowest",
+  "keep": [],
+  "bl": "Ay gulo shorboccho theke shorbonimno oborohi krome rank koro",
+  "en_bt": "Rank the earnings in descending order from highest to lowest"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard3",
+  "en": "focus on the earnings of these poker players",
+  "keep": [],
+  "bl": "Ei poker player der ayer dike focus koro",
+  "en_bt": "Focus on the earnings of these poker players"
+ },
+ {
+  "id": "sharded-spider-val-671-medium#shard4",
+  "en": "return the names of the poker players",
+  "keep": [],
+  "bl": "Poker player der nam return koro",
+  "en_bt": "Return the names of the poker players"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#question",
+  "en": "What are different nationalities of people and the corresponding number of people from each nation?",
+  "keep": [],
+  "bl": "Manusher alada alada jatiyota ki ki, ar protita jati theke kotojon manush?",
+  "en_bt": "What are the different nationalities of people, and how many people are from each nation?"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard1",
+  "en": "list of nationalities",
+  "keep": [],
+  "bl": "Jatiyotar list",
+  "en_bt": "List of nationalities"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard2",
+  "en": "besides, I'd like some statistics with each nationality",
+  "keep": [],
+  "bl": "Echhara, protita jatiyotar sathe kichhu porisongkhan chai",
+  "en_bt": "Besides, I want some statistics along with each nationality"
+ },
+ {
+  "id": "sharded-spider-val-673-medium#shard3",
+  "en": "just have with each nationality how many people are from there",
+  "keep": [],
+  "bl": "Protita jatiyotar sathe shudhu sekhan theke kotojon manush achhe seta dao",
+  "en_bt": "With each nationality, give only how many people there are from there"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#question",
+  "en": "List the names and birth dates of people in ascending alphabetical order of name.",
+  "keep": [],
+  "bl": "Manusher nam ar jonmotarikh list koro, namer bornanukrome urdhokrome shajiye.",
+  "en_bt": "List the names and birth dates of people, sorted in ascending alphabetical order of name."
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard1",
+  "en": "list of people",
+  "keep": [],
+  "bl": "Manusher list",
+  "en_bt": "List of people"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard2",
+  "en": "order the list alphabetically by the names of the people",
+  "keep": [],
+  "bl": "List ta manusher namer bornanukrome shajao",
+  "en_bt": "Sort the list in alphabetical order of people's names"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard3",
+  "en": "include the birth dates of the people in the list",
+  "keep": [],
+  "bl": "List e manusher jonmotarikh rakho",
+  "en_bt": "Keep people's birth dates in the list"
+ },
+ {
+  "id": "sharded-spider-val-679-medium#shard4",
+  "en": "include the names of the people in the list",
+  "keep": [],
+  "bl": "List e manusher nam rakho",
+  "en_bt": "Keep people's names in the list"
+ },
+ {
+  "id": "sharded-spider-val-683-hard#question",
+  "en": "List the names of people that are not poker players.",
+  "keep": [],
+  "bl": "Jara poker player na emon manusher nam list koro.",
+  "en_bt": "List the names of the people who are not poker players."
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard1",
+  "en": "analysis of people",
+  "keep": [],
+  "bl": "Manusher analysis",
+  "en_bt": "Analysis of people"
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard2",
+  "en": "exclude poker players specifically from the result",
+  "keep": [],
+  "bl": "Result theke poker player der bad dao",
+  "en_bt": "Exclude the poker players from the result"
+ },
+ {
+  "id": "sharded-spider-val-683-hard#shard3",
+  "en": "return only the names of the people meeting the criteria",
+  "keep": [],
+  "bl": "Shorte mele emon manusher shudhu nam gulo return koro",
+  "en_bt": "Return only the names of the people who match the condition"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#question",
+  "en": "List the contestant numbers and names, ordered by contestant name descending.",
+  "keep": [],
+  "bl": "Contestant number ar nam list koro, contestant er nam onujayi oborohi krome shajiye.",
+  "en_bt": "List the contestant number and name, sorted in descending order by the contestant's name."
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard1",
+  "en": "datasheet of contestants",
+  "keep": [],
+  "bl": "Contestant der datasheet",
+  "en_bt": "Datasheet of contestants"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard2",
+  "en": "return the corresponding contestant numbers alongside their names",
+  "keep": [],
+  "bl": "Namer sathe songslishto contestant number-o return koro",
+  "en_bt": "Return the contestant number associated with the name too"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard3",
+  "en": "the results should be sorted by the contestant names",
+  "keep": [],
+  "bl": "Result contestant der nam diye shajate hobe",
+  "en_bt": "The result has to be sorted by the contestants' names"
+ },
+ {
+  "id": "sharded-spider-val-688-medium#shard4",
+  "en": "the sorting should be in reverse alphabetical based on their name",
+  "keep": [],
+  "bl": "Shajano ta tader namer bornanukromer ulto krome hobe",
+  "en_bt": "The sorting will be in the reverse of the alphabetical order of their names"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#question",
+  "en": "List the vote ids, phone numbers and states of all votes.",
+  "keep": [],
+  "bl": "Sob voter vote id, phone number ar state list koro.",
+  "en_bt": "List all voters' vote id, phone number, and state."
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard1",
+  "en": "list all votes",
+  "keep": [],
+  "bl": "Sob vote list koro",
+  "en_bt": "List all votes"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard2",
+  "en": "include the states where the votes were cast",
+  "keep": [],
+  "bl": "Vote gulo jesob state theke dewa hoyechhe segulo-o rakho",
+  "en_bt": "Keep the states from which the votes have been given too"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard3",
+  "en": "include the phone numbers associated with each vote",
+  "keep": [],
+  "bl": "Protita voter sathe jukto phone number-o rakho",
+  "en_bt": "Keep the phone number attached to each voter too"
+ },
+ {
+  "id": "sharded-spider-val-689-medium#shard4",
+  "en": "provide the vote ids for each vote in the list",
+  "keep": [],
+  "bl": "List e protita voter vote id dao",
+  "en_bt": "Give each voter's vote id in the list"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#question",
+  "en": "What are the contestant numbers and names of the contestants who had at least two votes?",
+  "keep": [],
+  "bl": "Jesob contestant komopokkhe duita vote peyechhe tader contestant number ar nam ki ki?",
+  "en_bt": "What are the contestant numbers and names of the contestants who got at least two votes?"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard1",
+  "en": "contestants info",
+  "keep": [],
+  "bl": "Contestant der tottho",
+  "en_bt": "Information about contestants"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard2",
+  "en": "focus on contestants who received at least two votes",
+  "keep": [],
+  "bl": "Jesob contestant komopokkhe duita vote peyechhe tader dike focus koro",
+  "en_bt": "Focus on the contestants who got at least two votes"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard3",
+  "en": "I need to know their contestant number",
+  "keep": [],
+  "bl": "Amar oder contestant number jana dorkar",
+  "en_bt": "I need to know their contestant number"
+ },
+ {
+  "id": "sharded-spider-val-694-medium#shard4",
+  "en": "retrieve the names of these contestants as well",
+  "keep": [],
+  "bl": "Ei contestant der nam-o niye asho",
+  "en_bt": "Bring the names of these contestants too"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#question",
+  "en": "Of all the contestants who got voted, what is the contestant number and name of the contestant who got least votes?",
+  "keep": [],
+  "bl": "Jesob contestant vote peyechhe tader moddhe je sobcheye kom vote peyechhe tar contestant number ar nam ki?",
+  "en_bt": "Among the contestants who got votes, what are the contestant number and name of the one who got the fewest votes?"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard1",
+  "en": "contestants voted",
+  "keep": [],
+  "bl": "Vote paowa contestant",
+  "en_bt": "Contestants who got votes"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard2",
+  "en": "retrieve the number assigned to the contestant with the least votes",
+  "keep": [],
+  "bl": "Sobcheye kom vote paowa contestant er number ta niye asho",
+  "en_bt": "Bring the number of the contestant who got the fewest votes"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard3",
+  "en": "focus on the contestant among these who received the least votes",
+  "keep": [],
+  "bl": "Eder moddhe je contestant sobcheye kom vote peyechhe tar dike focus koro",
+  "en_bt": "Among them, focus on the contestant who got the fewest votes"
+ },
+ {
+  "id": "sharded-spider-val-695-extra#shard4",
+  "en": "retrieve the name of the contestant with the least votes",
+  "keep": [],
+  "bl": "Sobcheye kom vote paowa contestant er nam niye asho",
+  "en_bt": "Bring the name of the contestant who got the fewest votes"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#question",
+  "en": "What are the create dates, states, and phone numbers of the votes that were for the contestant named 'Tabatha Gehling'?",
+  "keep": [
+   "'Tabatha Gehling'"
+  ],
+  "bl": "'Tabatha Gehling' namer contestant er pokkhe dewa vote gulor toirir tarikh, state ar phone number ki ki?",
+  "en_bt": "What are the creation date, state, and phone number of the votes given in favour of the contestant named 'Tabatha Gehling'?"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard1",
+  "en": "votes for a contestant",
+  "keep": [],
+  "bl": "Ekjon contestant er pokkhe vote",
+  "en_bt": "Votes in favour of one contestant"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard2",
+  "en": "include the states associated with the filtered votes",
+  "keep": [],
+  "bl": "Filter kora vote gulor sathe jukto state gulo-o rakho",
+  "en_bt": "Keep the states attached to the filtered votes too"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard3",
+  "en": "also include the phone numbers linked to the filtered votes",
+  "keep": [],
+  "bl": "Filter kora vote gulor sathe link kora phone number-o rakho",
+  "en_bt": "Keep the phone numbers linked with the filtered votes too"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard4",
+  "en": "filter the votes to only those for the contestant named 'Tabatha Gehling'",
+  "keep": [
+   "'Tabatha Gehling'"
+  ],
+  "bl": "Vote gulo filter kore shudhu segulo rakho jegulo 'Tabatha Gehling' namer contestant er jonno",
+  "en_bt": "Filter the votes and keep only those that are for the contestant named 'Tabatha Gehling'"
+ },
+ {
+  "id": "sharded-spider-val-699-medium#shard5",
+  "en": "retrieve the creation dates of the filtered votes",
+  "keep": [],
+  "bl": "Filter kora vote gulor toirir tarikh niye asho",
+  "en_bt": "Bring the creation date of the filtered votes"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#question",
+  "en": "Return the names of the contestants whose names contain the substring 'Al' .",
+  "keep": [
+   "'Al'"
+  ],
+  "bl": "Jesob contestant er name substring 'Al' achhe tader nam return koro.",
+  "en_bt": "Return the names of the contestants whose name has the substring 'Al'."
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard1",
+  "en": "list of contestants",
+  "keep": [],
+  "bl": "Contestant der list",
+  "en_bt": "List of contestants"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard2",
+  "en": "focus specifically on the names of the contestants",
+  "keep": [],
+  "bl": "Bisheshbhabe contestant der namer dike focus koro",
+  "en_bt": "Focus specifically on the contestants' names"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard3",
+  "en": "the pattern in the name should include the substring 'Al'",
+  "keep": [
+   "'Al'"
+  ],
+  "bl": "Namer pattern e substring 'Al' thakte hobe",
+  "en_bt": "The name pattern must have the substring 'Al'"
+ },
+ {
+  "id": "sharded-spider-val-701-medium#shard4",
+  "en": "filter contestants to include only those whose names match a certain pattern",
+  "keep": [],
+  "bl": "Contestant der filter kore shudhu tader rakho jader nam ekta nirdishto pattern er sathe mele",
+  "en_bt": "Filter the contestants and keep only those whose name matches a specific pattern"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#question",
+  "en": "Find the average and maximum age for each type of pet.",
+  "keep": [],
+  "bl": "Proti dhoroner posha pranir gor ar shorboccho boyos ber koro.",
+  "en_bt": "Find the average and maximum age of each type of pet."
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard1",
+  "en": "pet type analysis",
+  "keep": [],
+  "bl": "Posha pranir dhoroner analysis",
+  "en_bt": "Analysis of pet types"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard2",
+  "en": "calculate the average age for each type of pet",
+  "keep": [],
+  "bl": "Proti dhoroner posha pranir gor boyos hisab koro",
+  "en_bt": "Calculate the average age of each type of pet"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard3",
+  "en": "focus on finding statistics grouped by each type of pet",
+  "keep": [],
+  "bl": "Protita dhoroner posha prani onujayi group kora porisongkhan ber korar dike focus koro",
+  "en_bt": "Focus on finding statistics grouped by each type of pet"
+ },
+ {
+  "id": "sharded-spider-val-71-medium#shard4",
+  "en": "also determine the maximum age for each type of pet",
+  "keep": [],
+  "bl": "Proti dhoroner posha pranir shorboccho boyos-o ber koro",
+  "en_bt": "Find the maximum age of each type of pet too"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#question",
+  "en": "What is the name of country that has the shortest life expectancy in Asia?",
+  "keep": [],
+  "bl": "Asia y je desher gor ayu sobcheye kom tar nam ki?",
+  "en_bt": "What is the name of the country in Asia whose average life expectancy is the lowest?"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard1",
+  "en": "dangerous country analysis",
+  "keep": [],
+  "bl": "Bipojjonok desher analysis",
+  "en_bt": "Analysis of dangerous countries"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard2",
+  "en": "let's measure danger by the life expectancy of that country",
+  "keep": [],
+  "bl": "Cholo desh tar gor ayu diye bipod mapi",
+  "en_bt": "Let's measure a country's danger by its average life expectancy"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard3",
+  "en": "limit the search to countries in Asia",
+  "keep": [],
+  "bl": "Search ta Asia r deshgulote shimito rakho",
+  "en_bt": "Keep the search limited to the countries of Asia"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard4",
+  "en": "just return the country that's most dangerous",
+  "keep": [],
+  "bl": "Shudhu sobcheye bipojjonok desh ta return koro",
+  "en_bt": "Return only the most dangerous country"
+ },
+ {
+  "id": "sharded-spider-val-720-hard#shard5",
+  "en": "I just need its name, nothing else",
+  "keep": [],
+  "bl": "Amar shudhu or nam ta lagbe, ar kichhu na",
+  "en_bt": "I only need its name, nothing else"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#question",
+  "en": "What is the total surface area of the continents Asia and Europe?",
+  "keep": [],
+  "bl": "Asia ar Europe mohadesher mot surface area koto?",
+  "en_bt": "What is the total surface area of the continents of Asia and Europe?"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard1",
+  "en": "continent calculations",
+  "keep": [],
+  "bl": "Mohadesh niye hisab",
+  "en_bt": "Calculation about continents"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard2",
+  "en": "focus on calculating the total surface area of the specified continents",
+  "keep": [],
+  "bl": "Nirdishto mohadesh gulor mot surface area hisab korar dike focus koro",
+  "en_bt": "Focus on calculating the total surface area of specific continents"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard3",
+  "en": "include the continent Asia in the calculation for surface area",
+  "keep": [],
+  "bl": "Surface area r hisabe Asia mohadesh dhoro",
+  "en_bt": "In the surface area calculation, take the continent of Asia"
+ },
+ {
+  "id": "sharded-spider-val-726-medium#shard4",
+  "en": "also include the continent Europe in the calculation for surface area",
+  "keep": [],
+  "bl": "Surface area r hisabe Europe mohadesh-o dhoro",
+  "en_bt": "In the surface area calculation, take the continent of Europe too"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#question",
+  "en": "What are the names of nations where both English and French are official languages?",
+  "keep": [],
+  "bl": "Jesob rashtre ingreji ar forashi duto-i shorkari bhasha, sei rashtro gulor nam ki ki?",
+  "en_bt": "What are the names of the states in which both English and French are official languages?"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard1",
+  "en": "multi-lingual country datasheet",
+  "keep": [],
+  "bl": "Bohubhashi desher datasheet",
+  "en_bt": "Datasheet of multilingual countries"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard2",
+  "en": "focus on nations where English is one of the official languages",
+  "keep": [],
+  "bl": "Jesob rashtre ingreji shorkari bhasha gulor ekta segulor dike focus koro",
+  "en_bt": "Focus on the states in which English is one of the official languages"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard3",
+  "en": "ensure that French is also an official language in the same nations",
+  "keep": [],
+  "bl": "Nishchit koro eki rashtro gulote forashi-o shorkari bhasha",
+  "en_bt": "Make sure French is also an official language in the same states"
+ },
+ {
+  "id": "sharded-spider-val-748-extra#shard4",
+  "en": "retrieve the names of the nations that match these criteria",
+  "keep": [],
+  "bl": "Ei shorto gulo mele emon rashtro gulor nam niye asho",
+  "en_bt": "Bring the names of the states that match these conditions"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#question",
+  "en": "Find the first name and age of students who have a pet.",
+  "keep": [],
+  "bl": "Jesob shikkharthir posha prani achhe tader prothom nam ar boyos ber koro.",
+  "en_bt": "Find the first name and age of the students who have pets."
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard1",
+  "en": "analysis of students",
+  "keep": [],
+  "bl": "Shikkharthider analysis",
+  "en_bt": "Analysis of students"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard2",
+  "en": "only consider students who own a pet",
+  "keep": [],
+  "bl": "Shudhu sei shikkharthider dhoro jader posha prani achhe",
+  "en_bt": "Take only those students who have pets"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard3",
+  "en": "include the first names of the students in the results",
+  "keep": [],
+  "bl": "Result e shikkharthider prothom nam rakho",
+  "en_bt": "Keep the students' first names in the result"
+ },
+ {
+  "id": "sharded-spider-val-75-medium#shard4",
+  "en": "also include the ages of the students in the results",
+  "keep": [],
+  "bl": "Result e shikkharthider boyos-o rakho",
+  "en_bt": "Keep the students' age in the result too"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#question",
+  "en": "What are the countries where either English or Dutch is the official language ?",
+  "keep": [],
+  "bl": "Kon kon deshe shorkari bhasha ingreji othoba Dutch?",
+  "en_bt": "In which countries is the official language English or Dutch?"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard1",
+  "en": "analysis of countries",
+  "keep": [],
+  "bl": "Deshgulor analysis",
+  "en_bt": "Analysis of countries"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard2",
+  "en": "consider countries where English is one of the official languages",
+  "keep": [],
+  "bl": "Jesob deshe ingreji shorkari bhasha gulor ekta segulo dhoro",
+  "en_bt": "Take the countries in which English is one of the official languages"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard3",
+  "en": "let's also include countries where Dutch is an official language",
+  "keep": [],
+  "bl": "Cholo jesob deshe Dutch shorkari bhasha segulo-o rakhi",
+  "en_bt": "Let's also keep the countries in which Dutch is an official language"
+ },
+ {
+  "id": "sharded-spider-val-754-extra#shard4",
+  "en": "just return the name of countries, nothing else",
+  "keep": [],
+  "bl": "Shudhu deshgulor nam return koro, ar kichhu na",
+  "en_bt": "Return only the countries' names, nothing else"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#question",
+  "en": "Find the id of the pet owned by student whose last name is ‘Smith’.",
+  "keep": [
+   "Smith"
+  ],
+  "bl": "Je shikkharthir shesh nam ‘Smith’ tar posha pranir id ber koro.",
+  "en_bt": "Find the pet id of the student whose last name is ‘Smith’."
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard1",
+  "en": "locating pet information",
+  "keep": [],
+  "bl": "Posha pranir tottho khoja",
+  "en_bt": "Searching for pet information"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard2",
+  "en": "I have the last name of the owner of the pet",
+  "keep": [],
+  "bl": "Amar kachhe posha pranir maliker shesh nam achhe",
+  "en_bt": "I have the pet owner's last name"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard3",
+  "en": "the owner's last name is Smith",
+  "keep": [
+   "Smith"
+  ],
+  "bl": "Maliker shesh nam Smith",
+  "en_bt": "The owner's last name is Smith"
+ },
+ {
+  "id": "sharded-spider-val-77-medium#shard4",
+  "en": "return just the id of their pet",
+  "keep": [],
+  "bl": "Shudhu oder posha pranir id return koro",
+  "en_bt": "Return only their pet id"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#question",
+  "en": "What is the total number of unique official languages spoken in the countries that are founded before 1930?",
+  "keep": [],
+  "bl": "1930-er age protishthito deshgulote jesob unique shorkari bhasha bola hoy, segulor mot shongkha koto?",
+  "en_bt": "What is the total number of unique official languages spoken in the countries established before 1930?"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard1",
+  "en": "list of countries",
+  "keep": [],
+  "bl": "Desher list",
+  "en_bt": "List of countries"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard2",
+  "en": "identify the unique official languages for these countries",
+  "keep": [],
+  "bl": "Ei deshgulor unique shorkari bhasha gulo ber koro",
+  "en_bt": "Find the unique official languages of these countries"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard3",
+  "en": "calculate the total number of these unique official languages",
+  "keep": [],
+  "bl": "Ei unique shorkari bhasha gulor mot shongkha hisab koro",
+  "en_bt": "Calculate the total number of these unique official languages"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard4",
+  "en": "filter the countries to include only those founded before 1930",
+  "keep": [],
+  "bl": "Filter kore shudhu sei deshgulo rakho jegulo 1930-er age protishthito",
+  "en_bt": "Filter and keep only those countries that were established before 1930"
+ },
+ {
+  "id": "sharded-spider-val-770-medium#shard5",
+  "en": "focus on the languages that are actively spoken as official within these countries",
+  "keep": [],
+  "bl": "Ei deshgulote shorkari bhasha hisebe jesob bhasha sokriyobhabe bola hoy segulor dike focus koro",
+  "en_bt": "Focus on the languages that are actively spoken as official languages in these countries"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#question",
+  "en": "Which Asian countries have a population that is larger than any country in Africa?",
+  "keep": [],
+  "bl": "Asia r kon kon desher jonoshongkha Africa r jekono desher cheye beshi?",
+  "en_bt": "Which countries of Asia have a population larger than any country of Africa?"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard1",
+  "en": "List of massive countries",
+  "keep": [],
+  "bl": "Bishal deshgulor list",
+  "en_bt": "List of huge countries"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard2",
+  "en": "let's say a massive country is based on population",
+  "keep": [],
+  "bl": "Dhori, ekta bishal desh thik hobe jonoshongkha diye",
+  "en_bt": "Suppose a huge country will be decided by population"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard3",
+  "en": "specifically, let's imagine it's above the pop of any African country",
+  "keep": [],
+  "bl": "Aro nirdishto kore boli, dhoro seta jekono African desher jonoshongkhar cheye beshi",
+  "en_bt": "To be more specific, take it that it is larger than the population of any African country"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard4",
+  "en": "let's also make sure to filter only to the Asian continent",
+  "keep": [],
+  "bl": "Ar filter ta shudhu Asia mohadesher moddhe rakho",
+  "en_bt": "And keep the filter only within the continent of Asia"
+ },
+ {
+  "id": "sharded-spider-val-776-extra#shard5",
+  "en": "return the list of matching countries",
+  "keep": [],
+  "bl": "Mile jaowa deshgulor list return koro",
+  "en_bt": "Return the list of matching countries"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#question",
+  "en": "What are the codes of the countries that do not speak English and whose government forms are not Republic?",
+  "keep": [],
+  "bl": "Jesob deshe ingreji bola hoy na ar shorkarer dhoron projatontro na, sei deshgulor code ki ki?",
+  "en_bt": "What are the codes of the countries where English is not spoken and the form of government is not republic?"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard1",
+  "en": "country politics analysis",
+  "keep": [],
+  "bl": "Desher rajnitir analysis",
+  "en_bt": "Analysis of countries' politics"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard2",
+  "en": "consider the government forms of the countries as a factor",
+  "keep": [],
+  "bl": "Deshgulor shorkarer dhoron ke ekta factor hisebe dhoro",
+  "en_bt": "Take the countries' form of government as a factor"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard3",
+  "en": "filter the countries to include only those where English is not spoken",
+  "keep": [],
+  "bl": "Filter kore shudhu sei deshgulo rakho jekhane ingreji bola hoy na",
+  "en_bt": "Filter and keep only those countries where English is not spoken"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard4",
+  "en": "return the codes for the countries, not the names",
+  "keep": [],
+  "bl": "Deshgulor nam na, code return koro",
+  "en_bt": "Return the code, not the countries' names"
+ },
+ {
+  "id": "sharded-spider-val-782-hard#shard5",
+  "en": "filter to include only countries whose government forms are not Republic",
+  "keep": [],
+  "bl": "Filter kore shudhu sei deshgulo rakho jader shorkarer dhoron projatontro na",
+  "en_bt": "Filter and keep only those countries whose form of government is not republic"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#question",
+  "en": "Return the different names of cities that are in Asia and for which Chinese is the official language.",
+  "keep": [],
+  "bl": "Asia y achhe ar jekhane shorkari bhasha china, emon shohor gulor alada alada nam return koro.",
+  "en_bt": "Return the different names of the cities that are in Asia and where the official language is china."
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard1",
+  "en": "analysis of Asian cities",
+  "keep": [],
+  "bl": "Asia r shohor gulor analysis",
+  "en_bt": "Analysis of the cities of Asia"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard2",
+  "en": "list all the different names the cities might be known by",
+  "keep": [],
+  "bl": "Shohor gulo je je name porichito hote pare sei sob alada alada nam list koro",
+  "en_bt": "List all the different names by which the cities may be known"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard3",
+  "en": "restrict the cities to those located in Asia",
+  "keep": [],
+  "bl": "Shohor gulo ke Asia y thaka shohore shimito koro",
+  "en_bt": "Limit the cities to cities located in Asia"
+ },
+ {
+  "id": "sharded-spider-val-787-hard#shard4",
+  "en": "focus on cities for which Chinese is an official language",
+  "keep": [],
+  "bl": "Jesob shohore china ekta shorkari bhasha segulor dike focus koro",
+  "en_bt": "Focus on the cities in which china is an official language"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#question",
+  "en": "What are the name, independence year, and surface area of the country with the smallest population?",
+  "keep": [],
+  "bl": "Sobcheye kom jonoshongkhar desh tar nam, shadhinotar bochhor ar surface area ki?",
+  "en_bt": "What are the name, year of independence, and surface area of the country with the smallest population?"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard1",
+  "en": "small country retrieval",
+  "keep": [],
+  "bl": "Chhoto desher tottho ber kora",
+  "en_bt": "Finding information about a small country"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard2",
+  "en": "focus on the country with the smallest population",
+  "keep": [],
+  "bl": "Sobcheye kom jonoshongkhar desh tar dike focus koro",
+  "en_bt": "Focus on the country with the smallest population"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard3",
+  "en": "find out the year of independence for the country",
+  "keep": [],
+  "bl": "Desh tar shadhinotar bochhor ber koro",
+  "en_bt": "Find the country's year of independence"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard4",
+  "en": "also provide the surface area of the country",
+  "keep": [],
+  "bl": "Desh tar surface area-o dao",
+  "en_bt": "Give the country's surface area too"
+ },
+ {
+  "id": "sharded-spider-val-788-medium#shard5",
+  "en": "retrieve the name of the country",
+  "keep": [],
+  "bl": "Desh tar nam niye asho",
+  "en_bt": "Bring the country's name"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#question",
+  "en": "Find the number of pets for each student who has any pet and student id.",
+  "keep": [],
+  "bl": "Jesob shikkharthir posha prani achhe, prottteker posha pranir shongkha ar shikkharthir id ber koro.",
+  "en_bt": "For the students who have pets, find each one's number of pets and the student's id."
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard1",
+  "en": "number of pets",
+  "keep": [],
+  "bl": "Posha pranir shongkha",
+  "en_bt": "Number of pets"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard2",
+  "en": "the number of pets should be grouped for each student",
+  "keep": [],
+  "bl": "Posha pranir shongkha protita shikkharthi dhore group korte hobe",
+  "en_bt": "The number of pets has to be grouped per student"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard3",
+  "en": "ensure the student ID is also included for each student in the result",
+  "keep": [],
+  "bl": "Nishchit koro result e protita shikkharthir jonno shikkharthir ID-o thake",
+  "en_bt": "Make sure that for each student in the result, the student's ID is there too"
+ },
+ {
+  "id": "sharded-spider-val-79-medium#shard4",
+  "en": "only include students who have at least one pet",
+  "keep": [],
+  "bl": "Shudhu sei shikkharthider rakho jader komopokkhe ekta posha prani achhe",
+  "en_bt": "Keep only those students who have at least one pet"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#question",
+  "en": "Find the number of cities in each district whose population is greater than the average population of cities?",
+  "keep": [],
+  "bl": "Protita district e jesob shohorer jonoshongkha shohor gulor gor jonoshongkhar cheye beshi, sei shohorer shongkha ber koro.",
+  "en_bt": "In each district, find the number of cities whose population is more than the average population of the cities."
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard1",
+  "en": "large cities analysis",
+  "keep": [],
+  "bl": "Boro shohorer analysis",
+  "en_bt": "Analysis of large cities"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard2",
+  "en": "let's define a large city based on its population",
+  "keep": [],
+  "bl": "Cholo ekta boro shohor thik kori tar jonoshongkha diye",
+  "en_bt": "Let's decide a large city by its population"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard3",
+  "en": "specifically, let's say a city is large if its pop is above the total avg city population",
+  "keep": [],
+  "bl": "Aro nirdishto kore boli, dhoro ekta shohor boro jodi tar jonoshongkha sob shohorer mot gor jonoshongkhar opore hoy",
+  "en_bt": "To be more specific, take it that a city is large if its population is above the overall average population of all cities"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard4",
+  "en": "break the data down by each district separately",
+  "keep": [],
+  "bl": "Data protita district alada alada kore bhenge dekho",
+  "en_bt": "Look at the data broken down separately for each district"
+ },
+ {
+  "id": "sharded-spider-val-794-extra#shard5",
+  "en": "and for each district, all I need is the number of large cities",
+  "keep": [],
+  "bl": "Ar protita district er jonno amar shudhu boro shohorer shongkha ta lagbe",
+  "en_bt": "And for each district I only need the number of large cities"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#question",
+  "en": "Find the average life expectancy and total population for each continent where the average life expectancy is shorter than 72?",
+  "keep": [],
+  "bl": "Jesob mohadesher gor ayu 72-er kom, protita mohadesher gor ayu ar mot jonoshongkha ber koro.",
+  "en_bt": "For the continents whose average life expectancy is less than 72, find each continent's average life expectancy and total population."
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard1",
+  "en": "average life expectancy by continent",
+  "keep": [],
+  "bl": "Mohadesh onujayi gor ayu",
+  "en_bt": "Average life expectancy by continent"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard2",
+  "en": "ensure the data is grouped by continent",
+  "keep": [],
+  "bl": "Nishchit koro data mohadesh dhore group kora",
+  "en_bt": "Make sure the data is grouped by continent"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard3",
+  "en": "filter to only include continents where the average life expectancy is shorter than 72 years",
+  "keep": [],
+  "bl": "Filter kore shudhu sei mohadesh gulo rakho jader gor ayu 72 bochhorer kom",
+  "en_bt": "Filter and keep only those continents whose average life expectancy is less than 72 years"
+ },
+ {
+  "id": "sharded-spider-val-798-medium#shard4",
+  "en": "include the total population alongside average life expectancy",
+  "keep": [],
+  "bl": "Gor ayur pashe mot jonoshongkha-o rakho",
+  "en_bt": "Beside the average life expectancy, keep the total population too"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#question",
+  "en": "For students who have pets , how many pets does each student have ? list their ids instead of names .",
+  "keep": [],
+  "bl": "Jesob shikkharthir posha prani achhe, prottteker koyta kore posha prani achhe? Namer bodole tader id list koro.",
+  "en_bt": "For the students who have pets, how many pets does each one have? List their id instead of the name."
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard1",
+  "en": "student with pets analysis",
+  "keep": [],
+  "bl": "Posha prani achhe emon shikkharthir analysis",
+  "en_bt": "Analysis of students who have pets"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard2",
+  "en": "filter out only to students who have pets",
+  "keep": [],
+  "bl": "Filter kore shudhu sei shikkharthider rakho jader posha prani achhe",
+  "en_bt": "Filter and keep only those students who have pets"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard3",
+  "en": "determine the number of pets for each student who has them",
+  "keep": [],
+  "bl": "Jesob shikkharthir posha prani achhe tader prottteker posha pranir shongkha ber koro",
+  "en_bt": "For the students who have pets, find each one's number of pets"
+ },
+ {
+  "id": "sharded-spider-val-80-medium#shard4",
+  "en": "for security purposes, let's only list student id, not their name",
+  "keep": [],
+  "bl": "Nirapottar jonno shudhu shikkharthir id list kori, nam na",
+  "en_bt": "For safety, let's list only the student id, not the name"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#question",
+  "en": "What are the names and areas of countries with the top 5 largest area?",
+  "keep": [],
+  "bl": "Sobcheye boro ayotoner shirsho 5ta desher nam ar ayoton ki?",
+  "en_bt": "What are the names and area of the top 5 countries with the largest area?"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard1",
+  "en": "large country analysis",
+  "keep": [],
+  "bl": "Boro desher analysis",
+  "en_bt": "Analysis of large countries"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard2",
+  "en": "include the area of each of these countries in the response",
+  "keep": [],
+  "bl": "Response e ei deshgulor protitar ayoton rakho",
+  "en_bt": "Keep the area of each of these countries in the response"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard3",
+  "en": "include the names of these countries as part of the response",
+  "keep": [],
+  "bl": "Response er ongsho hisebe ei deshgulor nam rakho",
+  "en_bt": "Keep the names of these countries as part of the response"
+ },
+ {
+  "id": "sharded-spider-val-800-medium#shard4",
+  "en": "focus on the countries with the top 5 largest areas",
+  "keep": [],
+  "bl": "Sobcheye boro ayotoner shirsho 5ta desher dike focus koro",
+  "en_bt": "Focus on the top 5 countries with the largest area"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#question",
+  "en": "What are names of countries with the top 3 largest population?",
+  "keep": [],
+  "bl": "Sobcheye beshi jonoshongkhar shirsho 3ta desher nam ki ki?",
+  "en_bt": "What are the names of the top 3 countries with the largest population?"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard1",
+  "en": "large country datasheet",
+  "keep": [],
+  "bl": "Boro desher datasheet",
+  "en_bt": "Datasheet of large countries"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard2",
+  "en": "let's measure how large a country is based on its population",
+  "keep": [],
+  "bl": "Cholo ekta desh koto boro seta jonoshongkha diye mapi",
+  "en_bt": "Let's measure how large a country is by population"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard3",
+  "en": "let's focus on the top-3 largest",
+  "keep": [],
+  "bl": "Cholo sobcheye boro shirsho 3tar dike focus kori",
+  "en_bt": "Let's focus on the top 3 largest"
+ },
+ {
+  "id": "sharded-spider-val-802-medium#shard4",
+  "en": "return only the names of the countries",
+  "keep": [],
+  "bl": "Shudhu deshgulor nam return koro",
+  "en_bt": "Return only the countries' names"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#question",
+  "en": "What are the names of the countries that are in the continent of Europe and have a population of 80000?",
+  "keep": [
+   "80000"
+  ],
+  "bl": "Je deshgulo Europe mohadeshe achhe ar jader jonoshongkha 80000, sei deshgulor nam ki ki?",
+  "en_bt": "What are the names of the countries that are in the continent of Europe and whose population is 80000?"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard1",
+  "en": "European countries",
+  "keep": [],
+  "bl": "Europiyo desh",
+  "en_bt": "European countries"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard2",
+  "en": "focus on countries specifically located within Europe",
+  "keep": [],
+  "bl": "Bisheshbhabe Europe er bhetore thaka deshgulor dike focus koro",
+  "en_bt": "Focus specifically on the countries inside Europe"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard3",
+  "en": "consider countries that have a population size of exactly 80,000",
+  "keep": [],
+  "bl": "Jesob desher jonoshongkha thik 80,000 segulo dhoro",
+  "en_bt": "Take the countries whose population is exactly 80,000"
+ },
+ {
+  "id": "sharded-spider-val-808-medium#shard4",
+  "en": "retrieve the names of the countries that meet the criteria",
+  "keep": [],
+  "bl": "Shorte mele emon deshgulor nam niye asho",
+  "en_bt": "Bring the names of the countries that match the conditions"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#question",
+  "en": "Find the last name of the student who has a cat that is age 3.",
+  "keep": [],
+  "bl": "Je shikkharthir 3 bochhor boyoshi ekta biral achhe tar shesh nam ber koro.",
+  "en_bt": "Find the last name of the student who has a cat aged 3 years."
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard1",
+  "en": "student information",
+  "keep": [],
+  "bl": "Shikkharthir tottho",
+  "en_bt": "Student information"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard2",
+  "en": "focus on students who own a cat",
+  "keep": [],
+  "bl": "Jesob shikkharthir biral achhe tader dike focus koro",
+  "en_bt": "Focus on the students who have cats"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard3",
+  "en": "narrow it down to cats that are specifically 3 years old",
+  "keep": [],
+  "bl": "Shimito koro shudhu sei biral gulote jegulor boyos thik 3 bochhor",
+  "en_bt": "Limit to only those cats whose age is exactly 3 years"
+ },
+ {
+  "id": "sharded-spider-val-83-hard#shard4",
+  "en": "retrieve the last name of the relevant student",
+  "keep": [],
+  "bl": "Songslishto shikkharthir shesh nam niye asho",
+  "en_bt": "Bring the last name of the relevant student"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#question",
+  "en": "What are the maximum and minimum share of performances whose type is not \"Live final\".",
+  "keep": [
+   "\"Live final\""
+  ],
+  "bl": "Jesob performance er type \"Live final\" na, segulor share er shorboccho ar shorbonimno koto?",
+  "en_bt": "What are the maximum and minimum of the share of the performances whose type is not \"Live final\"?"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard1",
+  "en": "performance share data",
+  "keep": [],
+  "bl": "Performance er share er data",
+  "en_bt": "Data on the share of performances"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard2",
+  "en": "filter the performances by excluding a certain type",
+  "keep": [],
+  "bl": "Ekta nirdishto type bad diye performance filter koro",
+  "en_bt": "Filter the performances excluding a specific type"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard3",
+  "en": "the type of performance to exclude is 'Live final'",
+  "keep": [
+   "'Live final'"
+  ],
+  "bl": "Je type er performance bad dite hobe seta holo 'Live final'",
+  "en_bt": "The type of performance to be excluded is 'Live final'"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard4",
+  "en": "identify the minimum share of the filtered performances",
+  "keep": [],
+  "bl": "Filter kora performance er shorbonimno share ber koro",
+  "en_bt": "Find the minimum share of the filtered performances"
+ },
+ {
+  "id": "sharded-spider-val-832-medium#shard5",
+  "en": "and also identify the maximum share of the filtered performances",
+  "keep": [],
+  "bl": "Ar filter kora performance er shorboccho share-o ber koro",
+  "en_bt": "And find the maximum share of the filtered performances too"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#question",
+  "en": "Show the names of conductors and the orchestras they have conducted.",
+  "keep": [],
+  "bl": "Conductor der nam ar tara jesob orchestra conduct korechhe segulo dekhao.",
+  "en_bt": "Show the names of the conductors and the orchestras they have conducted."
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard1",
+  "en": "conductors spreadsheet",
+  "keep": [],
+  "bl": "Conductor der spreadsheet",
+  "en_bt": "Spreadsheet of conductors"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard2",
+  "en": "find the orchestras associated with the conductors",
+  "keep": [],
+  "bl": "Conductor der sathe somporkito orchestra gulo khuje ber koro",
+  "en_bt": "Find the orchestras associated with the conductors"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard3",
+  "en": "ensure these are orchestras they have actually conducted",
+  "keep": [],
+  "bl": "Nishchit koro egulo seisob orchestra jegulo tara sottii conduct korechhe",
+  "en_bt": "Make sure these are the orchestras that they have really conducted"
+ },
+ {
+  "id": "sharded-spider-val-840-medium#shard4",
+  "en": "include the names of both the conductors and the orchestras",
+  "keep": [],
+  "bl": "Conductor ar orchestra dutor-i nam rakho",
+  "en_bt": "Keep the names of both the conductor and the orchestra"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#question",
+  "en": "Show the names of conductors that have conducted more than one orchestras.",
+  "keep": [],
+  "bl": "Jesob conductor ekadhik orchestra conduct korechhe tader nam dekhao.",
+  "en_bt": "Show the names of the conductors who have conducted more than one orchestra."
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard1",
+  "en": "famous conductors",
+  "keep": [],
+  "bl": "Bikkhato conductor",
+  "en_bt": "Famous conductors"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard2",
+  "en": "provide the names of the conductors that meet these criteria",
+  "keep": [],
+  "bl": "Je conductor ra ei shorte mele tader nam dao",
+  "en_bt": "Give the names of the conductors who match this condition"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard3",
+  "en": "ensure the conductors have conducted multiple orchestras, not just one",
+  "keep": [],
+  "bl": "Nishchit koro conductor ra ekadhik orchestra conduct korechhe, shudhu ekta na",
+  "en_bt": "Make sure the conductors have conducted more than one orchestra, not just one"
+ },
+ {
+  "id": "sharded-spider-val-842-medium#shard4",
+  "en": "only consider conductors based on their past conducting activities",
+  "keep": [],
+  "bl": "Shudhu ager conducting er kajer vittite conductor der bibechona koro",
+  "en_bt": "Consider the conductors based only on previous conducting work"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#question",
+  "en": "Please show the name of the conductor that has conducted orchestras founded after 2008.",
+  "keep": [],
+  "bl": "Je conductor 2008-er pore protishthito orchestra conduct korechhe tar nam dekhao.",
+  "en_bt": "Show the name of the conductor who has conducted orchestras established after 2008."
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard1",
+  "en": "famous conductors",
+  "keep": [],
+  "bl": "Bikkhato conductor",
+  "en_bt": "Famous conductors"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard2",
+  "en": "look for conductors who have led orchestras",
+  "keep": [],
+  "bl": "Jesob conductor orchestra lead korechhe tader khojo",
+  "en_bt": "Look for the conductors who have led orchestras"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard3",
+  "en": "focus on orchestras that were founded after 2008",
+  "keep": [],
+  "bl": "2008-er pore protishthito orchestra r dike focus koro",
+  "en_bt": "Focus on orchestras established after 2008"
+ },
+ {
+  "id": "sharded-spider-val-846-medium#shard4",
+  "en": "return the specific names of the conductors",
+  "keep": [],
+  "bl": "Conductor der nirdishto nam gulo return koro",
+  "en_bt": "Return the specific names of the conductors"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#question",
+  "en": "Find the average age of students who do not have any pet .",
+  "keep": [],
+  "bl": "Jesob shikkharthir kono posha prani nei tader gor boyos ber koro.",
+  "en_bt": "Find the average age of the students who do not have any pet."
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard1",
+  "en": "students data",
+  "keep": [],
+  "bl": "Shikkharthider data",
+  "en_bt": "Students' data"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard2",
+  "en": "focus only on students who do not have something",
+  "keep": [],
+  "bl": "Shudhu sei shikkharthider dike focus koro jader kichhu ekta nei",
+  "en_bt": "Focus only on those students who do not have a certain something"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard3",
+  "en": "specifically, these students should not have any pets",
+  "keep": [],
+  "bl": "Aro nirdishto kore boli, ei shikkharthider kono posha prani thakbe na",
+  "en_bt": "To be more specific, these students will not have any pet"
+ },
+ {
+  "id": "sharded-spider-val-85-extra#shard4",
+  "en": "calculate the average age of this subset of students",
+  "keep": [],
+  "bl": "Shikkharthider ei ongsho tar gor boyos hisab koro",
+  "en_bt": "Calculate the average age of this portion of the students"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#question",
+  "en": "Find the number of orchestras whose record format is \"CD\" or \"DVD\".",
+  "keep": [
+   "\"CD\"",
+   "\"DVD\""
+  ],
+  "bl": "Jesob orchestra r record format \"CD\" ba \"DVD\", tader shongkha ber koro.",
+  "en_bt": "Find the number of orchestras whose record format is \"CD\" or \"DVD\"."
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard1",
+  "en": "orchestra recordings analysis",
+  "keep": [],
+  "bl": "Orchestra recording er analysis",
+  "en_bt": "Analysis of orchestra recordings"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard2",
+  "en": "let's analyze orchestras based on their record format",
+  "keep": [],
+  "bl": "Cholo record format er vittite orchestra gulo analysis kori",
+  "en_bt": "Let's analyse the orchestras based on record format"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard3",
+  "en": "consider orchestras that have a record format of CD",
+  "keep": [
+   "CD"
+  ],
+  "bl": "Jesob orchestra r record format CD segulo dhoro",
+  "en_bt": "Take the orchestras whose record format is CD"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard4",
+  "en": "I guess let's also include orchestras whose record format is DVD",
+  "keep": [
+   "DVD"
+  ],
+  "bl": "Mone hoy jesob orchestra r record format DVD segulo-o rakhi",
+  "en_bt": "I think let's also keep the orchestras whose record format is DVD"
+ },
+ {
+  "id": "sharded-spider-val-858-medium#shard5",
+  "en": "ok what's the total nb of matching orchestras?",
+  "keep": [],
+  "bl": "Thik achhe, mile jaowa orchestra r mot shongkha koto?",
+  "en_bt": "Okay, what is the total number of matching orchestras?"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#question",
+  "en": "How many high schoolers are there in grade 9 or 10?",
+  "keep": [],
+  "bl": "Grade 9 ba 10-e koyjon high school er shikkharthi achhe?",
+  "en_bt": "How many high school students are in grade 9 or 10?"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard1",
+  "en": "high-school analysis",
+  "keep": [],
+  "bl": "High school analysis",
+  "en_bt": "High school analysis"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard2",
+  "en": "you're looking specifically for a count of high schoolers",
+  "keep": [],
+  "bl": "Tumi bisheshbhabe high school er shikkharthider shongkha khujchho",
+  "en_bt": "You are specifically looking for the number of high school students"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard3",
+  "en": "focus on high schoolers in grade 9",
+  "keep": [],
+  "bl": "Grade 9-er high school er shikkharthider dike focus koro",
+  "en_bt": "Focus on the high school students of grade 9"
+ },
+ {
+  "id": "sharded-spider-val-874-medium#shard4",
+  "en": "include high schoolers in grade 10 as well",
+  "keep": [],
+  "bl": "Grade 10-er high school er shikkharthiderkeo dhoro",
+  "en_bt": "Take the high school students of grade 10 too"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#question",
+  "en": "Show the names of all of the high schooler Kyle's friends.",
+  "keep": [
+   "Kyle"
+  ],
+  "bl": "High school er shikkharthi Kyle-er sob bondhur nam dekhao.",
+  "en_bt": "Show the names of all friends of high school student Kyle."
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard1",
+  "en": "social network analysis",
+  "keep": [],
+  "bl": "Social network analysis",
+  "en_bt": "Social network analysis"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard2",
+  "en": "build a query to retriever all the friends of someone",
+  "keep": [],
+  "bl": "Karo sob bondhu ke retrieve korar ekta query banao",
+  "en_bt": "Make a query to retrieve all of someone's friends"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard3",
+  "en": "ensure that every friend of Kyle is included in the list",
+  "keep": [
+   "Kyle"
+  ],
+  "bl": "Nishchit koro Kyle-er protita bondhu list e achhe",
+  "en_bt": "Make sure every friend of Kyle is in the list"
+ },
+ {
+  "id": "sharded-spider-val-890-hard#shard4",
+  "en": "focus on friends specifically of the high schooler named Kyle",
+  "keep": [
+   "Kyle"
+  ],
+  "bl": "Kyle namer high school er shikkharthir bondhuder dike bisheshbhabe focus koro",
+  "en_bt": "Focus specifically on the friends of the high school student named Kyle"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#question",
+  "en": "Show the ids of high schoolers who have friends and are also liked by someone else.",
+  "keep": [],
+  "bl": "Jesob high school er shikkharthir bondhu achhe ar jader onno keu pochhondo-o kore, tader id dekhao.",
+  "en_bt": "Show the ids of the high school students who have friends and whom someone else also likes."
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard1",
+  "en": "cool high schoolers",
+  "keep": [],
+  "bl": "Cool high school er shikkharthi",
+  "en_bt": "Cool high school students"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard2",
+  "en": "focus on high schoolers who have friends",
+  "keep": [],
+  "bl": "Jesob high school er shikkharthir bondhu achhe tader dike focus koro",
+  "en_bt": "Focus on the high school students who have friends"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard3",
+  "en": "return the ids of the high schoolers who meet these criteria",
+  "keep": [],
+  "bl": "Je high school er shikkharthira ei shorte mele tader id return koro",
+  "en_bt": "Return the ids of the high school students who match this condition"
+ },
+ {
+  "id": "sharded-spider-val-898-hard#shard4",
+  "en": "the high schoolers should also be liked by someone else",
+  "keep": [],
+  "bl": "High school er shikkharthider onno keu pochhondo-o korte hobe",
+  "en_bt": "Someone else also has to like the high school students"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#question",
+  "en": "Show the names of students who have a grade higher than 5 and have at least 2 friends.",
+  "keep": [],
+  "bl": "Jesob shikkharthir grade 5-er beshi ar komopokkhe 2 jon bondhu achhe tader nam dekhao.",
+  "en_bt": "Show the names of the students whose grade is more than 5 and who have at least 2 friends."
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard1",
+  "en": "list of students",
+  "keep": [],
+  "bl": "Shikkharthider list",
+  "en_bt": "List of students"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard2",
+  "en": "filter the students to include only those with a grade higher than 5",
+  "keep": [],
+  "bl": "Filter kore shudhu sei shikkharthider rakho jader grade 5-er beshi",
+  "en_bt": "Filter and keep only those students whose grade is more than 5"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard3",
+  "en": "further filter the students to include only those who have at least 2 friends",
+  "keep": [],
+  "bl": "Aro filter kore shudhu sei shikkharthider rakho jader komopokkhe 2 jon bondhu achhe",
+  "en_bt": "Filter further and keep only those students who have at least 2 friends"
+ },
+ {
+  "id": "sharded-spider-val-910-hard#shard4",
+  "en": "return only the names of the students that meet the criteria",
+  "keep": [],
+  "bl": "Jesob shikkharthi shorte mele shudhu tader nam gulo return koro",
+  "en_bt": "Return only the names of the students who match the conditions"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#question",
+  "en": "Which professional did not operate any treatment on dogs? List the professional's id, role and email.",
+  "keep": [],
+  "bl": "Kon professional kukurer opor kono treatment koreni? Professional er id, role ar email list koro.",
+  "en_bt": "Which professionals have not done any treatment on dogs? List the professional's id, role, and email."
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard1",
+  "en": "professionals",
+  "keep": [],
+  "bl": "Professional",
+  "en_bt": "Professionals"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard2",
+  "en": "retrieve the unique identification of the professional(s) matching the criteria",
+  "keep": [],
+  "bl": "Shorte mele emon professional er unique identification niye asho",
+  "en_bt": "Bring the unique identification of the professionals who match the condition"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard3",
+  "en": "look for professionals who have not performed any operation or procedure",
+  "keep": [],
+  "bl": "Jesob professional kono operation ba procedure koreni tader khojo",
+  "en_bt": "Look for the professionals who have not done any operation or procedure"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard4",
+  "en": "focus specifically on treatments and operations conducted on dogs",
+  "keep": [],
+  "bl": "Bisheshbhabe kukurer opor kora treatment ar operation er dike focus koro",
+  "en_bt": "Focus specifically on the treatments and operations done on dogs"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard5",
+  "en": "include the professional's email address in the results",
+  "keep": [],
+  "bl": "Result e professional er email address rakho",
+  "en_bt": "Keep the professional's email address in the result"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard6",
+  "en": "ensure that no treatments or procedures were performed by the professional",
+  "keep": [],
+  "bl": "Nishchit koro professional kono treatment ba procedure koreni",
+  "en_bt": "Make sure the professional has not done any treatment or procedure"
+ },
+ {
+  "id": "sharded-spider-val-928-extra#shard7",
+  "en": "list the professional's role in their respective organization or field",
+  "keep": [],
+  "bl": "Professional tar nijer organization ba field e ki role e achhe seta list koro",
+  "en_bt": "List what role the professional has in their organization or field"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#question",
+  "en": "Which professionals have done at least two treatments? List the professional's id, role, and first name.",
+  "keep": [],
+  "bl": "Kon kon professional komopokkhe duita treatment korechhe? Professional er id, role ar prothom nam list koro.",
+  "en_bt": "Which professionals have done at least two treatments? List the professional's id, role, and first name."
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard1",
+  "en": "professionals' analysis",
+  "keep": [],
+  "bl": "Professional der analysis",
+  "en_bt": "Analysis of professionals"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard2",
+  "en": "filter the professionals to only those who have completed at least two treatments",
+  "keep": [],
+  "bl": "Filter kore shudhu sei professional der rakho jara komopokkhe duita treatment shesh korechhe",
+  "en_bt": "Filter and keep only those professionals who have completed at least two treatments"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard3",
+  "en": "include the professional's role in the returned results",
+  "keep": [],
+  "bl": "Return kora result e professional er role rakho",
+  "en_bt": "Keep the professional's role in the returned result"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard4",
+  "en": "return the ID of each professional as part of the results",
+  "keep": [],
+  "bl": "Result er ongsho hisebe protita professional er ID return koro",
+  "en_bt": "Return each professional's ID as part of the result"
+ },
+ {
+  "id": "sharded-spider-val-932-medium#shard5",
+  "en": "also include the professional's first name as part of the response",
+  "keep": [],
+  "bl": "Response er ongsho hisebe professional er prothom nam-o rakho",
+  "en_bt": "Keep the professional's first name too as part of the response"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#question",
+  "en": "Which professionals have done at least two types of treatments? List the professional id and cell phone.",
+  "keep": [],
+  "bl": "Kon kon professional komopokkhe dui dhoroner treatment korechhe? Professional er id ar cell phone list koro.",
+  "en_bt": "Which professionals have done at least two types of treatment? List the professional's id and cell phone."
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard1",
+  "en": "analysis of expert professionals",
+  "keep": [],
+  "bl": "Bisheshoggo professional der analysis",
+  "en_bt": "Analysis of specialist professionals"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard2",
+  "en": "let's say a professional is an expert if they have performed at least two different types of treatments",
+  "keep": [],
+  "bl": "Dhori, ekjon professional bisheshoggo jodi se komopokkhe dui dhoroner alada treatment kore thake",
+  "en_bt": "Suppose a professional is a specialist if they have done at least two different types of treatment"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard3",
+  "en": "retrieve the unique identifier (id) for each of the filtered professionals",
+  "keep": [],
+  "bl": "Filter kora protita professional er unique identifier (id) niye asho",
+  "en_bt": "Bring the unique identifier (id) of each filtered professional"
+ },
+ {
+  "id": "sharded-spider-val-942-medium#shard4",
+  "en": "let's also include the cell phone contact information for each of the professionals",
+  "keep": [],
+  "bl": "Cholo protita professional er cell phone contact tottho-o rakhi",
+  "en_bt": "Let's keep each professional's cell phone contact information too"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#question",
+  "en": "List the date of each treatment, together with the first name of the professional who operated it.",
+  "keep": [],
+  "bl": "Protita treatment er tarikh list koro, sathe je professional seta korechhe tar prothom nam.",
+  "en_bt": "List the date of each treatment, along with the first name of the professional who did it."
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard1",
+  "en": "treatment dates",
+  "keep": [],
+  "bl": "Treatment er tarikh",
+  "en_bt": "Treatment dates"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard2",
+  "en": "include information about the professional associated with each treatment",
+  "keep": [],
+  "bl": "Protita treatment er sathe jukto professional er tottho rakho",
+  "en_bt": "Keep the information of the professional attached to each treatment"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard3",
+  "en": "for the professional, provide only their first name",
+  "keep": [],
+  "bl": "Professional er khetre shudhu tar prothom nam dao",
+  "en_bt": "For the professional, give only their first name"
+ },
+ {
+  "id": "sharded-spider-val-946-medium#shard4",
+  "en": "specifically, the professional who carried out the treatment",
+  "keep": [],
+  "bl": "Bishesh kore, je professional treatment ta korechhe",
+  "en_bt": "Specifically, the professional who did the treatment"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#question",
+  "en": "Find the model of the car whose weight is below the average weight.",
+  "keep": [],
+  "bl": "Je garir ojon gor ojoner kom tar model ber koro.",
+  "en_bt": "Find the model of the car whose weight is less than the average weight."
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard1",
+  "en": "cars",
+  "keep": [],
+  "bl": "Gari",
+  "en_bt": "Cars"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard2",
+  "en": "return the specific model of the car that matches the criteria",
+  "keep": [],
+  "bl": "Shorte mele emon garir nirdishto model ta return koro",
+  "en_bt": "Return the specific model of the cars that match the condition"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard3",
+  "en": "specifically, the threshold is the average weight of all cars",
+  "keep": [],
+  "bl": "Aro nirdishto kore, threshold holo sob garir gor ojon",
+  "en_bt": "More specifically, the threshold is the average weight of all cars"
+ },
+ {
+  "id": "sharded-spider-val-97-extra#shard4",
+  "en": "focus on cars where the weight is below a certain threshold",
+  "keep": [],
+  "bl": "Jesob garir ojon ekta nirdishto threshold er niche segulor dike focus koro",
+  "en_bt": "Focus on the cars whose weight is below a specific threshold"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#question",
+  "en": "Which owners live in the state whose name contains the substring 'North'? List his first name, last name and email.",
+  "keep": [
+   "'North'"
+  ],
+  "bl": "Je state er name substring 'North' achhe, sei state e kon kon malik thake? Tar prothom nam, shesh nam ar email list koro.",
+  "en_bt": "Which owners live in the state whose name has the substring 'North'? List their first name, last name, and email."
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard1",
+  "en": "owners analysis",
+  "keep": [],
+  "bl": "Malikder analysis",
+  "en_bt": "Analysis of owners"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard2",
+  "en": "focus on owners who reside in some specific state",
+  "keep": [],
+  "bl": "Jara kono nirdishto state e thake sei malikder dike focus koro",
+  "en_bt": "Focus on those owners who live in some specific state"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard3",
+  "en": "include the email address of the owners in the result",
+  "keep": [],
+  "bl": "Result e malikder email address rakho",
+  "en_bt": "Keep the owners' email addresses in the result"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard4",
+  "en": "also list the first name of the owners",
+  "keep": [],
+  "bl": "Malikder prothom nam-o list koro",
+  "en_bt": "List the owners' first names too"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard5",
+  "en": "restrict this to states whose names include the word 'North'",
+  "keep": [
+   "'North'"
+  ],
+  "bl": "Eta shimito koro sei state gulote jegulor name 'North' shobdo ta achhe",
+  "en_bt": "Limit this to those states whose name has the word 'North'"
+ },
+ {
+  "id": "sharded-spider-val-972-medium#shard6",
+  "en": "add the last name of the owners",
+  "keep": [],
+  "bl": "Malikder shesh nam-o jog koro",
+  "en_bt": "Add the owners' last names too"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#question",
+  "en": "How many professionals did not operate any treatment on dogs?",
+  "keep": [],
+  "bl": "Koyjon professional kukurer opor kono treatment koreni?",
+  "en_bt": "How many professionals have not done any treatment on dogs?"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard1",
+  "en": "number of professionals",
+  "keep": [],
+  "bl": "Professional er shongkha",
+  "en_bt": "Number of professionals"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard2",
+  "en": "narrow the scope to only treatments or operations performed on dogs",
+  "keep": [],
+  "bl": "Poridhi ta shudhu kukurer opor kora treatment ba operation e shimito koro",
+  "en_bt": "Limit the scope to only treatments or operations done on dogs"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard3",
+  "en": "focus on professionals who did not perform any operations",
+  "keep": [],
+  "bl": "Jesob professional kono operation koreni tader dike focus koro",
+  "en_bt": "Focus on the professionals who have not done any operation"
+ },
+ {
+  "id": "sharded-spider-val-982-extra#shard4",
+  "en": "ensure the treatments or operations are explicitly included in this consideration",
+  "keep": [],
+  "bl": "Nishchit koro treatment ba operation gulo spostobhabe ei bibechonay dhora hochhe",
+  "en_bt": "Make sure the treatments or operations are clearly being taken into this consideration"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#question",
+  "en": "List the dog name, age and weight of the dogs who have been abandoned? 1 stands for yes, and 0 stands for no.",
+  "keep": [],
+  "bl": "Jesob kukur porittokto hoyechhe tader kukurer nam, boyos ar ojon list koro. 1 mane hyan, ar 0 mane na.",
+  "en_bt": "List the dog name, age, and weight of the dogs that have been abandoned. 1 means yes, and 0 means no."
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard1",
+  "en": "abandoned dogs datasheet",
+  "keep": [],
+  "bl": "Porittokto kukurer datasheet",
+  "en_bt": "Datasheet of abandoned dogs"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard2",
+  "en": "1 indicates the dog has been abandoned; 0 the inverse",
+  "keep": [],
+  "bl": "1 mane kukur ta porittokto hoyechhe; 0 mane ulto ta",
+  "en_bt": "1 means the dog has been abandoned; 0 means the opposite"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard3",
+  "en": "retrieve the names of the abandoned dogs",
+  "keep": [],
+  "bl": "Porittokto kukur gulor nam niye asho",
+  "en_bt": "Bring the names of the abandoned dogs"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard4",
+  "en": "provide the weight of each abandoned dog",
+  "keep": [],
+  "bl": "Protita porittokto kukurer ojon dao",
+  "en_bt": "Give the weight of each abandoned dog"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard5",
+  "en": "focus on dogs that have been abandoned",
+  "keep": [],
+  "bl": "Je kukur gulo porittokto hoyechhe segulor dike focus koro",
+  "en_bt": "Focus on the dogs that have been abandoned"
+ },
+ {
+  "id": "sharded-spider-val-984-medium#shard6",
+  "en": "also include the age of each abandoned dog",
+  "keep": [],
+  "bl": "Protita porittokto kukurer boyos-o rakho",
+  "en_bt": "Keep the age of each abandoned dog too"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#question",
+  "en": "Find the name of the makers that produced some cars in the year of 1970?",
+  "keep": [
+   "1970"
+  ],
+  "bl": "1970 sale kichhu gari baniyechhe emon maker der nam ber koro.",
+  "en_bt": "Find the names of the makers who made some cars in the year 1970."
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard1",
+  "en": "old car makers analysis",
+  "keep": [],
+  "bl": "Purono car maker er analysis",
+  "en_bt": "Analysis of old car makers"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard2",
+  "en": "focus on makers that produced vehicles a long time ago",
+  "keep": [],
+  "bl": "Jesob maker onek age janbahon toiri korechhe segulor dike focus koro",
+  "en_bt": "Focus on the makers who built vehicles long ago"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard3",
+  "en": "ensure at least some cars were produced in the year 1970",
+  "keep": [
+   "1970"
+  ],
+  "bl": "Nishchit koro ontoto kichhu gari 1970 sale toiri hoyechhe",
+  "en_bt": "Make sure at least some cars were made in the year 1970"
+ },
+ {
+  "id": "sharded-spider-val-99-extra#shard4",
+  "en": "return the name of each matching car maker",
+  "keep": [],
+  "bl": "Mile jaowa protita car maker er nam return koro",
+  "en_bt": "Return the name of each matching car maker"
+ },
+ {
+  "id": "instruction#system_prompt",
+  "en": "You are helping a user write SQL queries to a database. If something is not clear, you can ask the user to clarify what they need. The schema for the database being accessed is the following:\n        \n[[SCHEMA]]",
+  "keep": [
+   "[[SCHEMA]]"
+  ],
+  "bl": "Tumi ekjon user ke ekta database er jonno SQL query likhte sahajjo korchho. Kono kichhu porishkar na hole tumi user ke jiggesh korte paro tar thik ki dorkar. Je database e access kora hochhe tar schema niche dewa holo:\n        \n[[SCHEMA]]",
+  "en_bt": "You are helping a user write SQL queries for a database. If something is not clear, you may ask the user what exactly they need. The schema of the database being accessed is given below:\n        \n[[SCHEMA]]"
+ },
+ {
+  "id": "instruction#full_prompt",
+  "en": "You must generate the valid SQL query that answers the given user query in natural language.\n\nThe schema of the database you are responding to is as follows:\n[[DATABASE_SCHEMA]]\n\nThe user query is:\n[[USER_QUERY]]\n\nRules:\n- [Single Answer] Produce a single valid SQL query based on the database schema and the user query.\n- [Only SQL] Do not include any other text or comments.\n- [Validity] The SQL query must be valid and executable.\n- [Single Line] Produce your entire response in a single line.",
+  "keep": [
+   "[[DATABASE_SCHEMA]]",
+   "[[USER_QUERY]]"
+  ],
+  "bl": "Tomake emon ekta boidho SQL query generate korte hobe jeta prakritik bhashay dewa user query r uttor dey.\n\nJe database er jonno tumi uttor dichchho tar schema niche dewa holo:\n[[DATABASE_SCHEMA]]\n\nUser query ta holo:\n[[USER_QUERY]]\n\nNiyomaboli:\n- [Ektai uttor] Database schema ar user query r opor vitti kore ektai boidho SQL query dao.\n- [Shudhu SQL] Onno kono lekha ba comment debe na.\n- [Boidhota] SQL query ta boidho ar executable hote hobe.\n- [Ek line] Tomar puro uttor ta ek line e dao.",
+  "en_bt": "You have to generate one such valid SQL query that answers the user query given in natural language.\n\nThe schema of the database for which you are answering is given below:\n[[DATABASE_SCHEMA]]\n\nThe user query is:\n[[USER_QUERY]]\n\nRules:\n- [Single answer] Based on the database schema and the user query, give only one valid SQL query.\n- [SQL only] Do not give any other text or comment.\n- [Validity] The SQL query has to be valid and executable.\n- [One line] Give your whole answer in one line."
+ },
+ {
+  "id": "instruction#concat_header",
+  "en": "Consider all the following:",
+  "keep": [],
+  "bl": "Nicher sobkichhu bibechona koro:",
+  "en_bt": "Consider all of the following:"
+ }
+]

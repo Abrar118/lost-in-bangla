@@ -1,0 +1,60 @@
+﻿message,english,bangla,banglish,ok (yes/no),corrected,comment
+math system prompt,As an expert problem solver solve step by step the following mathematical questions.,একজন দক্ষ সমস্যা সমাধানকারী হিসেবে নিচের গণিতের প্রশ্নগুলো ধাপে ধাপে সমাধান করো।,Ekjon dokkho shomoshya shomadhankari hishebe niche ganiter proshnogulo dhape dhape shomadhan koro.,,,
+math qa template,"Q: [[QUESTION]]
+A:","প্রশ্ন: [[QUESTION]]
+উত্তর:","Proshno: [[QUESTION]]
+Uttor:",,,
+function-call system prompt,"You are an expert in composing functions. You are given a question and a set of possible functions. Based on the question, you will need to make one or more function/tool calls to achieve the purpose.
+If none of the functions can be used, point it out. If the given question lacks the parameters required by the function, also point it out.
+You should only return the function calls in your response.
+
+If you decide to invoke any of the function(s), you MUST put it in the format of [func_name1(params_name1=params_value1, params_name2=params_value2...), func_name2(params)]
+You SHOULD NOT include any other text in the response.
+
+Here is a list of functions in JSON format that you can invoke.
+
+[[FUNCTIONS]]","আপনি ফাংশন কম্পোজ করায় একজন বিশেষজ্ঞ। আপনাকে একটি প্রশ্ন এবং কিছু সম্ভাব্য ফাংশনের একটি সেট দেওয়া হবে। প্রশ্নের উপর ভিত্তি করে উদ্দেশ্য পূরণের জন্য আপনাকে এক বা একাধিক ফাংশন/টুল কল করতে হবে।
+যদি কোনো ফাংশনই ব্যবহার করা না যায়, তা উল্লেখ করুন। যদি প্রদত্ত প্রশ্নে ফাংশনটির জন্য প্রয়োজনীয় প্যারামিটার না থাকে, সেটিও উল্লেখ করুন।
+আপনার রেসপন্সে শুধু ফাংশন কলগুলোই ফেরত দেবেন।
+
+আপনি যদি কোনো ফাংশন কল করার সিদ্ধান্ত নেন, তাহলে অবশ্যই সেটি [func_name1(params_name1=params_value1, params_name2=params_value2...), func_name2(params)] ফরম্যাটে দিতে হবে।
+রেসপন্সে অন্য কোনো টেক্সট রাখা যাবে না।
+
+নিচে JSON ফরম্যাটে ফাংশনের একটি তালিকা দেওয়া হলো, যেগুলো আপনি কল করতে পারেন।
+
+[[FUNCTIONS]]","Apni function compose koray ekjon bisheshoggo. Apnake ekti proshno ebong kichu shombhabyo functioner ekti set deoya hobe. Proshner opor bhitti kore uddeshyo puroner jonno apnake ek ba akadhik function/tool call korte hobe.
+Jodi kono function-i byabohar kora na jay, ta ullekh korun. Jodi prodotto proshne functionti-r jonno proyojoniyo parameter na thake, setio ullekh korun.
+Apnar response-e shudhu function callgulo-i ferot debeno.
+
+Apni jodi kono function call korar siddhanto nen, tahole obosshoi seti [func_name1(params_name1=params_value1, params_name2=params_value2...), func_name2(params)] format-e dite hobe.
+Response-e onno kono text rakha jabe na.
+
+Niche JSON format-e functioner ekti talika deoya holo, gulo apni call korte paren.
+
+[[FUNCTIONS]]",,,
+math 'repeat earlier pieces' message (SNOWBALL),"Just to reiterate,
+{HINTS_SO_FAR}
+
+Also,
+
+{LAST_HINT}
+","শুধু পুনরাবৃত্তি করার জন্য,
+{HINTS_SO_FAR}
+
+এছাড়াও,
+
+{LAST_HINT}
+",(not used),,,
+"recap message (RECAP, math and function calls)","Just to recapitulate, the entire task is:
+
+[[SAMPLE_TEXT]]
+
+Now please complete the task correctly taking all the information into account.","সংক্ষেপে আবার বলছি, পুরো কাজটি হলো:
+
+[[SAMPLE_TEXT]]
+
+এখন সব তথ্য বিবেচনায় নিয়ে কাজটি সঠিকভাবে শেষ করুন।","Shongkhepe abar bolchhi, puro kajti holo:
+
+[[SAMPLE_TEXT]]
+
+Ekhon shob tottho bibechonay niye kajti thikmoto shesh korun.",,,

@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "sharded-HumanEval/93#question",
+  "en": "\ndef encode(message):\n    \"\"\"\n    Write a function that takes a message, and encodes in such a \n    way that it swaps case of all letters, replaces all vowels in \n    the message with the letter that appears 2 places ahead of that \n    vowel in the english alphabet. \n    Assume only letters. \n    \n    Examples:\n    >>> encode('test')\n    'TGST'\n    >>> encode('This is a message')\n    'tHKS KS C MGSSCGG'\n    \"\"\"\n",
+  "keep": [
+   "'TGST'",
+   "'This is a message'",
+   "'tHKS KS C MGSSCGG'",
+   "'test'"
+  ]
+ },
+ {
+  "id": "sharded-HumanEval/93#shard1",
+  "en": "How to encode a message uniquely?",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/93#shard2",
+  "en": "I'm giving you a message to work on",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/93#shard3",
+  "en": "Change uppercase letters to lowercase and vice versa",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/93#shard4",
+  "en": "Switch out the vowels",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/93#shard5",
+  "en": "Use the letter two spots after each vowel alphabetically",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/93#shard6",
+  "en": "Stick to the English alphabet",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/93#shard7",
+  "en": "No numbers or symbols, just letters",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/93#shard8",
+  "en": "For example, 'This is a message' becomes 'tHKS KS C MGSSCGG'",
+  "keep": [
+   "'This is a message'",
+   "'tHKS KS C MGSSCGG'"
+  ]
+ },
+ {
+  "id": "sharded-HumanEval/97#question",
+  "en": "\ndef multiply(a, b):\n    \"\"\"Complete the function that takes two integers and returns \n    the product of their unit digits.\n    Assume the input is always valid.\n    Examples:\n    multiply(148, 412) should return 16.\n    multiply(19, 28) should return 72.\n    multiply(2020, 1851) should return 0.\n    multiply(14,-15) should return 20.\n    \"\"\"\n",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/97#shard1",
+  "en": "Multiply the last digits of two numbers",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/97#shard2",
+  "en": "The function works with two whole numbers",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/97#shard3",
+  "en": "No need to worry about bad input",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/97#shard4",
+  "en": "For 2020 and 1851, the result is 0",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/97#shard5",
+  "en": "For 14 and -15, the result is 20",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/98#question",
+  "en": "\ndef count_upper(s):\n    \"\"\"\n    Given a string s, count the number of uppercase vowels in even indices.\n    \n    For example:\n    count_upper('aBCdEf') returns 1\n    count_upper('abcdefg') returns 0\n    count_upper('dBBE') returns 0\n    \"\"\"\n",
+  "keep": [
+   "'aBCdEf'",
+   "'abcdefg'",
+   "'dBBE'"
+  ]
+ },
+ {
+  "id": "sharded-HumanEval/98#shard1",
+  "en": "Count uppercase vowels",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/98#shard2",
+  "en": "We start with a string",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/98#shard3",
+  "en": "Check only even positions for vowels",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/98#shard4",
+  "en": "For example, 'aBCdEf' returns 1",
+  "keep": [
+   "'aBCdEf'"
+  ]
+ },
+ {
+  "id": "sharded-HumanEval/99#question",
+  "en": "\ndef closest_integer(value):\n    '''\n    Create a function that takes a value (string) representing a number\n    and returns the closest integer to it. If the number is equidistant\n    from two integers, round it away from zero.\n\n    Examples\n    >>> closest_integer(\"10\")\n    10\n    >>> closest_integer(\"15.3\")\n    15\n\n    Note:\n    Rounding away from zero means that if the given number is equidistant\n    from two integers, the one you should return is the one that is the\n    farthest from zero. For example closest_integer(\"14.5\") should\n    return 15 and closest_integer(\"-14.5\") should return -15.\n    '''\n",
+  "keep": [
+   "\"-14.5\"",
+   "\"10\"",
+   "\"14.5\"",
+   "\"15.3\""
+  ]
+ },
+ {
+  "id": "sharded-HumanEval/99#shard1",
+  "en": "Find the nearest whole number",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/99#shard2",
+  "en": "The input is a string that looks like a number",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/99#shard3",
+  "en": "Round away from zero when smack in the middle",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/99#shard4",
+  "en": "Farthest from zero wins in a tie",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/99#shard5",
+  "en": "For 14.5, aim for 15",
+  "keep": []
+ },
+ {
+  "id": "sharded-HumanEval/99#shard6",
+  "en": "For -14.5, aim for -15",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2727#question",
+  "en": "You are given a 0-indexed array of strings details. Each element of details provides information about a given passenger compressed into a string of length 15. The system is such that:\n\nThe first ten characters consist of the phone number of passengers.\nThe next character denotes the gender of the person.\nThe following two characters are used to indicate the age of the person.\nThe last two characters determine the seat allotted to that person.\n\nReturn the number of passengers who are strictly more than 60 years old.\n \nExample 1:\n\nInput: details = [\"7868190130M7522\",\"5303914400F9211\",\"9273338290F4010\"]\nOutput: 2\nExplanation: The passengers at indices 0, 1, and 2 have ages 75, 92, and 40. Thus, there are 2 people who are over 60 years old.\n\nExample 2:\n\nInput: details = [\"1313579440F2036\",\"2921522980M5644\"]\nOutput: 0\nExplanation: None of the passengers are older than 60.\n\n \nConstraints:\n\n1 <= details.length <= 100\ndetails[i].length == 15\ndetails[i] consists of digits from '0' to '9'.\ndetails[i][10] is either 'M' or 'F' or 'O'.\nThe phone numbers and seat numbers of the passengers are distinct.",
+  "keep": [
+   "'0'",
+   "'9'",
+   "'F'",
+   "'M'",
+   "'O'",
+   "1 <= details.length <= 100",
+   "[10]",
+   "details = [\"1313579440F2036\",\"2921522980M5644\"]",
+   "details = [\"7868190130M7522\",\"5303914400F9211\",\"9273338290F4010\"]",
+   "details[i]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard1",
+  "en": "count passengers older than 60?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard2",
+  "en": "each passenger info is a 15-char string",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard3",
+  "en": "we're dealing with a list of these strings",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard4",
+  "en": "first 10 chars are the phone number",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard5",
+  "en": "11th character tells you the gender ",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard6",
+  "en": "age is shown in the 11th and 12th characters ",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard7",
+  "en": "the list can have up to 100 entries",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard8",
+  "en": "each string is exactly 15 characters long",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard9",
+  "en": "phone and seat numbers don't repeat",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard10",
+  "en": "for example, the passenger: \"7868190130M7522\" is over 60",
+  "keep": [
+   "\"7868190130M7522\""
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2728#question",
+  "en": "You are given a 0-indexed 2D integer array nums. Initially, your score is 0. Perform the following operations until the matrix becomes empty:\n\nFrom each row in the matrix, select the largest number and remove it. In the case of a tie, it does not matter which number is chosen.\nIdentify the highest number amongst all those removed in step 1. Add that number to your score.\n\nReturn the final score.\n \nExample 1:\n\nInput: nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]]\nOutput: 15\nExplanation: In the first operation, we remove 7, 6, 6, and 3. We then add 7 to our score. Next, we remove 2, 4, 5, and 2. We add 5 to our score. Lastly, we remove 1, 2, 3, and 1. We add 3 to our score. Thus, our final score is 7 + 5 + 3 = 15.\n\nExample 2:\n\nInput: nums = [[1]]\nOutput: 1\nExplanation: We remove 1 and add it to the answer. We return 1.\n \nConstraints:\n\n1 <= nums.length <= 300\n1 <= nums[i].length <= 500\n0 <= nums[i][j] <= 10^3",
+  "keep": [
+   "0 <= nums[i][j] <= 10^3",
+   "1 <= nums.length <= 300",
+   "1 <= nums[i].length <= 500",
+   "15",
+   "nums = [[1]]",
+   "nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard1",
+  "en": "what's the final score after some matrix operations?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard2",
+  "en": "keep picking the largest number from each row, remove those, pick the biggest from those and add it to the score",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard3",
+  "en": "we're working with a 0-indexed 2D integer array called nums",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard4",
+  "en": "start off with a score of zero",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard5",
+  "en": "matrix can have up to 300 rows",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard6",
+  "en": "each row can have up to 500 numbers",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard7",
+  "en": "numbers in the matrix range from 0 to 1000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard8",
+  "en": "example: for nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]], score ends up being 15",
+  "keep": [
+   "[3,2,1]",
+   "[6,4,2]",
+   "[6,5,3]",
+   "[7,2,1]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2754#question",
+  "en": "You are given a 0-indexed integer array nums representing the score of students in an exam. The teacher would like to form one non-empty group of students with maximal strength, where the strength of a group of students of indices i_0, i_1, i_2, ... , i_k is defined as nums[i_0] * nums[i_1] * nums[i_2] * ... * nums[i_k​].\nReturn the maximum strength of a group the teacher can create.\n \nExample 1:\n\nInput: nums = [3,-1,-5,2,5,-9]\nOutput: 1350\nExplanation: One way to form a group of maximal strength is to group the students at indices [0,2,3,4,5]. Their strength is 3 * (-5) * 2 * 5 * (-9) = 1350, which we can show is optimal.\n\nExample 2:\n\nInput: nums = [-4,-5,-4]\nOutput: 20\nExplanation: Group the students at indices [0, 1] . Then, we’ll have a resulting strength of 20. We cannot achieve greater strength.\n\n \nConstraints:\n\n1 <= nums.length <= 13\n-9 <= nums[i] <= 9",
+  "keep": [
+   "-9 <= nums[i] <= 9",
+   "1 <= nums.length <= 13",
+   "1350",
+   "20",
+   "[0, 1]",
+   "[0,2,3,4,5]",
+   "i_k",
+   "nums = [-4,-5,-4]",
+   "nums = [3,-1,-5,2,5,-9]",
+   "nums[i_0]",
+   "nums[i_1]",
+   "nums[i_2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard1",
+  "en": "find the max strength of a student group",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard2",
+  "en": "group's strength is the product of their scores",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard3",
+  "en": "only need one non-empty group with the highest possible strength",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard4",
+  "en": "for example, grouping indices [0,2,3,4,5] for the students [3, -1, -5, 2, 5, -9] gives the highest strength of 1350",
+  "keep": [
+   "[0,2,3,4,5]",
+   "[3, -1, -5, 2, 5, -9]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard5",
+  "en": "input is an array of scores (0-indexed) from an exam",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard6",
+  "en": "array size can be between 1 and 13",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard7",
+  "en": "scores range from -9 to 9",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2755#question",
+  "en": "You are given a 0-indexed string s and a dictionary of words dictionary. You have to break s into one or more non-overlapping substrings such that each substring is present in dictionary. There may be some extra characters in s which are not present in any of the substrings.\nReturn the minimum number of extra characters left over if you break up s optimally.\n \nExample 1:\n\nInput: s = \"leetscode\", dictionary = [\"leet\",\"code\",\"leetcode\"]\nOutput: 1\nExplanation: We can break s in two substrings: \"leet\" from index 0 to 3 and \"code\" from index 5 to 8. There is only 1 unused character (at index 4), so we return 1.\n\n\nExample 2:\n\nInput: s = \"sayhelloworld\", dictionary = [\"hello\",\"world\"]\nOutput: 3\nExplanation: We can break s in two substrings: \"hello\" from index 3 to 7 and \"world\" from index 8 to 12. The characters at indices 0, 1, 2 are not used in any substring and thus are considered as extra characters. Hence, we return 3.\n\n \nConstraints:\n\n1 <= s.length <= 50\n1 <= dictionary.length <= 50\n1 <= dictionary[i].length <= 50\ndictionary[i] and s consists of only lowercase English letters\ndictionary contains distinct words",
+  "keep": [
+   "1 <= dictionary.length <= 50",
+   "1 <= dictionary[i].length <= 50",
+   "1 <= s.length <= 50",
+   "3",
+   "s = \"leetscode\", dictionary = [\"leet\",\"code\",\"leetcode\"]",
+   "s = \"sayhelloworld\", dictionary = [\"hello\",\"world\"]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard1",
+  "en": "minimum leftover characters after splitting string?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard2",
+  "en": "I got a string and a list of dictionary words ",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard3",
+  "en": "need to split the string into parts found in the dictionary",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard4",
+  "en": "Only split without overlaps",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard5",
+  "en": "example: splitting 'leetscode' gives 1 leftover using ['leet','code','leetcode']",
+  "keep": [
+   "'code'",
+   "'leet'",
+   "'leetcode'",
+   "'leetscode'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard6",
+  "en": "another example: 'sayhelloworld' leaves 3 leftover with ['hello','world']",
+  "keep": [
+   "'hello'",
+   "'sayhelloworld'",
+   "'world'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard7",
+  "en": "string length can be up to 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard8",
+  "en": "dictionary can have up to 50 words",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard9",
+  "en": "each dictionary word can be up to 50 characters long",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard10",
+  "en": "all characters are lowercase English letters",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2756#question",
+  "en": "You are given an integer array prices representing the prices of various chocolates in a store. You are also given a single integer money, which represents your initial amount of money.\nYou must buy exactly two chocolates in such a way that you still have some non-negative leftover money. You would like to minimize the sum of the prices of the two chocolates you buy.\nReturn the amount of money you will have leftover after buying the two chocolates. If there is no way for you to buy two chocolates without ending up in debt, return money. Note that the leftover must be non-negative.\n \nExample 1:\n\nInput: prices = [1,2,2], money = 3\nOutput: 0\nExplanation: Purchase the chocolates priced at 1 and 2 units respectively. You will have 3 - 3 = 0 units of money afterwards. Thus, we return 0.\n\nExample 2:\n\nInput: prices = [3,2,3], money = 3\nOutput: 3\nExplanation: You cannot buy 2 chocolates without going in debt, so we return 3.\n\n \nConstraints:\n\n2 <= prices.length <= 50\n1 <= prices[i] <= 100\n1 <= money <= 100",
+  "keep": [
+   "1 <= money <= 100",
+   "1 <= prices[i] <= 100",
+   "2 <= prices.length <= 50",
+   "prices = [1,2,2], money = 3",
+   "prices = [3,2,3], money = 3"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard1",
+  "en": "how much money is left after buying two chocolates?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard2",
+  "en": "I need to buy exactly two chocolates and can't end up with negative money",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard3",
+  "en": "try to minimize the cost of those two chocolates",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard4",
+  "en": "if I can't buy two chocolates without debt, just return the initial money I have",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard5",
+  "en": "I've got an array of chocolate prices to work with",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard6",
+  "en": "there's also an initial amount of cash I start with",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard7",
+  "en": "example: if prices are [1, 2, 2] and I've got 3 cash, I end up with 0 leftover",
+  "keep": [
+   "[1, 2, 2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard8",
+  "en": "the number of chocolate prices is between 2 and 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard9",
+  "en": "each chocolate price is between 1 and 100",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard10",
+  "en": "the initial amount of money is between 1 and 100",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2779#question",
+  "en": "There is a 0-indexed array nums of length n. Initially, all elements are uncolored (has a value of 0).\nYou are given a 2D integer array queries where queries[i] = [index_i, color_i].\nFor each query, you color the index index_i with the color color_i in the array nums.\nReturn an array answer of the same length as queries where answer[i] is the number of adjacent elements with the same color after the i^th query.\nMore formally, answer[i] is the number of indices j, such that 0 <= j < n - 1 and nums[j] == nums[j + 1] and nums[j] != 0 after the i^th query.\n \nExample 1:\n\nInput: n = 4, queries = [[0,2],[1,2],[3,1],[1,1],[2,1]]\nOutput: [0,1,1,0,2]\nExplanation: Initially array nums = [0,0,0,0], where 0 denotes uncolored elements of the array.\n- After the 1^st query nums = [2,0,0,0]. The count of adjacent elements with the same color is 0.\n- After the 2^nd query nums = [2,2,0,0]. The count of adjacent elements with the same color is 1.\n- After the 3^rd query nums = [2,2,0,1]. The count of adjacent elements with the same color is 1.\n- After the 4^th query nums = [2,1,0,1]. The count of adjacent elements with the same color is 0.\n- After the 5^th query nums = [2,1,1,1]. The count of adjacent elements with the same color is 2.\n\nExample 2:\n\nInput: n = 1, queries = [[0,100000]]\nOutput: [0]\nExplanation: Initially array nums = [0], where 0 denotes uncolored elements of the array.\n- After the 1^st query nums = [100000]. The count of adjacent elements with the same color is 0.\n\n \nConstraints:\n\n1 <= n <= 10^5\n1 <= queries.length <= 10^5\nqueries[i].length == 2\n0 <= index_i <= n - 1\n1 <=  color_i <= 10^5",
+  "keep": [
+   "0 <= index_i <= n - 1",
+   "1 <=  color_i <= 10^5",
+   "1 <= n <= 10^5",
+   "1 <= queries.length <= 10^5",
+   "[0,0,0,0]",
+   "[0,1,1,0,2]",
+   "[0]",
+   "[100000]",
+   "[2,0,0,0]",
+   "[2,1,0,1]",
+   "[2,1,1,1]",
+   "[2,2,0,0]",
+   "[2,2,0,1]",
+   "[j + 1]",
+   "answer[i]",
+   "n = 1, queries = [[0,100000]]",
+   "n = 4, queries = [[0,2],[1,2],[3,1],[1,1],[2,1]]",
+   "nums[j]",
+   "queries[i]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard1",
+  "en": "number of same-color adjacent pairs after each query?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard2",
+  "en": "count pairs of the same color and ignore if they are still zero",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard3",
+  "en": "update the array by coloring the given position with the queried color",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard4",
+  "en": "queries are a list of two numbers that tell which index to color and what color to use",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard5",
+  "en": "we have a zero-indexed array of length n",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard6",
+  "en": "start with all elements in the array uncolored, so they are all 0",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard7",
+  "en": "the array length n can be up to 100,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard8",
+  "en": "we can have up to 100,000 queries",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard9",
+  "en": "queries contain indexes valid within the array length",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard10",
+  "en": "example: n = 4 (length), queries are[[0,2], [1,2], [3,1]], then the output will be [0,1,1]",
+  "keep": [
+   "[0,1,1]",
+   "[0,2]",
+   "[1,2]",
+   "[3,1]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2785#question",
+  "en": "You are given a 0-indexed permutation of n integers nums.\nA permutation is called semi-ordered if the first number equals 1 and the last number equals n. You can perform the below operation as many times as you want until you make nums a semi-ordered permutation:\n\nPick two adjacent elements in nums, then swap them.\n\nReturn the minimum number of operations to make nums a semi-ordered permutation.\nA permutation is a sequence of integers from 1 to n of length n containing each number exactly once.\n \nExample 1:\n\nInput: nums = [2,1,4,3]\nOutput: 2\nExplanation: We can make the permutation semi-ordered using these sequence of operations: \n1 - swap i = 0 and j = 1. The permutation becomes [1,2,4,3].\n2 - swap i = 2 and j = 3. The permutation becomes [1,2,3,4].\nIt can be proved that there is no sequence of less than two operations that make nums a semi-ordered permutation. \n\nExample 2:\n\nInput: nums = [2,4,1,3]\nOutput: 3\nExplanation: We can make the permutation semi-ordered using these sequence of operations:\n1 - swap i = 1 and j = 2. The permutation becomes [2,1,4,3].\n2 - swap i = 0 and j = 1. The permutation becomes [1,2,4,3].\n3 - swap i = 2 and j = 3. The permutation becomes [1,2,3,4].\nIt can be proved that there is no sequence of less than three operations that make nums a semi-ordered permutation.\n\nExample 3:\n\nInput: nums = [1,3,4,2,5]\nOutput: 0\nExplanation: The permutation is already a semi-ordered permutation.\n\n \nConstraints:\n\n2 <= nums.length == n <= 50\n1 <= nums[i] <= 50\nnums is a permutation.",
+  "keep": [
+   "1 <= nums[i] <= 50",
+   "2 <= nums.length == n <= 50",
+   "[1,2,3,4]",
+   "[1,2,4,3]",
+   "nums = [1,3,4,2,5]",
+   "nums = [2,1,4,3]",
+   "nums = [2,4,1,3]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard1",
+  "en": "how many swaps to make nums semi-ordered?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard2",
+  "en": "a semi-ordered permutation starts with 1 and ends with n",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard3",
+  "en": "I can only swap two back-to-back numbers",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard4",
+  "en": "I'm looking at a 0-indexed list that's a permutation of numbers from 1 to n",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard5",
+  "en": "like if nums is [2,1,4,3], it takes 2 swaps to fix",
+  "keep": [
+   "[2,1,4,3]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard6",
+  "en": "array length is at least 2, no more than 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard7",
+  "en": "it's a mix of numbers from 1 to n, each showing up once",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2786#question",
+  "en": "You are given a 0-indexed string s that consists of digits from 0 to 9.\nA string t is called a semi-repetitive if there is at most one consecutive pair of the same digits inside t. For example, 0010, 002020, 0123, 2002, and 54944 are semi-repetitive while 00101022, and 1101234883 are not.\nReturn the length of the longest semi-repetitive substring inside s.\nA substring is a contiguous non-empty sequence of characters within a string.\n \nExample 1:\n\nInput: s = \"52233\"\nOutput: 4\nExplanation: The longest semi-repetitive substring is \"5223\", which starts at i = 0 and ends at j = 3. \n\nExample 2:\n\nInput: s = \"5494\"\nOutput: 4\nExplanation: s is a semi-reptitive string, so the answer is 4.\n\nExample 3:\n\nInput: s = \"1111111\"\nOutput: 2\nExplanation: The longest semi-repetitive substring is \"11\", which starts at i = 0 and ends at j = 1.\n\n \nConstraints:\n\n1 <= s.length <= 50\n'0' <= s[i] <= '9'",
+  "keep": [
+   "\"11\"",
+   "\"5223\"",
+   "'0' <= s[i] <= '9'",
+   "1 <= s.length <= 50",
+   "s = \"1111111\"",
+   "s = \"52233\"",
+   "s = \"5494\""
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard1",
+  "en": "longest semi-repetitive substring length?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard2",
+  "en": "a semi-repetitive string means only one pair of same digits can be next to each other max",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard3",
+  "en": "the string is just digits from 0 to 9",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard4",
+  "en": "the string length can be from 1 to 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard5",
+  "en": "each character in the string is between '0' and '9'",
+  "keep": [
+   "'0'",
+   "'9'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard6",
+  "en": "example: in '52233', longest semi-repetitive part is '5223', which is of length 4",
+  "keep": [
+   "'5223'",
+   "'52233'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2791#question",
+  "en": "There are n friends that are playing a game. The friends are sitting in a circle and are numbered from 1 to n in clockwise order. More formally, moving clockwise from the i^th friend brings you to the (i+1)^th friend for 1 <= i < n, and moving clockwise from the n^th friend brings you to the 1^st friend.\nThe rules of the game are as follows:\n1^st friend receives the ball.\n\nAfter that, 1^st friend passes it to the friend who is k steps away from them in the clockwise direction.\nAfter that, the friend who receives the ball should pass it to the friend who is 2 * k steps away from them in the clockwise direction.\nAfter that, the friend who receives the ball should pass it to the friend who is 3 * k steps away from them in the clockwise direction, and so on and so forth.\n\nIn other words, on the i^th turn, the friend holding the ball should pass it to the friend who is i * k steps away from them in the clockwise direction.\nThe game is finished when some friend receives the ball for the second time.\nThe losers of the game are friends who did not receive the ball in the entire game.\nGiven the number of friends, n, and an integer k, return the array answer, which contains the losers of the game in the ascending order.\n \nExample 1:\n\nInput: n = 5, k = 2\nOutput: [4,5]\nExplanation: The game goes as follows:\n1) Start at 1^st friend and pass the ball to the friend who is 2 steps away from them - 3^rd friend.\n2) 3^rd friend passes the ball to the friend who is 4 steps away from them - 2^nd friend.\n3) 2^nd friend passes the ball to the friend who is 6 steps away from them  - 3^rd friend.\n4) The game ends as 3^rd friend receives the ball for the second time.\n\nExample 2:\n\nInput: n = 4, k = 4\nOutput: [2,3,4]\nExplanation: The game goes as follows:\n1) Start at the 1^st friend and pass the ball to the friend who is 4 steps away from them - 1^st friend.\n2) The game ends as 1^st friend receives the ball for the second time.\n\n \nConstraints:\n\n1 <= k <= n <= 50",
+  "keep": [
+   "1 <= k <= n <= 50",
+   "[2,3,4]",
+   "[4,5]",
+   "n = 4, k = 4",
+   "n = 5, k = 2"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard1",
+  "en": "Who are the game losers in a circle of friends?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard2",
+  "en": "Game ends once someone gets the ball twice",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard3",
+  "en": "Ball passes i * k steps clockwise each turn i",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard4",
+  "en": "Friends sit in a circle numbered 1 to n",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard5",
+  "en": "First friend always starts with the ball",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard6",
+  "en": "Losers are those who never got the ball",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard7",
+  "en": "k and n values are between 1 and 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard8",
+  "en": "Example: For n=5 and k=2, losers are 4 and 5",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2792#question",
+  "en": "A 0-indexed array derived with length n is derived by computing the bitwise XOR (⊕) of adjacent values in a binary array original of length n.\nSpecifically, for each index i in the range [0, n - 1]:\n\nIf i = n - 1, then derived[i] = original[i] ⊕ original[0].\nOtherwise, derived[i] = original[i] ⊕ original[i + 1].\n\nGiven an array derived, your task is to determine whether there exists a valid binary array original that could have formed derived.\nReturn true if such an array exists or false otherwise.\n\nA binary array is an array containing only 0's and 1's\n\n \nExample 1:\n\nInput: derived = [1,1,0]\nOutput: true\nExplanation: A valid original array that gives derived is [0,1,0].\nderived[0] = original[0] ⊕ original[1] = 0 ⊕ 1 = 1 \nderived[1] = original[1] ⊕ original[2] = 1 ⊕ 0 = 1\nderived[2] = original[2] ⊕ original[0] = 0 ⊕ 0 = 0\n\nExample 2:\n\nInput: derived = [1,1]\nOutput: true\nExplanation: A valid original array that gives derived is [0,1].\nderived[0] = original[0] ⊕ original[1] = 1\nderived[1] = original[1] ⊕ original[0] = 1\n\nExample 3:\n\nInput: derived = [1,0]\nOutput: false\nExplanation: There is no valid original array that gives derived.\n\n \nConstraints:\n\nn == derived.length\n1 <= n <= 10^5\nThe values in derived are either 0's or 1's",
+  "keep": [
+   "1 <= n <= 10^5",
+   "[0, n - 1]",
+   "[0,1,0]",
+   "[0,1]",
+   "[i + 1]",
+   "derived = [1,0]",
+   "derived = [1,1,0]",
+   "derived = [1,1]",
+   "derived[0]",
+   "derived[1]",
+   "derived[2]",
+   "derived[i]",
+   "false",
+   "original[0]",
+   "original[1]",
+   "original[2]",
+   "original[i]",
+   "true"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard1",
+  "en": "can I find the original binary array from derived?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard2",
+  "en": "the derived array is made by XORing adjacent values of the original array",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard3",
+  "en": "for the last element, derived[i] equals original[i] XOR original[0]",
+  "keep": [
+   "derived[i]",
+   "original[0]",
+   "original[i]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard4",
+  "en": "otherwise derived element equals original[i] XOR original[i+1]",
+  "keep": [
+   "[i+1]",
+   "original[i]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard5",
+  "en": "I need to return true or false depending on whether a valid original exists",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard6",
+  "en": "original and derived arrays are just 0's and 1's",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard7",
+  "en": "the array can be pretty long, up to 100,000 elements",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard8",
+  "en": "for example, [1,1,0] can come from a valid original so the answer is true",
+  "keep": [
+   "[1,1,0]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2800#question",
+  "en": "You are given a string s consisting only of uppercase English letters.\nYou can apply some operations to this string where, in one operation, you can remove any occurrence of one of the substrings \"AB\" or \"CD\" from s.\nReturn the minimum possible length of the resulting string that you can obtain.\nNote that the string concatenates after removing the substring and could produce new \"AB\" or \"CD\" substrings.\n \nExample 1:\n\nInput: s = \"ABFCACDB\"\nOutput: 2\nExplanation: We can do the following operations:\n- Remove the substring \"ABFCACDB\", so s = \"FCACDB\".\n- Remove the substring \"FCACDB\", so s = \"FCAB\".\n- Remove the substring \"FCAB\", so s = \"FC\".\nSo the resulting length of the string is 2.\nIt can be shown that it is the minimum length that we can obtain.\nExample 2:\n\nInput: s = \"ACBBD\"\nOutput: 5\nExplanation: We cannot do any operations on the string so the length remains the same.\n\n \nConstraints:\n\n1 <= s.length <= 100\ns consists only of uppercase English letters.",
+  "keep": [
+   "\"AB\"",
+   "\"CD\"",
+   "\"FC\"",
+   "\"FCAB\"",
+   "\"FCACDB\"",
+   "1 <= s.length <= 100",
+   "2",
+   "5",
+   "s = \"ABFCACDB\"",
+   "s = \"ACBBD\""
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard1",
+  "en": "what's the shortest length I can get by removing AB or CD?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard2",
+  "en": "I can take out one of AB or CD one at a time",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard3",
+  "en": "after removing, the string might join up and form more AB or CD",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard4",
+  "en": "the input is just uppercase English letters",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard5",
+  "en": "length of the string is between 1 and 100",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard6",
+  "en": "Example: In 'ABFCACDB', you can get down to a length of 2",
+  "keep": [
+   "'ABFCACDB'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2802#question",
+  "en": "Given a positive integer n, return the punishment number of n.\nThe punishment number of n is defined as the sum of the squares of all integers i such that:\n\n1 <= i <= n\nThe decimal representation of i * i can be partitioned into contiguous substrings such that the sum of the integer values of these substrings equals i.\n\n \nExample 1:\n\nInput: n = 10\nOutput: 182\nExplanation: There are exactly 3 integers i that satisfy the conditions in the statement:\n- 1 since 1 * 1 = 1\n- 9 since 9 * 9 = 81 and 81 can be partitioned into 8 + 1.\n- 10 since 10 * 10 = 100 and 100 can be partitioned into 10 + 0.\nHence, the punishment number of 10 is 1 + 81 + 100 = 182\n\nExample 2:\n\nInput: n = 37\nOutput: 1478\nExplanation: There are exactly 4 integers i that satisfy the conditions in the statement:\n- 1 since 1 * 1 = 1. \n- 9 since 9 * 9 = 81 and 81 can be partitioned into 8 + 1. \n- 10 since 10 * 10 = 100 and 100 can be partitioned into 10 + 0. \n- 36 since 36 * 36 = 1296 and 1296 can be partitioned into 1 + 29 + 6.\nHence, the punishment number of 37 is 1 + 81 + 100 + 1296 = 1478\n\n \nConstraints:\n\n1 <= n <= 1000",
+  "keep": [
+   "1 <= i <= n",
+   "1 <= n <= 1000",
+   "1478",
+   "182",
+   "n = 10",
+   "n = 37"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard1",
+  "en": "what's the punishment number for n?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard2",
+  "en": "punishment number? sum of squares of numbers i where i * i can be split into parts adding up to i",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard3",
+  "en": "n can be anything from 1 to 1000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard4",
+  "en": "example: n = 10 gives 182",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard5",
+  "en": "another example: n = 37 gives 1478",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2811#question",
+  "en": "You are given two integers, n and k.\nAn array of distinct positive integers is called a k-avoiding array if there does not exist any pair of distinct elements that sum to k.\nReturn the minimum possible sum of a k-avoiding array of length n.\n \nExample 1:\n\nInput: n = 5, k = 4\nOutput: 18\nExplanation: Consider the k-avoiding array [1,2,4,5,6], which has a sum of 18.\nIt can be proven that there is no k-avoiding array with a sum less than 18.\n\nExample 2:\n\nInput: n = 2, k = 6\nOutput: 3\nExplanation: We can construct the array [1,2], which has a sum of 3.\nIt can be proven that there is no k-avoiding array with a sum less than 3.\n\n \nConstraints:\n\n1 <= n, k <= 50",
+  "keep": [
+   "1 <= n, k <= 50",
+   "18",
+   "3",
+   "[1,2,4,5,6]",
+   "[1,2]",
+   "n = 2, k = 6",
+   "n = 5, k = 4"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard1",
+  "en": "min sum of k-avoiding array of length n?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard2",
+  "en": "k-avoiding means no two numbers add up to k",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard3",
+  "en": "the input gives two numbers, n and k",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard4",
+  "en": "both n and k range from 1 to 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard5",
+  "en": "for example, if n is 5 and k is 4, the result is 18",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2812#question",
+  "en": "You are given two integers, num and t.\nAn integer x is called achievable if it can become equal to num after applying the following operation no more than t times:\n\nIncrease or decrease x by 1, and simultaneously increase or decrease num by 1.\n\nReturn the maximum possible achievable number. It can be proven that there exists at least one achievable number.\n \nExample 1:\n\nInput: num = 4, t = 1\nOutput: 6\nExplanation: The maximum achievable number is x = 6; it can become equal to num after performing this operation:\n1- Decrease x by 1, and increase num by 1. Now, x = 5 and num = 5. \nIt can be proven that there is no achievable number larger than 6.\n\n\nExample 2:\n\nInput: num = 3, t = 2\nOutput: 7\nExplanation: The maximum achievable number is x = 7; after performing these operations, x will equal num: \n1- Decrease x by 1, and increase num by 1. Now, x = 6 and num = 4.\n2- Decrease x by 1, and increase num by 1. Now, x = 5 and num = 5.\nIt can be proven that there is no achievable number larger than 7.\n\n \nConstraints:\n\n1 <= num, t <= 50",
+  "keep": [
+   "1 <= num, t <= 50",
+   "6",
+   "7",
+   "num = 3, t = 2",
+   "num = 4, t = 1"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard1",
+  "en": "what's the max achievable number?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard2",
+  "en": "x can only be achievable if in t moves it can match num, moving both x and num by 1 each time to either direction",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard3",
+  "en": "starting with two numbers: num and t",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard4",
+  "en": "both num and t are between 1 and 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard5",
+  "en": "there's always at least one x that works",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard6",
+  "en": "for example, with num = 4 and t = 1, max x is 6",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2816#question",
+  "en": "You are given a string s consisting of lowercase English letters, and you are allowed to perform operations on it. In one operation, you can replace a character in s with another lowercase English letter.\nYour task is to make s a palindrome with the minimum number of operations possible. If there are multiple palindromes that can be made using the minimum number of operations, make the lexicographically smallest one.\nA string a is lexicographically smaller than a string b (of the same length) if in the first position where a and b differ, string a has a letter that appears earlier in the alphabet than the corresponding letter in b.\nReturn the resulting palindrome string.\n \nExample 1:\n\nInput: s = \"egcfe\"\nOutput: \"efcfe\"\nExplanation: The minimum number of operations to make \"egcfe\" a palindrome is 1, and the lexicographically smallest palindrome string we can get by modifying one character is \"efcfe\", by changing 'g'.\n\nExample 2:\n\nInput: s = \"abcd\"\nOutput: \"abba\"\nExplanation: The minimum number of operations to make \"abcd\" a palindrome is 2, and the lexicographically smallest palindrome string we can get by modifying two characters is \"abba\".\n\nExample 3:\n\nInput: s = \"seven\"\nOutput: \"neven\"\nExplanation: The minimum number of operations to make \"seven\" a palindrome is 1, and the lexicographically smallest palindrome string we can get by modifying one character is \"neven\".\n\n \nConstraints:\n\n1 <= s.length <= 1000\ns consists of only lowercase English letters.",
+  "keep": [
+   "\"abba\"",
+   "\"efcfe\"",
+   "\"neven\"",
+   "'g'",
+   "1 <= s.length <= 1000",
+   "s = \"abcd\"",
+   "s = \"egcfe\"",
+   "s = \"seven\""
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard1",
+  "en": "how to turn a string into a palindrome with fewest changes?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard2",
+  "en": "you can swap one character with any other lowercase letter in each move",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard3",
+  "en": "if there's a tie, pick the alphabetically first option",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard4",
+  "en": "for example, turning 'egcfe' into a palindrome 'efcfe' is possible with just one change",
+  "keep": [
+   "'efcfe'",
+   "'egcfe'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard5",
+  "en": "the string is made up of only lowercase letters",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard6",
+  "en": "lexicographically smaller means an earlier alphabet letter on the first difference",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard7",
+  "en": "the string can be anywhere from 1 to 1000 characters long",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2817#question",
+  "en": "You are given a 0-indexed binary string s of length n on which you can apply two types of operations:\n\nChoose an index i and invert all characters from index 0 to index i (both inclusive), with a cost of i + 1\nChoose an index i and invert all characters from index i to index n - 1 (both inclusive), with a cost of n - i\n\nReturn the minimum cost to make all characters of the string equal.\nInvert a character means if its value is '0' it becomes '1' and vice-versa.\n \nExample 1:\n\nInput: s = \"0011\"\nOutput: 2\nExplanation: Apply the second operation with i = 2 to obtain s = \"0000\" for a cost of 2. It can be shown that 2 is the minimum cost to make all characters equal.\n\nExample 2:\n\nInput: s = \"010101\"\nOutput: 9\nExplanation: Apply the first operation with i = 2 to obtain s = \"101101\" for a cost of 3.\nApply the first operation with i = 1 to obtain s = \"011101\" for a cost of 2. \nApply the first operation with i = 0 to obtain s = \"111101\" for a cost of 1. \nApply the second operation with i = 4 to obtain s = \"111110\" for a cost of 2.\nApply the second operation with i = 5 to obtain s = \"111111\" for a cost of 1. \nThe total cost to make all characters equal is 9. It can be shown that 9 is the minimum cost to make all characters equal.\n\n \nConstraints:\n\n1 <= s.length == n <= 10^5\ns[i] is either '0' or '1'",
+  "keep": [
+   "\"0000\"",
+   "\"011101\"",
+   "\"101101\"",
+   "\"111101\"",
+   "\"111110\"",
+   "\"111111\"",
+   "'0'",
+   "'1'",
+   "1 <= s.length == n <= 10^5",
+   "2",
+   "9",
+   "s = \"0011\"",
+   "s = \"010101\"",
+   "s[i]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard1",
+  "en": "what's the lowest cost to make all bits the same?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard2",
+  "en": "I can flip all chars from the start up to index i, and it costs i+1",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard3",
+  "en": "I can also flip from index i to the end, and it costs n-i",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard4",
+  "en": "working with a 0-indexed binary string",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard5",
+  "en": "flipping a bit means changing '0' to '1' or the other way around",
+  "keep": [
+   "'0'",
+   "'1'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard6",
+  "en": "each character in the string is either 0 or 1",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard7",
+  "en": "string length can be from 1 to 100,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard8",
+  "en": "like in the example, '0011' can be made all equal with a cost of 2",
+  "keep": [
+   "'0011'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2819#question",
+  "en": "Given a positive integer num represented as a string, return the integer num without trailing zeros as a string.\n \nExample 1:\n\nInput: num = \"51230100\"\nOutput: \"512301\"\nExplanation: Integer \"51230100\" has 2 trailing zeros, we remove them and return integer \"512301\".\n\nExample 2:\n\nInput: num = \"123\"\nOutput: \"123\"\nExplanation: Integer \"123\" has no trailing zeros, we return integer \"123\".\n\n \nConstraints:\n\n1 <= num.length <= 1000\nnum consists of only digits.\nnum doesn't have any leading zeros.",
+  "keep": [
+   "\"512301\"",
+   "1 <= num.length <= 1000",
+   "num = \"123\"",
+   "num = \"51230100\""
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard1",
+  "en": "remove trailing zeros from a number string?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard2",
+  "en": "the number is given as a string",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard3",
+  "en": "the number string can be up to 1000 digits long",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard4",
+  "en": "the string is made up of digits only",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard5",
+  "en": "there aren't any leading zeros in the number string",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard6",
+  "en": "for example, '51230100' becomes '512301' after dropping trailing zeros",
+  "keep": [
+   "'512301'",
+   "'51230100'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2825#question",
+  "en": "Given a 0-indexed string s, repeatedly perform the following operation any number of times:\n\nChoose an index i in the string, and let c be the character in position i. Delete the closest occurrence of c to the left of i (if any) and the closest occurrence of c to the right of i (if any).\n\nYour task is to minimize the length of s by performing the above operation any number of times.\nReturn an integer denoting the length of the minimized string.\n \nExample 1:\n\nInput: s = \"aaabc\"\nOutput: 3\nExplanation: In this example, s is \"aaabc\". We can start by selecting the character 'a' at index 1. We then remove the closest 'a' to the left of index 1, which is at index 0, and the closest 'a' to the right of index 1, which is at index 2. After this operation, the string becomes \"abc\". Any further operation we perform on the string will leave it unchanged. Therefore, the length of the minimized string is 3.\nExample 2:\n\nInput: s = \"cbbd\"\nOutput: 3\nExplanation: For this we can start with character 'b' at index 1. There is no occurrence of 'b' to the left of index 1, but there is one to the right at index 2, so we delete the 'b' at index 2. The string becomes \"cbd\" and further operations will leave it unchanged. Hence, the minimized length is 3. \n\nExample 3:\n\nInput: s = \"dddaaa\"\nOutput: 2\nExplanation: For this, we can start with the character 'd' at index 1. The closest occurrence of a 'd' to its left is at index 0, and the closest occurrence of a 'd' to its right is at index 2. We delete both index 0 and 2, so the string becomes \"daaa\". In the new string, we can select the character 'a' at index 2. The closest occurrence of an 'a' to its left is at index 1, and the closest occurrence of an 'a' to its right is at index 3. We delete both of them, and the string becomes \"da\". We cannot minimize this further, so the minimized length is 2.\n\n \n \nConstraints:\n\n1 <= s.length <= 100\ns contains only lowercase English letters",
+  "keep": [
+   "\"abc\"",
+   "\"cbd\"",
+   "\"da\"",
+   "\"daaa\"",
+   "'a'",
+   "'b'",
+   "'d'",
+   "1 <= s.length <= 100",
+   "2",
+   "3",
+   "s = \"aaabc\"",
+   "s = \"cbbd\"",
+   "s = \"dddaaa\""
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard1",
+  "en": "how short can the string get with a specific deletion strategy?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard2",
+  "en": "I can pick a position in the string, find the same letter nearby on both sides, and delete them",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard3",
+  "en": "just need to return the length of the string after all possible deletions",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard4",
+  "en": "the input is a string with 0-based indexing",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard5",
+  "en": "the string length goes from 1 to 100",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard6",
+  "en": "only lowercase letters are in the string",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard7",
+  "en": "like, with \"aaabc\", it shrinks down to 3",
+  "keep": [
+   "\"aaabc\""
+  ]
+ }
+]

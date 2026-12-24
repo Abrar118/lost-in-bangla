@@ -45,10 +45,12 @@ def up(model):
 
 
 problems = json.load(open(ROOT / "data" / "final" / ("actions.json" if ACT else "main.json"), encoding="utf-8"))["problems"]
+if not ACT and "bl" in problems[0]:
+    LANGS = ("en", "bn", "bl")      # math Banglish (2026-12-11)
 result = json.load(open(OUT)) if OUT.exists() else {}
 for model in CFG["tested_models"]:
-    if model in result:
-        continue
+    if model in result and all(f"{p['task_id']}|{l}" in result[model]["shards"] for p in problems for l in LANGS):
+        continue      # counted already for every language (a model counted before math Banglish existed is counted again)
     if up(model):
         sys.exit("Something already answers on port 8080. Stop it first.")
     srv = subprocess.Popen([sys.executable, "scripts/serve.py", model, "--slots", "1"], cwd=ROOT, stdout=open(ROOT / "results" / f"serve_{model}.log", "a"),

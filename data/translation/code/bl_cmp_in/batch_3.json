@@ -1,0 +1,1400 @@
+[
+ {
+  "id": "sharded-livecodebench/2828#question",
+  "en": "You are given a string s consisting of only lowercase English letters. In one operation, you can do the following:\n\nSelect any non-empty substring of s, possibly the entire string, then replace each one of its characters with the previous character of the English alphabet. For example, 'b' is converted to 'a', and 'a' is converted to 'z'.\n\nReturn the lexicographically smallest string you can obtain after performing the above operation exactly once.\nA substring is a contiguous sequence of characters in a string.\nA string x is lexicographically smaller than a string y of the same length if x[i] comes before y[i] in alphabetic order for the first position i such that x[i] != y[i].\n \nExample 1:\n\nInput: s = \"cbabc\"\nOutput: \"baabc\"\nExplanation: We apply the operation on the substring starting at index 0, and ending at index 1 inclusive. \nIt can be proven that the resulting string is the lexicographically smallest. \n\nExample 2:\n\nInput: s = \"acbbc\"\nOutput: \"abaab\"\nExplanation: We apply the operation on the substring starting at index 1, and ending at index 4 inclusive. \nIt can be proven that the resulting string is the lexicographically smallest. \n\nExample 3:\n\nInput: s = \"leetcode\"\nOutput: \"kddsbncd\"\nExplanation: We apply the operation on the entire string. \nIt can be proven that the resulting string is the lexicographically smallest. \n\n \nConstraints:\n\n1 <= s.length <= 3 * 10^5\ns consists of lowercase English letters",
+  "keep": [
+   "\"abaab\"",
+   "\"baabc\"",
+   "\"kddsbncd\"",
+   "'a'",
+   "'b'",
+   "'z'",
+   "1 <= s.length <= 3 * 10^5",
+   "s = \"acbbc\"",
+   "s = \"cbabc\"",
+   "s = \"leetcode\"",
+   "x[i]",
+   "y[i]"
+  ],
+  "bl": "Apnake shudhu ingreji chhoto hater okkhor diye toiri ekti string s deowa ache. Ek operatione apni nicher kajti korte paren:\n\ns-er jekono khali noy emon substring beche nin (puro stringtao hote pare), tarpor tar protiti okkhorke ingreji bornomalar ager okkhor diye bodle din. Jemon, 'b' bodle 'a' hoye jay, ar 'a' bodle 'z' hoye jay.\n\nUporer operationti thik ekbar korar por je lexicographically sobcheye chhoto string paowa jay, sheti return korun.\nSubstring holo ekti stringer porpor thaka okkhorer krom.\nEki doirgher duti string x o y-er moddhe x lexicographically y-er cheye chhoto, jodi prothom je obosthan i-te x[i] != y[i] hoy, shekhane x[i] bornanukrome y[i]-er age ashe.\n\nUdahoron 1:\n\nInput: s = \"cbabc\"\nOutput: \"baabc\"\nByakhya: Amra index 0 theke shuru hoye index 1 porjonto (dutisoho) substringe operationti kori.\nEta proman kora jay je folafol stringtii lexicographically sobcheye chhoto.\n\nUdahoron 2:\n\nInput: s = \"acbbc\"\nOutput: \"abaab\"\nByakhya: Amra index 1 theke shuru hoye index 4 porjonto (dutisoho) substringe operationti kori.\nEta proman kora jay je folafol stringtii lexicographically sobcheye chhoto.\n\nUdahoron 3:\n\nInput: s = \"leetcode\"\nOutput: \"kddsbncd\"\nByakhya: Amra puro stringe operationti kori.\nEta proman kora jay je folafol stringtii lexicographically sobcheye chhoto.\n\n\nSimaboddhota:\n\n1 <= s.length <= 3 * 10^5\ns shudhu ingreji chhoto hater okkhor diye toiri",
+  "en_bt": "You are given a string s made of only English lowercase letters. In one operation you can do the following:\n\nChoose any non-empty substring of s (it can even be the whole string), then replace each of its letters with the previous letter of the English alphabet. For example, 'b' changes to 'a', and 'a' changes to 'z'.\n\nReturn the lexicographically smallest string that can be obtained after performing the above operation exactly once.\nA substring is a consecutive sequence of letters in a string.\nOf two strings x and y of the same length, x is lexicographically smaller than y if, at the first position i where x[i] != y[i], x[i] comes before y[i] alphabetically.\n\nExample 1:\n\nInput: s = \"cbabc\"\nOutput: \"baabc\"\nExplanation: We perform the operation on the substring starting at index 0 and ending at index 1 (both included).\nIt can be proven that the resulting string is the lexicographically smallest.\n\nExample 2:\n\nInput: s = \"acbbc\"\nOutput: \"abaab\"\nExplanation: We perform the operation on the substring starting at index 1 and ending at index 4 (both included).\nIt can be proven that the resulting string is the lexicographically smallest.\n\nExample 3:\n\nInput: s = \"leetcode\"\nOutput: \"kddsbncd\"\nExplanation: We perform the operation on the whole string.\nIt can be proven that the resulting string is the lexicographically smallest.\n\n\nConstraints:\n\n1 <= s.length <= 3 * 10^5\ns is made of only English lowercase letters"
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard1",
+  "en": "smallest lexicographical string after one operation?",
+  "keep": [],
+  "bl": "Ekta operationer por lexicographically sobcheye chhoto string konta hobe?",
+  "en_bt": "What will be the lexicographically smallest string after one operation?"
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard2",
+  "en": "I can pick a substring and change each character to the one before it in the alphabet",
+  "keep": [],
+  "bl": "Ami ekta substring beche niye tar protiti okkhorke bornomalar ager okkhore bodle dite pari",
+  "en_bt": "I can choose a substring and replace each of its letters with the previous letter of the alphabet"
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard3",
+  "en": "like converting 'b' to 'a', or 'a' to 'z'",
+  "keep": [
+   "'a'",
+   "'b'",
+   "'z'"
+  ],
+  "bl": "Jemon 'b' ke 'a' banano, ba 'a' ke 'z' banano",
+  "en_bt": "For example, making 'b' into 'a', or making 'a' into 'z'"
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard4",
+  "en": "input s is just a string with lowercase letters",
+  "keep": [],
+  "bl": "Input s holo shudhu chhoto hater okkhorer ekta string",
+  "en_bt": "The input s is just a string of lowercase letters"
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard5",
+  "en": "substrings are just a part of the string all in a row",
+  "keep": [],
+  "bl": "Substring holo stringer ekta ongsho, jar okkhorgulo porpor thake",
+  "en_bt": "A substring is a part of a string whose letters are consecutive"
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard6",
+  "en": "lexicographically smaller means it comes first alphabetically at the first difference in the strings",
+  "keep": [],
+  "bl": "Lexicographically chhoto mane holo string dutor prothom jekhane omil, shekhane bornanukrome age asha",
+  "en_bt": "Lexicographically smaller means coming earlier alphabetically at the first place where the two strings do not match"
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard7",
+  "en": "s can be pretty long, up to 300,000 characters",
+  "keep": [],
+  "bl": "s besh boro hote pare, 300,000 okkhor porjonto",
+  "en_bt": "s can be quite big, up to 300,000 letters"
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard8",
+  "en": "only lowercase English letters are in s",
+  "keep": [],
+  "bl": "s-e shudhu ingreji chhoto hater okkhor ache",
+  "en_bt": "s has only English lowercase letters"
+ },
+ {
+  "id": "sharded-livecodebench/2828#shard9",
+  "en": "for example: 'cbabc' can become 'baabc' by changing the first part",
+  "keep": [
+   "'baabc'",
+   "'cbabc'"
+  ],
+  "bl": "Jemon: 'cbabc'-er prothom ongsho bodlale sheta 'baabc' hote pare",
+  "en_bt": "For example: changing the first part of 'cbabc' can make it 'baabc'"
+ },
+ {
+  "id": "sharded-livecodebench/2831#question",
+  "en": "You are given a 0-indexed integer array nums. A pair of indices i, j where 0 <= i < j < nums.length is called beautiful if the first digit of nums[i] and the last digit of nums[j] are coprime.\nReturn the total number of beautiful pairs in nums.\nTwo integers x and y are coprime if there is no integer greater than 1 that divides both of them. In other words, x and y are coprime if gcd(x, y) == 1, where gcd(x, y) is the greatest common divisor of x and y.\n \nExample 1:\n\nInput: nums = [2,5,1,4]\nOutput: 5\nExplanation: There are 5 beautiful pairs in nums:\nWhen i = 0 and j = 1: the first digit of nums[0] is 2, and the last digit of nums[1] is 5. We can confirm that 2 and 5 are coprime, since gcd(2,5) == 1.\nWhen i = 0 and j = 2: the first digit of nums[0] is 2, and the last digit of nums[2] is 1. Indeed, gcd(2,1) == 1.\nWhen i = 1 and j = 2: the first digit of nums[1] is 5, and the last digit of nums[2] is 1. Indeed, gcd(5,1) == 1.\nWhen i = 1 and j = 3: the first digit of nums[1] is 5, and the last digit of nums[3] is 4. Indeed, gcd(5,4) == 1.\nWhen i = 2 and j = 3: the first digit of nums[2] is 1, and the last digit of nums[3] is 4. Indeed, gcd(1,4) == 1.\nThus, we return 5.\n\nExample 2:\n\nInput: nums = [11,21,12]\nOutput: 2\nExplanation: There are 2 beautiful pairs:\nWhen i = 0 and j = 1: the first digit of nums[0] is 1, and the last digit of nums[1] is 1. Indeed, gcd(1,1) == 1.\nWhen i = 0 and j = 2: the first digit of nums[0] is 1, and the last digit of nums[2] is 2. Indeed, gcd(1,2) == 1.\nThus, we return 2.\n\n \nConstraints:\n\n2 <= nums.length <= 100\n1 <= nums[i] <= 9999\nnums[i] % 10 != 0",
+  "keep": [
+   "1 <= nums[i] <= 9999",
+   "2 <= nums.length <= 100",
+   "nums = [11,21,12]",
+   "nums = [2,5,1,4]",
+   "nums[0]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[j]"
+  ],
+  "bl": "Apnake 0-indexed ekti integer array nums deowa ache. Indexer ekti jora i, j, jekhane 0 <= i < j < nums.length, tokhon beautiful hobe jodi nums[i]-er prothom digit ar nums[j]-er shesh digit porospor coprime hoy.\nnums-e mot kotogulo beautiful jora ache, shei shonkha return korun.\nDuti integer x o y coprime hoy jodi emon kono integer na thake ja 1-er cheye boro ebong dutikei bhag kore. Onno kothay, x o y coprime jodi gcd(x, y) == 1 hoy, jekhane gcd(x, y) holo x o y-er gorishtho shadharon gunoniyok (go.sha.gu.).\n\nUdahoron 1:\n\nInput: nums = [2,5,1,4]\nOutput: 5\nByakhya: nums-e 5ti beautiful jora ache:\nJokhon i = 0 ebong j = 1: nums[0]-er prothom digit 2, ar nums[1]-er shesh digit 5. Amra nishchit hote pari je 2 o 5 coprime, karon gcd(2,5) == 1.\nJokhon i = 0 ebong j = 2: nums[0]-er prothom digit 2, ar nums[2]-er shesh digit 1. Sottii, gcd(2,1) == 1.\nJokhon i = 1 ebong j = 2: nums[1]-er prothom digit 5, ar nums[2]-er shesh digit 1. Sottii, gcd(5,1) == 1.\nJokhon i = 1 ebong j = 3: nums[1]-er prothom digit 5, ar nums[3]-er shesh digit 4. Sottii, gcd(5,4) == 1.\nJokhon i = 2 ebong j = 3: nums[2]-er prothom digit 1, ar nums[3]-er shesh digit 4. Sottii, gcd(1,4) == 1.\nOtoeb, amra 5 return kori.\n\nUdahoron 2:\n\nInput: nums = [11,21,12]\nOutput: 2\nByakhya: 2ti beautiful jora ache:\nJokhon i = 0 ebong j = 1: nums[0]-er prothom digit 1, ar nums[1]-er shesh digit 1. Sottii, gcd(1,1) == 1.\nJokhon i = 0 ebong j = 2: nums[0]-er prothom digit 1, ar nums[2]-er shesh digit 2. Sottii, gcd(1,2) == 1.\nOtoeb, amra 2 return kori.\n\n\nSimaboddhota:\n\n2 <= nums.length <= 100\n1 <= nums[i] <= 9999\nnums[i] % 10 != 0",
+  "en_bt": "You are given a 0-indexed integer array nums. A pair of indices i, j, where 0 <= i < j < nums.length, will be beautiful if the first digit of nums[i] and the last digit of nums[j] are coprime to each other.\nReturn the total number of beautiful pairs in nums.\nTwo integers x and y are coprime if there is no integer greater than 1 that divides both of them. In other words, x and y are coprime if gcd(x, y) == 1, where gcd(x, y) is the greatest common divisor (g.c.d.) of x and y.\n\nExample 1:\n\nInput: nums = [2,5,1,4]\nOutput: 5\nExplanation: There are 5 beautiful pairs in nums:\nWhen i = 0 and j = 1: the first digit of nums[0] is 2, and the last digit of nums[1] is 5. We can be sure that 2 and 5 are coprime, because gcd(2,5) == 1.\nWhen i = 0 and j = 2: the first digit of nums[0] is 2, and the last digit of nums[2] is 1. Indeed, gcd(2,1) == 1.\nWhen i = 1 and j = 2: the first digit of nums[1] is 5, and the last digit of nums[2] is 1. Indeed, gcd(5,1) == 1.\nWhen i = 1 and j = 3: the first digit of nums[1] is 5, and the last digit of nums[3] is 4. Indeed, gcd(5,4) == 1.\nWhen i = 2 and j = 3: the first digit of nums[2] is 1, and the last digit of nums[3] is 4. Indeed, gcd(1,4) == 1.\nTherefore, we return 5.\n\nExample 2:\n\nInput: nums = [11,21,12]\nOutput: 2\nExplanation: There are 2 beautiful pairs:\nWhen i = 0 and j = 1: the first digit of nums[0] is 1, and the last digit of nums[1] is 1. Indeed, gcd(1,1) == 1.\nWhen i = 0 and j = 2: the first digit of nums[0] is 1, and the last digit of nums[2] is 2. Indeed, gcd(1,2) == 1.\nTherefore, we return 2.\n\n\nConstraints:\n\n2 <= nums.length <= 100\n1 <= nums[i] <= 9999\nnums[i] % 10 != 0"
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard1",
+  "en": "how many beautiful pairs are there in an array?",
+  "keep": [],
+  "bl": "Ekta array-te koyta beautiful jora ache?",
+  "en_bt": "How many beautiful pairs are there in an array?"
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard2",
+  "en": "a pair of indices i, j is 'beautiful' if the first digit of the i-th number and the last digit of j-th number are coprime",
+  "keep": [
+   "'beautiful'"
+  ],
+  "bl": "Indexer ekta jora i, j 'beautiful' hoy jodi i-tomo shonkhar prothom digit ar j-tomo shonkhar shesh digit coprime hoy",
+  "en_bt": "A pair of indices i, j is 'beautiful' if the first digit of the i-th number and the last digit of the j-th number are coprime"
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard3",
+  "en": "two numbers are coprime if their gcd is 1",
+  "keep": [],
+  "bl": "Duto shonkha coprime hoy jodi tader gcd 1 hoy",
+  "en_bt": "Two numbers are coprime if their gcd is 1"
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard4",
+  "en": "we're dealing with a 0-indexed integer array called nums",
+  "keep": [],
+  "bl": "Amra nums namer ekta 0-indexed integer array niye kaj korchhi",
+  "en_bt": "We are working with a 0-indexed integer array named nums"
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard5",
+  "en": "nums can have between 2 and 100 elements",
+  "keep": [],
+  "bl": "nums-e 2 theke 100ta porjonto element thakte pare",
+  "en_bt": "nums can have from 2 up to 100 elements"
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard6",
+  "en": "every element in nums is between 1 and 9999",
+  "keep": [],
+  "bl": "nums-er protiti element 1 theke 9999-er moddhe",
+  "en_bt": "Each element of nums is between 1 and 9999"
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard7",
+  "en": "no element in nums ends with a zero",
+  "keep": [],
+  "bl": "nums-er kono element shunno diye shesh hoy na",
+  "en_bt": "No element of nums ends with zero"
+ },
+ {
+  "id": "sharded-livecodebench/2831#shard8",
+  "en": "in example [2,5,1,4], there are 5 beautiful pairs",
+  "keep": [
+   "[2,5,1,4]"
+  ],
+  "bl": "Udahoron [2,5,1,4]-e 5ta beautiful jora ache",
+  "en_bt": "In the example [2,5,1,4] there are 5 beautiful pairs"
+ },
+ {
+  "id": "sharded-livecodebench/2837#question",
+  "en": "You are given two integers num1 and num2.\nIn one operation, you can choose integer i in the range [0, 60] and subtract 2^i + num2 from num1.\nReturn the integer denoting the minimum number of operations needed to make num1 equal to 0.\nIf it is impossible to make num1 equal to 0, return -1.\n \nExample 1:\n\nInput: num1 = 3, num2 = -2\nOutput: 3\nExplanation: We can make 3 equal to 0 with the following operations:\n- We choose i = 2 and substract 2^2 + (-2) from 3, 3 - (4 + (-2)) = 1.\n- We choose i = 2 and substract 2^2 + (-2) from 1, 1 - (4 + (-2)) = -1.\n- We choose i = 0 and substract 2^0 + (-2) from -1, (-1) - (1 + (-2)) = 0.\nIt can be proven, that 3 is the minimum number of operations that we need to perform.\n\nExample 2:\n\nInput: num1 = 5, num2 = 7\nOutput: -1\nExplanation: It can be proven, that it is impossible to make 5 equal to 0 with the given operation.\n\n \nConstraints:\n\n1 <= num1 <= 10^9\n-10^9 <= num2 <= 10^9",
+  "keep": [
+   "-10^9 <= num2 <= 10^9",
+   "1 <= num1 <= 10^9",
+   "[0, 60]",
+   "num1 = 3, num2 = -2",
+   "num1 = 5, num2 = 7"
+  ],
+  "bl": "Apnake duti integer num1 o num2 deowa ache.\nEk operatione apni [0, 60] ranger moddhe ekti integer i beche niye num1 theke 2^i + num2 biyog korte paren.\nnum1-ke 0-er shoman korte nyunotom jotogulo operation lage, shei shonkhati return korun.\nnum1-ke 0-er shoman kora oshombhob hole -1 return korun.\n\nUdahoron 1:\n\nInput: num1 = 3, num2 = -2\nOutput: 3\nByakhya: Amra nicher operationgulo diye 3-ke 0-er shoman korte pari:\n- Amra i = 2 beche nii ebong 3 theke 2^2 + (-2) biyog kori, 3 - (4 + (-2)) = 1.\n- Amra i = 2 beche nii ebong 1 theke 2^2 + (-2) biyog kori, 1 - (4 + (-2)) = -1.\n- Amra i = 0 beche nii ebong -1 theke 2^0 + (-2) biyog kori, (-1) - (1 + (-2)) = 0.\nEta proman kora jay je amader jonno nyunotom operation shonkha 3.\n\nUdahoron 2:\n\nInput: num1 = 5, num2 = 7\nOutput: -1\nByakhya: Eta proman kora jay je deowa operation diye 5-ke 0-er shoman kora oshombhob.\n\n\nSimaboddhota:\n\n1 <= num1 <= 10^9\n-10^9 <= num2 <= 10^9",
+  "en_bt": "You are given two integers num1 and num2.\nIn one operation you can choose an integer i in the range [0, 60] and subtract 2^i + num2 from num1.\nReturn the minimum number of operations needed to make num1 equal to 0.\nIf it is impossible to make num1 equal to 0, return -1.\n\nExample 1:\n\nInput: num1 = 3, num2 = -2\nOutput: 3\nExplanation: We can make 3 equal to 0 with the following operations:\n- We choose i = 2 and subtract 2^2 + (-2) from 3, 3 - (4 + (-2)) = 1.\n- We choose i = 2 and subtract 2^2 + (-2) from 1, 1 - (4 + (-2)) = -1.\n- We choose i = 0 and subtract 2^0 + (-2) from -1, (-1) - (1 + (-2)) = 0.\nIt can be proven that the minimum number of operations for us is 3.\n\nExample 2:\n\nInput: num1 = 5, num2 = 7\nOutput: -1\nExplanation: It can be proven that it is impossible to make 5 equal to 0 with the given operation.\n\n\nConstraints:\n\n1 <= num1 <= 10^9\n-10^9 <= num2 <= 10^9"
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard1",
+  "en": "min steps to make num1 zero with some operations?",
+  "keep": [],
+  "bl": "Kichu operation kore num1 ke shunno banate shorbonimno koto step lagbe?",
+  "en_bt": "What is the minimum number of steps needed to make num1 zero by doing some operations?"
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard2",
+  "en": "I can pick an i between 0 and 60, then subtract 2^i + num2 from num1 in each operation",
+  "keep": [],
+  "bl": "Protiti operatione ami 0 theke 60-er moddhe ekta i beche niye num1 theke 2^i + num2 biyog korte pari",
+  "en_bt": "In each operation I can choose an i between 0 and 60 and subtract 2^i + num2 from num1"
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard3",
+  "en": "if it's not possible to hit zero, I need to return -1",
+  "keep": [],
+  "bl": "Shunne pouchhano shombhob na hole amake -1 return korte hobe",
+  "en_bt": "If reaching zero is not possible, I have to return -1"
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard4",
+  "en": "the input is two numbers: num1 and num2",
+  "keep": [],
+  "bl": "Input holo duto shonkha: num1 ar num2",
+  "en_bt": "The input is two numbers: num1 and num2"
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard5",
+  "en": "num1 is between 1 and a billion",
+  "keep": [],
+  "bl": "num1 er man 1 theke ek billioner moddhe",
+  "en_bt": "The value of num1 is between 1 and one billion"
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard6",
+  "en": "num2 ranges from negative a billion to positive a billion",
+  "keep": [],
+  "bl": "num2 er man minus ek billion theke plus ek billion porjonto hote pare",
+  "en_bt": "The value of num2 can be from minus one billion up to plus one billion"
+ },
+ {
+  "id": "sharded-livecodebench/2837#shard7",
+  "en": "example: with num1=3 and num2=-2, answer is 3",
+  "keep": [],
+  "bl": "Udahoron: num1=3 ar num2=-2 hole uttor 3",
+  "en_bt": "Example: if num1=3 and num2=-2, the answer is 3"
+ },
+ {
+  "id": "sharded-livecodebench/2844#question",
+  "en": "You are given a 1-indexed integer array nums of length n.\nAn element nums[i] of nums is called special if i divides n, i.e. n % i == 0.\nReturn the sum of the squares of all special elements of nums.\n \nExample 1:\n\nInput: nums = [1,2,3,4]\nOutput: 21\nExplanation: There are exactly 3 special elements in nums: nums[1] since 1 divides 4, nums[2] since 2 divides 4, and nums[4] since 4 divides 4. \nHence, the sum of the squares of all special elements of nums is nums[1] * nums[1] + nums[2] * nums[2] + nums[4] * nums[4] = 1 * 1 + 2 * 2 + 4 * 4 = 21.  \n\nExample 2:\n\nInput: nums = [2,7,1,19,18,3]\nOutput: 63\nExplanation: There are exactly 4 special elements in nums: nums[1] since 1 divides 6, nums[2] since 2 divides 6, nums[3] since 3 divides 6, and nums[6] since 6 divides 6. \nHence, the sum of the squares of all special elements of nums is nums[1] * nums[1] + nums[2] * nums[2] + nums[3] * nums[3] + nums[6] * nums[6] = 2 * 2 + 7 * 7 + 1 * 1 + 3 * 3 = 63. \n\n \nConstraints:\n\n1 <= nums.length == n <= 50\n1 <= nums[i] <= 50",
+  "keep": [
+   "1 <= nums.length == n <= 50",
+   "1 <= nums[i] <= 50",
+   "21",
+   "63",
+   "nums = [1,2,3,4]",
+   "nums = [2,7,1,19,18,3]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[4]",
+   "nums[6]"
+  ],
+  "bl": "Apnake n doirgher ekti 1-indexed integer array nums deowa ache.\nnums-er kono element nums[i]-ke special bola hoy jodi i shonkhati n-ke bhag kore, orthat n % i == 0.\nnums-er shob special elementer borger jogfol return korun.\n\nUdahoron 1:\n\nInput: nums = [1,2,3,4]\nOutput: 21\nByakhya: nums-e thik 3ti special element ache: nums[1], karon 1 shonkhati 4-ke bhag kore; nums[2], karon 2 shonkhati 4-ke bhag kore; ebong nums[4], karon 4 shonkhati 4-ke bhag kore.\nOtoeb, nums-er shob special elementer borger jogfol holo nums[1] * nums[1] + nums[2] * nums[2] + nums[4] * nums[4] = 1 * 1 + 2 * 2 + 4 * 4 = 21.\n\nUdahoron 2:\n\nInput: nums = [2,7,1,19,18,3]\nOutput: 63\nByakhya: nums-e thik 4ti special element ache: nums[1], karon 1 shonkhati 6-ke bhag kore; nums[2], karon 2 shonkhati 6-ke bhag kore; nums[3], karon 3 shonkhati 6-ke bhag kore; ebong nums[6], karon 6 shonkhati 6-ke bhag kore.\nOtoeb, nums-er shob special elementer borger jogfol holo nums[1] * nums[1] + nums[2] * nums[2] + nums[3] * nums[3] + nums[6] * nums[6] = 2 * 2 + 7 * 7 + 1 * 1 + 3 * 3 = 63.\n\n\nSimaboddhota:\n\n1 <= nums.length == n <= 50\n1 <= nums[i] <= 50",
+  "en_bt": "You are given a 1-indexed integer array nums of length n.\nAn element nums[i] of nums is called special if the number i divides n, that is, n % i == 0.\nReturn the sum of the squares of all special elements of nums.\n\nExample 1:\n\nInput: nums = [1,2,3,4]\nOutput: 21\nExplanation: There are exactly 3 special elements in nums: nums[1], because the number 1 divides 4; nums[2], because the number 2 divides 4; and nums[4], because the number 4 divides 4.\nTherefore, the sum of the squares of all special elements of nums is nums[1] * nums[1] + nums[2] * nums[2] + nums[4] * nums[4] = 1 * 1 + 2 * 2 + 4 * 4 = 21.\n\nExample 2:\n\nInput: nums = [2,7,1,19,18,3]\nOutput: 63\nExplanation: There are exactly 4 special elements in nums: nums[1], because the number 1 divides 6; nums[2], because the number 2 divides 6; nums[3], because the number 3 divides 6; and nums[6], because the number 6 divides 6.\nTherefore, the sum of the squares of all special elements of nums is nums[1] * nums[1] + nums[2] * nums[2] + nums[3] * nums[3] + nums[6] * nums[6] = 2 * 2 + 7 * 7 + 1 * 1 + 3 * 3 = 63.\n\n\nConstraints:\n\n1 <= nums.length == n <= 50\n1 <= nums[i] <= 50"
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard1",
+  "en": "sum of squares of special nums elements?",
+  "keep": [],
+  "bl": "nums-er special elementgulor borger jogfol koto?",
+  "en_bt": "What is the sum of the squares of the special elements of nums?"
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard2",
+  "en": "an element is special if its index divides the length of nums without a remainder",
+  "keep": [],
+  "bl": "Kono elementer index jodi nums-er doirghoke nisheshe bhag kore (bhagshesh thake na), tahole elementta special",
+  "en_bt": "If an element's index divides the length of nums completely (no remainder is left), then the element is special"
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard3",
+  "en": "nums is 1-indexed and has n elements",
+  "keep": [],
+  "bl": "nums 1-indexed ar ete n ta element ache",
+  "en_bt": "nums is 1-indexed and it has n elements"
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard4",
+  "en": "check out this example: for nums [1,2,3,4], the output is 21",
+  "keep": [
+   "[1,2,3,4]"
+  ],
+  "bl": "Ei udahoronta dekhun: nums [1,2,3,4] hole output 21",
+  "en_bt": "Look at this example: if nums is [1,2,3,4], the output is 21"
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard5",
+  "en": "another example: for nums [2,7,1,19,18,3], the output is 63",
+  "keep": [
+   "[2,7,1,19,18,3]"
+  ],
+  "bl": "Arekta udahoron: nums [2,7,1,19,18,3] hole output 63",
+  "en_bt": "Another example: if nums is [2,7,1,19,18,3], the output is 63"
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard6",
+  "en": "length of nums is between 1 and 50",
+  "keep": [],
+  "bl": "nums-er doirgho 1 theke 50-er moddhe",
+  "en_bt": "The length of nums is between 1 and 50"
+ },
+ {
+  "id": "sharded-livecodebench/2844#shard7",
+  "en": "each element in nums is between 1 and 50",
+  "keep": [],
+  "bl": "nums-er protiti element 1 theke 50-er moddhe",
+  "en_bt": "Each element of nums is between 1 and 50"
+ },
+ {
+  "id": "sharded-livecodebench/2845#question",
+  "en": "You are given a positive integer array nums.\nPartition nums into two arrays, nums1 and nums2, such that:\n\nEach element of the array nums belongs to either the array nums1 or the array nums2.\nBoth arrays are non-empty.\nThe value of the partition is minimized.\n\nThe value of the partition is |max(nums1) - min(nums2)|.\nHere, max(nums1) denotes the maximum element of the array nums1, and min(nums2) denotes the minimum element of the array nums2.\nReturn the integer denoting the value of such partition.\n \nExample 1:\n\nInput: nums = [1,3,2,4]\nOutput: 1\nExplanation: We can partition the array nums into nums1 = [1,2] and nums2 = [3,4].\n- The maximum element of the array nums1 is equal to 2.\n- The minimum element of the array nums2 is equal to 3.\nThe value of the partition is |2 - 3| = 1. \nIt can be proven that 1 is the minimum value out of all partitions.\n\nExample 2:\n\nInput: nums = [100,1,10]\nOutput: 9\nExplanation: We can partition the array nums into nums1 = [10] and nums2 = [100,1].\n- The maximum element of the array nums1 is equal to 10.\n- The minimum element of the array nums2 is equal to 1.\nThe value of the partition is |10 - 1| = 9.\nIt can be proven that 9 is the minimum value out of all partitions.\n\n \nConstraints:\n\n2 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9",
+  "keep": [
+   "1 <= nums[i] <= 10^9",
+   "2 <= nums.length <= 10^5",
+   "[1,2]",
+   "[100,1]",
+   "[10]",
+   "[3,4]",
+   "nums = [1,3,2,4]",
+   "nums = [100,1,10]"
+  ],
+  "bl": "Apnake dhonattok integerer ekti array nums deowa ache.\nnums-ke duti array nums1 o nums2-te emonbhabe bhag korun, jeno:\n\nnums array-r protiti element hoy nums1-e, noyto nums2-te thake.\nDuti array-i khali na hoy.\nPartitioner man sobcheye kom hoy.\n\nPartitioner man holo |max(nums1) - min(nums2)|.\nEkhane max(nums1) mane nums1 array-r sobcheye boro element, ar min(nums2) mane nums2 array-r sobcheye chhoto element.\nEmon partitioner man bojhay je integer, sheti return korun.\n\nUdahoron 1:\n\nInput: nums = [1,3,2,4]\nOutput: 1\nByakhya: Amra nums array-ke nums1 = [1,2] ebong nums2 = [3,4]-e bhag korte pari.\n- nums1 array-r sobcheye boro element 2.\n- nums2 array-r sobcheye chhoto element 3.\nPartitioner man |2 - 3| = 1.\nEta proman kora jay je shob partitioner moddhe 1-i sobcheye chhoto man.\n\nUdahoron 2:\n\nInput: nums = [100,1,10]\nOutput: 9\nByakhya: Amra nums array-ke nums1 = [10] ebong nums2 = [100,1]-e bhag korte pari.\n- nums1 array-r sobcheye boro element 10.\n- nums2 array-r sobcheye chhoto element 1.\nPartitioner man |10 - 1| = 9.\nEta proman kora jay je shob partitioner moddhe 9-i sobcheye chhoto man.\n\n\nSimaboddhota:\n\n2 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9",
+  "en_bt": "You are given an array nums of positive integers.\nDivide nums into two arrays nums1 and nums2 in such a way that:\n\nEach element of the nums array is in either nums1 or nums2.\nNeither array is empty.\nThe value of the partition is the smallest.\n\nThe value of the partition is |max(nums1) - min(nums2)|.\nHere max(nums1) means the largest element of the nums1 array, and min(nums2) means the smallest element of the nums2 array.\nReturn the integer that represents such a partition value.\n\nExample 1:\n\nInput: nums = [1,3,2,4]\nOutput: 1\nExplanation: We can divide the nums array into nums1 = [1,2] and nums2 = [3,4].\n- The largest element of the nums1 array is 2.\n- The smallest element of the nums2 array is 3.\nThe value of the partition is |2 - 3| = 1.\nIt can be proven that 1 is the smallest value among all partitions.\n\nExample 2:\n\nInput: nums = [100,1,10]\nOutput: 9\nExplanation: We can divide the nums array into nums1 = [10] and nums2 = [100,1].\n- The largest element of the nums1 array is 10.\n- The smallest element of the nums2 array is 1.\nThe value of the partition is |10 - 1| = 9.\nIt can be proven that 9 is the smallest value among all partitions.\n\n\nConstraints:\n\n2 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9"
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard1",
+  "en": "what's the smallest partition value?",
+  "keep": [],
+  "bl": "Partitioner sobcheye chhoto man koto?",
+  "en_bt": "What is the smallest value of the partition?"
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard2",
+  "en": "split the numbers into two non-empty groups to minimize the partition value",
+  "keep": [],
+  "bl": "Shonkhagulo-ke duto khali noy emon groupe bhag korun, jate partitioner man sobcheye kom hoy",
+  "en_bt": "Divide the numbers into two non-empty groups so that the value of the partition is the smallest"
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard3",
+  "en": "measure partition value by the difference between the biggest in one group and the smallest in the other",
+  "keep": [],
+  "bl": "Partitioner man holo ek grouper sobcheye boro ar onno grouper sobcheye chhoto shonkhar parthokko",
+  "en_bt": "The value of the partition is the difference between the largest number of one group and the smallest number of the other group"
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard4",
+  "en": "the array can have a big range of numbers, from 2 to 100,000 elements each between 1 and a billion",
+  "keep": [],
+  "bl": "Array-te shonkhar ekta boro range thakte pare: 2 theke 100,000ta element, protiti 1 theke ek billioner moddhe",
+  "en_bt": "The array can have a large range of numbers: 2 to 100,000 elements, each between 1 and one billion"
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard5",
+  "en": "input is a positive integer array that needs to be split",
+  "keep": [],
+  "bl": "Input holo dhonattok integerer ekta array, jetake bhag korte hobe",
+  "en_bt": "The input is an array of positive integers, which has to be divided"
+ },
+ {
+  "id": "sharded-livecodebench/2845#shard6",
+  "en": "example: split [1,3,2,4] into [1,2] and [3,4] gives a value of 1",
+  "keep": [
+   "[1,2]",
+   "[1,3,2,4]",
+   "[3,4]"
+  ],
+  "bl": "Udahoron: [1,3,2,4]-ke [1,2] ar [3,4]-e bhag korle man hoy 1",
+  "en_bt": "Example: dividing [1,3,2,4] into [1,2] and [3,4] gives a value of 1"
+ },
+ {
+  "id": "sharded-livecodebench/2847#question",
+  "en": "You are given a 0-indexed array words consisting of distinct strings.\nThe string words[i] can be paired with the string words[j] if:\n\nThe string words[i] is equal to the reversed string of words[j].\n0 <= i < j < words.length.\n\nReturn the maximum number of pairs that can be formed from the array words.\nNote that each string can belong in at most one pair.\n \nExample 1:\n\nInput: words = [\"cd\",\"ac\",\"dc\",\"ca\",\"zz\"]\nOutput: 2\nExplanation: In this example, we can form 2 pair of strings in the following way:\n- We pair the 0^th string with the 2^nd string, as the reversed string of word[0] is \"dc\" and is equal to words[2].\n- We pair the 1^st string with the 3^rd string, as the reversed string of word[1] is \"ca\" and is equal to words[3].\nIt can be proven that 2 is the maximum number of pairs that can be formed.\nExample 2:\n\nInput: words = [\"ab\",\"ba\",\"cc\"]\nOutput: 1\nExplanation: In this example, we can form 1 pair of strings in the following way:\n- We pair the 0^th string with the 1^st string, as the reversed string of words[1] is \"ab\" and is equal to words[0].\nIt can be proven that 1 is the maximum number of pairs that can be formed.\n\nExample 3:\n\nInput: words = [\"aa\",\"ab\"]\nOutput: 0\nExplanation: In this example, we are unable to form any pair of strings.\n\n \nConstraints:\n\n1 <= words.length <= 50\nwords[i].length == 2\nwords consists of distinct strings.\nwords[i] contains only lowercase English letters.",
+  "keep": [
+   "0 <= i < j < words.length.",
+   "1 <= words.length <= 50",
+   "word[0]",
+   "word[1]",
+   "words = [\"aa\",\"ab\"]",
+   "words = [\"ab\",\"ba\",\"cc\"]",
+   "words = [\"cd\",\"ac\",\"dc\",\"ca\",\"zz\"]",
+   "words[0]",
+   "words[1]",
+   "words[2]",
+   "words[3]",
+   "words[i]",
+   "words[j]"
+  ],
+  "bl": "Apnake alada alada (distinct) string niye gothito ekti 0-indexed array words deowa ache.\nString words[i]-ke string words[j]-er shathe jora banano jabe jodi:\n\nString words[i] string words[j]-er ultano stringer shoman hoy.\n0 <= i < j < words.length.\n\nwords array theke shorboccho kotogulo jora banano jay, shei shonkha return korun.\nLokkho korun, protiti string shorboccho ekti joray thakte pare.\n\nUdahoron 1:\n\nInput: words = [\"cd\",\"ac\",\"dc\",\"ca\",\"zz\"]\nOutput: 2\nByakhya: Ei udahorone amra nicher upaye 2ti stringjora banate pari:\n- Amra 0^th stringke 2^nd stringer shathe jora banai, karon word[0]-er ultano string \"dc\", ja words[2]-er shoman.\n- Amra 1^st stringke 3^rd stringer shathe jora banai, karon word[1]-er ultano string \"ca\", ja words[3]-er shoman.\nEta proman kora jay je banano jay emon jorar shorboccho shonkha 2.\nUdahoron 2:\n\nInput: words = [\"ab\",\"ba\",\"cc\"]\nOutput: 1\nByakhya: Ei udahorone amra nicher upaye 1ti stringjora banate pari:\n- Amra 0^th stringke 1^st stringer shathe jora banai, karon words[1]-er ultano string \"ab\", ja words[0]-er shoman.\nEta proman kora jay je banano jay emon jorar shorboccho shonkha 1.\n\nUdahoron 3:\n\nInput: words = [\"aa\",\"ab\"]\nOutput: 0\nByakhya: Ei udahorone amra kono stringjorai banate pari na.\n\n\nSimaboddhota:\n\n1 <= words.length <= 50\nwords[i].length == 2\nwords alada alada string niye gothito.\nwords[i] shudhu ingreji chhoto hater okkhor dharon kore.",
+  "en_bt": "You are given a 0-indexed array words made of different (distinct) strings.\nThe string words[i] can be paired with the string words[j] if:\n\nThe string words[i] is equal to the reversed string of the string words[j].\n0 <= i < j < words.length.\n\nReturn the maximum number of pairs that can be formed from the words array.\nNote that each string can be in at most one pair.\n\nExample 1:\n\nInput: words = [\"cd\",\"ac\",\"dc\",\"ca\",\"zz\"]\nOutput: 2\nExplanation: In this example we can form 2 pairs of strings in the following way:\n- We pair the 0^th string with the 2^nd string, because the reversed string of word[0] is \"dc\", which is equal to words[2].\n- We pair the 1^st string with the 3^rd string, because the reversed string of word[1] is \"ca\", which is equal to words[3].\nIt can be proven that the maximum number of pairs that can be formed is 2.\nExample 2:\n\nInput: words = [\"ab\",\"ba\",\"cc\"]\nOutput: 1\nExplanation: In this example we can form 1 pair of strings in the following way:\n- We pair the 0^th string with the 1^st string, because the reversed string of words[1] is \"ab\", which is equal to words[0].\nIt can be proven that the maximum number of pairs that can be formed is 1.\n\nExample 3:\n\nInput: words = [\"aa\",\"ab\"]\nOutput: 0\nExplanation: In this example we cannot form any pair of strings.\n\n\nConstraints:\n\n1 <= words.length <= 50\nwords[i].length == 2\nwords is made of different strings.\nwords[i] contains only English lowercase letters."
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard1",
+  "en": "what's the max number of reversible string pairs in the array?",
+  "keep": [],
+  "bl": "Array-te eke oporer ulto emon stringer jora shorboccho koyta banano jay?",
+  "en_bt": "What is the maximum number of pairs of strings that are reverses of each other that can be formed in the array?"
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard2",
+  "en": "a pair is valid if one string is the reverse of the other",
+  "keep": [],
+  "bl": "Ekta jora boidho hoy jodi ekta string arektar ulto hoy",
+  "en_bt": "A pair is valid if one string is the reverse of another"
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard3",
+  "en": "each string can only be in one pair",
+  "keep": [],
+  "bl": "Protiti string shudhu ekta jorateii thakte pare",
+  "en_bt": "Each string can be in only one pair"
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard4",
+  "en": "pairs must be made with indexes where i is less than j",
+  "keep": [],
+  "bl": "Jora banate hobe emon index diye jekhane i, j-er cheye chhoto",
+  "en_bt": "Pairs have to be formed with indices where i is smaller than j"
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard5",
+  "en": "example: ['cd', 'ac', 'dc', 'ca', 'zz'] gives 2 pairs",
+  "keep": [
+   "'ac'",
+   "'ca'",
+   "'cd'",
+   "'dc'",
+   "'zz'"
+  ],
+  "bl": "Udahoron: ['cd', 'ac', 'dc', 'ca', 'zz'] hole 2ta jora paowa jay",
+  "en_bt": "Example: for ['cd', 'ac', 'dc', 'ca', 'zz'], 2 pairs are obtained"
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard6",
+  "en": "the array has distinct strings",
+  "keep": [],
+  "bl": "Array-r stringgulo shob alada alada",
+  "en_bt": "The strings of the array are all different"
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard7",
+  "en": "each string has exactly 2 characters",
+  "keep": [],
+  "bl": "Protiti stringe thik 2ta okkhor ache",
+  "en_bt": "Each string has exactly 2 letters"
+ },
+ {
+  "id": "sharded-livecodebench/2847#shard8",
+  "en": "array length is between 1 and 50",
+  "keep": [],
+  "bl": "Array-r doirgho 1 theke 50-er moddhe",
+  "en_bt": "The length of the array is between 1 and 50"
+ },
+ {
+  "id": "sharded-livecodebench/2850#question",
+  "en": "You are given three integers x, y, and z.\nYou have x strings equal to \"AA\", y strings equal to \"BB\", and z strings equal to \"AB\". You want to choose some (possibly all or none) of these strings and concatenate them in some order to form a new string. This new string must not contain \"AAA\" or \"BBB\" as a substring.\nReturn the maximum possible length of the new string.\nA substring is a contiguous non-empty sequence of characters within a string.\n \nExample 1:\n\nInput: x = 2, y = 5, z = 1\nOutput: 12\nExplanation: We can concactenate the strings \"BB\", \"AA\", \"BB\", \"AA\", \"BB\", and \"AB\" in that order. Then, our new string is \"BBAABBAABBAB\". \nThat string has length 12, and we can show that it is impossible to construct a string of longer length.\n\nExample 2:\n\nInput: x = 3, y = 2, z = 2\nOutput: 14\nExplanation: We can concactenate the strings \"AB\", \"AB\", \"AA\", \"BB\", \"AA\", \"BB\", and \"AA\" in that order. Then, our new string is \"ABABAABBAABBAA\". \nThat string has length 14, and we can show that it is impossible to construct a string of longer length.\n\n \nConstraints:\n\n1 <= x, y, z <= 50",
+  "keep": [
+   "\"AA\"",
+   "\"AAA\"",
+   "\"AB\"",
+   "\"ABABAABBAABBAA\"",
+   "\"BB\"",
+   "\"BBAABBAABBAB\"",
+   "\"BBB\"",
+   "1 <= x, y, z <= 50",
+   "12",
+   "14",
+   "x = 2, y = 5, z = 1",
+   "x = 3, y = 2, z = 2"
+  ],
+  "bl": "Apnake tinti integer x, y ebong z deowa ache.\nApnar kachhe \"AA\"-er shoman x ti string, \"BB\"-er shoman y ti string ebong \"AB\"-er shoman z ti string ache. Apni ei stringgulor kichu (shobgulo-o hote pare, ektao na hote pare) beche niye kono ekta krome jora lagiye ekti notun string banate chan. Ei notun stringe \"AAA\" ba \"BBB\" substring hisebe thaka cholbe na.\nNotun stringer shorboccho shombhabbo doirgho return korun.\nSubstring holo ekti stringer bhetorer porpor thaka khali noy emon okkhorer krom.\n\nUdahoron 1:\n\nInput: x = 2, y = 5, z = 1\nOutput: 12\nByakhya: Amra \"BB\", \"AA\", \"BB\", \"AA\", \"BB\" ebong \"AB\" stringgulo ei krome jora lagate pari. Tokhon amader notun string hoy \"BBAABBAABBAB\".\nEi stringer doirgho 12, ebong amra dekhate pari je er cheye boro doirgher string banano oshombhob.\n\nUdahoron 2:\n\nInput: x = 3, y = 2, z = 2\nOutput: 14\nByakhya: Amra \"AB\", \"AB\", \"AA\", \"BB\", \"AA\", \"BB\" ebong \"AA\" stringgulo ei krome jora lagate pari. Tokhon amader notun string hoy \"ABABAABBAABBAA\".\nEi stringer doirgho 14, ebong amra dekhate pari je er cheye boro doirgher string banano oshombhob.\n\n\nSimaboddhota:\n\n1 <= x, y, z <= 50",
+  "en_bt": "You are given three integers x, y and z.\nYou have x strings equal to \"AA\", y strings equal to \"BB\" and z strings equal to \"AB\". You want to choose some of these strings (it can be all of them, or none) and join them in some order to make a new string. This new string must not contain \"AAA\" or \"BBB\" as a substring.\nReturn the maximum possible length of the new string.\nA substring is a non-empty consecutive sequence of letters within a string.\n\nExample 1:\n\nInput: x = 2, y = 5, z = 1\nOutput: 12\nExplanation: We can join the strings \"BB\", \"AA\", \"BB\", \"AA\", \"BB\" and \"AB\" in this order. Then our new string is \"BBAABBAABBAB\".\nThe length of this string is 12, and we can show that it is impossible to make a string of greater length.\n\nExample 2:\n\nInput: x = 3, y = 2, z = 2\nOutput: 14\nExplanation: We can join the strings \"AB\", \"AB\", \"AA\", \"BB\", \"AA\", \"BB\" and \"AA\" in this order. Then our new string is \"ABABAABBAABBAA\".\nThe length of this string is 14, and we can show that it is impossible to make a string of greater length.\n\n\nConstraints:\n\n1 <= x, y, z <= 50"
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard1",
+  "en": "how long can the string be without AAA or BBB?",
+  "keep": [],
+  "bl": "AAA ba BBB chhara stringta kotota lomba hote pare?",
+  "en_bt": "How long can the string be without AAA or BBB?"
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard2",
+  "en": "can't have 'AAA' or 'BBB' in the string",
+  "keep": [
+   "'AAA'",
+   "'BBB'"
+  ],
+  "bl": "Stringe 'AAA' ba 'BBB' thaka jabe na",
+  "en_bt": "There must be no 'AAA' or 'BBB' in the string"
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard3",
+  "en": "got 'AA', 'BB', and 'AB' strings to work with",
+  "keep": [
+   "'AA'",
+   "'AB'",
+   "'BB'"
+  ],
+  "bl": "Amar kachhe kaj korar jonno 'AA', 'BB' ar 'AB' string ache",
+  "en_bt": "I have 'AA', 'BB' and 'AB' strings to work with"
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard4",
+  "en": "x, y, z tell me how many of each string type I start with",
+  "keep": [],
+  "bl": "x, y, z bole dey protiti dhoroner string shurute amar kachhe koyta ache",
+  "en_bt": "x, y, z tell how many of each kind of string I have at the start"
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard5",
+  "en": "x, y, z can be between 1 and 50",
+  "keep": [],
+  "bl": "x, y, z 1 theke 50-er moddhe hote pare",
+  "en_bt": "x, y, z can be between 1 and 50"
+ },
+ {
+  "id": "sharded-livecodebench/2850#shard6",
+  "en": "for example, with x=2 and y=5 and z=1, the max length is 12",
+  "keep": [],
+  "bl": "Jemon, x=2, y=5 ar z=1 hole shorboccho doirgho 12",
+  "en_bt": "For example, if x=2, y=5 and z=1, the maximum length is 12"
+ },
+ {
+  "id": "sharded-livecodebench/2855#question",
+  "en": "You are given a 0-indexed array nums of n integers and an integer target.\nYou are initially positioned at index 0. In one step, you can jump from index i to any index j such that:\n\n0 <= i < j < n\n-target <= nums[j] - nums[i] <= target\n\nReturn the maximum number of jumps you can make to reach index n - 1.\nIf there is no way to reach index n - 1, return -1.\n \nExample 1:\n\nInput: nums = [1,3,6,4,1,2], target = 2\nOutput: 3\nExplanation: To go from index 0 to index n - 1 with the maximum number of jumps, you can perform the following jumping sequence:\n- Jump from index 0 to index 1. \n- Jump from index 1 to index 3.\n- Jump from index 3 to index 5.\nIt can be proven that there is no other jumping sequence that goes from 0 to n - 1 with more than 3 jumps. Hence, the answer is 3. \nExample 2:\n\nInput: nums = [1,3,6,4,1,2], target = 3\nOutput: 5\nExplanation: To go from index 0 to index n - 1 with the maximum number of jumps, you can perform the following jumping sequence:\n- Jump from index 0 to index 1.\n- Jump from index 1 to index 2.\n- Jump from index 2 to index 3.\n- Jump from index 3 to index 4.\n- Jump from index 4 to index 5.\nIt can be proven that there is no other jumping sequence that goes from 0 to n - 1 with more than 5 jumps. Hence, the answer is 5. \nExample 3:\n\nInput: nums = [1,3,6,4,1,2], target = 0\nOutput: -1\nExplanation: It can be proven that there is no jumping sequence that goes from 0 to n - 1. Hence, the answer is -1. \n\n \nConstraints:\n\n2 <= nums.length == n <= 1000\n-10^9 <= nums[i] <= 10^9\n0 <= target <= 2 * 10^9",
+  "keep": [
+   "-10^9 <= nums[i] <= 10^9",
+   "-target <= nums[j] - nums[i] <= target",
+   "0 <= i < j < n",
+   "0 <= target <= 2 * 10^9",
+   "2 <= nums.length == n <= 1000",
+   "5",
+   "nums = [1,3,6,4,1,2], target = 0",
+   "nums = [1,3,6,4,1,2], target = 2",
+   "nums = [1,3,6,4,1,2], target = 3"
+  ],
+  "bl": "Apnake n ti integerer ekti 0-indexed array nums ebong ekti integer target deowa ache.\nApni shurute index 0-te achen. Ek dhape apni index i theke jekono index j-te laf dite paren, jodi:\n\n0 <= i < j < n\n-target <= nums[j] - nums[i] <= target\n\nIndex n - 1-e pouchhate apni shorboccho kotogulo laf dite paren, shei shonkha return korun.\nIndex n - 1-e pouchhanor kono upay na thakle -1 return korun.\n\nUdahoron 1:\n\nInput: nums = [1,3,6,4,1,2], target = 2\nOutput: 3\nByakhya: Index 0 theke index n - 1-e shorboccho shonkhok lafe jete apni nicher lafer kromti onushoron korte paren:\n- Index 0 theke index 1-e laf din.\n- Index 1 theke index 3-e laf din.\n- Index 3 theke index 5-e laf din.\nEta proman kora jay je 0 theke n - 1-e jaowar emon onno kono lafer krom nei, jate 3tir beshi laf lage. Otoeb, uttor 3.\nUdahoron 2:\n\nInput: nums = [1,3,6,4,1,2], target = 3\nOutput: 5\nByakhya: Index 0 theke index n - 1-e shorboccho shonkhok lafe jete apni nicher lafer kromti onushoron korte paren:\n- Index 0 theke index 1-e laf din.\n- Index 1 theke index 2-e laf din.\n- Index 2 theke index 3-e laf din.\n- Index 3 theke index 4-e laf din.\n- Index 4 theke index 5-e laf din.\nEta proman kora jay je 0 theke n - 1-e jaowar emon onno kono lafer krom nei, jate 5tir beshi laf lage. Otoeb, uttor 5.\nUdahoron 3:\n\nInput: nums = [1,3,6,4,1,2], target = 0\nOutput: -1\nByakhya: Eta proman kora jay je 0 theke n - 1-e jaowar kono lafer kromi nei. Otoeb, uttor -1.\n\n\nSimaboddhota:\n\n2 <= nums.length == n <= 1000\n-10^9 <= nums[i] <= 10^9\n0 <= target <= 2 * 10^9",
+  "en_bt": "You are given a 0-indexed array nums of n integers and an integer target.\nAt the start you are at index 0. In one step you can jump from index i to any index j, if:\n\n0 <= i < j < n\n-target <= nums[j] - nums[i] <= target\n\nReturn the maximum number of jumps you can make to reach index n - 1.\nIf there is no way to reach index n - 1, return -1.\n\nExample 1:\n\nInput: nums = [1,3,6,4,1,2], target = 2\nOutput: 3\nExplanation: To go from index 0 to index n - 1 with the maximum number of jumps, you can follow the following sequence of jumps:\n- Jump from index 0 to index 1.\n- Jump from index 1 to index 3.\n- Jump from index 3 to index 5.\nIt can be proven that there is no other sequence of jumps going from 0 to n - 1 that takes more than 3 jumps. Therefore, the answer is 3.\nExample 2:\n\nInput: nums = [1,3,6,4,1,2], target = 3\nOutput: 5\nExplanation: To go from index 0 to index n - 1 with the maximum number of jumps, you can follow the following sequence of jumps:\n- Jump from index 0 to index 1.\n- Jump from index 1 to index 2.\n- Jump from index 2 to index 3.\n- Jump from index 3 to index 4.\n- Jump from index 4 to index 5.\nIt can be proven that there is no other sequence of jumps going from 0 to n - 1 that takes more than 5 jumps. Therefore, the answer is 5.\nExample 3:\n\nInput: nums = [1,3,6,4,1,2], target = 0\nOutput: -1\nExplanation: It can be proven that there is no sequence of jumps going from 0 to n - 1. Therefore, the answer is -1.\n\n\nConstraints:\n\n2 <= nums.length == n <= 1000\n-10^9 <= nums[i] <= 10^9\n0 <= target <= 2 * 10^9"
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard1",
+  "en": "max jumps to reach the last index? ",
+  "keep": [],
+  "bl": "Shesh indexe pouchhate shorboccho koyta laf deowa jay? ",
+  "en_bt": "What is the maximum number of jumps that can be made to reach the last index? "
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard2",
+  "en": "got an array and a target integer",
+  "keep": [],
+  "bl": "Amar kachhe ekta array ar ekta target integer ache",
+  "en_bt": "I have an array and a target integer"
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard3",
+  "en": "I can jump from index i to j if the difference of two numbers in those positions are within -target and target",
+  "keep": [],
+  "bl": "Ami index i theke j-te laf dite pari jodi oi dui jaygar shonkha dutor parthokko -target theke target-er moddhe thake",
+  "en_bt": "I can jump from index i to j if the difference of the two numbers at those two places is between -target and target"
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard4",
+  "en": "I start jumping from index 0",
+  "keep": [],
+  "bl": "Ami index 0 theke lafano shuru kori",
+  "en_bt": "I start jumping from index 0"
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard5",
+  "en": "if I can't reach the last index, just return -1",
+  "keep": [],
+  "bl": "Shesh indexe pouchhate na parle shudhu -1 return korun",
+  "en_bt": "If the last index cannot be reached, just return -1"
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard6",
+  "en": "array length is between 2 and 1000",
+  "keep": [],
+  "bl": "Array-r doirgho 2 theke 1000-er moddhe",
+  "en_bt": "The length of the array is between 2 and 1000"
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard7",
+  "en": "array values can go from -10^9 to 10^9",
+  "keep": [],
+  "bl": "Array-r man -10^9 theke 10^9 porjonto hote pare",
+  "en_bt": "The value of the array can be from -10^9 up to 10^9"
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard8",
+  "en": "target can be anywhere from 0 to 2 billion",
+  "keep": [],
+  "bl": "target 0 theke 2 billion porjonto jekono man hote pare",
+  "en_bt": "target can be any value from 0 up to 2 billion"
+ },
+ {
+  "id": "sharded-livecodebench/2855#shard9",
+  "en": "example: can't make it with [1,3,6,4,1,2] when target is 0",
+  "keep": [
+   "[1,3,6,4,1,2]"
+  ],
+  "bl": "Udahoron: target 0 hole [1,3,6,4,1,2] diye pouchhano jay na",
+  "en_bt": "Example: if target is 0, it cannot be reached with [1,3,6,4,1,2]"
+ },
+ {
+  "id": "sharded-livecodebench/2856#question",
+  "en": "You are given an array nums consisting of positive integers.\nWe call a subarray of an array complete if the following condition is satisfied:\n\nThe number of distinct elements in the subarray is equal to the number of distinct elements in the whole array.\n\nReturn the number of complete subarrays.\nA subarray is a contiguous non-empty part of an array.\n \nExample 1:\n\nInput: nums = [1,3,1,2,2]\nOutput: 4\nExplanation: The complete subarrays are the following: [1,3,1,2], [1,3,1,2,2], [3,1,2] and [3,1,2,2].\n\nExample 2:\n\nInput: nums = [5,5,5,5]\nOutput: 10\nExplanation: The array consists only of the integer 5, so any subarray is complete. The number of subarrays that we can choose is 10.\n\n \nConstraints:\n\n1 <= nums.length <= 1000\n1 <= nums[i] <= 2000",
+  "keep": [
+   "1 <= nums.length <= 1000",
+   "1 <= nums[i] <= 2000",
+   "4",
+   "[1,3,1,2]",
+   "[3,1,2,2]",
+   "[3,1,2]",
+   "nums = [1,3,1,2,2]",
+   "nums = [5,5,5,5]"
+  ],
+  "bl": "Apnake dhonattok integer niye gothito ekti array nums deowa ache.\nKono array-r subarray-ke complete bola hoy, jodi nicher shortoti puron hoy:\n\nSubarray-te alada (distinct) elementer shonkha puro array-r alada elementer shonkhar shoman.\n\nComplete subarray-r shonkha return korun.\nSubarray holo array-r porpor thaka khali noy emon ekti ongsho.\n\nUdahoron 1:\n\nInput: nums = [1,3,1,2,2]\nOutput: 4\nByakhya: Complete subarray-gulo holo: [1,3,1,2], [1,3,1,2,2], [3,1,2] ebong [3,1,2,2].\n\nUdahoron 2:\n\nInput: nums = [5,5,5,5]\nOutput: 10\nByakhya: Array-te shudhu integer 5 ache, tai jekono subarray-i complete. Amra jotogulo subarray beche nite pari, tar shonkha 10.\n\n\nSimaboddhota:\n\n1 <= nums.length <= 1000\n1 <= nums[i] <= 2000",
+  "en_bt": "You are given an array nums made of positive integers.\nA subarray of an array is called complete if the following condition is met:\n\nThe number of different (distinct) elements in the subarray is equal to the number of different elements of the whole array.\n\nReturn the number of complete subarrays.\nA subarray is a non-empty consecutive part of an array.\n\nExample 1:\n\nInput: nums = [1,3,1,2,2]\nOutput: 4\nExplanation: The complete subarrays are: [1,3,1,2], [1,3,1,2,2], [3,1,2] and [3,1,2,2].\n\nExample 2:\n\nInput: nums = [5,5,5,5]\nOutput: 10\nExplanation: The array has only the integer 5, so any subarray is complete. The number of subarrays we can choose is 10.\n\n\nConstraints:\n\n1 <= nums.length <= 1000\n1 <= nums[i] <= 2000"
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard1",
+  "en": "how many complete subarrays in the array?",
+  "keep": [],
+  "bl": "Array-te koyta complete subarray ache?",
+  "en_bt": "How many complete subarrays are there in the array?"
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard2",
+  "en": "a complete subarray has the same distinct element count as the whole array",
+  "keep": [],
+  "bl": "Ekta complete subarray-te alada elementer shonkha puro array-r shoman",
+  "en_bt": "In a complete subarray the number of different elements is equal to that of the whole array"
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard3",
+  "en": "starting with a positive integer array",
+  "keep": [],
+  "bl": "Shurute ekta dhonattok integer array ache",
+  "en_bt": "At the start there is a positive integer array"
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard4",
+  "en": "subarray means a continuous chunk of the array",
+  "keep": [],
+  "bl": "Subarray mane array-r ekta dharabahik tukro",
+  "en_bt": "A subarray means a continuous piece of an array"
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard5",
+  "en": "array length is between 1 and 1000",
+  "keep": [],
+  "bl": "Array-r doirgho 1 theke 1000-er moddhe",
+  "en_bt": "The length of the array is between 1 and 1000"
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard6",
+  "en": "each number in the array ranges from 1 to 2000",
+  "keep": [],
+  "bl": "Array-r protiti shonkha 1 theke 2000-er moddhe",
+  "en_bt": "Each number of the array is between 1 and 2000"
+ },
+ {
+  "id": "sharded-livecodebench/2856#shard7",
+  "en": "example: the array [1,3,1,2,2] has 4 complete subarrays",
+  "keep": [
+   "[1,3,1,2,2]"
+  ],
+  "bl": "Udahoron: [1,3,1,2,2] array-te 4ta complete subarray ache",
+  "en_bt": "Example: there are 4 complete subarrays in the array [1,3,1,2,2]"
+ },
+ {
+  "id": "sharded-livecodebench/2857#question",
+  "en": "A truck has two fuel tanks. You are given two integers, mainTank representing the fuel present in the main tank in liters and additionalTank representing the fuel present in the additional tank in liters.\nThe truck has a mileage of 10 km per liter. Whenever 5 liters of fuel get used up in the main tank, if the additional tank has at least 1 liters of fuel, 1 liters of fuel will be transferred from the additional tank to the main tank.\nReturn the maximum distance which can be traveled.\nNote: Injection from the additional tank is not continuous. It happens suddenly and immediately for every 5 liters consumed.\n \nExample 1:\n\nInput: mainTank = 5, additionalTank = 10\nOutput: 60\nExplanation: \nAfter spending 5 litre of fuel, fuel remaining is (5 - 5 + 1) = 1 litre and distance traveled is 50km.\nAfter spending another 1 litre of fuel, no fuel gets injected in the main tank and the main tank becomes empty.\nTotal distance traveled is 60km.\n\nExample 2:\n\nInput: mainTank = 1, additionalTank = 2\nOutput: 10\nExplanation: \nAfter spending 1 litre of fuel, the main tank becomes empty.\nTotal distance traveled is 10km.\n\n\n \nConstraints:\n\n1 <= mainTank, additionalTank <= 100",
+  "keep": [
+   "1 <= mainTank, additionalTank <= 100",
+   "60",
+   "mainTank = 1, additionalTank = 2",
+   "mainTank = 5, additionalTank = 10"
+  ],
+  "bl": "Ekti truck-e duti jalani tank ache. Apnake duti integer deowa ache: mainTank, ja mul tank-e thaka jalanir poriman litere bojhay, ebong additionalTank, ja otirikto tank-e thaka jalanir poriman litere bojhay.\nTrucktir mileage proti litere 10 km. Mul tank-e jokhoni 5 liter jalani khoroch hoye jay, tokhon otirikto tank-e ontoto 1 liter jalani thakle otirikto tank theke mul tank-e 1 liter jalani sthanantorito hoy.\nShorboccho je durotto otikrom kora jay, sheti return korun.\nDroshtobbo: Otirikto tank theke jalani dhala kromagoto noy. Proti 5 liter khoroch howar shathe shathe eti hothat ebong tatkhonikbhabe ghote.\n\nUdahoron 1:\n\nInput: mainTank = 5, additionalTank = 10\nOutput: 60\nByakhya:\n5 liter jalani khoroch korar por oboshishto jalani (5 - 5 + 1) = 1 liter ebong otikranto durotto 50 km.\nAro 1 liter jalani khoroch korar por mul tank-e ar kono jalani dhala hoy na ebong mul tank khali hoye jay.\nMot otikranto durotto 60 km.\n\nUdahoron 2:\n\nInput: mainTank = 1, additionalTank = 2\nOutput: 10\nByakhya:\n1 liter jalani khoroch korar por mul tank khali hoye jay.\nMot otikranto durotto 10 km.\n\n\n\nSimaboddhota:\n\n1 <= mainTank, additionalTank <= 100",
+  "en_bt": "A truck has two fuel tanks. You are given two integers: mainTank, which represents the amount of fuel in the main tank in liters, and additionalTank, which represents the amount of fuel in the additional tank in liters.\nThe truck's mileage is 10 km per liter. Whenever 5 liters of fuel get used up in the main tank, if the additional tank has at least 1 liter of fuel, 1 liter of fuel is transferred from the additional tank to the main tank.\nReturn the maximum distance that can be travelled.\nNote: Pouring of fuel from the additional tank is not continuous. It happens suddenly and immediately with every 5 liters used up.\n\nExample 1:\n\nInput: mainTank = 5, additionalTank = 10\nOutput: 60\nExplanation:\nAfter using 5 liters of fuel, the remaining fuel is (5 - 5 + 1) = 1 liter and the distance travelled is 50 km.\nAfter using 1 more liter of fuel, no more fuel is poured into the main tank and the main tank becomes empty.\nThe total distance travelled is 60 km.\n\nExample 2:\n\nInput: mainTank = 1, additionalTank = 2\nOutput: 10\nExplanation:\nAfter using 1 liter of fuel, the main tank becomes empty.\nThe total distance travelled is 10 km.\n\n\n\nConstraints:\n\n1 <= mainTank, additionalTank <= 100"
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard1",
+  "en": "what's the max distance the truck can travel?",
+  "keep": [],
+  "bl": "Truckta shorboccho koto durotto jete parbe?",
+  "en_bt": "What is the maximum distance the truck will be able to go?"
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard2",
+  "en": "every time the main tank uses up 5 liters, you can transfer 1 liter from the additional tank if there's enough left",
+  "keep": [],
+  "bl": "Mul tank protibar 5 liter khoroch korle, otirikto tank-e jotheshto thakle shekhan theke 1 liter transfer kora jay",
+  "en_bt": "Each time the main tank uses up 5 liters, 1 liter can be transferred from the additional tank if it has enough"
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard3",
+  "en": "the truck travels 10 km for every liter of fuel used",
+  "keep": [],
+  "bl": "Truckta proti liter jalani khoroche 10 km jay",
+  "en_bt": "The truck goes 10 km per liter of fuel used"
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard4",
+  "en": "the truck's got two tanks for fuel",
+  "keep": [],
+  "bl": "Trucktay jalanir jonno duto tank ache",
+  "en_bt": "The truck has two tanks for fuel"
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard5",
+  "en": "you start with a certain amount of fuel in both the main and additional tanks",
+  "keep": [],
+  "bl": "Shurute mul ar otirikto, dui tank-ei nirdishto poriman jalani thake",
+  "en_bt": "At the start both tanks, main and additional, have a specific amount of fuel"
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard6",
+  "en": "fuel jumps from the additional tank to the main tank in a quick burst, not in a steady stream",
+  "keep": [],
+  "bl": "Jalani otirikto tank theke mul tank-e hothat ek jhotkay jay, dharabahik srote noy",
+  "en_bt": "Fuel goes from the additional tank to the main tank suddenly in one jolt, not in a continuous stream"
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard7",
+  "en": "the fuel in either tank is between 1 and 100 liters",
+  "keep": [],
+  "bl": "Jekono tanker jalani 1 theke 100 literer moddhe",
+  "en_bt": "The fuel of any tank is between 1 and 100 liters"
+ },
+ {
+  "id": "sharded-livecodebench/2857#shard8",
+  "en": "a case: with 5 in the main and 10 in the additional, you can go 60 km",
+  "keep": [],
+  "bl": "Ekta case: mul tank-e 5 ar otirikto tank-e 10 thakle 60 km jaowa jay",
+  "en_bt": "One case: with 5 in the main tank and 10 in the additional tank, 60 km can be travelled"
+ },
+ {
+  "id": "sharded-livecodebench/2866#question",
+  "en": "You are given a 0-indexed integer array nums and an integer threshold.\nFind the length of the longest subarray of nums starting at index l and ending at index r (0 <= l <= r < nums.length) that satisfies the following conditions:\n\nnums[l] % 2 == 0\nFor all indices i in the range [l, r - 1], nums[i] % 2 != nums[i + 1] % 2\nFor all indices i in the range [l, r], nums[i] <= threshold\n\nReturn an integer denoting the length of the longest such subarray.\nNote: A subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [3,2,5,4], threshold = 5\nOutput: 3\nExplanation: In this example, we can select the subarray that starts at l = 1 and ends at r = 3 => [2,5,4]. This subarray satisfies the conditions.\nHence, the answer is the length of the subarray, 3. We can show that 3 is the maximum possible achievable length.\nExample 2:\n\nInput: nums = [1,2], threshold = 2\nOutput: 1\nExplanation: In this example, we can select the subarray that starts at l = 1 and ends at r = 1 => [2]. \nIt satisfies all the conditions and we can show that 1 is the maximum possible achievable length.\n\nExample 3:\n\nInput: nums = [2,3,4,5], threshold = 4\nOutput: 3\nExplanation: In this example, we can select the subarray that starts at l = 0 and ends at r = 2 => [2,3,4]. \nIt satisfies all the conditions.\nHence, the answer is the length of the subarray, 3. We can show that 3 is the maximum possible achievable length.\n\n \nConstraints:\n\n1 <= nums.length <= 100 \n1 <= nums[i] <= 100 \n1 <= threshold <= 100",
+  "keep": [
+   "1 <= nums.length <= 100",
+   "1 <= nums[i] <= 100",
+   "1 <= threshold <= 100",
+   "[2,3,4]",
+   "[2,5,4]",
+   "[2]",
+   "[i + 1]",
+   "[l, r - 1]",
+   "nums = [1,2], threshold = 2",
+   "nums = [2,3,4,5], threshold = 4",
+   "nums = [3,2,5,4], threshold = 5",
+   "nums[l]"
+  ],
+  "bl": "Apnake ekti 0-indexed integer array nums ebong ekti integer threshold deowa ache.\nnums-er emon sobcheye lomba subarray-r doirgho ber korun, ja index l theke shuru hoye index r-e shesh hoy (0 <= l <= r < nums.length) ebong nicher shortogulo puron kore:\n\nnums[l] % 2 == 0\n[l, r - 1] ranger shob index i-er jonno nums[i] % 2 != nums[i + 1] % 2\n[l, r] ranger shob index i-er jonno nums[i] <= threshold\n\nEmon sobcheye lomba subarray-r doirgho bojhay je integer, sheti return korun.\nDroshtobbo: Subarray holo array-r bhetorer porpor thaka khali noy emon elementer krom.\n\nUdahoron 1:\n\nInput: nums = [3,2,5,4], threshold = 5\nOutput: 3\nByakhya: Ei udahorone amra l = 1 theke shuru hoye r = 3-e shesh howa subarray beche nite pari => [2,5,4]. Ei subarray shortogulo puron kore.\nOtoeb, uttor holo subarray-tir doirgho, 3. Amra dekhate pari je 3-i shorboccho shombhabbo doirgho.\nUdahoron 2:\n\nInput: nums = [1,2], threshold = 2\nOutput: 1\nByakhya: Ei udahorone amra l = 1 theke shuru hoye r = 1-e shesh howa subarray beche nite pari => [2].\nEti shob shorto puron kore ebong amra dekhate pari je 1-i shorboccho shombhabbo doirgho.\n\nUdahoron 3:\n\nInput: nums = [2,3,4,5], threshold = 4\nOutput: 3\nByakhya: Ei udahorone amra l = 0 theke shuru hoye r = 2-e shesh howa subarray beche nite pari => [2,3,4].\nEti shob shorto puron kore.\nOtoeb, uttor holo subarray-tir doirgho, 3. Amra dekhate pari je 3-i shorboccho shombhabbo doirgho.\n\n\nSimaboddhota:\n\n1 <= nums.length <= 100\n1 <= nums[i] <= 100\n1 <= threshold <= 100",
+  "en_bt": "You are given a 0-indexed integer array nums and an integer threshold.\nFind the length of the longest subarray of nums that starts at index l and ends at index r (0 <= l <= r < nums.length) and meets the following conditions:\n\nnums[l] % 2 == 0\nFor all indices i in the range [l, r - 1], nums[i] % 2 != nums[i + 1] % 2\nFor all indices i in the range [l, r], nums[i] <= threshold\n\nReturn the integer that represents the length of such a longest subarray.\nNote: A subarray is a non-empty consecutive sequence of elements within an array.\n\nExample 1:\n\nInput: nums = [3,2,5,4], threshold = 5\nOutput: 3\nExplanation: In this example we can choose the subarray starting at l = 1 and ending at r = 3 => [2,5,4]. This subarray meets the conditions.\nTherefore, the answer is the length of the subarray, 3. We can show that 3 is the maximum possible length.\nExample 2:\n\nInput: nums = [1,2], threshold = 2\nOutput: 1\nExplanation: In this example we can choose the subarray starting at l = 1 and ending at r = 1 => [2].\nIt meets all conditions and we can show that 1 is the maximum possible length.\n\nExample 3:\n\nInput: nums = [2,3,4,5], threshold = 4\nOutput: 3\nExplanation: In this example we can choose the subarray starting at l = 0 and ending at r = 2 => [2,3,4].\nIt meets all conditions.\nTherefore, the answer is the length of the subarray, 3. We can show that 3 is the maximum possible length.\n\n\nConstraints:\n\n1 <= nums.length <= 100\n1 <= nums[i] <= 100\n1 <= threshold <= 100"
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard1",
+  "en": "longest subarray meeting conditions?",
+  "keep": [],
+  "bl": "Shortogulo mene chola sobcheye lomba subarray konta?",
+  "en_bt": "Which is the longest subarray that follows the conditions?"
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard2",
+  "en": "subarray needs to start with an even number",
+  "keep": [],
+  "bl": "Subarray shuru hote hobe ekta jor shonkha diye",
+  "en_bt": "The subarray must start with an even number"
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard3",
+  "en": "numbers in the subarray should alternate between even and odd",
+  "keep": [],
+  "bl": "Subarray-r shonkhagulo jor ar bijorer moddhe pala kore ashte hobe",
+  "en_bt": "The numbers of the subarray must alternate between even and odd"
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard4",
+  "en": "each number in the subarray has to be less than or equal to threshold",
+  "keep": [],
+  "bl": "Subarray-r protiti shonkha threshold-er shoman ba tar cheye chhoto hote hobe",
+  "en_bt": "Each number of the subarray must be equal to or smaller than the threshold"
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard5",
+  "en": "output the length of the longest subarray that fits",
+  "keep": [],
+  "bl": "Je sobcheye lomba subarray-ta shorte mele, tar doirgho output din",
+  "en_bt": "Output the length of the longest subarray that matches the conditions"
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard6",
+  "en": "the setup gives you an array and a threshold number",
+  "keep": [],
+  "bl": "Input-e ekta array ar ekta threshold shonkha deowa thake",
+  "en_bt": "The input gives an array and a threshold number"
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard7",
+  "en": "array length can be up to 100",
+  "keep": [],
+  "bl": "Array-r doirgho 100 porjonto hote pare",
+  "en_bt": "The length of the array can be up to 100"
+ },
+ {
+  "id": "sharded-livecodebench/2866#shard8",
+  "en": "example: for nums [3,2,5,4] with threshold 5, the longest valid subarray length is 3",
+  "keep": [
+   "[3,2,5,4]"
+  ],
+  "bl": "Udahoron: nums [3,2,5,4] ar threshold 5 hole sobcheye lomba boidho subarray-r doirgho 3",
+  "en_bt": "Example: if nums is [3,2,5,4] and threshold is 5, the length of the longest valid subarray is 3"
+ },
+ {
+  "id": "sharded-livecodebench/2867#question",
+  "en": "You are given a binary array nums.\nA subarray of an array is good if it contains exactly one element with the value 1.\nReturn an integer denoting the number of ways to split the array nums into good subarrays. As the number may be too large, return it modulo 10^9 + 7.\nA subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [0,1,0,0,1]\nOutput: 3\nExplanation: There are 3 ways to split nums into good subarrays:\n- [0,1] [0,0,1]\n- [0,1,0] [0,1]\n- [0,1,0,0] [1]\n\nExample 2:\n\nInput: nums = [0,1,0]\nOutput: 1\nExplanation: There is 1 way to split nums into good subarrays:\n- [0,1,0]\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n0 <= nums[i] <= 1",
+  "keep": [
+   "0 <= nums[i] <= 1",
+   "1 <= nums.length <= 10^5",
+   "3",
+   "[0,0,1]",
+   "[0,1,0,0]",
+   "[0,1]",
+   "[1]",
+   "nums = [0,1,0,0,1]",
+   "nums = [0,1,0]"
+  ],
+  "bl": "Apnake ekti binary array nums deowa ache.\nKono array-r subarray good hobe jodi tate man 1 emon thik ekti element thake.\nnums array-ke good subarray-te bhag korar mot kotogulo upay ache, shei shonkha return korun. Shonkhati onek boro hote pare bole etike 10^9 + 7 diye modulo kore return korun.\nSubarray holo array-r porpor thaka khali noy emon elementer krom.\n\nUdahoron 1:\n\nInput: nums = [0,1,0,0,1]\nOutput: 3\nByakhya: nums-ke good subarray-te bhag korar 3ti upay ache:\n- [0,1] [0,0,1]\n- [0,1,0] [0,1]\n- [0,1,0,0] [1]\n\nUdahoron 2:\n\nInput: nums = [0,1,0]\nOutput: 1\nByakhya: nums-ke good subarray-te bhag korar 1ti upay ache:\n- [0,1,0]\n\n\nSimaboddhota:\n\n1 <= nums.length <= 10^5\n0 <= nums[i] <= 1",
+  "en_bt": "You are given a binary array nums.\nA subarray of an array will be good if it has exactly one element with the value 1.\nReturn the total number of ways there are to divide the nums array into good subarrays. Since the number can be very large, return it modulo 10^9 + 7.\nA subarray is a non-empty consecutive sequence of elements of an array.\n\nExample 1:\n\nInput: nums = [0,1,0,0,1]\nOutput: 3\nExplanation: There are 3 ways to divide nums into good subarrays:\n- [0,1] [0,0,1]\n- [0,1,0] [0,1]\n- [0,1,0,0] [1]\n\nExample 2:\n\nInput: nums = [0,1,0]\nOutput: 1\nExplanation: There is 1 way to divide nums into good subarrays:\n- [0,1,0]\n\n\nConstraints:\n\n1 <= nums.length <= 10^5\n0 <= nums[i] <= 1"
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard1",
+  "en": "how many ways to split array into subarrays with exactly one '1'?",
+  "keep": [
+   "'1'"
+  ],
+  "bl": "Ekta array-ke thik ekta '1' ache emon subarray-te bhag korar koyta upay ache?",
+  "en_bt": "How many ways are there to divide an array into subarrays that have exactly one '1'?"
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard2",
+  "en": "A good subarray has just one '1' in it",
+  "keep": [
+   "'1'"
+  ],
+  "bl": "Good subarray-te thik ekta '1' thake",
+  "en_bt": "A good subarray has exactly one '1'"
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard3",
+  "en": "If the number is huge, just return the result modulo 10^9 + 7",
+  "keep": [],
+  "bl": "Shonkhata onek boro hole shudhu folafolta 10^9 + 7 diye modulo kore return korun",
+  "en_bt": "If the number is very large, just return the result modulo 10^9 + 7"
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard4",
+  "en": "The input is a binary array",
+  "keep": [],
+  "bl": "Input ekta binary array",
+  "en_bt": "The input is a binary array"
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard5",
+  "en": "Oh, and subarrays are basically any block of the array",
+  "keep": [],
+  "bl": "Ar hae, subarray muloto array-r jekono ektana ongsho",
+  "en_bt": "And yes, a subarray is basically any continuous part of an array"
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard6",
+  "en": "The array's length is between 1 and 100,000",
+  "keep": [],
+  "bl": "Array-r doirgho 1 theke 100,000-er moddhe",
+  "en_bt": "The length of the array is between 1 and 100,000"
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard7",
+  "en": "Elements in the array are either 0 or 1",
+  "keep": [],
+  "bl": "Array-r elementgulo hoy 0, noyto 1",
+  "en_bt": "The elements of the array are either 0 or 1"
+ },
+ {
+  "id": "sharded-livecodebench/2867#shard8",
+  "en": "For example, [0,1,0,0,1] can be split into good subarrays in 3 ways",
+  "keep": [
+   "[0,1,0,0,1]"
+  ],
+  "bl": "Jemon, [0,1,0,0,1]-ke 3 upaye good subarray-te bhag kora jay",
+  "en_bt": "For example, [0,1,0,0,1] can be divided into good subarrays in 3 ways"
+ },
+ {
+  "id": "sharded-livecodebench/2868#question",
+  "en": "You are given a 0-indexed integer array nums. A subarray of nums is called continuous if:\n\nLet i, i + 1, ..., j_ be the indices in the subarray. Then, for each pair of indices i <= i_1, i_2 <= j, 0 <= |nums[i_1] - nums[i_2]| <= 2.\n\nReturn the total number of continuous subarrays.\nA subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [5,4,2,4]\nOutput: 8\nExplanation: \nContinuous subarray of size 1: [5], [4], [2], [4].\nContinuous subarray of size 2: [5,4], [4,2], [2,4].\nContinuous subarray of size 3: [4,2,4].\nThereare no subarrys of size 4.\nTotal continuous subarrays = 4 + 3 + 1 = 8.\nIt can be shown that there are no more continuous subarrays.\n\n \nExample 2:\n\nInput: nums = [1,2,3]\nOutput: 6\nExplanation: \nContinuous subarray of size 1: [1], [2], [3].\nContinuous subarray of size 2: [1,2], [2,3].\nContinuous subarray of size 3: [1,2,3].\nTotal continuous subarrays = 3 + 2 + 1 = 6.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9",
+  "keep": [
+   "1 <= nums.length <= 10^5",
+   "1 <= nums[i] <= 10^9",
+   "6",
+   "8",
+   "[1,2]",
+   "[1]",
+   "[2,3]",
+   "[2,4]",
+   "[2]",
+   "[3]",
+   "[4,2,4]",
+   "[4,2]",
+   "[4]",
+   "[5,4]",
+   "[5]",
+   "nums = [1,2,3]",
+   "nums = [5,4,2,4]",
+   "nums[i_1]",
+   "nums[i_2]"
+  ],
+  "bl": "Apnake ekti 0-indexed integer array nums deowa ache. nums-er ekti subarray-ke continuous bola hoy jodi:\n\nDhorun i, i + 1, ..., j_ holo subarray-r indexgulo. Tahole i <= i_1, i_2 <= j shorter protiti index jorar jonno 0 <= |nums[i_1] - nums[i_2]| <= 2.\n\nContinuous subarray-r mot shonkha return korun.\nSubarray holo array-r porpor thaka khali noy emon elementer krom.\n\nUdahoron 1:\n\nInput: nums = [5,4,2,4]\nOutput: 8\nByakhya:\nSize 1-er continuous subarray: [5], [4], [2], [4].\nSize 2-er continuous subarray: [5,4], [4,2], [2,4].\nSize 3-er continuous subarray: [4,2,4].\nSize 4-er kono subarray nei.\nMot continuous subarray = 4 + 3 + 1 = 8.\nDekhano jay je er beshi continuous subarray nei.\n\n\nUdahoron 2:\n\nInput: nums = [1,2,3]\nOutput: 6\nByakhya:\nSize 1-er continuous subarray: [1], [2], [3].\nSize 2-er continuous subarray: [1,2], [2,3].\nSize 3-er continuous subarray: [1,2,3].\nMot continuous subarray = 3 + 2 + 1 = 6.\n\n\nSimaboddhota:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9",
+  "en_bt": "You are given a 0-indexed integer array nums. A subarray of nums is called continuous if:\n\nSuppose i, i + 1, ..., j_ are the indices of the subarray. Then for each pair of indices with i <= i_1, i_2 <= j, 0 <= |nums[i_1] - nums[i_2]| <= 2.\n\nReturn the total number of continuous subarrays.\nA subarray is a non-empty consecutive sequence of elements of an array.\n\nExample 1:\n\nInput: nums = [5,4,2,4]\nOutput: 8\nExplanation:\nContinuous subarrays of size 1: [5], [4], [2], [4].\nContinuous subarrays of size 2: [5,4], [4,2], [2,4].\nContinuous subarrays of size 3: [4,2,4].\nThere is no subarray of size 4.\nTotal continuous subarrays = 4 + 3 + 1 = 8.\nIt can be shown that there are no more continuous subarrays.\n\n\nExample 2:\n\nInput: nums = [1,2,3]\nOutput: 6\nExplanation:\nContinuous subarrays of size 1: [1], [2], [3].\nContinuous subarrays of size 2: [1,2], [2,3].\nContinuous subarrays of size 3: [1,2,3].\nTotal continuous subarrays = 3 + 2 + 1 = 6.\n\n\nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9"
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard1",
+  "en": "how many continuous subarrays in nums?",
+  "keep": [],
+  "bl": "nums-e koyta continuous subarray ache?",
+  "en_bt": "How many continuous subarrays are there in nums?"
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard2",
+  "en": "a subarray is continuous if the difference between any two numbers in it is 2 or less",
+  "keep": [],
+  "bl": "Ekta subarray continuous hoy jodi tar bhetorer jekono duto shonkhar parthokko 2 ba tar kom hoy",
+  "en_bt": "A subarray is continuous if the difference of any two numbers within it is 2 or less"
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard3",
+  "en": "working with a 0-indexed integer array called nums",
+  "keep": [],
+  "bl": "nums namer ekta 0-indexed integer array niye kaj korchhi",
+  "en_bt": "Working with a 0-indexed integer array named nums"
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard4",
+  "en": "subarrays have to be contiguous and non-empty",
+  "keep": [],
+  "bl": "Subarray oboshshoi porpor thaka ar khali noy emon hote hobe",
+  "en_bt": "A subarray must be consecutive and non-empty"
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard5",
+  "en": "example with nums as [5,4,2,4] gives us a total of 8 continuous subarrays",
+  "keep": [
+   "[5,4,2,4]"
+  ],
+  "bl": "Udahoron: nums [5,4,2,4] hole mot 8ta continuous subarray paowa jay",
+  "en_bt": "Example: if nums is [5,4,2,4], a total of 8 continuous subarrays are obtained"
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard6",
+  "en": "another example with nums as [1,2,3] totals 6 continuous subarrays",
+  "keep": [
+   "[1,2,3]"
+  ],
+  "bl": "Arekta udahoron: nums [1,2,3] hole mot 6ta continuous subarray",
+  "en_bt": "Another example: if nums is [1,2,3], a total of 6 continuous subarrays"
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard7",
+  "en": "nums length can be from 1 to 100,000",
+  "keep": [],
+  "bl": "nums-er doirgho 1 theke 100,000 porjonto hote pare",
+  "en_bt": "The length of nums can be from 1 up to 100,000"
+ },
+ {
+  "id": "sharded-livecodebench/2868#shard8",
+  "en": "each element in nums can be between 1 and 1,000,000,000",
+  "keep": [],
+  "bl": "nums-er protiti element 1 theke 1,000,000,000-er moddhe hote pare",
+  "en_bt": "Each element of nums can be between 1 and 1,000,000,000"
+ },
+ {
+  "id": "sharded-livecodebench/2869#question",
+  "en": "You are given two 0-indexed integer arrays nums1 and nums2 of length n.\nLet's define another 0-indexed integer array, nums3, of length n. For each index i in the range [0, n - 1], you can assign either nums1[i] or nums2[i] to nums3[i].\nYour task is to maximize the length of the longest non-decreasing subarray in nums3 by choosing its values optimally.\nReturn an integer representing the length of the longest non-decreasing subarray in nums3.\nNote: A subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums1 = [2,3,1], nums2 = [1,2,1]\nOutput: 2\nExplanation: One way to construct nums3 is: \nnums3 = [nums1[0], nums2[1], nums2[2]] => [2,2,1]. \nThe subarray starting from index 0 and ending at index 1, [2,2], forms a non-decreasing subarray of length 2. \nWe can show that 2 is the maximum achievable length.\nExample 2:\n\nInput: nums1 = [1,3,2,1], nums2 = [2,2,3,4]\nOutput: 4\nExplanation: One way to construct nums3 is: \nnums3 = [nums1[0], nums2[1], nums2[2], nums2[3]] => [1,2,3,4]. \nThe entire array forms a non-decreasing subarray of length 4, making it the maximum achievable length.\n\nExample 3:\n\nInput: nums1 = [1,1], nums2 = [2,2]\nOutput: 2\nExplanation: One way to construct nums3 is: \nnums3 = [nums1[0], nums1[1]] => [1,1]. \nThe entire array forms a non-decreasing subarray of length 2, making it the maximum achievable length.\n\n \nConstraints:\n\n1 <= nums1.length == nums2.length == n <= 10^5\n1 <= nums1[i], nums2[i] <= 10^9",
+  "keep": [
+   "1 <= nums1.length == nums2.length == n <= 10^5",
+   "1 <= nums1[i], nums2[i] <= 10^9",
+   "[0, n - 1]",
+   "[1,2,3,4]",
+   "[2,2,1]",
+   "nums1 = [1,1], nums2 = [2,2]",
+   "nums1 = [1,3,2,1], nums2 = [2,2,3,4]",
+   "nums1 = [2,3,1], nums2 = [1,2,1]",
+   "nums1[0]",
+   "nums1[1]",
+   "nums2[1]",
+   "nums2[2]",
+   "nums2[3]",
+   "nums3[i]"
+  ],
+  "bl": "Apnake n doirgher duti 0-indexed integer array nums1 o nums2 deowa ache.\nDhorun n doirgher arekti 0-indexed integer array nums3 ache. [0, n - 1] ranger protiti index i-er jonno apni nums3[i]-te nums1[i] othoba nums2[i] boshate paren.\nApnar kaj holo mangulo shorbottombhabe beche niye nums3-er sobcheye lomba non-decreasing subarray-r doirgho shorboccho kora.\nnums3-er sobcheye lomba non-decreasing subarray-r doirgho bojhay emon ekti integer return korun.\nDroshtobbo: Subarray holo array-r bhetorer porpor thaka khali noy emon elementer krom.\n\nUdahoron 1:\n\nInput: nums1 = [2,3,1], nums2 = [1,2,1]\nOutput: 2\nByakhya: nums3 bananor ekti upay holo:\nnums3 = [nums1[0], nums2[1], nums2[2]] => [2,2,1].\nIndex 0 theke shuru hoye index 1-e shesh howa subarray [2,2] doirgho 2-er ekti non-decreasing subarray toiri kore.\nAmra dekhate pari je 2-i orjonjoggo shorboccho doirgho.\nUdahoron 2:\n\nInput: nums1 = [1,3,2,1], nums2 = [2,2,3,4]\nOutput: 4\nByakhya: nums3 bananor ekti upay holo:\nnums3 = [nums1[0], nums2[1], nums2[2], nums2[3]] => [1,2,3,4].\nPuro array-tii doirgho 4-er ekti non-decreasing subarray toiri kore, ja shorboccho orjonjoggo doirgho.\n\nUdahoron 3:\n\nInput: nums1 = [1,1], nums2 = [2,2]\nOutput: 2\nByakhya: nums3 bananor ekti upay holo:\nnums3 = [nums1[0], nums1[1]] => [1,1].\nPuro array-tii doirgho 2-er ekti non-decreasing subarray toiri kore, ja shorboccho orjonjoggo doirgho.\n\n\nSimaboddhota:\n\n1 <= nums1.length == nums2.length == n <= 10^5\n1 <= nums1[i], nums2[i] <= 10^9",
+  "en_bt": "You are given two 0-indexed integer arrays nums1 and nums2 of length n.\nSuppose there is another 0-indexed integer array nums3 of length n. For each index i in the range [0, n - 1] you can place either nums1[i] or nums2[i] at nums3[i].\nYour task is to maximize the length of the longest non-decreasing subarray of nums3 by choosing the values in the best way.\nReturn an integer that represents the length of the longest non-decreasing subarray of nums3.\nNote: A subarray is a non-empty consecutive sequence of elements within an array.\n\nExample 1:\n\nInput: nums1 = [2,3,1], nums2 = [1,2,1]\nOutput: 2\nExplanation: One way to make nums3 is:\nnums3 = [nums1[0], nums2[1], nums2[2]] => [2,2,1].\nThe subarray [2,2], starting at index 0 and ending at index 1, forms a non-decreasing subarray of length 2.\nWe can show that 2 is the maximum achievable length.\nExample 2:\n\nInput: nums1 = [1,3,2,1], nums2 = [2,2,3,4]\nOutput: 4\nExplanation: One way to make nums3 is:\nnums3 = [nums1[0], nums2[1], nums2[2], nums2[3]] => [1,2,3,4].\nThe whole array forms a non-decreasing subarray of length 4, which is the maximum achievable length.\n\nExample 3:\n\nInput: nums1 = [1,1], nums2 = [2,2]\nOutput: 2\nExplanation: One way to make nums3 is:\nnums3 = [nums1[0], nums1[1]] => [1,1].\nThe whole array forms a non-decreasing subarray of length 2, which is the maximum achievable length.\n\n\nConstraints:\n\n1 <= nums1.length == nums2.length == n <= 10^5\n1 <= nums1[i], nums2[i] <= 10^9"
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard1",
+  "en": "how to maximize longest non-decreasing subarray from 2 arrays?",
+  "keep": [],
+  "bl": "2ta array theke sobcheye lomba non-decreasing subarray shorboccho kibhabe kora jay?",
+  "en_bt": "How can the longest non-decreasing subarray from 2 arrays be maximized?"
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard2",
+  "en": "for each spot in the new array, I pick either the element at corresponding indices from nums1 or nums2",
+  "keep": [],
+  "bl": "Notun array-r protiti jaygay ami nums1 ba nums2 theke shongshlishto indexer elementta nii",
+  "en_bt": "At each place of the new array I take the element of the corresponding index from nums1 or nums2"
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard3",
+  "en": "so, I have two integer arrays, nums1 and nums2, both the same length",
+  "keep": [],
+  "bl": "To, amar kachhe duto integer array ache, nums1 ar nums2, dutor doirgho shoman",
+  "en_bt": "So, I have two integer arrays, nums1 and nums2, both of equal length"
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard4",
+  "en": "need to return the length of that longest non-decreasing subarray",
+  "keep": [],
+  "bl": "Oi sobcheye lomba non-decreasing subarray-r doirgho return korte hobe",
+  "en_bt": "The length of that longest non-decreasing subarray has to be returned"
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard5",
+  "en": "array length can be as big as 100,000",
+  "keep": [],
+  "bl": "Array-r doirgho 100,000 porjonto boro hote pare",
+  "en_bt": "The length of the arrays can be as large as 100,000"
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard6",
+  "en": "values in nums1 and nums2 can go up to 10^9",
+  "keep": [],
+  "bl": "nums1 ar nums2-er man 10^9 porjonto hote pare",
+  "en_bt": "The values of nums1 and nums2 can be up to 10^9"
+ },
+ {
+  "id": "sharded-livecodebench/2869#shard7",
+  "en": "like in this example: nums1 = [1,3,2,1], nums2 = [2,2,3,4] gives 4",
+  "keep": [
+   "[1,3,2,1]",
+   "[2,2,3,4]"
+  ],
+  "bl": "Jemon ei udahorone: nums1 = [1,3,2,1], nums2 = [2,2,3,4] hole uttor 4",
+  "en_bt": "Like in this example: if nums1 = [1,3,2,1], nums2 = [2,2,3,4], the answer is 4"
+ },
+ {
+  "id": "sharded-livecodebench/2872#question",
+  "en": "You are given a 0-indexed array nums consisting of positive integers.\nYou can do the following operation on the array any number of times:\n\nChoose an integer i such that 0 <= i < nums.length - 1 and nums[i] <= nums[i + 1]. Replace the element nums[i + 1] with nums[i] + nums[i + 1] and delete the element nums[i] from the array.\n\nReturn the value of the largest element that you can possibly obtain in the final array.\n \nExample 1:\n\nInput: nums = [2,3,7,9,3]\nOutput: 21\nExplanation: We can apply the following operations on the array:\n- Choose i = 0. The resulting array will be nums = [5,7,9,3].\n- Choose i = 1. The resulting array will be nums = [5,16,3].\n- Choose i = 0. The resulting array will be nums = [21,3].\nThe largest element in the final array is 21. It can be shown that we cannot obtain a larger element.\n\nExample 2:\n\nInput: nums = [5,3,3]\nOutput: 11\nExplanation: We can do the following operations on the array:\n- Choose i = 1. The resulting array will be nums = [5,6].\n- Choose i = 0. The resulting array will be nums = [11].\nThere is only one element in the final array, which is 11.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^6",
+  "keep": [
+   "1 <= nums.length <= 10^5",
+   "1 <= nums[i] <= 10^6",
+   "[11]",
+   "[21,3]",
+   "[5,16,3]",
+   "[5,6]",
+   "[5,7,9,3]",
+   "[i + 1]",
+   "nums = [2,3,7,9,3]",
+   "nums = [5,3,3]"
+  ],
+  "bl": "Apnake dhonattok integer niye gothito ekti 0-indexed array nums deowa ache.\nApni array-tir opor nicher operationti jotobar khushi korte paren:\n\nEmon ekti integer i beche nin jeno 0 <= i < nums.length - 1 ebong nums[i] <= nums[i + 1] hoy. nums[i + 1] element-ke nums[i] + nums[i + 1] diye bodle din ebong nums[i] elementti array theke muche felun.\n\nChuranto array-te apni shombhabbo shorboccho je elementer man pete paren, sheti return korun.\n\nUdahoron 1:\n\nInput: nums = [2,3,7,9,3]\nOutput: 21\nByakhya: Amra array-tir opor nicher operationgulo korte pari:\n- i = 0 beche nin. Folafol array hobe nums = [5,7,9,3].\n- i = 1 beche nin. Folafol array hobe nums = [5,16,3].\n- i = 0 beche nin. Folafol array hobe nums = [21,3].\nChuranto array-r sobcheye boro element 21. Dekhano jay je er cheye boro kono element paowa shombhob noy.\n\nUdahoron 2:\n\nInput: nums = [5,3,3]\nOutput: 11\nByakhya: Amra array-tir opor nicher operationgulo korte pari:\n- i = 1 beche nin. Folafol array hobe nums = [5,6].\n- i = 0 beche nin. Folafol array hobe nums = [11].\nChuranto array-te matro ekti element ache, sheti 11.\n\n\nSimaboddhota:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^6",
+  "en_bt": "You are given a 0-indexed array nums made of positive integers.\nYou can perform the following operation on the array as many times as you like:\n\nChoose an integer i such that 0 <= i < nums.length - 1 and nums[i] <= nums[i + 1]. Replace the element nums[i + 1] with nums[i] + nums[i + 1] and delete the element nums[i] from the array.\n\nReturn the maximum possible value of an element that you can get in the final array.\n\nExample 1:\n\nInput: nums = [2,3,7,9,3]\nOutput: 21\nExplanation: We can perform the following operations on the array:\n- Choose i = 0. The resulting array will be nums = [5,7,9,3].\n- Choose i = 1. The resulting array will be nums = [5,16,3].\n- Choose i = 0. The resulting array will be nums = [21,3].\nThe largest element of the final array is 21. It can be shown that it is not possible to get any element larger than this.\n\nExample 2:\n\nInput: nums = [5,3,3]\nOutput: 11\nExplanation: We can perform the following operations on the array:\n- Choose i = 1. The resulting array will be nums = [5,6].\n- Choose i = 0. The resulting array will be nums = [11].\nThe final array has only one element, which is 11.\n\n\nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^6"
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard1",
+  "en": "what's the biggest number I can get from the array after operations?",
+  "keep": [],
+  "bl": "Operation korar por array theke sobcheye boro kon shonkhata paowa jete pare?",
+  "en_bt": "What is the largest number that can be obtained from the array after performing operations?"
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard2",
+  "en": "I can keep merging numbers where one is less than or equal to the next by adding them and removing the first one",
+  "keep": [],
+  "bl": "Ami barbar shonkha merge korte pari, jekhane ekta shonkha tar porertar cheye chhoto ba shoman hole dutoke jog kore prothomtake shoriye dii",
+  "en_bt": "I can repeatedly merge numbers, where if a number is smaller than or equal to the one after it, I add the two and remove the first"
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard3",
+  "en": "the input is a list of positive numbers",
+  "keep": [],
+  "bl": "Input holo dhonattok shonkhar ekta list",
+  "en_bt": "The input is a list of positive numbers"
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard4",
+  "en": "the array can be pretty long, up to 100,000 numbers",
+  "keep": [],
+  "bl": "Array-ta besh lomba hote pare, 100,000 shonkha porjonto",
+  "en_bt": "The array can be quite long, up to 100,000 numbers"
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard5",
+  "en": "each number in the array is between 1 and 1,000,000",
+  "keep": [],
+  "bl": "Array-r protiti shonkha 1 theke 1,000,000-er moddhe",
+  "en_bt": "Each number of the array is between 1 and 1,000,000"
+ },
+ {
+  "id": "sharded-livecodebench/2872#shard6",
+  "en": "like if the array is [2,3,7,9,3], you can end up with 21 as the biggest number",
+  "keep": [
+   "[2,3,7,9,3]"
+  ],
+  "bl": "Jemon array [2,3,7,9,3] hole sobcheye boro shonkha hisebe 21 paowa jay",
+  "en_bt": "For example, for the array [2,3,7,9,3], 21 is obtained as the largest number"
+ },
+ {
+  "id": "sharded-livecodebench/2873#question",
+  "en": "You are given an integer n. We say that two integers x and y form a prime number pair if:\n\n1 <= x <= y <= n\nx + y == n\nx and y are prime numbers\n\nReturn the 2D sorted list of prime number pairs [x_i, y_i]. The list should be sorted in increasing order of x_i. If there are no prime number pairs at all, return an empty array.\nNote: A prime number is a natural number greater than 1 with only two factors, itself and 1.\n \nExample 1:\n\nInput: n = 10\nOutput: [[3,7],[5,5]]\nExplanation: In this example, there are two prime pairs that satisfy the criteria. \nThese pairs are [3,7] and [5,5], and we return them in the sorted order as described in the problem statement.\n\nExample 2:\n\nInput: n = 2\nOutput: []\nExplanation: We can show that there is no prime number pair that gives a sum of 2, so we return an empty array. \n\n \nConstraints:\n\n1 <= n <= 10^6",
+  "keep": [
+   "1 <= n <= 10^6",
+   "1 <= x <= y <= n",
+   "[[3,7],[5,5]]",
+   "[]",
+   "n = 10",
+   "n = 2",
+   "x_i",
+   "y_i"
+  ],
+  "bl": "Apnake ekti integer n deowa ache. Duti integer x o y-ke prime shonkhar jora bola hoy jodi:\n\n1 <= x <= y <= n\nx + y == n\nx o y prime shonkha\n\nPrime shonkhar jora [x_i, y_i]-er sorted 2D list return korun. Listti x_i-er urdhokrome sort kora hote hobe. Kono prime shonkhar jorai na thakle ekti khali array return korun.\nDroshtobbo: Prime shonkha holo 1-er cheye boro emon shabhabik shonkha, jar gunoniyok shudhu shei shonkhati nije ebong 1.\n\nUdahoron 1:\n\nInput: n = 10\nOutput: [[3,7],[5,5]]\nByakhya: Ei udahorone shorto puron kore emon duti prime jora ache.\nJoragulo holo [3,7] ebong [5,5], ar shomoshyar bornona onujayi amra egulo sorted krome return kori.\n\nUdahoron 2:\n\nInput: n = 2\nOutput: []\nByakhya: Amra dekhate pari je jogfol 2 hoy emon kono prime shonkhar jora nei, tai amra ekti khali array return kori.\n\n\nSimaboddhota:\n\n1 <= n <= 10^6",
+  "en_bt": "You are given an integer n. Two integers x and y are called a pair of prime numbers if:\n\n1 <= x <= y <= n\nx + y == n\nx and y are prime numbers\n\nReturn the sorted 2D list of prime number pairs [x_i, y_i]. The list must be sorted in ascending order of x_i. If there is no pair of prime numbers at all, return an empty array.\nNote: A prime number is a natural number greater than 1 whose only factors are the number itself and 1.\n\nExample 1:\n\nInput: n = 10\nOutput: [[3,7],[5,5]]\nExplanation: In this example there are two prime pairs that meet the conditions.\nThe pairs are [3,7] and [5,5], and as described in the problem statement we return them in sorted order.\n\nExample 2:\n\nInput: n = 2\nOutput: []\nExplanation: We can show that there is no pair of prime numbers whose sum is 2, so we return an empty array.\n\n\nConstraints:\n\n1 <= n <= 10^6"
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard1",
+  "en": "find all prime pairs that sum up to n",
+  "keep": [],
+  "bl": "Je prime joragulor jogfol n hoy, shegulo shob ber korun",
+  "en_bt": "Find all the prime pairs whose sum is n"
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard2",
+  "en": "prime pairs need to be within 1 to n, and their sum should be n",
+  "keep": [],
+  "bl": "Prime jorar shonkhagulo 1 theke n-er moddhe hote hobe, ar tader jogfol hote hobe n",
+  "en_bt": "The numbers of a prime pair must be between 1 and n, and their sum must be n"
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard3",
+  "en": "sort the result by the first number in each pair",
+  "keep": [],
+  "bl": "Folafol protiti jorar prothom shonkha dhore sort korun",
+  "en_bt": "Sort the result by the first number of each pair"
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard4",
+  "en": "remember, a prime number is more than 1 and divisible by only 1 and itself",
+  "keep": [],
+  "bl": "Mone rakhben, prime shonkha holo 1-er cheye boro ebong shudhu 1 ar nije diye bhag jay emon shonkha",
+  "en_bt": "Remember, a prime number is a number greater than 1 that is divisible only by 1 and itself"
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard5",
+  "en": "return an empty array if you can't find any valid prime pairs",
+  "keep": [],
+  "bl": "Kono boidho prime jora na pele ekta khali array return korun",
+  "en_bt": "If you find no valid prime pair, return an empty array"
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard6",
+  "en": "the input is a single integer n",
+  "keep": [],
+  "bl": "Input ekta matro integer n",
+  "en_bt": "The input is just one integer n"
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard7",
+  "en": "n can go as high as 10^6, so be ready for big numbers",
+  "keep": [],
+  "bl": "n 10^6 porjonto boro hote pare, tai boro shonkhar jonno toiri thakun",
+  "en_bt": "n can be as large as 10^6, so be prepared for large numbers"
+ },
+ {
+  "id": "sharded-livecodebench/2873#shard8",
+  "en": "like, for n equal to 2, there are no such prime pairs",
+  "keep": [],
+  "bl": "Jemon, n-er man 2 hole erokom kono prime jora nei",
+  "en_bt": "For example, if the value of n is 2, there is no such prime pair"
+ },
+ {
+  "id": "sharded-livecodebench/2876#question",
+  "en": "There are n employees in a company, numbered from 0 to n - 1. Each employee i has worked for hours[i] hours in the company.\nThe company requires each employee to work for at least target hours.\nYou are given a 0-indexed array of non-negative integers hours of length n and a non-negative integer target.\nReturn the integer denoting the number of employees who worked at least target hours.\n \nExample 1:\n\nInput: hours = [0,1,2,3,4], target = 2\nOutput: 3\nExplanation: The company wants each employee to work for at least 2 hours.\n- Employee 0 worked for 0 hours and didn't meet the target.\n- Employee 1 worked for 1 hours and didn't meet the target.\n- Employee 2 worked for 2 hours and met the target.\n- Employee 3 worked for 3 hours and met the target.\n- Employee 4 worked for 4 hours and met the target.\nThere are 3 employees who met the target.\n\nExample 2:\n\nInput: hours = [5,1,4,2,2], target = 6\nOutput: 0\nExplanation: The company wants each employee to work for at least 6 hours.\nThere are 0 employees who met the target.\n\n \nConstraints:\n\n1 <= n == hours.length <= 50\n0 <= hours[i], target <= 10^5",
+  "keep": [
+   "0 <= hours[i], target <= 10^5",
+   "1 <= n == hours.length <= 50",
+   "hours = [0,1,2,3,4], target = 2",
+   "hours = [5,1,4,2,2], target = 6"
+  ],
+  "bl": "Ekti company-te n jon kormochari achen, jader nombor 0 theke n - 1. Protiti kormochari i company-te hours[i] ghonta kaj korechhen.\nCompany chay protiti kormochari ontoto target ghonta kaj koruk.\nApnake n doirgher non-negative integerer ekti 0-indexed array hours ebong ekti non-negative integer target deowa ache.\nJoto jon kormochari ontoto target ghonta kaj korechhen, shei shonkhati integer hisebe return korun.\n\nUdahoron 1:\n\nInput: hours = [0,1,2,3,4], target = 2\nOutput: 3\nByakhya: Company chay protiti kormochari ontoto 2 ghonta kaj koruk.\n- Kormochari 0 kaj korechhen 0 ghonta ebong target puron korenni.\n- Kormochari 1 kaj korechhen 1 ghonta ebong target puron korenni.\n- Kormochari 2 kaj korechhen 2 ghonta ebong target puron korechhen.\n- Kormochari 3 kaj korechhen 3 ghonta ebong target puron korechhen.\n- Kormochari 4 kaj korechhen 4 ghonta ebong target puron korechhen.\ntarget puron korechhen emon 3 jon kormochari achen.\n\nUdahoron 2:\n\nInput: hours = [5,1,4,2,2], target = 6\nOutput: 0\nByakhya: Company chay protiti kormochari ontoto 6 ghonta kaj koruk.\ntarget puron korechhen emon 0 jon kormochari achen.\n\n\nSimaboddhota:\n\n1 <= n == hours.length <= 50\n0 <= hours[i], target <= 10^5",
+  "en_bt": "A company has n employees, numbered from 0 to n - 1. Each employee i has worked hours[i] hours at the company.\nThe company wants each employee to work at least target hours.\nYou are given a 0-indexed array hours of non-negative integers of length n and a non-negative integer target.\nReturn, as an integer, the number of employees who have worked at least target hours.\n\nExample 1:\n\nInput: hours = [0,1,2,3,4], target = 2\nOutput: 3\nExplanation: The company wants each employee to work at least 2 hours.\n- Employee 0 has worked 0 hours and did not meet the target.\n- Employee 1 has worked 1 hour and did not meet the target.\n- Employee 2 has worked 2 hours and has met the target.\n- Employee 3 has worked 3 hours and has met the target.\n- Employee 4 has worked 4 hours and has met the target.\nThere are 3 employees who have met the target.\n\nExample 2:\n\nInput: hours = [5,1,4,2,2], target = 6\nOutput: 0\nExplanation: The company wants each employee to work at least 6 hours.\nThere are 0 employees who have met the target.\n\n\nConstraints:\n\n1 <= n == hours.length <= 50\n0 <= hours[i], target <= 10^5"
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard1",
+  "en": "how many employees hit target hours?",
+  "keep": [],
+  "bl": "Koyjon kormochari target ghonta puron korechhen?",
+  "en_bt": "How many employees have met the target hours?"
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard2",
+  "en": "each employee needs to work at least a specific number of hours",
+  "keep": [],
+  "bl": "Protiti kormocharike ontoto ekta nirdishto shonkhok ghonta kaj korte hobe",
+  "en_bt": "Each employee has to work at least a specific number of hours"
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard3",
+  "en": "I'm working with a list of hours worked by each employee and a target",
+  "keep": [],
+  "bl": "Amar kachhe protiti kormocharir kaj kora ghontar ekta list ar ekta target ache",
+  "en_bt": "I have a list of the hours worked by each employee and a target"
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard4",
+  "en": "hours[i] tells you how many hours employee i has worked",
+  "keep": [
+   "hours[i]"
+  ],
+  "bl": "hours[i] bole dey kormochari i koto ghonta kaj korechhen",
+  "en_bt": "hours[i] tells how many hours employee i has worked"
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard5",
+  "en": "employees are numbered 0 through n-1",
+  "keep": [],
+  "bl": "Kormocharider nombor 0 theke n-1 porjonto",
+  "en_bt": "The employees are numbered from 0 to n-1"
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard6",
+  "en": "the number of employees is between 1 and 50",
+  "keep": [],
+  "bl": "Kormocharir shonkha 1 theke 50-er moddhe",
+  "en_bt": "The number of employees is between 1 and 50"
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard7",
+  "en": "hours and the target range between 0 and 100,000",
+  "keep": [],
+  "bl": "Ghonta ar target 0 theke 100,000-er moddhe",
+  "en_bt": "The hours and target are between 0 and 100,000"
+ },
+ {
+  "id": "sharded-livecodebench/2876#shard8",
+  "en": "for example, with hours [0,1,2,3,4] and target 2, there are 3 employees meeting the target",
+  "keep": [
+   "[0,1,2,3,4]"
+  ],
+  "bl": "Jemon, hours [0,1,2,3,4] ar target 2 hole target puron korechhen emon kormochari 3 jon",
+  "en_bt": "For example, if hours is [0,1,2,3,4] and target is 2, there are 3 employees who have met the target"
+ },
+ {
+  "id": "sharded-livecodebench/2877#question",
+  "en": "Given three strings a, b, and c, your task is to find a string that has the minimum length and contains all three strings as substrings.\nIf there are multiple such strings, return the lexicographically smallest one.\nReturn a string denoting the answer to the problem.\nNotes\n\nA string a is lexicographically smaller than a string b (of the same length) if in the first position where a and b differ, string a has a letter that appears earlier in the alphabet than the corresponding letter in b.\nA substring is a contiguous sequence of characters within a string.\n\n \nExample 1:\n\nInput: a = \"abc\", b = \"bca\", c = \"aaa\"\nOutput: \"aaabca\"\nExplanation:  We show that \"aaabca\" contains all the given strings: a = ans[2...4], b = ans[3..5], c = ans[0..2]. It can be shown that the length of the resulting string would be at least 6 and \"aaabca\" is the lexicographically smallest one.\nExample 2:\n\nInput: a = \"ab\", b = \"ba\", c = \"aba\"\nOutput: \"aba\"\nExplanation: We show that the string \"aba\" contains all the given strings: a = ans[0..1], b = ans[1..2], c = ans[0..2]. Since the length of c is 3, the length of the resulting string would be at least 3. It can be shown that \"aba\" is the lexicographically smallest one.\n\n \nConstraints:\n\n1 <= a.length, b.length, c.length <= 100\na, b, c consist only of lowercase English letters.",
+  "keep": [
+   "\"aaabca\"",
+   "1 <= a.length, b.length, c.length <= 100",
+   "[0..1]",
+   "[0..2]",
+   "[1..2]",
+   "[2...4]",
+   "[3..5]",
+   "a = \"ab\", b = \"ba\", c = \"aba\"",
+   "a = \"abc\", b = \"bca\", c = \"aaa\""
+  ],
+  "bl": "Tinti string a, b ebong c deowa ache. Apnar kaj holo emon ekti string ber kora, jar doirgho sobcheye kom ebong jeti tinti stringkei substring hisebe dharon kore.\nEmon ekadhik string thakle lexicographically sobcheye chhototi return korun.\nShomoshyatir uttor bojhay emon ekti string return korun.\nDroshtobbo\n\n(Eki doirgher) string a lexicographically string b-er cheye chhoto, jodi je prothom obosthane a o b alada, shekhane a-er okkhorti bornomalay b-er onurup okkhorer age ashe.\nSubstring holo ekti stringer bhetorer porpor thaka okkhorer krom.\n\nUdahoron 1:\n\nInput: a = \"abc\", b = \"bca\", c = \"aaa\"\nOutput: \"aaabca\"\nByakhya:  Amra dekhai je \"aaabca\" deowa shob stringke dharon kore: a = ans[2...4], b = ans[3..5], c = ans[0..2]. Dekhano jay je folafol stringer doirgho kompokkhe 6 hobe ebong \"aaabca\"-i lexicographically sobcheye chhoto.\nUdahoron 2:\n\nInput: a = \"ab\", b = \"ba\", c = \"aba\"\nOutput: \"aba\"\nByakhya: Amra dekhai je \"aba\" stringti deowa shob stringke dharon kore: a = ans[0..1], b = ans[1..2], c = ans[0..2]. Jehetu c-er doirgho 3, folafol stringer doirgho kompokkhe 3 hobe. Dekhano jay je \"aba\"-i lexicographically sobcheye chhoto.\n\n\nSimaboddhota:\n\n1 <= a.length, b.length, c.length <= 100\na, b, c shudhu ingreji chhoto hater okkhor diye toiri.",
+  "en_bt": "Three strings a, b and c are given. Your task is to find a string whose length is the smallest and which contains all three strings as substrings.\nIf there are several such strings, return the lexicographically smallest one.\nReturn a string that represents the answer to the problem.\nNote\n\nA string a (of the same length) is lexicographically smaller than a string b if, at the first position where a and b differ, the letter of a comes before the corresponding letter of b in the alphabet.\nA substring is a consecutive sequence of letters within a string.\n\nExample 1:\n\nInput: a = \"abc\", b = \"bca\", c = \"aaa\"\nOutput: \"aaabca\"\nExplanation:  We show that \"aaabca\" contains all the given strings: a = ans[2...4], b = ans[3..5], c = ans[0..2]. It can be shown that the length of the resulting string will be at least 6 and \"aaabca\" is the lexicographically smallest.\nExample 2:\n\nInput: a = \"ab\", b = \"ba\", c = \"aba\"\nOutput: \"aba\"\nExplanation: We show that the string \"aba\" contains all the given strings: a = ans[0..1], b = ans[1..2], c = ans[0..2]. Since the length of c is 3, the length of the resulting string will be at least 3. It can be shown that \"aba\" is the lexicographically smallest.\n\n\nConstraints:\n\n1 <= a.length, b.length, c.length <= 100\na, b, c are made of only English lowercase letters."
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard1",
+  "en": "shortest string containing 3 specific strings?",
+  "keep": [],
+  "bl": "3ta nirdishto string dharon kore emon sobcheye chhoto string konta?",
+  "en_bt": "Which is the smallest string that contains 3 specific strings?"
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard2",
+  "en": "if there's a tie, pick the lexicographically smallest one",
+  "keep": [],
+  "bl": "Tie hole lexicographically sobcheye chhotota beche nin",
+  "en_bt": "In case of a tie, choose the lexicographically smallest one"
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard3",
+  "en": "lexicographically smaller means it comes first alphabetically where letters differ",
+  "keep": [],
+  "bl": "Lexicographically chhoto mane jekhane okkhor alada, shekhane bornanukrome age asha",
+  "en_bt": "Lexicographically smaller means coming earlier alphabetically where the letters differ"
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard4",
+  "en": "substring means the characters are all together in the same order",
+  "keep": [],
+  "bl": "Substring mane okkhorgulo eki krome ekshathe porpor thaka",
+  "en_bt": "A substring means the letters are together, consecutive, in the same order"
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard5",
+  "en": "each string is between 1 and 100 characters long",
+  "keep": [],
+  "bl": "Protiti stringer doirgho 1 theke 100 okkhorer moddhe",
+  "en_bt": "The length of each string is between 1 and 100 letters"
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard6",
+  "en": "strings only have lowercase English letters",
+  "keep": [],
+  "bl": "Stringgulote shudhu ingreji chhoto hater okkhor ache",
+  "en_bt": "The strings have only English lowercase letters"
+ },
+ {
+  "id": "sharded-livecodebench/2877#shard7",
+  "en": "example: 'abc', 'bca', 'aaa' gives 'aaabca'",
+  "keep": [
+   "'aaa'",
+   "'aaabca'",
+   "'abc'",
+   "'bca'"
+  ],
+  "bl": "Udahoron: 'abc', 'bca', 'aaa' hole uttor 'aaabca'",
+  "en_bt": "Example: for 'abc', 'bca', 'aaa', the answer is 'aaabca'"
+ },
+ {
+  "id": "sharded-livecodebench/2878#question",
+  "en": "You are given a 0-indexed integer array nums and a positive integer k.\nYou can apply the following operation on the array any number of times:\n\nChoose any subarray of size k from the array and decrease all its elements by 1.\n\nReturn true if you can make all the array elements equal to 0, or false otherwise.\nA subarray is a contiguous non-empty part of an array.\n \nExample 1:\n\nInput: nums = [2,2,3,1,1,0], k = 3\nOutput: true\nExplanation: We can do the following operations:\n- Choose the subarray [2,2,3]. The resulting array will be nums = [1,1,2,1,1,0].\n- Choose the subarray [2,1,1]. The resulting array will be nums = [1,1,1,0,0,0].\n- Choose the subarray [1,1,1]. The resulting array will be nums = [0,0,0,0,0,0].\n\nExample 2:\n\nInput: nums = [1,3,1,1], k = 2\nOutput: false\nExplanation: It is not possible to make all the array elements equal to 0.\n\n \nConstraints:\n\n1 <= k <= nums.length <= 10^5\n0 <= nums[i] <= 10^6",
+  "keep": [
+   "0 <= nums[i] <= 10^6",
+   "1 <= k <= nums.length <= 10^5",
+   "[0,0,0,0,0,0]",
+   "[1,1,1,0,0,0]",
+   "[1,1,1]",
+   "[1,1,2,1,1,0]",
+   "[2,1,1]",
+   "[2,2,3]",
+   "false",
+   "nums = [1,3,1,1], k = 2",
+   "nums = [2,2,3,1,1,0], k = 3",
+   "true"
+  ],
+  "bl": "Apnake ekti 0-indexed integer array nums ebong ekti dhonattok integer k deowa ache.\nApni array-tir opor nicher operationti jotobar khushi korte paren:\n\nArray theke k sizer jekono subarray beche nin ebong tar shob element 1 kore komiye din.\n\nArray-r shob element-ke 0-er shoman kora shombhob hole true, na hole false return korun.\nSubarray holo array-r porpor thaka khali noy emon ekti ongsho.\n\nUdahoron 1:\n\nInput: nums = [2,2,3,1,1,0], k = 3\nOutput: true\nByakhya: Amra nicher operationgulo korte pari:\n- Subarray [2,2,3] beche nin. Folafol array hobe nums = [1,1,2,1,1,0].\n- Subarray [2,1,1] beche nin. Folafol array hobe nums = [1,1,1,0,0,0].\n- Subarray [1,1,1] beche nin. Folafol array hobe nums = [0,0,0,0,0,0].\n\nUdahoron 2:\n\nInput: nums = [1,3,1,1], k = 2\nOutput: false\nByakhya: Array-r shob element-ke 0-er shoman kora shombhob noy.\n\n\nSimaboddhota:\n\n1 <= k <= nums.length <= 10^5\n0 <= nums[i] <= 10^6",
+  "en_bt": "You are given a 0-indexed integer array nums and a positive integer k.\nYou can perform the following operation on the array as many times as you like:\n\nChoose any subarray of size k from the array and decrease all its elements by 1.\n\nReturn true if it is possible to make all elements of the array equal to 0, otherwise return false.\nA subarray is a non-empty consecutive part of an array.\n\nExample 1:\n\nInput: nums = [2,2,3,1,1,0], k = 3\nOutput: true\nExplanation: We can perform the following operations:\n- Choose the subarray [2,2,3]. The resulting array will be nums = [1,1,2,1,1,0].\n- Choose the subarray [2,1,1]. The resulting array will be nums = [1,1,1,0,0,0].\n- Choose the subarray [1,1,1]. The resulting array will be nums = [0,0,0,0,0,0].\n\nExample 2:\n\nInput: nums = [1,3,1,1], k = 2\nOutput: false\nExplanation: It is not possible to make all elements of the array equal to 0.\n\n\nConstraints:\n\n1 <= k <= nums.length <= 10^5\n0 <= nums[i] <= 10^6"
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard1",
+  "en": "can I turn all nums to zero with some operations?",
+  "keep": [],
+  "bl": "Kichu operation kore ki shob nums shunno banano jabe?",
+  "en_bt": "Can all of nums be made zero by doing some operations?"
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard2",
+  "en": "I can pick any subarray of size k and decrease each element by 1 as many times as I want",
+  "keep": [],
+  "bl": "Ami k sizer jekono subarray beche niye tar protiti element 1 kore komate pari, jotobar khushi",
+  "en_bt": "I can choose any subarray of size k and decrease each of its elements by 1, as many times as I like"
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard3",
+  "en": "dealing with a 0-indexed array and a positive integer k",
+  "keep": [],
+  "bl": "Ekta 0-indexed array ar ekta dhonattok integer k niye kaj korchhi",
+  "en_bt": "Working with a 0-indexed array and a positive integer k"
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard4",
+  "en": "a subarray means a continuous part of the array, not empty",
+  "keep": [],
+  "bl": "Subarray mane array-r ektana ongsho, khali noy",
+  "en_bt": "A subarray means a continuous part of an array, not empty"
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard5",
+  "en": "like if nums = [2,2,3,1,1,0] and k = 3, I can indeed make all zeros",
+  "keep": [
+   "[2,2,3,1,1,0]"
+  ],
+  "bl": "Jemon nums = [2,2,3,1,1,0] ar k = 3 hole sottii shob shunno banano jay",
+  "en_bt": "For example, if nums = [2,2,3,1,1,0] and k = 3, all can indeed be made zero"
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard6",
+  "en": "k is between 1 and the length of nums, which can be up to 10^5",
+  "keep": [],
+  "bl": "k 1 theke nums-er doirgher moddhe, jeta 10^5 porjonto hote pare",
+  "en_bt": "k is between 1 and the length of nums, which can be up to 10^5"
+ },
+ {
+  "id": "sharded-livecodebench/2878#shard7",
+  "en": "each number in nums is between 0 and a million",
+  "keep": [],
+  "bl": "nums-er protiti shonkha 0 theke ek millioner moddhe",
+  "en_bt": "Each number of nums is between 0 and one million"
+ }
+]

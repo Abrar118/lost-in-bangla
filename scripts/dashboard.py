@@ -19,6 +19,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "src"))
+from conv_log import is_done  # noqa: E402  (the runner's own rule for a finished conversation)
 ap = argparse.ArgumentParser()
 ap.add_argument("--phase", default="repro")
 ap.add_argument("--runs", type=int, default=5)
@@ -65,7 +67,7 @@ def read_new(path):
         turns = [t for t in r.get("turns", []) if t["role"] == "assistant"]
         s["recs"].append({
             "setting": r["setting"], "lang": r.get("language", "en"), "problem": r["problem_id"], "run": r["run_id"],
-            "flagged": bool(r.get("flags")), "counts": r.get("counts_in_results", True), "error": bool(r.get("error")),
+            "flagged": bool(r.get("flags")), "counts": r.get("counts_in_results", True), "error": bool(r.get("error")), "done": is_done(r),
             "up": bool(r.get("correct_upstream")), "ours": bool(r.get("correct_ours")),
             "cut": sum(1 for t in turns if t.get("finish_reason") == "length"), "turns": len(turns),
             "tokens": sum(t.get("tokens") or 0 for t in turns),
@@ -128,10 +130,10 @@ def render(level=0):      # 0 full tables, 1 one line per language, 2 one line p
     first = None
     data = {}
     for m, p in models:
-        recs = read_new(p) if p else []
+        recs = [r for r in (read_new(p) if p else []) if r["lang"] in args.languages and r["setting"] in args.settings]   # e.g. phase main also holds en/bn
         latest = {}                                    # a conversation retried after an error counts once
         for r in recs:
-            if not r["error"]:
+            if r["done"]:
                 latest[(r["problem"], r["setting"], r["lang"], r["run"])] = r
         data[m] = (recs, latest)
         if recs:
@@ -213,10 +215,13 @@ def render(level=0):      # 0 full tables, 1 one line per language, 2 one line p
                 out.append(f"    {c(BOLD, label.ljust(10))} {bar(len(rs) / want, 16)} {len(rs):>4}/{want:<4}  {c(BOLD, pct(kept, 'ours'))}  {pct(kept, 'up'):>8}  "
                            f"{c(YELLOW if cut else DIM, f'{cut:>4}')}  {turns:>5}  {tokens:>12}")
         notes = []
-        errors = sum(1 for r in recs if r["error"])
+        errors = sum(1 for r in recs if r["error"] and not r["done"])
+        final = sum(1 for r in latest.values() if r["error"])
         flagged = sum(1 for r in recs if r["flagged"] and not r["error"])
         left_out = sum(1 for r in latest.values() if not r["counts"])
-        notes.append(c(RED, f"{errors} errors (a restart retries them)") if errors else c(DIM, "no errors"))
+        notes.append(c(RED, f"{errors} errors (retried at the end of the run)") if errors else c(DIM, "no errors"))
+        if final:
+            notes.append(c(YELLOW, f"{final} ended at context full / unfinished source (final, counted wrong)"))
         if flagged:
             notes.append(c(YELLOW, f"{flagged} flagged attempts (each redone once), {left_out} left out of the results"))
         if last_end:

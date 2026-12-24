@@ -8,6 +8,11 @@ def context_full(r):
     return "HTTP Error 400" in (r.get("error") or "")
 
 
+def source_unfinished(r):
+    """RECAP of a SHARDED conversation that itself never finished (context full / never finished): counted wrong, like its source."""
+    return bool(r.get("source_error"))
+
+
 def final_records(recs):
     """(counted records, context-full count, other-error count, flagged-twice count)."""
     ok, full, other, tries = {}, {}, {}, defaultdict(int)
@@ -16,7 +21,7 @@ def final_records(recs):
         tries[k] += bool(r.get("error"))
         if not r.get("error"):
             ok[k] = r
-        elif context_full(r):
+        elif context_full(r) or source_unfinished(r):
             full[k] = {**r, "correct_ours": False, "correct_upstream": False}
         else:
             other[k] = r

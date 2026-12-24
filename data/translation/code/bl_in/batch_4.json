@@ -1,0 +1,1280 @@
+[
+ {
+  "id": "sharded-livecodebench/2881#question",
+  "en": "Given an array of strings words and a character separator, split each string in words by separator.\nReturn an array of strings containing the new strings formed after the splits, excluding empty strings.\nNotes\n\nseparator is used to determine where the split should occur, but it is not included as part of the resulting strings.\nA split may result in more than two strings.\nThe resulting strings must maintain the same order as they were initially given.\n\n \nExample 1:\n\nInput: words = [\"one.two.three\",\"four.five\",\"six\"], separator = \".\"\nOutput: [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"]\nExplanation: In this example we split as follows:\n\n\"one.two.three\" splits into \"one\", \"two\", \"three\"\n\"four.five\" splits into \"four\", \"five\"\n\"six\" splits into \"six\" \n\nHence, the resulting array is [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"].\nExample 2:\n\nInput: words = [\"$easy$\",\"$problem$\"], separator = \"$\"\nOutput: [\"easy\",\"problem\"]\nExplanation: In this example we split as follows: \n\n\"$easy$\" splits into \"easy\" (excluding empty strings)\n\"$problem$\" splits into \"problem\" (excluding empty strings)\n\nHence, the resulting array is [\"easy\",\"problem\"].\n\nExample 3:\n\nInput: words = [\"|||\"], separator = \"|\"\nOutput: []\nExplanation: In this example the resulting split of \"|||\" will contain only empty strings, so we return an empty array []. \n \nConstraints:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 20\ncharacters in words[i] are either lowercase English letters or characters from the string \".,|$#@\" (excluding the quotes)\nseparator is a character from the string \".,|$#@\" (excluding the quotes)",
+  "keep": [
+   "\".,|$#@\"",
+   "1 <= words.length <= 100",
+   "1 <= words[i].length <= 20",
+   "[\"easy\",\"problem\"]",
+   "[\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"]",
+   "[]",
+   "words = [\"$easy$\",\"$problem$\"], separator = \"$\"",
+   "words = [\"one.two.three\",\"four.five\",\"six\"], separator = \".\"",
+   "words = [\"|||\"], separator = \"|\""
+  ],
+  "bn": "স্ট্রিংয়ের একটি অ্যারে words এবং একটি ক্যারেক্টার separator দেওয়া আছে। words-এর প্রতিটি স্ট্রিংকে separator দিয়ে ভাগ করো।\nভাগ করার পর যে নতুন স্ট্রিংগুলো তৈরি হয়, সেগুলোর একটি স্ট্রিং অ্যারে রিটার্ন করো, তবে খালি স্ট্রিং বাদ দিয়ে।\nনোট\n\nseparator দিয়ে বোঝা যায় কোথায় ভাগ হবে, কিন্তু ফলাফলের স্ট্রিংগুলোর অংশ হিসেবে এটি থাকে না।\nএকটা ভাগের ফলে দুইয়ের বেশি স্ট্রিংও তৈরি হতে পারে।\nফলাফলের স্ট্রিংগুলোর ক্রম অবশ্যই আগে যেভাবে দেওয়া ছিল সেভাবেই থাকতে হবে।\n\n \nউদাহরণ 1:\n\nইনপুট: words = [\"one.two.three\",\"four.five\",\"six\"], separator = \".\"\nআউটপুট: [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"]\nব্যাখ্যা: এই উদাহরণে আমরা এভাবে ভাগ করি:\n\n\"one.two.three\" ভাগ হয়ে হয় \"one\", \"two\", \"three\"\n\"four.five\" ভাগ হয়ে হয় \"four\", \"five\"\n\"six\" ভাগ হয়ে হয় \"six\" \n\nঅতএব ফলাফল অ্যারেটি হলো [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"]।\nউদাহরণ 2:\n\nইনপুট: words = [\"$easy$\",\"$problem$\"], separator = \"$\"\nআউটপুট: [\"easy\",\"problem\"]\nব্যাখ্যা: এই উদাহরণে আমরা এভাবে ভাগ করি: \n\n\"$easy$\" ভাগ হয়ে হয় \"easy\" (খালি স্ট্রিং বাদ দিয়ে)\n\"$problem$\" ভাগ হয়ে হয় \"problem\" (খালি স্ট্রিং বাদ দিয়ে)\n\nঅতএব ফলাফল অ্যারেটি হলো [\"easy\",\"problem\"]।\n\nউদাহরণ 3:\n\nইনপুট: words = [\"|||\"], separator = \"|\"\nআউটপুট: []\nব্যাখ্যা: এই উদাহরণে \"|||\" ভাগ করলে শুধু খালি স্ট্রিং পাওয়া যায়, তাই আমরা একটি খালি অ্যারে [] রিটার্ন করি। \n \nসীমাবদ্ধতা:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 20\nwords[i]-এর ক্যারেক্টারগুলো হয় ইংরেজি ছোট হাতের অক্ষর, নয়তো \".,|$#@\" স্ট্রিংয়ের ক্যারেক্টার (কোটেশন চিহ্ন বাদে)\nseparator হলো \".,|$#@\" স্ট্রিংয়ের একটি ক্যারেক্টার (কোটেশন চিহ্ন বাদে)"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard1",
+  "en": "split strings in array by a separator?",
+  "keep": [],
+  "bn": "অ্যারের স্ট্রিংগুলোকে একটা separator দিয়ে ভাগ করব কীভাবে?"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard2",
+  "en": "need to exclude any empty strings from the result",
+  "keep": [],
+  "bn": "ফলাফল থেকে খালি স্ট্রিং বাদ দিতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard3",
+  "en": "don't include the separator in the result strings",
+  "keep": [],
+  "bn": "separator-টা ফলাফলের স্ট্রিংগুলোতে রাখা যাবে না"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard4",
+  "en": "splitting can create more than two parts",
+  "keep": [],
+  "bn": "ভাগ করলে দুইয়ের বেশি অংশও হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard5",
+  "en": "keep the same order as the original strings",
+  "keep": [],
+  "bn": "মূল স্ট্রিংগুলোর যে ক্রম, সেটাই বজায় রাখতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard6",
+  "en": "array can be of up to 100 strings",
+  "keep": [],
+  "bn": "অ্যারেতে সর্বোচ্চ 100টা স্ট্রিং থাকতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard7",
+  "en": "each string is up to 20 characters long",
+  "keep": [],
+  "bn": "প্রতিটা স্ট্রিং সর্বোচ্চ 20 ক্যারেক্টার লম্বা"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard8",
+  "en": "strings have lowercase letters or special chars like .,|$#@",
+  "keep": [],
+  "bn": "স্ট্রিংগুলোতে ছোট হাতের অক্ষর বা .,|$#@ এর মতো বিশেষ ক্যারেক্টার থাকে"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard9",
+  "en": "separator is one of these: .,|$#@",
+  "keep": [],
+  "bn": "separator এগুলোর যেকোনো একটা: .,|$#@"
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard10",
+  "en": "an example is splitting '|||', which gives empty results",
+  "keep": [
+   "'|||'"
+  ],
+  "bn": "একটা উদাহরণ হলো '|||' ভাগ করা, যার ফলাফল খালি আসে"
+ },
+ {
+  "id": "sharded-livecodebench/2882#question",
+  "en": "Given two positive integers n and x.\nReturn the number of ways n can be expressed as the sum of the x^th power of unique positive integers, in other words, the number of sets of unique integers [n_1, n_2, ..., n_k] where n = n_1^x + n_2^x + ... + n_k^x.\nSince the result can be very large, return it modulo 10^9 + 7.\nFor example, if n = 160 and x = 3, one way to express n is n = 2^3 + 3^3 + 5^3.\n \nExample 1:\n\nInput: n = 10, x = 2\nOutput: 1\nExplanation: We can express n as the following: n = 3^2 + 1^2 = 10.\nIt can be shown that it is the only way to express 10 as the sum of the 2^nd power of unique integers.\n\nExample 2:\n\nInput: n = 4, x = 1\nOutput: 2\nExplanation: We can express n in the following ways:\n- n = 4^1 = 4.\n- n = 3^1 + 1^1 = 4.\n\n \nConstraints:\n\n1 <= n <= 300\n1 <= x <= 5",
+  "keep": [
+   "- n = 3^1 + 1^1 = 4.",
+   "- n = 4^1 = 4.",
+   "1 <= n <= 300",
+   "1 <= x <= 5",
+   "[n_1, n_2, ..., n_k]",
+   "n = 10, x = 2",
+   "n = 4, x = 1"
+  ],
+  "bn": "দুটি ধনাত্মক ইন্টিজার n এবং x দেওয়া আছে।\nn-কে কত উপায়ে অনন্য ধনাত্মক ইন্টিজারগুলোর x-তম ঘাতের যোগফল হিসেবে প্রকাশ করা যায়, তার সংখ্যা রিটার্ন করো; অর্থাৎ অনন্য ইন্টিজারের কতগুলো সেট [n_1, n_2, ..., n_k] আছে যেখানে n = n_1^x + n_2^x + ... + n_k^x।\nফলাফল অনেক বড় হতে পারে বলে এটিকে 10^9 + 7 দিয়ে মডুলো করে রিটার্ন করো।\nযেমন, n = 160 এবং x = 3 হলে n-কে প্রকাশ করার একটি উপায় হলো n = 2^3 + 3^3 + 5^3।\n \nউদাহরণ 1:\n\nইনপুট: n = 10, x = 2\nআউটপুট: 1\nব্যাখ্যা: আমরা n-কে এভাবে প্রকাশ করতে পারি: n = 3^2 + 1^2 = 10।\nদেখানো যায় যে অনন্য ইন্টিজারগুলোর 2-তম ঘাতের যোগফল হিসেবে 10 প্রকাশ করার এটাই একমাত্র উপায়।\n\nউদাহরণ 2:\n\nইনপুট: n = 4, x = 1\nআউটপুট: 2\nব্যাখ্যা: আমরা n-কে এই উপায়গুলোতে প্রকাশ করতে পারি:\n- n = 4^1 = 4.\n- n = 3^1 + 1^1 = 4.\n\n \nসীমাবদ্ধতা:\n\n1 <= n <= 300\n1 <= x <= 5"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard1",
+  "en": "ways to express n as sum of unique powers?",
+  "keep": [],
+  "bn": "n-কে অনন্য সংখ্যার ঘাতের যোগফল হিসেবে কত উপায়ে লেখা যায়?"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard2",
+  "en": "don't forget to mod the result by 10^9 + 7 because the outcome may be very large",
+  "keep": [],
+  "bn": "ফলাফলকে 10^9 + 7 দিয়ে মড করতে ভুলো না, কারণ আউটপুট অনেক বড় হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard3",
+  "en": "I'm starting with two integers, n and x",
+  "keep": [],
+  "bn": "আমার কাছে শুরুতে দুটো ইন্টিজার আছে, n আর x"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard4",
+  "en": "n is the target number, x is the number of power ",
+  "keep": [],
+  "bn": "n হলো টার্গেট সংখ্যা, x হলো ঘাতের মান "
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard5",
+  "en": "like, for n=10 and x=2, there’s exactly 1 way: 3^2 + 1^2",
+  "keep": [],
+  "bn": "যেমন, n=10 আর x=2 হলে ঠিক 1টা উপায় আছে: 3^2 + 1^2"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard6",
+  "en": "n is between 1 and 300",
+  "keep": [],
+  "bn": "n এর মান 1 থেকে 300 এর মধ্যে"
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard7",
+  "en": "x will range from 1 to 5",
+  "keep": [],
+  "bn": "x এর মান 1 থেকে 5 পর্যন্ত হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2883#question",
+  "en": "Given a binary string s, partition the string into one or more substrings such that each substring is beautiful.\nA string is beautiful if:\n\nIt doesn't contain leading zeros.\nIt's the binary representation of a number that is a power of 5.\n\nReturn the minimum number of substrings in such partition. If it is impossible to partition the string s into beautiful substrings, return -1.\nA substring is a contiguous sequence of characters in a string.\n \nExample 1:\n\nInput: s = \"1011\"\nOutput: 2\nExplanation: We can paritition the given string into [\"101\", \"1\"].\n- The string \"101\" does not contain leading zeros and is the binary representation of integer 5^1 = 5.\n- The string \"1\" does not contain leading zeros and is the binary representation of integer 5^0 = 1.\nIt can be shown that 2 is the minimum number of beautiful substrings that s can be partitioned into.\n\nExample 2:\n\nInput: s = \"111\"\nOutput: 3\nExplanation: We can paritition the given string into [\"1\", \"1\", \"1\"].\n- The string \"1\" does not contain leading zeros and is the binary representation of integer 5^0 = 1.\nIt can be shown that 3 is the minimum number of beautiful substrings that s can be partitioned into.\n\nExample 3:\n\nInput: s = \"0\"\nOutput: -1\nExplanation: We can not partition the given string into beautiful substrings.\n\n \nConstraints:\n\n1 <= s.length <= 15\ns[i] is either '0' or '1'.",
+  "keep": [
+   "'0'",
+   "'1'",
+   "-1",
+   "1 <= s.length <= 15",
+   "2",
+   "3",
+   "[\"1\", \"1\", \"1\"]",
+   "[\"101\", \"1\"]",
+   "s = \"0\"",
+   "s = \"1011\"",
+   "s = \"111\"",
+   "s[i]"
+  ],
+  "bn": "একটি বাইনারি স্ট্রিং s দেওয়া আছে। স্ট্রিংটিকে এক বা একাধিক সাবস্ট্রিংয়ে এমনভাবে ভাগ করো যাতে প্রতিটি সাবস্ট্রিং সুন্দর (beautiful) হয়।\nএকটি স্ট্রিং সুন্দর (beautiful) হবে যদি:\n\nএতে শুরুতে কোনো শূন্য (leading zero) না থাকে।\nএটি এমন একটি সংখ্যার বাইনারি রূপ, যে সংখ্যা 5-এর কোনো ঘাত।\n\nএমন ভাগে সাবস্ট্রিংয়ের সর্বনিম্ন সংখ্যা রিটার্ন করো। স্ট্রিং s-কে সুন্দর সাবস্ট্রিংয়ে ভাগ করা অসম্ভব হলে -1 রিটার্ন করো।\nসাবস্ট্রিং হলো স্ট্রিংয়ের ক্যারেক্টারগুলোর একটি ধারাবাহিক অনুক্রম।\n \nউদাহরণ 1:\n\nইনপুট: s = \"1011\"\nআউটপুট: 2\nব্যাখ্যা: আমরা স্ট্রিংটিকে [\"101\", \"1\"] এভাবে ভাগ করতে পারি।\n- \"101\" স্ট্রিংয়ে শুরুতে কোনো শূন্য নেই এবং এটি ইন্টিজার 5^1 = 5-এর বাইনারি রূপ।\n- \"1\" স্ট্রিংয়ে শুরুতে কোনো শূন্য নেই এবং এটি ইন্টিজার 5^0 = 1-এর বাইনারি রূপ।\nদেখানো যায় যে s-কে ভাগ করে সর্বনিম্ন 2টি সুন্দর সাবস্ট্রিং পাওয়া যায়।\n\nউদাহরণ 2:\n\nইনপুট: s = \"111\"\nআউটপুট: 3\nব্যাখ্যা: আমরা স্ট্রিংটিকে [\"1\", \"1\", \"1\"] এভাবে ভাগ করতে পারি।\n- \"1\" স্ট্রিংয়ে শুরুতে কোনো শূন্য নেই এবং এটি ইন্টিজার 5^0 = 1-এর বাইনারি রূপ।\nদেখানো যায় যে s-কে ভাগ করে সর্বনিম্ন 3টি সুন্দর সাবস্ট্রিং পাওয়া যায়।\n\nউদাহরণ 3:\n\nইনপুট: s = \"0\"\nআউটপুট: -1\nব্যাখ্যা: আমরা স্ট্রিংটিকে সুন্দর সাবস্ট্রিংয়ে ভাগ করতে পারি না।\n\n \nসীমাবদ্ধতা:\n\n1 <= s.length <= 15\ns[i] হয় '0' নয়তো '1'।"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard1",
+  "en": "what's the fewest cuts for beautiful binary parts?",
+  "keep": [],
+  "bn": "সুন্দর বাইনারি অংশ বানাতে সবচেয়ে কম কয়টা কাট লাগবে?"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard2",
+  "en": "a substring is beautiful if it has no leading zeros and is a binary form of a power of 5",
+  "keep": [],
+  "bn": "একটা সাবস্ট্রিং সুন্দর হবে যদি তার শুরুতে কোনো শূন্য না থাকে আর সেটা 5-এর কোনো ঘাতের বাইনারি রূপ হয়"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard3",
+  "en": "I have to split the whole binary string into such beautiful parts",
+  "keep": [],
+  "bn": "পুরো বাইনারি স্ট্রিংটাকে এমন সুন্দর অংশে ভাগ করতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard4",
+  "en": "if I can't do it, should just return -1",
+  "keep": [],
+  "bn": "না পারলে শুধু -1 রিটার্ন করতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard5",
+  "en": "for example, '1011' splits into ['101', '1']",
+  "keep": [
+   "'1011'",
+   "['101', '1']"
+  ],
+  "bn": "যেমন, '1011' ভাগ হয়ে হয় ['101', '1']"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard6",
+  "en": "'0' can't be split into beautiful substrings at all",
+  "keep": [
+   "'0'"
+  ],
+  "bn": "'0' কে সুন্দর সাবস্ট্রিংয়ে একদমই ভাগ করা যায় না"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard7",
+  "en": "the string can be up to 15 characters long",
+  "keep": [],
+  "bn": "স্ট্রিংটা সর্বোচ্চ 15 ক্যারেক্টার লম্বা হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard8",
+  "en": "every character in the string is either a '0' or '1'",
+  "keep": [
+   "'0'",
+   "'1'"
+  ],
+  "bn": "স্ট্রিংয়ের প্রতিটা ক্যারেক্টার হয় '0' নয়তো '1'"
+ },
+ {
+  "id": "sharded-livecodebench/2886#question",
+  "en": "Your laptop keyboard is faulty, and whenever you type a character 'i' on it, it reverses the string that you have written. Typing other characters works as expected.\nYou are given a 0-indexed string s, and you type each character of s using your faulty keyboard.\nReturn the final string that will be present on your laptop screen.\n \nExample 1:\n\nInput: s = \"string\"\nOutput: \"rtsng\"\nExplanation: \nAfter typing first character, the text on the screen is \"s\".\nAfter the second character, the text is \"st\". \nAfter the third character, the text is \"str\".\nSince the fourth character is an 'i', the text gets reversed and becomes \"rts\".\nAfter the fifth character, the text is \"rtsn\". \nAfter the sixth character, the text is \"rtsng\". \nTherefore, we return \"rtsng\".\n\nExample 2:\n\nInput: s = \"poiinter\"\nOutput: \"ponter\"\nExplanation: \nAfter the first character, the text on the screen is \"p\".\nAfter the second character, the text is \"po\". \nSince the third character you type is an 'i', the text gets reversed and becomes \"op\". \nSince the fourth character you type is an 'i', the text gets reversed and becomes \"po\".\nAfter the fifth character, the text is \"pon\".\nAfter the sixth character, the text is \"pont\". \nAfter the seventh character, the text is \"ponte\". \nAfter the eighth character, the text is \"ponter\". \nTherefore, we return \"ponter\".\n \nConstraints:\n\n1 <= s.length <= 100\ns consists of lowercase English letters.\ns[0] != 'i'",
+  "keep": [
+   "\"op\"",
+   "\"p\"",
+   "\"po\"",
+   "\"pon\"",
+   "\"pont\"",
+   "\"ponte\"",
+   "\"ponter\"",
+   "\"rts\"",
+   "\"rtsn\"",
+   "\"rtsng\"",
+   "\"s\"",
+   "\"st\"",
+   "\"str\"",
+   "'i'",
+   "1 <= s.length <= 100",
+   "s = \"poiinter\"",
+   "s = \"string\"",
+   "s[0]"
+  ],
+  "bn": "তোমার ল্যাপটপের কিবোর্ড নষ্ট। এতে 'i' ক্যারেক্টার টাইপ করলেই এখন পর্যন্ত যা লিখেছ সেই স্ট্রিংটা উল্টে যায়। অন্য ক্যারেক্টার ঠিকঠাক টাইপ হয়।\nতোমাকে একটি 0-ইনডেক্সড স্ট্রিং s দেওয়া আছে, এবং তুমি s-এর প্রতিটি ক্যারেক্টার ওই নষ্ট কিবোর্ড দিয়ে টাইপ করো।\nশেষে তোমার ল্যাপটপের স্ক্রিনে যে স্ট্রিংটা থাকবে সেটা রিটার্ন করো।\n \nউদাহরণ 1:\n\nইনপুট: s = \"string\"\nআউটপুট: \"rtsng\"\nব্যাখ্যা: \nপ্রথম ক্যারেক্টার টাইপ করার পর স্ক্রিনে লেখা থাকে \"s\"।\nদ্বিতীয় ক্যারেক্টারের পর লেখা হয় \"st\"। \nতৃতীয় ক্যারেক্টারের পর লেখা হয় \"str\"।\nচতুর্থ ক্যারেক্টারটি 'i' হওয়ায় লেখাটা উল্টে গিয়ে হয় \"rts\"।\nপঞ্চম ক্যারেক্টারের পর লেখা হয় \"rtsn\"। \nষষ্ঠ ক্যারেক্টারের পর লেখা হয় \"rtsng\"। \nঅতএব আমরা \"rtsng\" রিটার্ন করি।\n\nউদাহরণ 2:\n\nইনপুট: s = \"poiinter\"\nআউটপুট: \"ponter\"\nব্যাখ্যা: \nপ্রথম ক্যারেক্টারের পর স্ক্রিনে লেখা থাকে \"p\"।\nদ্বিতীয় ক্যারেক্টারের পর লেখা হয় \"po\"। \nতৃতীয় ক্যারেক্টারটি 'i' হওয়ায় লেখাটা উল্টে গিয়ে হয় \"op\"। \nচতুর্থ ক্যারেক্টারটিও 'i' হওয়ায় লেখাটা উল্টে গিয়ে হয় \"po\"।\nপঞ্চম ক্যারেক্টারের পর লেখা হয় \"pon\"।\nষষ্ঠ ক্যারেক্টারের পর লেখা হয় \"pont\"। \nসপ্তম ক্যারেক্টারের পর লেখা হয় \"ponte\"। \nঅষ্টম ক্যারেক্টারের পর লেখা হয় \"ponter\"। \nঅতএব আমরা \"ponter\" রিটার্ন করি।\n \nসীমাবদ্ধতা:\n\n1 <= s.length <= 100\ns ইংরেজি ছোট হাতের অক্ষর দিয়ে গঠিত।\ns[0] != 'i'"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard1",
+  "en": "what's the final string if you type out with the faulty keyboard?",
+  "keep": [],
+  "bn": "নষ্ট কিবোর্ড দিয়ে টাইপ করলে শেষে স্ট্রিংটা কী দাঁড়াবে?"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard2",
+  "en": "when I hit 'i', the string gets flipped around",
+  "keep": [
+   "'i'"
+  ],
+  "bn": "'i' চাপলে স্ট্রিংটা উল্টে যায়"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard3",
+  "en": "I gotta type each character of this string with my glitchy keyboard",
+  "keep": [],
+  "bn": "আমার গ্লিচি কিবোর্ড দিয়ে এই স্ট্রিংয়ের প্রতিটা ক্যারেক্টার টাইপ করতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard4",
+  "en": "all characters except 'i' type normally",
+  "keep": [
+   "'i'"
+  ],
+  "bn": "'i' ছাড়া বাকি সব ক্যারেক্টার ঠিকঠাক টাইপ হয়"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard5",
+  "en": "string length is between 1 and 100",
+  "keep": [],
+  "bn": "স্ট্রিংয়ের দৈর্ঘ্য 1 থেকে 100 এর মধ্যে"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard6",
+  "en": "the string's all lowercase English letters",
+  "keep": [],
+  "bn": "স্ট্রিংটা পুরোটাই ইংরেজি ছোট হাতের অক্ষরের"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard7",
+  "en": "the string doesn't start with 'i'",
+  "keep": [
+   "'i'"
+  ],
+  "bn": "স্ট্রিংটা 'i' দিয়ে শুরু হয় না"
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard8",
+  "en": "example: 'string' ends up as 'rtsng'",
+  "keep": [
+   "'rtsng'",
+   "'string'"
+  ],
+  "bn": "উদাহরণ: 'string' শেষে হয়ে যায় 'rtsng'"
+ },
+ {
+  "id": "sharded-livecodebench/2887#question",
+  "en": "Given a 0-indexed string s, permute s to get a new string t such that:\n\nAll consonants remain in their original places. More formally, if there is an index i with 0 <= i < s.length such that s[i] is a consonant, then t[i] = s[i].\nThe vowels must be sorted in the nondecreasing order of their ASCII values. More formally, for pairs of indices i, j with 0 <= i < j < s.length such that s[i] and s[j] are vowels, then t[i] must not have a higher ASCII value than t[j].\n\nReturn the resulting string.\nThe vowels are 'a', 'e', 'i', 'o', and 'u', and they can appear in lowercase or uppercase. Consonants comprise all letters that are not vowels.\n \nExample 1:\n\nInput: s = \"lEetcOde\"\nOutput: \"lEOtcede\"\nExplanation: 'E', 'O', and 'e' are the vowels in s; 'l', 't', 'c', and 'd' are all consonants. The vowels are sorted according to their ASCII values, and the consonants remain in the same places.\n\nExample 2:\n\nInput: s = \"lYmpH\"\nOutput: \"lYmpH\"\nExplanation: There are no vowels in s (all characters in s are consonants), so we return \"lYmpH\".\n\n \nConstraints:\n\n1 <= s.length <= 10^5\ns consists only of letters of the English alphabet in uppercase and lowercase.",
+  "keep": [
+   "\"lEOtcede\"",
+   "'E'",
+   "'O'",
+   "'a'",
+   "'c'",
+   "'d'",
+   "'e'",
+   "'i'",
+   "'l'",
+   "'o'",
+   "'t'",
+   "'u'",
+   "1 <= s.length <= 10^5",
+   "s = \"lEetcOde\"",
+   "s = \"lYmpH\"",
+   "s[i]",
+   "s[j]",
+   "t[i]",
+   "t[j]"
+  ],
+  "bn": "একটি 0-ইনডেক্সড স্ট্রিং s দেওয়া আছে। s-কে পারমিউট করে একটি নতুন স্ট্রিং t বানাও, যাতে:\n\nসব ব্যঞ্জনবর্ণ (consonant) নিজেদের আগের জায়গাতেই থাকে। আরও নির্দিষ্ট করে বললে, যদি 0 <= i < s.length এমন কোনো ইনডেক্স i থাকে যেখানে s[i] একটি ব্যঞ্জনবর্ণ, তাহলে t[i] = s[i]।\nস্বরবর্ণগুলো (vowel) তাদের ASCII মান অনুযায়ী অবরোহী নয় এমন ক্রমে (nondecreasing order) সাজানো থাকতে হবে। আরও নির্দিষ্ট করে বললে, 0 <= i < j < s.length এমন যেকোনো ইনডেক্স জোড়া i, j-এর জন্য, যদি s[i] এবং s[j] দুটোই স্বরবর্ণ হয়, তাহলে t[i]-এর ASCII মান t[j]-এর চেয়ে বেশি হওয়া চলবে না।\n\nফলাফল স্ট্রিংটি রিটার্ন করো।\nস্বরবর্ণ হলো 'a', 'e', 'i', 'o' এবং 'u', এগুলো ছোট হাতের বা বড় হাতের দুটোই হতে পারে। স্বরবর্ণ নয় এমন সব অক্ষরই ব্যঞ্জনবর্ণ।\n \nউদাহরণ 1:\n\nইনপুট: s = \"lEetcOde\"\nআউটপুট: \"lEOtcede\"\nব্যাখ্যা: 'E', 'O' এবং 'e' হলো s-এর স্বরবর্ণ; 'l', 't', 'c' এবং 'd' সবই ব্যঞ্জনবর্ণ। স্বরবর্ণগুলোকে ASCII মান অনুযায়ী সাজানো হয়েছে, আর ব্যঞ্জনবর্ণগুলো একই জায়গায় আছে।\n\nউদাহরণ 2:\n\nইনপুট: s = \"lYmpH\"\nআউটপুট: \"lYmpH\"\nব্যাখ্যা: s-এ কোনো স্বরবর্ণ নেই (s-এর সব ক্যারেক্টারই ব্যঞ্জনবর্ণ), তাই আমরা \"lYmpH\" রিটার্ন করি।\n\n \nসীমাবদ্ধতা:\n\n1 <= s.length <= 10^5\ns শুধু ইংরেজি বর্ণমালার ছোট হাতের ও বড় হাতের অক্ষর দিয়ে গঠিত।"
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard1",
+  "en": "sort vowels by ASCII in a string?",
+  "keep": [],
+  "bn": "স্ট্রিংয়ের স্বরবর্ণগুলোকে ASCII অনুযায়ী সাজাব কীভাবে?"
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard2",
+  "en": "leave all consonants where they are",
+  "keep": [],
+  "bn": "সব ব্যঞ্জনবর্ণ যেখানে আছে সেখানেই থাকবে"
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard3",
+  "en": "you're rearranging s to form another string t",
+  "keep": [],
+  "bn": "তুমি s-কে নতুন করে সাজিয়ে আরেকটা স্ট্রিং t বানাচ্ছ"
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard4",
+  "en": "vowels include a, e, i, o, u in any case",
+  "keep": [],
+  "bn": "স্বরবর্ণ মানে a, e, i, o, u, ছোট হাতের হোক বা বড় হাতের"
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard5",
+  "en": "string is up to 100,000 letters, only alphabetic",
+  "keep": [],
+  "bn": "স্ট্রিংটা সর্বোচ্চ 100,000 অক্ষরের, শুধু বর্ণমালার অক্ষর"
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard6",
+  "en": "check example: 'lEetcOde' becomes 'lEOtcede'",
+  "keep": [
+   "'lEOtcede'",
+   "'lEetcOde'"
+  ],
+  "bn": "উদাহরণটা দেখো: 'lEetcOde' হয়ে যায় 'lEOtcede'"
+ },
+ {
+  "id": "sharded-livecodebench/2888#question",
+  "en": "An element x of an integer array arr of length m is dominant if freq(x) * 2 > m, where freq(x) is the number of occurrences of x in arr. Note that this definition implies that arr can have at most one dominant element.\nYou are given a 0-indexed integer array nums of length n with one dominant element.\nYou can split nums at an index i into two arrays nums[0, ..., i] and nums[i + 1, ..., n - 1], but the split is only valid if:\n\n0 <= i < n - 1\nnums[0, ..., i], and nums[i + 1, ..., n - 1] have the same dominant element.\n\nHere, nums[i, ..., j] denotes the subarray of nums starting at index i and ending at index j, both ends being inclusive. Particularly, if j < i then nums[i, ..., j] denotes an empty subarray.\nReturn the minimum index of a valid split. If no valid split exists, return -1.\n \nExample 1:\n\nInput: nums = [1,2,2,2]\nOutput: 2\nExplanation: We can split the array at index 2 to obtain arrays [1,2,2] and [2]. \nIn array [1,2,2], element 2 is dominant since it occurs twice in the array and 2 * 2 > 3. \nIn array [2], element 2 is dominant since it occurs once in the array and 1 * 2 > 1.\nBoth [1,2,2] and [2] have the same dominant element as nums, so this is a valid split. \nIt can be shown that index 2 is the minimum index of a valid split. \nExample 2:\n\nInput: nums = [2,1,3,1,1,1,7,1,2,1]\nOutput: 4\nExplanation: We can split the array at index 4 to obtain arrays [2,1,3,1,1] and [1,7,1,2,1].\nIn array [2,1,3,1,1], element 1 is dominant since it occurs thrice in the array and 3 * 2 > 5.\nIn array [1,7,1,2,1], element 1 is dominant since it occurs thrice in the array and 3 * 2 > 5.\nBoth [2,1,3,1,1] and [1,7,1,2,1] have the same dominant element as nums, so this is a valid split.\nIt can be shown that index 4 is the minimum index of a valid split.\nExample 3:\n\nInput: nums = [3,3,3,3,7,2,2]\nOutput: -1\nExplanation: It can be shown that there is no valid split.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\nnums has exactly one dominant element.",
+  "keep": [
+   "-1",
+   "0 <= i < n - 1",
+   "1 <= nums.length <= 10^5",
+   "1 <= nums[i] <= 10^9",
+   "4",
+   "[0, ..., i]",
+   "[1,2,2]",
+   "[1,7,1,2,1]",
+   "[2,1,3,1,1]",
+   "[2]",
+   "[i + 1, ..., n - 1]",
+   "nums = [1,2,2,2]",
+   "nums = [2,1,3,1,1,1,7,1,2,1]",
+   "nums = [3,3,3,3,7,2,2]"
+  ],
+  "bn": "দৈর্ঘ্য m-এর একটি ইন্টিজার অ্যারে arr-এর একটি এলিমেন্ট x প্রধান (dominant) হবে যদি freq(x) * 2 > m হয়, যেখানে freq(x) হলো arr-এ x কতবার আছে তার সংখ্যা। খেয়াল করো, এই সংজ্ঞা থেকে বোঝা যায় arr-এ সর্বোচ্চ একটি প্রধান এলিমেন্ট থাকতে পারে।\nতোমাকে দৈর্ঘ্য n-এর একটি 0-ইনডেক্সড ইন্টিজার অ্যারে nums দেওয়া আছে, যাতে একটি প্রধান এলিমেন্ট আছে।\nতুমি nums-কে ইনডেক্স i-তে ভেঙে দুটি অ্যারে nums[0, ..., i] এবং nums[i + 1, ..., n - 1] বানাতে পারো, কিন্তু ভাগটি বৈধ হবে শুধু যদি:\n\n0 <= i < n - 1\nnums[0, ..., i] এবং nums[i + 1, ..., n - 1]-এর প্রধান এলিমেন্ট একই হয়।\n\nএখানে nums[i, ..., j] দিয়ে বোঝানো হয়েছে nums-এর সেই সাবঅ্যারে যা ইনডেক্স i থেকে শুরু হয়ে ইনডেক্স j-তে শেষ হয়, দুই প্রান্তই অন্তর্ভুক্ত। বিশেষ করে, j < i হলে nums[i, ..., j] একটি খালি সাবঅ্যারে।\nএকটি বৈধ ভাগের সর্বনিম্ন ইনডেক্স রিটার্ন করো। কোনো বৈধ ভাগ না থাকলে -1 রিটার্ন করো।\n \nউদাহরণ 1:\n\nইনপুট: nums = [1,2,2,2]\nআউটপুট: 2\nব্যাখ্যা: আমরা অ্যারেটিকে ইনডেক্স 2-তে ভেঙে [1,2,2] এবং [2] অ্যারে দুটি পাই। \n[1,2,2] অ্যারেতে 2 প্রধান এলিমেন্ট, কারণ এটি অ্যারেতে দুইবার আছে এবং 2 * 2 > 3। \n[2] অ্যারেতে 2 প্রধান এলিমেন্ট, কারণ এটি অ্যারেতে একবার আছে এবং 1 * 2 > 1। \n[1,2,2] এবং [2] দুটোরই প্রধান এলিমেন্ট nums-এর মতোই, তাই এটি একটি বৈধ ভাগ। \nদেখানো যায় যে ইনডেক্স 2-ই বৈধ ভাগের সর্বনিম্ন ইনডেক্স। \nউদাহরণ 2:\n\nইনপুট: nums = [2,1,3,1,1,1,7,1,2,1]\nআউটপুট: 4\nব্যাখ্যা: আমরা অ্যারেটিকে ইনডেক্স 4-এ ভেঙে [2,1,3,1,1] এবং [1,7,1,2,1] অ্যারে দুটি পাই।\n[2,1,3,1,1] অ্যারেতে 1 প্রধান এলিমেন্ট, কারণ এটি অ্যারেতে তিনবার আছে এবং 3 * 2 > 5।\n[1,7,1,2,1] অ্যারেতে 1 প্রধান এলিমেন্ট, কারণ এটি অ্যারেতে তিনবার আছে এবং 3 * 2 > 5।\n[2,1,3,1,1] এবং [1,7,1,2,1] দুটোরই প্রধান এলিমেন্ট nums-এর মতোই, তাই এটি একটি বৈধ ভাগ।\nদেখানো যায় যে ইনডেক্স 4-ই বৈধ ভাগের সর্বনিম্ন ইনডেক্স।\nউদাহরণ 3:\n\nইনপুট: nums = [3,3,3,3,7,2,2]\nআউটপুট: -1\nব্যাখ্যা: দেখানো যায় যে কোনো বৈধ ভাগ নেই।\n\n \nসীমাবদ্ধতা:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\nnums-এ ঠিক একটি প্রধান এলিমেন্ট আছে।"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard1",
+  "en": "find smallest valid split index or return -1",
+  "keep": [],
+  "bn": "সবচেয়ে ছোট বৈধ স্প্লিট ইনডেক্স বের করতে হবে, না পেলে -1 রিটার্ন করতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard2",
+  "en": "to split nums, both parts must share the dominant element",
+  "keep": [],
+  "bn": "nums ভাগ করতে হলে দুই অংশেরই প্রধান এলিমেন্ট এক হতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard3",
+  "en": "a dominant element means it appears more than half the time in an array",
+  "keep": [],
+  "bn": "প্রধান এলিমেন্ট মানে যেটা অ্যারেতে অর্ধেকের বেশি সময় থাকে"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard4",
+  "en": "I got an array nums with exactly one dominant element to start with",
+  "keep": [],
+  "bn": "শুরুতে আমার কাছে একটা অ্যারে nums আছে, যাতে ঠিক একটা প্রধান এলিমেন্ট আছে"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard5",
+  "en": "no need to look for more than one dominant element in nums",
+  "keep": [],
+  "bn": "nums-এ একাধিক প্রধান এলিমেন্ট খোঁজার দরকার নেই"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard6",
+  "en": "nums can be pretty big, up to 100,000 elements",
+  "keep": [],
+  "bn": "nums বেশ বড় হতে পারে, 100,000 এলিমেন্ট পর্যন্ত"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard7",
+  "en": "each number in nums can be as large as a billion",
+  "keep": [],
+  "bn": "nums-এর প্রতিটা সংখ্যা এক বিলিয়ন পর্যন্ত বড় হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard8",
+  "en": "example case: splitting [1,2,2,2] at index 2 is valid with 2 as dominant",
+  "keep": [
+   "[1,2,2,2]"
+  ],
+  "bn": "একটা কেস: [1,2,2,2] কে ইনডেক্স 2-তে ভাগ করা বৈধ, আর 2 হলো প্রধান এলিমেন্ট"
+ },
+ {
+  "id": "sharded-livecodebench/2891#question",
+  "en": "You are given a 0-indexed array nums and a non-negative integer k.\nIn one operation, you can do the following:\n\nChoose an index i that hasn't been chosen before from the range [0, nums.length - 1].\nReplace nums[i] with any integer from the range [nums[i] - k, nums[i] + k].\n\nThe beauty of the array is the length of the longest subsequence consisting of equal elements.\nReturn the maximum possible beauty of the array nums after applying the operation any number of times.\nNote that you can apply the operation to each index only once.\nA subsequence of an array is a new array generated from the original array by deleting some elements (possibly none) without changing the order of the remaining elements.\n \nExample 1:\n\nInput: nums = [4,6,1,2], k = 2\nOutput: 3\nExplanation: In this example, we apply the following operations:\n- Choose index 1, replace it with 4 (from range [4,8]), nums = [4,4,1,2].\n- Choose index 3, replace it with 4 (from range [0,4]), nums = [4,4,1,4].\nAfter the applied operations, the beauty of the array nums is 3 (subsequence consisting of indices 0, 1, and 3).\nIt can be proven that 3 is the maximum possible length we can achieve.\n\nExample 2:\n\nInput: nums = [1,1,1,1], k = 10\nOutput: 4\nExplanation: In this example we don't have to apply any operations.\nThe beauty of the array nums is 4 (whole array).\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n0 <= nums[i], k <= 10^5",
+  "keep": [
+   "0 <= nums[i], k <= 10^5",
+   "1 <= nums.length <= 10^5",
+   "3",
+   "[0, nums.length - 1]",
+   "[0,4]",
+   "[4,4,1,2]",
+   "[4,4,1,4]",
+   "[4,8]",
+   "nums = [1,1,1,1], k = 10",
+   "nums = [4,6,1,2], k = 2"
+  ],
+  "bn": "তোমাকে একটি 0-ইনডেক্সড অ্যারে nums এবং একটি অঋণাত্মক ইন্টিজার k দেওয়া আছে।\nএক অপারেশনে তুমি নিচের কাজটি করতে পারো:\n\n[0, nums.length - 1] রেঞ্জ থেকে এমন একটি ইনডেক্স i বেছে নাও যা আগে বাছা হয়নি।\nnums[i]-কে [nums[i] - k, nums[i] + k] রেঞ্জের যেকোনো ইন্টিজার দিয়ে প্রতিস্থাপন করো।\n\nঅ্যারের সৌন্দর্য (beauty) হলো সমান এলিমেন্ট দিয়ে গঠিত সবচেয়ে লম্বা সাবসিকোয়েন্সের দৈর্ঘ্য।\nঅপারেশনটি যতবার খুশি প্রয়োগ করার পর অ্যারে nums-এর সর্বোচ্চ সম্ভাব্য সৌন্দর্য রিটার্ন করো।\nখেয়াল করো, তুমি প্রতিটি ইনডেক্সে অপারেশনটি শুধু একবারই প্রয়োগ করতে পারবে।\nকোনো অ্যারের সাবসিকোয়েন্স হলো মূল অ্যারে থেকে কিছু এলিমেন্ট (না-ও হতে পারে) মুছে, বাকি এলিমেন্টগুলোর ক্রম না বদলে তৈরি করা নতুন অ্যারে।\n \nউদাহরণ 1:\n\nইনপুট: nums = [4,6,1,2], k = 2\nআউটপুট: 3\nব্যাখ্যা: এই উদাহরণে আমরা নিচের অপারেশনগুলো প্রয়োগ করি:\n- ইনডেক্স 1 বেছে নিই, এটিকে 4 দিয়ে প্রতিস্থাপন করি ([4,8] রেঞ্জ থেকে), nums = [4,4,1,2]।\n- ইনডেক্স 3 বেছে নিই, এটিকে 4 দিয়ে প্রতিস্থাপন করি ([0,4] রেঞ্জ থেকে), nums = [4,4,1,4]।\nঅপারেশনগুলো প্রয়োগের পর অ্যারে nums-এর সৌন্দর্য হলো 3 (সাবসিকোয়েন্সটি ইনডেক্স 0, 1 এবং 3 দিয়ে গঠিত)।\nপ্রমাণ করা যায় যে 3-ই আমাদের পাওয়া সর্বোচ্চ সম্ভাব্য দৈর্ঘ্য।\n\nউদাহরণ 2:\n\nইনপুট: nums = [1,1,1,1], k = 10\nআউটপুট: 4\nব্যাখ্যা: এই উদাহরণে আমাদের কোনো অপারেশন প্রয়োগ করতে হয় না।\nঅ্যারে nums-এর সৌন্দর্য হলো 4 (পুরো অ্যারে)।\n\n \nসীমাবদ্ধতা:\n\n1 <= nums.length <= 10^5\n0 <= nums[i], k <= 10^5"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard1",
+  "en": "How can I get the maximum beauty of the array by doing some operations?",
+  "keep": [],
+  "bn": "কিছু অপারেশন করে অ্যারের সর্বোচ্চ সৌন্দর্য কীভাবে পাব?"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard2",
+  "en": "beauty means the length of the longest same number sequence I can make",
+  "keep": [],
+  "bn": "সৌন্দর্য মানে আমি যে সবচেয়ে লম্বা সমান-সংখ্যার সিকোয়েন্স বানাতে পারি তার দৈর্ঘ্য"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard3",
+  "en": "I can replace any one number with anything between plus/minus k in one operation",
+  "keep": [],
+  "bn": "এক অপারেশনে যেকোনো একটা সংখ্যাকে তার প্লাস/মাইনাস k এর মধ্যে যেকোনো কিছু দিয়ে বদলাতে পারি"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard4",
+  "en": "let's say i can only pick each number in the array once for changing",
+  "keep": [],
+  "bn": "ধরো, অ্যারের প্রতিটা সংখ্যা আমি বদলানোর জন্য শুধু একবারই বাছতে পারব"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard5",
+  "en": "starting array is labeled from 0 and there's a non-negative integer k",
+  "keep": [],
+  "bn": "শুরুর অ্যারেটা 0 থেকে ইনডেক্স করা, আর একটা অঋণাত্মক ইন্টিজার k আছে"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard6",
+  "en": "array length is between 1 and 100,000 ",
+  "keep": [],
+  "bn": "অ্যারের দৈর্ঘ্য 1 থেকে 100,000 এর মধ্যে "
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard7",
+  "en": "numbers in the array and k can be up to 100,000",
+  "keep": [],
+  "bn": "অ্যারের সংখ্যাগুলো আর k সর্বোচ্চ 100,000 পর্যন্ত হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard8",
+  "en": "a subsequence is made by picking some numbers in order without rearranging",
+  "keep": [],
+  "bn": "সাবসিকোয়েন্স বানানো হয় নতুন করে না সাজিয়ে, ক্রম ঠিক রেখে কিছু সংখ্যা বেছে নিয়ে"
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard9",
+  "en": "example: with nums [4,6,1,2] and k 2, the best I can get is beauty of 3",
+  "keep": [
+   "[4,6,1,2]"
+  ],
+  "bn": "উদাহরণ: nums [4,6,1,2] আর k 2 হলে, সবচেয়ে ভালো যা পাই সেটা হলো সৌন্দর্য 3"
+ },
+ {
+  "id": "sharded-livecodebench/2892#question",
+  "en": "You are given an integer array nums. We consider an array good if it is a permutation of an array base[n].\nbase[n] = [1, 2, ..., n - 1, n, n] (in other words, it is an array of length n + 1 which contains 1 to n - 1 exactly once, plus two occurrences of n). For example, base[1] = [1, 1] and base[3] = [1, 2, 3, 3].\nReturn true if the given array is good, otherwise return false.\nNote: A permutation of integers represents an arrangement of these numbers.\n \nExample 1:\n\nInput: nums = [2, 1, 3]\nOutput: false\nExplanation: Since the maximum element of the array is 3, the only candidate n for which this array could be a permutation of base[n], is n = 3. However, base[3] has four elements but array nums has three. Therefore, it can not be a permutation of base[3] = [1, 2, 3, 3]. So the answer is false.\n\nExample 2:\n\nInput: nums = [1, 3, 3, 2]\nOutput: true\nExplanation: Since the maximum element of the array is 3, the only candidate n for which this array could be a permutation of base[n], is n = 3. It can be seen that nums is a permutation of base[3] = [1, 2, 3, 3] (by swapping the second and fourth elements in nums, we reach base[3]). Therefore, the answer is true.\nExample 3:\n\nInput: nums = [1, 1]\nOutput: true\nExplanation: Since the maximum element of the array is 1, the only candidate n for which this array could be a permutation of base[n], is n = 1. It can be seen that nums is a permutation of base[1] = [1, 1]. Therefore, the answer is true.\nExample 4:\n\nInput: nums = [3, 4, 4, 1, 2, 1]\nOutput: false\nExplanation: Since the maximum element of the array is 4, the only candidate n for which this array could be a permutation of base[n], is n = 4. However, base[4] has five elements but array nums has six. Therefore, it can not be a permutation of base[4] = [1, 2, 3, 4, 4]. So the answer is false.\n\n \nConstraints:\n\n1 <= nums.length <= 100\n1 <= num[i] <= 200",
+  "keep": [
+   "1 <= num[i] <= 200",
+   "1 <= nums.length <= 100",
+   "[1, 2, ..., n - 1, n, n]",
+   "[1, 2, 3, 3]",
+   "[1, 2, 3, 4, 4]",
+   "base[1]",
+   "base[3]",
+   "base[4]",
+   "base[n]",
+   "false",
+   "nums = [1, 1]",
+   "nums = [1, 3, 3, 2]",
+   "nums = [2, 1, 3]",
+   "nums = [3, 4, 4, 1, 2, 1]",
+   "true"
+  ],
+  "bn": "তোমাকে একটি ইন্টিজার অ্যারে nums দেওয়া আছে। আমরা একটি অ্যারেকে ভালো (good) বলি যদি সেটি অ্যারে base[n]-এর একটি পারমুটেশন হয়।\nbase[n] = [1, 2, ..., n - 1, n, n] (অর্থাৎ এটি দৈর্ঘ্য n + 1-এর একটি অ্যারে, যাতে 1 থেকে n - 1 ঠিক একবার করে আছে, এবং n আছে দুইবার)। যেমন, base[1] = [1, 1] এবং base[3] = [1, 2, 3, 3]।\nদেওয়া অ্যারেটি ভালো হলে true, নইলে false রিটার্ন করো।\nনোট: ইন্টিজারের পারমুটেশন বলতে এই সংখ্যাগুলোর একটি সাজানো রূপ বোঝায়।\n \nউদাহরণ 1:\n\nইনপুট: nums = [2, 1, 3]\nআউটপুট: false\nব্যাখ্যা: অ্যারের সর্বোচ্চ এলিমেন্ট 3 হওয়ায় এই অ্যারেটি base[n]-এর পারমুটেশন হতে পারে এমন একমাত্র সম্ভাব্য n হলো n = 3। কিন্তু base[3]-এ চারটি এলিমেন্ট আছে, আর অ্যারে nums-এ আছে তিনটি। তাই এটি base[3] = [1, 2, 3, 3]-এর পারমুটেশন হতে পারে না। অতএব উত্তর false।\n\nউদাহরণ 2:\n\nইনপুট: nums = [1, 3, 3, 2]\nআউটপুট: true\nব্যাখ্যা: অ্যারের সর্বোচ্চ এলিমেন্ট 3 হওয়ায় এই অ্যারেটি base[n]-এর পারমুটেশন হতে পারে এমন একমাত্র সম্ভাব্য n হলো n = 3। দেখা যায় nums হলো base[3] = [1, 2, 3, 3]-এর পারমুটেশন (nums-এর দ্বিতীয় ও চতুর্থ এলিমেন্ট অদলবদল করলে আমরা base[3] পাই)। অতএব উত্তর true।\nউদাহরণ 3:\n\nইনপুট: nums = [1, 1]\nআউটপুট: true\nব্যাখ্যা: অ্যারের সর্বোচ্চ এলিমেন্ট 1 হওয়ায় এই অ্যারেটি base[n]-এর পারমুটেশন হতে পারে এমন একমাত্র সম্ভাব্য n হলো n = 1। দেখা যায় nums হলো base[1] = [1, 1]-এর পারমুটেশন। অতএব উত্তর true।\nউদাহরণ 4:\n\nইনপুট: nums = [3, 4, 4, 1, 2, 1]\nআউটপুট: false\nব্যাখ্যা: অ্যারের সর্বোচ্চ এলিমেন্ট 4 হওয়ায় এই অ্যারেটি base[n]-এর পারমুটেশন হতে পারে এমন একমাত্র সম্ভাব্য n হলো n = 4। কিন্তু base[4]-এ পাঁচটি এলিমেন্ট আছে, আর অ্যারে nums-এ আছে ছয়টি। তাই এটি base[4] = [1, 2, 3, 4, 4]-এর পারমুটেশন হতে পারে না। অতএব উত্তর false।\n\n \nসীমাবদ্ধতা:\n\n1 <= nums.length <= 100\n1 <= num[i] <= 200"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard1",
+  "en": "check if my array is \"good\"",
+  "keep": [
+   "\"good\""
+  ],
+  "bn": "আমার অ্যারেটা \"good\" কি না চেক করো"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard2",
+  "en": "an array is called good if it's a permutation of base[n]",
+  "keep": [
+   "base[n]"
+  ],
+  "bn": "একটা অ্যারেকে good বলা হয় যদি সেটা base[n] এর পারমুটেশন হয়"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard3",
+  "en": "base[n] looks like [1, 2, ..., n-1, n, n], meaning 1 to n-1 once, and n twice",
+  "keep": [
+   "[1, 2, ..., n-1, n, n]",
+   "base[n]"
+  ],
+  "bn": "base[n] দেখতে [1, 2, ..., n-1, n, n] এর মতো, মানে 1 থেকে n-1 একবার করে, আর n দুইবার"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard4",
+  "en": "the input is an integer array nums",
+  "keep": [],
+  "bn": "ইনপুট হলো একটা ইন্টিজার অ্যারে nums"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard5",
+  "en": "example: [1, 3, 3, 2] is a good array",
+  "keep": [
+   "[1, 3, 3, 2]"
+  ],
+  "bn": "উদাহরণ: [1, 3, 3, 2] একটা good অ্যারে"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard6",
+  "en": "array length is between 1 and 100",
+  "keep": [],
+  "bn": "অ্যারের দৈর্ঘ্য 1 থেকে 100 এর মধ্যে"
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard7",
+  "en": "each element in the array is between 1 and 200",
+  "keep": [],
+  "bn": "অ্যারের প্রতিটা এলিমেন্ট 1 থেকে 200 এর মধ্যে"
+ },
+ {
+  "id": "sharded-livecodebench/2893#question",
+  "en": "You are given a 0-indexed integer array nums and a positive integer x.\nYou are initially at position 0 in the array and you can visit other positions according to the following rules:\n\nIf you are currently in position i, then you can move to any position j such that i < j.\nFor each position i that you visit, you get a score of nums[i].\nIf you move from a position i to a position j and the parities of nums[i] and nums[j] differ, then you lose a score of x.\n\nReturn the maximum total score you can get.\nNote that initially you have nums[0] points.\n \nExample 1:\n\nInput: nums = [2,3,6,1,9,2], x = 5\nOutput: 13\nExplanation: We can visit the following positions in the array: 0 -> 2 -> 3 -> 4.\nThe corresponding values are 2, 6, 1 and 9. Since the integers 6 and 1 have different parities, the move 2 -> 3 will make you lose a score of x = 5.\nThe total score will be: 2 + 6 + 1 + 9 - 5 = 13.\n\nExample 2:\n\nInput: nums = [2,4,6,8], x = 3\nOutput: 20\nExplanation: All the integers in the array have the same parities, so we can visit all of them without losing any score.\nThe total score is: 2 + 4 + 6 + 8 = 20.\n\n \nConstraints:\n\n2 <= nums.length <= 10^5\n1 <= nums[i], x <= 10^6",
+  "keep": [
+   "1 <= nums[i], x <= 10^6",
+   "13",
+   "2 <= nums.length <= 10^5",
+   "20",
+   "nums = [2,3,6,1,9,2], x = 5",
+   "nums = [2,4,6,8], x = 3",
+   "nums[0]",
+   "nums[j]"
+  ],
+  "bn": "তোমাকে একটি 0-ইনডেক্সড ইন্টিজার অ্যারে nums এবং একটি ধনাত্মক ইন্টিজার x দেওয়া আছে।\nতুমি শুরুতে অ্যারের পজিশন 0-তে আছো এবং নিচের নিয়ম অনুযায়ী অন্য পজিশনে যেতে পারো:\n\nতুমি এখন পজিশন i-তে থাকলে, i < j এমন যেকোনো পজিশন j-তে যেতে পারো।\nতুমি যে পজিশন i-তে যাও, সেখান থেকে nums[i] স্কোর পাও।\nতুমি পজিশন i থেকে পজিশন j-তে গেলে, যদি nums[i] এবং nums[j]-এর জোড়-বিজোড় (parity) আলাদা হয়, তাহলে তুমি x স্কোর হারাও।\n\nতুমি সর্বোচ্চ যত মোট স্কোর পেতে পারো সেটা রিটার্ন করো।\nখেয়াল করো, শুরুতেই তোমার nums[0] পয়েন্ট আছে।\n \nউদাহরণ 1:\n\nইনপুট: nums = [2,3,6,1,9,2], x = 5\nআউটপুট: 13\nব্যাখ্যা: আমরা অ্যারের নিচের পজিশনগুলোতে যেতে পারি: 0 -> 2 -> 3 -> 4।\nসংশ্লিষ্ট মানগুলো হলো 2, 6, 1 এবং 9। ইন্টিজার 6 ও 1-এর parity আলাদা হওয়ায় 2 -> 3 চালটিতে তুমি x = 5 স্কোর হারাবে।\nমোট স্কোর হবে: 2 + 6 + 1 + 9 - 5 = 13।\n\nউদাহরণ 2:\n\nইনপুট: nums = [2,4,6,8], x = 3\nআউটপুট: 20\nব্যাখ্যা: অ্যারের সব ইন্টিজারের parity একই, তাই আমরা কোনো স্কোর না হারিয়ে সবগুলোতে যেতে পারি।\nমোট স্কোর হলো: 2 + 4 + 6 + 8 = 20।\n\n \nসীমাবদ্ধতা:\n\n2 <= nums.length <= 10^5\n1 <= nums[i], x <= 10^6"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard1",
+  "en": "what's the max score I can get by moving through the array?",
+  "keep": [],
+  "bn": "অ্যারের মধ্য দিয়ে এগিয়ে গিয়ে সর্বোচ্চ কত স্কোর পেতে পারি?"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard2",
+  "en": "start at index 0 and go anywhere to your right; get points from each the value at that index ",
+  "keep": [],
+  "bn": "ইনডেক্স 0 থেকে শুরু করে ডানদিকের যেকোনো জায়গায় যেতে পারো; প্রতিটা ইনডেক্সের মান থেকে পয়েন্ট পাবে "
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard3",
+  "en": "you lose x points if your next visited value differ in even/odd parity from where you were",
+  "keep": [],
+  "bn": "তোমার পরের যে মানে যাবে সেটার জোড়-বিজোড় আগেরটার থেকে আলাদা হলে x পয়েন্ট হারাবে"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard4",
+  "en": "I got an array of numbers and a positive integer x for subtracting points",
+  "keep": [],
+  "bn": "আমার কাছে একটা সংখ্যার অ্যারে আছে আর পয়েন্ট কাটার জন্য একটা ধনাত্মক ইন্টিজার x"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard5",
+  "en": "your score starts with the value at nums[0]",
+  "keep": [
+   "nums[0]"
+  ],
+  "bn": "তোমার স্কোর শুরু হয় nums[0] এর মান দিয়ে"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard6",
+  "en": "for example, with nums = [2,3,6,1,9,2] and x = 5, max score is 13",
+  "keep": [
+   "[2,3,6,1,9,2]"
+  ],
+  "bn": "যেমন, nums = [2,3,6,1,9,2] আর x = 5 হলে, সর্বোচ্চ স্কোর 13"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard7",
+  "en": "array length ranges from 2 to 100,000",
+  "keep": [],
+  "bn": "অ্যারের দৈর্ঘ্য 2 থেকে 100,000 পর্যন্ত হয়"
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard8",
+  "en": "values in nums and value of x can be up to a million",
+  "keep": [],
+  "bn": "nums এর মানগুলো আর x এর মান এক মিলিয়ন পর্যন্ত হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2916#question",
+  "en": "You are given an array nums of length n and an integer m. You need to determine if it is possible to split the array into n non-empty arrays by performing a series of steps.\nIn each step, you can select an existing array (which may be the result of previous steps) with a length of at least two and split it into two subarrays, if, for each resulting subarray, at least one of the following holds:\n\nThe length of the subarray is one, or\nThe sum of elements of the subarray is greater than or equal to m.\n\nReturn true if you can split the given array into n arrays, otherwise return false.\nNote: A subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [2, 2, 1], m = 4\nOutput: true\nExplanation: We can split the array into [2, 2] and [1] in the first step. Then, in the second step, we can split [2, 2] into [2] and [2]. As a result, the answer is true.\nExample 2:\n\nInput: nums = [2, 1, 3], m = 5 \nOutput: false\nExplanation: We can try splitting the array in two different ways: the first way is to have [2, 1] and [3], and the second way is to have [2] and [1, 3]. However, both of these ways are not valid. So, the answer is false.\nExample 3:\n\nInput: nums = [2, 3, 3, 2, 3], m = 6\nOutput: true\nExplanation: We can split the array into [2, 3, 3, 2] and [3] in the first step. Then, in the second step, we can split [2, 3, 3, 2] into [2, 3, 3] and [2]. Then, in the third step, we can split [2, 3, 3] into [2] and [3, 3]. And in the last step we can split [3, 3] into [3] and [3]. As a result, the answer is true.\n\n \nConstraints:\n\n1 <= n == nums.length <= 100\n1 <= nums[i] <= 100\n1 <= m <= 200",
+  "keep": [
+   "1 <= m <= 200",
+   "1 <= n == nums.length <= 100",
+   "1 <= nums[i] <= 100",
+   "[1, 3]",
+   "[1]",
+   "[2, 1]",
+   "[2, 2]",
+   "[2, 3, 3, 2]",
+   "[2, 3, 3]",
+   "[2]",
+   "[3, 3]",
+   "[3]",
+   "false",
+   "nums = [2, 1, 3], m = 5",
+   "nums = [2, 2, 1], m = 4",
+   "nums = [2, 3, 3, 2, 3], m = 6",
+   "true"
+  ],
+  "bn": "তোমাকে দৈর্ঘ্য n-এর একটি অ্যারে nums এবং একটি ইন্টিজার m দেওয়া আছে। কয়েকটি ধাপ চালিয়ে অ্যারেটিকে n-টি খালি নয় এমন অ্যারেতে ভাগ করা সম্ভব কি না তোমাকে তা নির্ণয় করতে হবে।\nপ্রতিটি ধাপে তুমি কমপক্ষে দুই দৈর্ঘ্যের একটি বিদ্যমান অ্যারে (যেটা আগের কোনো ধাপের ফলও হতে পারে) বেছে নিয়ে সেটিকে দুটি সাবঅ্যারেতে ভাগ করতে পারো, যদি ফলে পাওয়া প্রতিটি সাবঅ্যারের জন্য নিচের অন্তত একটি সত্য হয়:\n\nসাবঅ্যারের দৈর্ঘ্য এক, অথবা\nসাবঅ্যারের এলিমেন্টগুলোর যোগফল m-এর চেয়ে বড় বা সমান।\n\nদেওয়া অ্যারেটিকে n-টি অ্যারেতে ভাগ করা গেলে true, নইলে false রিটার্ন করো।\nনোট: সাবঅ্যারে হলো অ্যারের ভেতরের এলিমেন্টগুলোর একটি ধারাবাহিক খালি নয় অনুক্রম।\n \nউদাহরণ 1:\n\nইনপুট: nums = [2, 2, 1], m = 4\nআউটপুট: true\nব্যাখ্যা: প্রথম ধাপে আমরা অ্যারেটিকে [2, 2] এবং [1]-এ ভাগ করতে পারি। তারপর দ্বিতীয় ধাপে [2, 2]-কে [2] এবং [2]-এ ভাগ করতে পারি। ফলে উত্তর true।\nউদাহরণ 2:\n\nইনপুট: nums = [2, 1, 3], m = 5 \nআউটপুট: false\nব্যাখ্যা: আমরা অ্যারেটিকে দুভাবে ভাগ করার চেষ্টা করতে পারি: প্রথম উপায়ে [2, 1] এবং [3] পাই, আর দ্বিতীয় উপায়ে [2] এবং [1, 3] পাই। কিন্তু এই দুটি উপায়ের কোনোটিই বৈধ নয়। অতএব উত্তর false।\nউদাহরণ 3:\n\nইনপুট: nums = [2, 3, 3, 2, 3], m = 6\nআউটপুট: true\nব্যাখ্যা: প্রথম ধাপে আমরা অ্যারেটিকে [2, 3, 3, 2] এবং [3]-এ ভাগ করতে পারি। তারপর দ্বিতীয় ধাপে [2, 3, 3, 2]-কে [2, 3, 3] এবং [2]-এ ভাগ করতে পারি। তারপর তৃতীয় ধাপে [2, 3, 3]-কে [2] এবং [3, 3]-এ ভাগ করতে পারি। আর শেষ ধাপে [3, 3]-কে [3] এবং [3]-এ ভাগ করতে পারি। ফলে উত্তর true।\n\n \nসীমাবদ্ধতা:\n\n1 <= n == nums.length <= 100\n1 <= nums[i] <= 100\n1 <= m <= 200"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard1",
+  "en": "can I split the array into n arrays?",
+  "keep": [],
+  "bn": "আমি কি অ্যারেটাকে n-টা অ্যারেতে ভাগ করতে পারব?"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard2",
+  "en": "I can split an array into two as long as it has at least two elements",
+  "keep": [],
+  "bn": "একটা অ্যারেতে অন্তত দুটো এলিমেন্ট থাকলে আমি সেটাকে দুই ভাগ করতে পারি"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard3",
+  "en": "each new part from a split needs to be either one element long or have a sum at least m",
+  "keep": [],
+  "bn": "ভাগ করার পর প্রতিটা নতুন অংশের হয় এক এলিমেন্ট লম্বা হতে হবে, নয়তো যোগফল অন্তত m হতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard4",
+  "en": "I've got an array named nums of length n and a number m to work with",
+  "keep": [],
+  "bn": "আমার কাছে n দৈর্ঘ্যের nums নামের একটা অ্যারে আর কাজ করার জন্য একটা সংখ্যা m আছে"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard5",
+  "en": "you need to continue splitting following the rule and see if you can end up with n arrays",
+  "keep": [],
+  "bn": "নিয়ম মেনে ভাগ করতে থাকতে হবে আর দেখতে হবে শেষে n-টা অ্যারে পাওয়া যায় কি না"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard6",
+  "en": "the array's length n is between 1 and 100",
+  "keep": [],
+  "bn": "অ্যারের দৈর্ঘ্য n 1 থেকে 100 এর মধ্যে"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard7",
+  "en": "every element in nums is between 1 and 100",
+  "keep": [],
+  "bn": "nums এর প্রতিটা এলিমেন্ট 1 থেকে 100 এর মধ্যে"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard8",
+  "en": "the number m is between 1 and 200",
+  "keep": [],
+  "bn": "সংখ্যা m 1 থেকে 200 এর মধ্যে"
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard9",
+  "en": "for example, splitting [2, 2, 1] with m as 4 is possible",
+  "keep": [
+   "[2, 2, 1]"
+  ],
+  "bn": "যেমন, m 4 হলে [2, 2, 1] কে ভাগ করা সম্ভব"
+ },
+ {
+  "id": "sharded-livecodebench/2917#question",
+  "en": "Given a 0-indexed integer array nums of length n and an integer target, return the number of pairs (i, j) where 0 <= i < j < n and nums[i] + nums[j] < target.\n \nExample 1:\n\nInput: nums = [-1,1,2,3,1], target = 2\nOutput: 3\nExplanation: There are 3 pairs of indices that satisfy the conditions in the statement:\n- (0, 1) since 0 < 1 and nums[0] + nums[1] = 0 < target\n- (0, 2) since 0 < 2 and nums[0] + nums[2] = 1 < target \n- (0, 4) since 0 < 4 and nums[0] + nums[4] = 0 < target\nNote that (0, 3) is not counted since nums[0] + nums[3] is not strictly less than the target.\n\nExample 2:\n\nInput: nums = [-6,2,5,-2,-7,-1,3], target = -2\nOutput: 10\nExplanation: There are 10 pairs of indices that satisfy the conditions in the statement:\n- (0, 1) since 0 < 1 and nums[0] + nums[1] = -4 < target\n- (0, 3) since 0 < 3 and nums[0] + nums[3] = -8 < target\n- (0, 4) since 0 < 4 and nums[0] + nums[4] = -13 < target\n- (0, 5) since 0 < 5 and nums[0] + nums[5] = -7 < target\n- (0, 6) since 0 < 6 and nums[0] + nums[6] = -3 < target\n- (1, 4) since 1 < 4 and nums[1] + nums[4] = -5 < target\n- (3, 4) since 3 < 4 and nums[3] + nums[4] = -9 < target\n- (3, 5) since 3 < 5 and nums[3] + nums[5] = -3 < target\n- (4, 5) since 4 < 5 and nums[4] + nums[5] = -8 < target\n- (4, 6) since 4 < 6 and nums[4] + nums[6] = -4 < target\n\n \nConstraints:\n\n1 <= nums.length == n <= 50\n-50 <= nums[i], target <= 50",
+  "keep": [
+   "-50 <= nums[i], target <= 50",
+   "1 <= nums.length == n <= 50",
+   "10",
+   "nums = [-1,1,2,3,1], target = 2",
+   "nums = [-6,2,5,-2,-7,-1,3], target = -2",
+   "nums[0]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[4]",
+   "nums[5]",
+   "nums[6]",
+   "nums[j]"
+  ],
+  "bn": "দৈর্ঘ্য n-এর একটি 0-ইনডেক্সড ইন্টিজার অ্যারে nums এবং একটি ইন্টিজার target দেওয়া আছে। এমন জোড়া (i, j)-এর সংখ্যা রিটার্ন করো যেখানে 0 <= i < j < n এবং nums[i] + nums[j] < target।\n \nউদাহরণ 1:\n\nইনপুট: nums = [-1,1,2,3,1], target = 2\nআউটপুট: 3\nব্যাখ্যা: বিবৃতির শর্ত পূরণ করে এমন 3টি ইনডেক্স জোড়া আছে:\n- (0, 1) কারণ 0 < 1 এবং nums[0] + nums[1] = 0 < target\n- (0, 2) কারণ 0 < 2 এবং nums[0] + nums[2] = 1 < target \n- (0, 4) কারণ 0 < 4 এবং nums[0] + nums[4] = 0 < target\nখেয়াল করো, (0, 3) গোনা হয়নি, কারণ nums[0] + nums[3] target-এর চেয়ে কঠোরভাবে ছোট নয়।\n\nউদাহরণ 2:\n\nইনপুট: nums = [-6,2,5,-2,-7,-1,3], target = -2\nআউটপুট: 10\nব্যাখ্যা: বিবৃতির শর্ত পূরণ করে এমন 10টি ইনডেক্স জোড়া আছে:\n- (0, 1) কারণ 0 < 1 এবং nums[0] + nums[1] = -4 < target\n- (0, 3) কারণ 0 < 3 এবং nums[0] + nums[3] = -8 < target\n- (0, 4) কারণ 0 < 4 এবং nums[0] + nums[4] = -13 < target\n- (0, 5) কারণ 0 < 5 এবং nums[0] + nums[5] = -7 < target\n- (0, 6) কারণ 0 < 6 এবং nums[0] + nums[6] = -3 < target\n- (1, 4) কারণ 1 < 4 এবং nums[1] + nums[4] = -5 < target\n- (3, 4) কারণ 3 < 4 এবং nums[3] + nums[4] = -9 < target\n- (3, 5) কারণ 3 < 5 এবং nums[3] + nums[5] = -3 < target\n- (4, 5) কারণ 4 < 5 এবং nums[4] + nums[5] = -8 < target\n- (4, 6) কারণ 4 < 6 এবং nums[4] + nums[6] = -4 < target\n\n \nসীমাবদ্ধতা:\n\n1 <= nums.length == n <= 50\n-50 <= nums[i], target <= 50"
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard1",
+  "en": "how many pairs have a sum less than the target?",
+  "keep": [],
+  "bn": "কয়টা জোড়ার যোগফল target এর চেয়ে ছোট?"
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard2",
+  "en": "I've got a zero-indexed array and a target number to work with",
+  "keep": [],
+  "bn": "আমার কাছে একটা জিরো-ইনডেক্সড অ্যারে আর একটা target সংখ্যা আছে"
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard3",
+  "en": "the array can be from 1 to 50 elements long",
+  "keep": [],
+  "bn": "অ্যারেটা 1 থেকে 50 এলিমেন্ট লম্বা হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard4",
+  "en": "the numbers in the array and the target can be between -50 and 50",
+  "keep": [],
+  "bn": "অ্যারের সংখ্যাগুলো আর target -50 থেকে 50 এর মধ্যে হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard5",
+  "en": "example: with nums [-1, 1, 2, 3, 1] and target 2, the result is 3",
+  "keep": [
+   "[-1, 1, 2, 3, 1]"
+  ],
+  "bn": "উদাহরণ: nums [-1, 1, 2, 3, 1] আর target 2 হলে, ফলাফল 3"
+ },
+ {
+  "id": "sharded-livecodebench/2920#question",
+  "en": "You are given a 0-indexed array nums containing n integers.\nAt each second, you perform the following operation on the array:\n\nFor every index i in the range [0, n - 1], replace nums[i] with either nums[i], nums[(i - 1 + n) % n], or nums[(i + 1) % n].\n\nNote that all the elements get replaced simultaneously.\nReturn the minimum number of seconds needed to make all elements in the array nums equal.\n \nExample 1:\n\nInput: nums = [1,2,1,2]\nOutput: 1\nExplanation: We can equalize the array in 1 second in the following way:\n- At 1^st second, replace values at each index with [nums[3],nums[1],nums[3],nums[3]]. After replacement, nums = [2,2,2,2].\nIt can be proven that 1 second is the minimum amount of seconds needed for equalizing the array.\n\nExample 2:\n\nInput: nums = [2,1,3,3,2]\nOutput: 2\nExplanation: We can equalize the array in 2 seconds in the following way:\n- At 1^st second, replace values at each index with [nums[0],nums[2],nums[2],nums[2],nums[3]]. After replacement, nums = [2,3,3,3,3].\n- At 2^nd second, replace values at each index with [nums[1],nums[1],nums[2],nums[3],nums[4]]. After replacement, nums = [3,3,3,3,3].\nIt can be proven that 2 seconds is the minimum amount of seconds needed for equalizing the array.\n\nExample 3:\n\nInput: nums = [5,5,5,5]\nOutput: 0\nExplanation: We don't need to perform any operations as all elements in the initial array are the same.\n\n \nConstraints:\n\n1 <= n == nums.length <= 10^5\n1 <= nums[i] <= 10^9",
+  "keep": [
+   "1 <= n == nums.length <= 10^5",
+   "1 <= nums[i] <= 10^9",
+   "[(i + 1) % n]",
+   "[(i - 1 + n) % n]",
+   "[0, n - 1]",
+   "[2,2,2,2]",
+   "[2,3,3,3,3]",
+   "[3,3,3,3,3]",
+   "nums = [1,2,1,2]",
+   "nums = [2,1,3,3,2]",
+   "nums = [5,5,5,5]",
+   "nums[0]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[4]"
+  ],
+  "bn": "তোমাকে n-টি ইন্টিজার সম্বলিত একটি 0-ইনডেক্সড অ্যারে nums দেওয়া আছে।\nপ্রতি সেকেন্ডে তুমি অ্যারেটির ওপর নিচের অপারেশন চালাও:\n\n[0, n - 1] রেঞ্জের প্রতিটি ইনডেক্স i-এর জন্য nums[i]-কে প্রতিস্থাপন করো nums[i], nums[(i - 1 + n) % n] অথবা nums[(i + 1) % n]-এর যেকোনো একটি দিয়ে।\n\nখেয়াল করো, সব এলিমেন্ট একই সময়ে প্রতিস্থাপিত হয়।\nঅ্যারে nums-এর সব এলিমেন্ট সমান করতে সর্বনিম্ন কত সেকেন্ড লাগবে তা রিটার্ন করো।\n \nউদাহরণ 1:\n\nইনপুট: nums = [1,2,1,2]\nআউটপুট: 1\nব্যাখ্যা: আমরা 1 সেকেন্ডে অ্যারেটিকে এভাবে সমান করতে পারি:\n- 1^st সেকেন্ডে প্রতিটি ইনডেক্সের মান [nums[3],nums[1],nums[3],nums[3]] দিয়ে প্রতিস্থাপন করি। প্রতিস্থাপনের পর nums = [2,2,2,2]।\nপ্রমাণ করা যায় যে অ্যারেটিকে সমান করতে সর্বনিম্ন 1 সেকেন্ড লাগে।\n\nউদাহরণ 2:\n\nইনপুট: nums = [2,1,3,3,2]\nআউটপুট: 2\nব্যাখ্যা: আমরা 2 সেকেন্ডে অ্যারেটিকে এভাবে সমান করতে পারি:\n- 1^st সেকেন্ডে প্রতিটি ইনডেক্সের মান [nums[0],nums[2],nums[2],nums[2],nums[3]] দিয়ে প্রতিস্থাপন করি। প্রতিস্থাপনের পর nums = [2,3,3,3,3]।\n- 2^nd সেকেন্ডে প্রতিটি ইনডেক্সের মান [nums[1],nums[1],nums[2],nums[3],nums[4]] দিয়ে প্রতিস্থাপন করি। প্রতিস্থাপনের পর nums = [3,3,3,3,3]।\nপ্রমাণ করা যায় যে অ্যারেটিকে সমান করতে সর্বনিম্ন 2 সেকেন্ড লাগে।\n\nউদাহরণ 3:\n\nইনপুট: nums = [5,5,5,5]\nআউটপুট: 0\nব্যাখ্যা: প্রাথমিক অ্যারের সব এলিমেন্ট একই, তাই আমাদের কোনো অপারেশন চালাতে হয় না।\n\n \nসীমাবদ্ধতা:\n\n1 <= n == nums.length <= 10^5\n1 <= nums[i] <= 10^9"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard1",
+  "en": "how fast can all array items be the same?",
+  "keep": [],
+  "bn": "অ্যারের সব আইটেম কত দ্রুত একই করা যায়?"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard2",
+  "en": "each second, I can swap each number to itself, the one before it, or the one after it in the array",
+  "keep": [],
+  "bn": "প্রতি সেকেন্ডে আমি অ্যারের প্রতিটা সংখ্যাকে তার নিজের, তার আগেরটার বা তার পরেরটার মান দিয়ে বদলে নিতে পারি"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard3",
+  "en": "swapping happens at the same time, not one by one",
+  "keep": [],
+  "bn": "অদলবদলগুলো একই সময়ে হয়, একটা একটা করে না"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard4",
+  "en": "working with a 0-indexed integer array",
+  "keep": [],
+  "bn": "একটা 0-ইনডেক্সড ইন্টিজার অ্যারে নিয়ে কাজ করছি"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard5",
+  "en": "array size is up to 100k and numbers go up to a billion",
+  "keep": [],
+  "bn": "অ্যারের সাইজ 100k পর্যন্ত আর সংখ্যাগুলো এক বিলিয়ন পর্যন্ত হয়"
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard6",
+  "en": "for example, [1,2,1,2] can be all equal in 1 second",
+  "keep": [
+   "[1,2,1,2]"
+  ],
+  "bn": "যেমন, [1,2,1,2] 1 সেকেন্ডে সব সমান হয়ে যেতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2954#question",
+  "en": "You are given an integer array nums and two positive integers m and k.\nReturn the maximum sum out of all almost unique subarrays of length k of nums. If no such subarray exists, return 0.\nA subarray of nums is almost unique if it contains at least m distinct elements.\nA subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [2,6,7,3,1,7], m = 3, k = 4\nOutput: 18\nExplanation: There are 3 almost unique subarrays of size k = 4. These subarrays are [2, 6, 7, 3], [6, 7, 3, 1], and [7, 3, 1, 7]. Among these subarrays, the one with the maximum sum is [2, 6, 7, 3] which has a sum of 18.\n\nExample 2:\n\nInput: nums = [5,9,9,2,4,5,4], m = 1, k = 3\nOutput: 23\nExplanation: There are 5 almost unique subarrays of size k. These subarrays are [5, 9, 9], [9, 9, 2], [9, 2, 4], [2, 4, 5], and [4, 5, 4]. Among these subarrays, the one with the maximum sum is [5, 9, 9] which has a sum of 23.\n\nExample 3:\n\nInput: nums = [1,2,1,2,1,2,1], m = 3, k = 3\nOutput: 0\nExplanation: There are no subarrays of size k = 3 that contain at least m = 3 distinct elements in the given array [1,2,1,2,1,2,1]. Therefore, no almost unique subarrays exist, and the maximum sum is 0.\n\n \nConstraints:\n\n1 <= nums.length <= 2 * 10^4\n1 <= m <= k <= nums.length\n1 <= nums[i] <= 10^9",
+  "keep": [
+   "1 <= m <= k <= nums.length",
+   "1 <= nums.length <= 2 * 10^4",
+   "1 <= nums[i] <= 10^9",
+   "18",
+   "23",
+   "[2, 4, 5]",
+   "[2, 6, 7, 3]",
+   "[4, 5, 4]",
+   "[5, 9, 9]",
+   "[6, 7, 3, 1]",
+   "[7, 3, 1, 7]",
+   "[9, 2, 4]",
+   "[9, 9, 2]",
+   "nums = [1,2,1,2,1,2,1], m = 3, k = 3",
+   "nums = [2,6,7,3,1,7], m = 3, k = 4",
+   "nums = [5,9,9,2,4,5,4], m = 1, k = 3"
+  ],
+  "bn": "তোমাকে একটি ইন্টিজার অ্যারে nums এবং দুটি ধনাত্মক ইন্টিজার m ও k দেওয়া আছে।\nnums-এর দৈর্ঘ্য k-এর সবগুলো প্রায়-অনন্য (almost unique) সাবঅ্যারের মধ্যে সর্বোচ্চ যোগফল রিটার্ন করো। এমন কোনো সাবঅ্যারে না থাকলে 0 রিটার্ন করো।\nnums-এর একটি সাবঅ্যারে প্রায়-অনন্য হবে যদি তাতে অন্তত m-টি আলাদা এলিমেন্ট থাকে।\nসাবঅ্যারে হলো অ্যারের ভেতরের এলিমেন্টগুলোর একটি ধারাবাহিক খালি নয় অনুক্রম।\n \nউদাহরণ 1:\n\nইনপুট: nums = [2,6,7,3,1,7], m = 3, k = 4\nআউটপুট: 18\nব্যাখ্যা: k = 4 সাইজের 3টি প্রায়-অনন্য সাবঅ্যারে আছে। সেগুলো হলো [2, 6, 7, 3], [6, 7, 3, 1] এবং [7, 3, 1, 7]। এই সাবঅ্যারেগুলোর মধ্যে সর্বোচ্চ যোগফল পাওয়া যায় [2, 6, 7, 3]-তে, যার যোগফল 18।\n\nউদাহরণ 2:\n\nইনপুট: nums = [5,9,9,2,4,5,4], m = 1, k = 3\nআউটপুট: 23\nব্যাখ্যা: সাইজ k-এর 5টি প্রায়-অনন্য সাবঅ্যারে আছে। সেগুলো হলো [5, 9, 9], [9, 9, 2], [9, 2, 4], [2, 4, 5] এবং [4, 5, 4]। এই সাবঅ্যারেগুলোর মধ্যে সর্বোচ্চ যোগফল পাওয়া যায় [5, 9, 9]-এ, যার যোগফল 23।\n\nউদাহরণ 3:\n\nইনপুট: nums = [1,2,1,2,1,2,1], m = 3, k = 3\nআউটপুট: 0\nব্যাখ্যা: দেওয়া অ্যারে [1,2,1,2,1,2,1]-এ সাইজ k = 3-এর এমন কোনো সাবঅ্যারে নেই যাতে অন্তত m = 3-টি আলাদা এলিমেন্ট আছে। তাই কোনো প্রায়-অনন্য সাবঅ্যারে নেই, এবং সর্বোচ্চ যোগফল 0।\n\n \nসীমাবদ্ধতা:\n\n1 <= nums.length <= 2 * 10^4\n1 <= m <= k <= nums.length\n1 <= nums[i] <= 10^9"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard1",
+  "en": "I need max sum of almost unique slices of an array",
+  "keep": [],
+  "bn": "একটা অ্যারের almost unique স্লাইসগুলোর সর্বোচ্চ যোগফল লাগবে"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard2",
+  "en": "a subarray is 'almost unique' if it has at least m different numbers",
+  "keep": [
+   "'almost unique'"
+  ],
+  "bn": "একটা সাবঅ্যারে 'almost unique' হয় যদি তাতে অন্তত m-টা আলাদা সংখ্যা থাকে"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard3",
+  "en": "each subarray has to be of length k",
+  "keep": [],
+  "bn": "প্রতিটা সাবঅ্যারের দৈর্ঘ্য k হতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard4",
+  "en": "if there isn’t a valid subarray at all, just return 0",
+  "keep": [],
+  "bn": "যদি কোনো বৈধ সাবঅ্যারে একেবারেই না থাকে, শুধু 0 রিটার্ন করো"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard5",
+  "en": "we're dealing with an integer array and two numbers, m for the uniqueness criterion and k for the subarray length",
+  "keep": [],
+  "bn": "আমরা একটা ইন্টিজার অ্যারে আর দুটো সংখ্যা নিয়ে কাজ করছি, m হলো অনন্যতার শর্তের জন্য আর k হলো সাবঅ্যারের দৈর্ঘ্যের জন্য"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard6",
+  "en": "array length can be up to 20,000",
+  "keep": [],
+  "bn": "অ্যারের দৈর্ঘ্য 20,000 পর্যন্ত হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard7",
+  "en": "m and k are positive and m is no more than k",
+  "keep": [],
+  "bn": "m আর k ধনাত্মক, আর m এর মান k এর চেয়ে বেশি নয়"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard8",
+  "en": "each number in the array is between 1 and a billion",
+  "keep": [],
+  "bn": "অ্যারের প্রতিটা সংখ্যা 1 থেকে এক বিলিয়নের মধ্যে"
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard9",
+  "en": "example: with nums = [1,2,1,2,1,2,1], m = 3, k = 3, no valid subarray exists, so the output is 0",
+  "keep": [
+   "[1,2,1,2,1,2,1]"
+  ],
+  "bn": "যেমন, nums = [1,2,1,2,1,2,1], m = 3, k = 3 হলে কোনো বৈধ সাবঅ্যারে নেই, তাই আউটপুট 0"
+ },
+ {
+  "id": "sharded-livecodebench/2955#question",
+  "en": "Initially, you have a bank account balance of 100 dollars.\nYou are given an integer purchaseAmount representing the amount you will spend on a purchase in dollars.\nAt the store where you will make the purchase, the purchase amount is rounded to the nearest multiple of 10. In other words, you pay a non-negative amount, roundedAmount, such that roundedAmount is a multiple of 10 and abs(roundedAmount - purchaseAmount) is minimized.\nIf there is more than one nearest multiple of 10, the largest multiple is chosen.\nReturn an integer denoting your account balance after making a purchase worth purchaseAmount dollars from the store.\nNote: 0 is considered to be a multiple of 10 in this problem.\n \nExample 1:\n\nInput: purchaseAmount = 9\nOutput: 90\nExplanation: In this example, the nearest multiple of 10 to 9 is 10. Hence, your account balance becomes 100 - 10 = 90.\n\nExample 2:\n\nInput: purchaseAmount = 15\nOutput: 80\nExplanation: In this example, there are two nearest multiples of 10 to 15: 10 and 20. So, the larger multiple, 20, is chosen.\nHence, your account balance becomes 100 - 20 = 80.\n\n \nConstraints:\n\n0 <= purchaseAmount <= 100",
+  "keep": [
+   "0 <= purchaseAmount <= 100",
+   "80",
+   "90",
+   "purchaseAmount = 15",
+   "purchaseAmount = 9",
+   "roundedAmount"
+  ],
+  "bn": "শুরুতে তোমার ব্যাংক অ্যাকাউন্টে 100 ডলার ব্যালেন্স আছে।\nতোমাকে একটি ইন্টিজার purchaseAmount দেওয়া আছে, যা একটি কেনাকাটায় তুমি ডলারে কত খরচ করবে তা বোঝায়।\nযে দোকান থেকে তুমি কিনছ, সেখানে কেনাকাটার অঙ্ককে 10-এর নিকটতম গুণিতকে রাউন্ড করা হয়। অর্থাৎ তুমি একটি অঋণাত্মক অঙ্ক roundedAmount দাও, যেখানে roundedAmount 10-এর গুণিতক এবং abs(roundedAmount - purchaseAmount) সবচেয়ে কম।\n10-এর নিকটতম গুণিতক একাধিক থাকলে সবচেয়ে বড় গুণিতকটি বেছে নেওয়া হয়।\nদোকান থেকে purchaseAmount ডলারের কেনাকাটা করার পর তোমার অ্যাকাউন্টের ব্যালেন্স কত, সেই ইন্টিজারটি রিটার্ন করো।\nনোট: এই সমস্যায় 0-কে 10-এর গুণিতক ধরা হয়।\n \nউদাহরণ 1:\n\nইনপুট: purchaseAmount = 9\nআউটপুট: 90\nব্যাখ্যা: এই উদাহরণে 9-এর নিকটতম 10-এর গুণিতক হলো 10। অতএব তোমার অ্যাকাউন্টের ব্যালেন্স হয় 100 - 10 = 90।\n\nউদাহরণ 2:\n\nইনপুট: purchaseAmount = 15\nআউটপুট: 80\nব্যাখ্যা: এই উদাহরণে 15-এর নিকটতম 10-এর গুণিতক দুটি: 10 এবং 20। তাই বড় গুণিতক 20-টি বেছে নেওয়া হয়।\nঅতএব তোমার অ্যাকাউন্টের ব্যালেন্স হয় 100 - 20 = 80।\n\n \nসীমাবদ্ধতা:\n\n0 <= purchaseAmount <= 100"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard1",
+  "en": "bank balance left after a purchase?",
+  "keep": [],
+  "bn": "একটা কেনাকাটার পর ব্যাংকে কত ব্যালেন্স থাকবে?"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard2",
+  "en": "the thing is, the store rounds the purchase amount to the nearest multiple of 10",
+  "keep": [],
+  "bn": "আসলে দোকানটা কেনাকাটার অঙ্ককে 10 এর নিকটতম গুণিতকে রাউন্ড করে"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard3",
+  "en": "if there's a tie in rounding, the bigger multiple of 10 is chosen",
+  "keep": [],
+  "bn": "রাউন্ডিংয়ে টাই হলে 10 এর বড় গুণিতকটা বেছে নেওয়া হয়"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard4",
+  "en": "starting balance is 100 bucks",
+  "keep": [],
+  "bn": "শুরুর ব্যালেন্স 100 ডলার"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard5",
+  "en": "you also get a number showing how much you're spending",
+  "keep": [],
+  "bn": "তুমি কত খরচ করছ সেটা দেখানো একটা সংখ্যাও তোমাকে দেওয়া হয়"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard6",
+  "en": "the purchase amount will be between 0 and 100",
+  "keep": [],
+  "bn": "কেনাকাটার অঙ্ক 0 থেকে 100 এর মধ্যে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard7",
+  "en": "for instance, if you're spending 15, the output is 80",
+  "keep": [],
+  "bn": "যেমন, তুমি 15 খরচ করলে আউটপুট 80"
+ },
+ {
+  "id": "sharded-livecodebench/2977#question",
+  "en": "Given an array of strings words and a string s, determine if s is an acronym of words.\nThe string s is considered an acronym of words if it can be formed by concatenating the first character of each string in words in order. For example, \"ab\" can be formed from [\"apple\", \"banana\"], but it can't be formed from [\"bear\", \"aardvark\"].\nReturn true if s is an acronym of words, and false otherwise. \n \nExample 1:\n\nInput: words = [\"alice\",\"bob\",\"charlie\"], s = \"abc\"\nOutput: true\nExplanation: The first character in the words \"alice\", \"bob\", and \"charlie\" are 'a', 'b', and 'c', respectively. Hence, s = \"abc\" is the acronym. \n\nExample 2:\n\nInput: words = [\"an\",\"apple\"], s = \"a\"\nOutput: false\nExplanation: The first character in the words \"an\" and \"apple\" are 'a' and 'a', respectively. \nThe acronym formed by concatenating these characters is \"aa\". \nHence, s = \"a\" is not the acronym.\n\nExample 3:\n\nInput: words = [\"never\",\"gonna\",\"give\",\"up\",\"on\",\"you\"], s = \"ngguoy\"\nOutput: true\nExplanation: By concatenating the first character of the words in the array, we get the string \"ngguoy\". \nHence, s = \"ngguoy\" is the acronym.\n\n \nConstraints:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 10\n1 <= s.length <= 100\nwords[i] and s consist of lowercase English letters.",
+  "keep": [
+   "\"aa\"",
+   "\"aardvark\"",
+   "\"ab\"",
+   "\"banana\"",
+   "\"bear\"",
+   "'a'",
+   "'b'",
+   "'c'",
+   "1 <= s.length <= 100",
+   "1 <= words.length <= 100",
+   "1 <= words[i].length <= 10",
+   "false",
+   "true",
+   "words = [\"alice\",\"bob\",\"charlie\"], s = \"abc\"",
+   "words = [\"an\",\"apple\"], s = \"a\"",
+   "words = [\"never\",\"gonna\",\"give\",\"up\",\"on\",\"you\"], s = \"ngguoy\""
+  ],
+  "bn": "স্ট্রিংয়ের একটি অ্যারে words এবং একটি স্ট্রিং s দেওয়া আছে। s কি words-এর অ্যাক্রোনিম (acronym), তা নির্ণয় করো।\nস্ট্রিং s-কে words-এর অ্যাক্রোনিম ধরা হবে যদি words-এর প্রতিটি স্ট্রিংয়ের প্রথম ক্যারেক্টার ক্রমানুসারে জোড়া লাগিয়ে এটি তৈরি করা যায়। যেমন, [\"apple\", \"banana\"] থেকে \"ab\" তৈরি করা যায়, কিন্তু [\"bear\", \"aardvark\"] থেকে তৈরি করা যায় না।\ns যদি words-এর অ্যাক্রোনিম হয় তাহলে true, নইলে false রিটার্ন করো। \n \nউদাহরণ 1:\n\nইনপুট: words = [\"alice\",\"bob\",\"charlie\"], s = \"abc\"\nআউটপুট: true\nব্যাখ্যা: \"alice\", \"bob\" এবং \"charlie\" শব্দগুলোর প্রথম ক্যারেক্টার যথাক্রমে 'a', 'b' এবং 'c'। অতএব s = \"abc\" হলো অ্যাক্রোনিম। \n\nউদাহরণ 2:\n\nইনপুট: words = [\"an\",\"apple\"], s = \"a\"\nআউটপুট: false\nব্যাখ্যা: \"an\" এবং \"apple\" শব্দ দুটির প্রথম ক্যারেক্টার যথাক্রমে 'a' এবং 'a'। \nএই ক্যারেক্টারগুলো জোড়া লাগালে যে অ্যাক্রোনিম পাওয়া যায় সেটি \"aa\"। \nঅতএব s = \"a\" অ্যাক্রোনিম নয়।\n\nউদাহরণ 3:\n\nইনপুট: words = [\"never\",\"gonna\",\"give\",\"up\",\"on\",\"you\"], s = \"ngguoy\"\nআউটপুট: true\nব্যাখ্যা: অ্যারের শব্দগুলোর প্রথম ক্যারেক্টার জোড়া লাগালে আমরা \"ngguoy\" স্ট্রিংটি পাই। \nঅতএব s = \"ngguoy\" হলো অ্যাক্রোনিম।\n\n \nসীমাবদ্ধতা:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 10\n1 <= s.length <= 100\nwords[i] এবং s ইংরেজি ছোট হাতের অক্ষর দিয়ে গঠিত।"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard1",
+  "en": "can I form a specific acronym given words?",
+  "keep": [],
+  "bn": "words থেকে কি একটা নির্দিষ্ট অ্যাক্রোনিম বানানো যায়?"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard2",
+  "en": "the acronym should match up with the first letter of each string in words, lined up in order",
+  "keep": [],
+  "bn": "অ্যাক্রোনিমটা words-এর প্রতিটা স্ট্রিংয়ের প্রথম অক্ষরের সাথে ক্রমানুসারে মিলতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard3",
+  "en": "Return true if it is possible, false if not",
+  "keep": [],
+  "bn": "সম্ভব হলে true রিটার্ন করো, না হলে false"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard4",
+  "en": "I have the list of words and the target acronym s to make",
+  "keep": [],
+  "bn": "আমার কাছে শব্দের লিস্ট আর বানানোর জন্য টার্গেট অ্যাক্রোনিম s আছে"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard5",
+  "en": "words can have up to 100 strings",
+  "keep": [],
+  "bn": "words-এ সর্বোচ্চ 100টা স্ট্রিং থাকতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard6",
+  "en": "each word in words can be up to 10 letters long",
+  "keep": [],
+  "bn": "words-এর প্রতিটা শব্দ সর্বোচ্চ 10 অক্ষর লম্বা হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard7",
+  "en": "s can be up to 100 letters long",
+  "keep": [],
+  "bn": "s সর্বোচ্চ 100 অক্ষর লম্বা হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard8",
+  "en": "let's assume both words and s are all lowercase letters",
+  "keep": [],
+  "bn": "ধরে নাও words আর s দুটোই পুরোপুরি ছোট হাতের অক্ষরের"
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard9",
+  "en": "like, if words are ['alice', 'bob', 'charlie'], and s is 'abc', it should return true",
+  "keep": [
+   "'abc'",
+   "'alice'",
+   "'bob'",
+   "'charlie'"
+  ],
+  "bn": "যেমন, words যদি ['alice', 'bob', 'charlie'] হয়, আর s যদি 'abc' হয়, তাহলে true রিটার্ন করা উচিত"
+ },
+ {
+  "id": "sharded-livecodebench/2979#question",
+  "en": "You are given an integer n representing the number of houses on a number line, numbered from 0 to n - 1.\nAdditionally, you are given a 2D integer array offers where offers[i] = [start_i, end_i, gold_i], indicating that i^th buyer wants to buy all the houses from start_i to end_i for gold_i amount of gold.\nAs a salesman, your goal is to maximize your earnings by strategically selecting and selling houses to buyers.\nReturn the maximum amount of gold you can earn.\nNote that different buyers can't buy the same house, and some houses may remain unsold.\n \nExample 1:\n\nInput: n = 5, offers = [[0,0,1],[0,2,2],[1,3,2]]\nOutput: 3\nExplanation: There are 5 houses numbered from 0 to 4 and there are 3 purchase offers.\nWe sell houses in the range [0,0] to 1^st buyer for 1 gold and houses in the range [1,3] to 3^rd buyer for 2 golds.\nIt can be proven that 3 is the maximum amount of gold we can achieve.\n\nExample 2:\n\nInput: n = 5, offers = [[0,0,1],[0,2,10],[1,3,2]]\nOutput: 10\nExplanation: There are 5 houses numbered from 0 to 4 and there are 3 purchase offers.\nWe sell houses in the range [0,2] to 2^nd buyer for 10 golds.\nIt can be proven that 10 is the maximum amount of gold we can achieve.\n\n \nConstraints:\n\n1 <= n <= 10^5\n1 <= offers.length <= 10^5\noffers[i].length == 3\n0 <= start_i <= end_i <= n - 1\n1 <= gold_i <= 10^3",
+  "keep": [
+   "0 <= start_i <= end_i <= n - 1",
+   "1 <= gold_i <= 10^3",
+   "1 <= n <= 10^5",
+   "1 <= offers.length <= 10^5",
+   "[0,0]",
+   "[0,2]",
+   "[1,3]",
+   "n = 5, offers = [[0,0,1],[0,2,10],[1,3,2]]",
+   "n = 5, offers = [[0,0,1],[0,2,2],[1,3,2]]",
+   "offers[i]"
+  ],
+  "bn": "তোমাকে একটি ইন্টিজার n দেওয়া আছে, যা একটি সংখ্যারেখার ওপর বাড়ির সংখ্যা বোঝায়, বাড়িগুলোর নম্বর 0 থেকে n - 1 পর্যন্ত।\nএছাড়া তোমাকে একটি 2D ইন্টিজার অ্যারে offers দেওয়া আছে, যেখানে offers[i] = [start_i, end_i, gold_i] বোঝায় যে i^th ক্রেতা start_i থেকে end_i পর্যন্ত সবগুলো বাড়ি gold_i পরিমাণ সোনার বিনিময়ে কিনতে চায়।\nএকজন বিক্রেতা হিসেবে তোমার লক্ষ্য হলো কৌশলে ক্রেতাদের কাছে বাড়ি বেছে বিক্রি করে তোমার আয় সর্বোচ্চ করা।\nতুমি সর্বোচ্চ কত সোনা আয় করতে পারো তা রিটার্ন করো।\nখেয়াল করো, ভিন্ন ভিন্ন ক্রেতা একই বাড়ি কিনতে পারবে না, এবং কিছু বাড়ি অবিক্রিতও থেকে যেতে পারে।\n \nউদাহরণ 1:\n\nইনপুট: n = 5, offers = [[0,0,1],[0,2,2],[1,3,2]]\nআউটপুট: 3\nব্যাখ্যা: 0 থেকে 4 নম্বরের 5টি বাড়ি আছে এবং 3টি কেনার অফার আছে।\nআমরা [0,0] রেঞ্জের বাড়িগুলো 1^st ক্রেতার কাছে 1 সোনায় এবং [1,3] রেঞ্জের বাড়িগুলো 3^rd ক্রেতার কাছে 2 সোনায় বিক্রি করি।\nপ্রমাণ করা যায় যে 3-ই আমাদের পাওয়া সর্বোচ্চ সোনার পরিমাণ।\n\nউদাহরণ 2:\n\nইনপুট: n = 5, offers = [[0,0,1],[0,2,10],[1,3,2]]\nআউটপুট: 10\nব্যাখ্যা: 0 থেকে 4 নম্বরের 5টি বাড়ি আছে এবং 3টি কেনার অফার আছে।\nআমরা [0,2] রেঞ্জের বাড়িগুলো 2^nd ক্রেতার কাছে 10 সোনায় বিক্রি করি।\nপ্রমাণ করা যায় যে 10-ই আমাদের পাওয়া সর্বোচ্চ সোনার পরিমাণ।\n\n \nসীমাবদ্ধতা:\n\n1 <= n <= 10^5\n1 <= offers.length <= 10^5\noffers[i].length == 3\n0 <= start_i <= end_i <= n - 1\n1 <= gold_i <= 10^3"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard1",
+  "en": "how much gold can I make from house offers?",
+  "keep": [],
+  "bn": "বাড়ির অফার থেকে কত সোনা কামাতে পারি?"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard2",
+  "en": "I need to figure out the best way to sell the houses to make the most gold",
+  "keep": [],
+  "bn": "সবচেয়ে বেশি সোনা পেতে বাড়িগুলো কীভাবে বিক্রি করা সবচেয়ে ভালো, সেটা বের করতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard3",
+  "en": "offers array gives the range of houses each buyer wants (low, high) and how much gold they'd offer",
+  "keep": [],
+  "bn": "offers অ্যারেতে দেওয়া থাকে প্রতিটা ক্রেতা কোন রেঞ্জের বাড়ি চায় (low, high) আর কত সোনা অফার করে"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard4",
+  "en": "buyers can't share houses, so no overlapping sales to the same house",
+  "keep": [],
+  "bn": "ক্রেতারা বাড়ি ভাগাভাগি করতে পারবে না, মানে একই বাড়ি একাধিক ক্রেতার কাছে বিক্রি করা যাবে না"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard5",
+  "en": "we have n houses lined up, numbered from 0 to n-1",
+  "keep": [],
+  "bn": "আমাদের n-টা বাড়ি সারি করে আছে, নম্বর 0 থেকে n-1"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard6",
+  "en": "for example given 5 houses and the offers are [[0,0,1],[0,2,2],[1,3,2]], I can get 3 as the max profit",
+  "keep": [
+   "[0,0,1]",
+   "[0,2,2]",
+   "[1,3,2]"
+  ],
+  "bn": "যেমন, 5টা বাড়ি আর অফারগুলো [[0,0,1],[0,2,2],[1,3,2]] হলে, আমি সর্বোচ্চ লাভ হিসেবে 3 পেতে পারি"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard7",
+  "en": "there could be up to 100,000 houses and offers",
+  "keep": [],
+  "bn": "বাড়ি আর অফার 100,000 পর্যন্ত হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard8",
+  "en": "each offer is a triplet of numbers (low, high, gold)",
+  "keep": [],
+  "bn": "প্রতিটা অফার তিনটা সংখ্যার একটা ট্রিপলেট (low, high, gold)"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard9",
+  "en": "offer ranges fit within the house numbers",
+  "keep": [],
+  "bn": "অফারের রেঞ্জগুলো বাড়ির নম্বরের মধ্যেই থাকে"
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard10",
+  "en": "each offer gives between 1 and 1000 gold",
+  "keep": [],
+  "bn": "প্রতিটা অফারে 1 থেকে 1000 সোনা দেওয়া হয়"
+ },
+ {
+  "id": "sharded-livecodebench/2998#question",
+  "en": "You are given two positive integers low and high.\nAn integer x consisting of 2 * n digits is symmetric if the sum of the first n digits of x is equal to the sum of the last n digits of x. Numbers with an odd number of digits are never symmetric.\nReturn the number of symmetric integers in the range [low, high].\n \nExample 1:\n\nInput: low = 1, high = 100\nOutput: 9\nExplanation: There are 9 symmetric integers between 1 and 100: 11, 22, 33, 44, 55, 66, 77, 88, and 99.\n\nExample 2:\n\nInput: low = 1200, high = 1230\nOutput: 4\nExplanation: There are 4 symmetric integers between 1200 and 1230: 1203, 1212, 1221, and 1230.\n\n \nConstraints:\n\n1 <= low <= high <= 10^4",
+  "keep": [
+   "1 <= low <= high <= 10^4",
+   "9",
+   "low = 1, high = 100",
+   "low = 1200, high = 1230"
+  ],
+  "bn": "দুটি ধনাত্মক ইন্টিজার low এবং high দেওয়া আছে।\n2 * n সংখ্যক ডিজিট নিয়ে গঠিত একটি ইন্টিজার x প্রতিসম (symmetric) হবে যদি x-এর প্রথম n-টি ডিজিটের যোগফল শেষ n-টি ডিজিটের যোগফলের সমান হয়। বিজোড় সংখ্যক ডিজিটের সংখ্যা কখনোই প্রতিসম নয়।\n[low, high] রেঞ্জে প্রতিসম ইন্টিজারের সংখ্যা রিটার্ন করো।\n \nউদাহরণ 1:\n\nইনপুট: low = 1, high = 100\nআউটপুট: 9\nব্যাখ্যা: 1 থেকে 100-এর মধ্যে 9টি প্রতিসম ইন্টিজার আছে: 11, 22, 33, 44, 55, 66, 77, 88 এবং 99।\n\nউদাহরণ 2:\n\nইনপুট: low = 1200, high = 1230\nআউটপুট: 4\nব্যাখ্যা: 1200 থেকে 1230-এর মধ্যে 4টি প্রতিসম ইন্টিজার আছে: 1203, 1212, 1221 এবং 1230।\n\n \nসীমাবদ্ধতা:\n\n1 <= low <= high <= 10^4"
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard1",
+  "en": "count the number of symmetric numbers in a range",
+  "keep": [],
+  "bn": "একটা রেঞ্জের মধ্যে প্রতিসম সংখ্যা গুনতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard2",
+  "en": "a number is symmetric if the sum of its first half of digits equals the sum of the last half",
+  "keep": [],
+  "bn": "একটা সংখ্যা প্রতিসম হয় যদি তার প্রথম অর্ধেক ডিজিটের যোগফল শেষ অর্ধেকের যোগফলের সমান হয়"
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard3",
+  "en": "symmetric numbers have to have an even number of digits ",
+  "keep": [],
+  "bn": "প্রতিসম সংখ্যার ডিজিট সংখ্যা জোড় হতে হবে "
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard4",
+  "en": "I'm given a range with two positive numbers to look for the symmetric numbers",
+  "keep": [],
+  "bn": "আমাকে দুটো ধনাত্মক সংখ্যার একটা রেঞ্জ দেওয়া হয়েছে, এর মধ্যে প্রতিসম সংখ্যা খুঁজতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard5",
+  "en": "the values for low and high are between 1 and 10,000",
+  "keep": [],
+  "bn": "low আর high এর মান 1 থেকে 10,000 এর মধ্যে"
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard6",
+  "en": "example: between 1 and 100, there are 9 symmetric numbers",
+  "keep": [],
+  "bn": "উদাহরণ: 1 থেকে 100 এর মধ্যে 9টা প্রতিসম সংখ্যা আছে"
+ },
+ {
+  "id": "sharded-livecodebench/3000#question",
+  "en": "You are given a 0-indexed integer array nums and an integer x.\nFind the minimum absolute difference between two elements in the array that are at least x indices apart.\nIn other words, find two indices i and j such that abs(i - j) >= x and abs(nums[i] - nums[j]) is minimized.\nReturn an integer denoting the minimum absolute difference between two elements that are at least x indices apart.\n \nExample 1:\n\nInput: nums = [4,3,2,4], x = 2\nOutput: 0\nExplanation: We can select nums[0] = 4 and nums[3] = 4. \nThey are at least 2 indices apart, and their absolute difference is the minimum, 0. \nIt can be shown that 0 is the optimal answer.\n\nExample 2:\n\nInput: nums = [5,3,2,10,15], x = 1\nOutput: 1\nExplanation: We can select nums[1] = 3 and nums[2] = 2.\nThey are at least 1 index apart, and their absolute difference is the minimum, 1.\nIt can be shown that 1 is the optimal answer.\n\nExample 3:\n\nInput: nums = [1,2,3,4], x = 3\nOutput: 3\nExplanation: We can select nums[0] = 1 and nums[3] = 4.\nThey are at least 3 indices apart, and their absolute difference is the minimum, 3.\nIt can be shown that 3 is the optimal answer.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\n0 <= x < nums.length",
+  "keep": [
+   "0 <= x < nums.length",
+   "1 <= nums.length <= 10^5",
+   "1 <= nums[i] <= 10^9",
+   "nums = [1,2,3,4], x = 3",
+   "nums = [4,3,2,4], x = 2",
+   "nums = [5,3,2,10,15], x = 1",
+   "nums[0]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[j]"
+  ],
+  "bn": "তোমাকে একটি 0-ইনডেক্সড ইন্টিজার অ্যারে nums এবং একটি ইন্টিজার x দেওয়া আছে।\nঅ্যারের এমন দুটি এলিমেন্টের মধ্যে সর্বনিম্ন পরম পার্থক্য (absolute difference) বের করো যাদের ইনডেক্স অন্তত x ব্যবধানে আছে।\nঅন্য কথায়, এমন দুটি ইনডেক্স i এবং j বের করো যাতে abs(i - j) >= x এবং abs(nums[i] - nums[j]) সবচেয়ে ছোট হয়।\nঅন্তত x ইনডেক্স দূরে থাকা দুটি এলিমেন্টের সর্বনিম্ন পরম পার্থক্য কত, সেই ইন্টিজারটি রিটার্ন করো।\n \nউদাহরণ 1:\n\nইনপুট: nums = [4,3,2,4], x = 2\nআউটপুট: 0\nব্যাখ্যা: আমরা nums[0] = 4 এবং nums[3] = 4 বেছে নিতে পারি। \nএরা অন্তত 2 ইনডেক্স দূরে আছে, এবং এদের পরম পার্থক্য সর্বনিম্ন, অর্থাৎ 0। \nদেখানো যায় যে 0-ই সর্বোত্তম উত্তর।\n\nউদাহরণ 2:\n\nইনপুট: nums = [5,3,2,10,15], x = 1\nআউটপুট: 1\nব্যাখ্যা: আমরা nums[1] = 3 এবং nums[2] = 2 বেছে নিতে পারি।\nএরা অন্তত 1 ইনডেক্স দূরে আছে, এবং এদের পরম পার্থক্য সর্বনিম্ন, অর্থাৎ 1।\nদেখানো যায় যে 1-ই সর্বোত্তম উত্তর।\n\nউদাহরণ 3:\n\nইনপুট: nums = [1,2,3,4], x = 3\nআউটপুট: 3\nব্যাখ্যা: আমরা nums[0] = 1 এবং nums[3] = 4 বেছে নিতে পারি।\nএরা অন্তত 3 ইনডেক্স দূরে আছে, এবং এদের পরম পার্থক্য সর্বনিম্ন, অর্থাৎ 3।\nদেখানো যায় যে 3-ই সর্বোত্তম উত্তর।\n\n \nসীমাবদ্ধতা:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\n0 <= x < nums.length"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard1",
+  "en": "Get the smallest diff between numbers in an array",
+  "keep": [],
+  "bn": "অ্যারের সংখ্যাগুলোর মধ্যে সবচেয়ে ছোট পার্থক্য বের করো"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard2",
+  "en": "the pair has to be least x apart",
+  "keep": [],
+  "bn": "জোড়াটা অন্তত x দূরে হতে হবে"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard3",
+  "en": "we're dealing with a zero-indexed array and an integer x",
+  "keep": [],
+  "bn": "আমরা একটা জিরো-ইনডেক্সড অ্যারে আর একটা ইন্টিজার x নিয়ে কাজ করছি"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard4",
+  "en": "for nums = [4,3,2,4] and x = 2, the result is 0",
+  "keep": [
+   "[4,3,2,4]"
+  ],
+  "bn": "nums = [4,3,2,4] আর x = 2 হলে, ফলাফল 0"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard5",
+  "en": "the number of elements can be as large as 100,000",
+  "keep": [],
+  "bn": "এলিমেন্টের সংখ্যা 100,000 পর্যন্ত বড় হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard6",
+  "en": "each number in the array can be up to a billion",
+  "keep": [],
+  "bn": "অ্যারের প্রতিটা সংখ্যা এক বিলিয়ন পর্যন্ত হতে পারে"
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard7",
+  "en": "x is non-negative and less than the length of nums",
+  "keep": [],
+  "bn": "x অঋণাত্মক আর nums এর দৈর্ঘ্যের চেয়ে ছোট"
+ },
+ {
+  "id": "instruction#system_prompt",
+  "en": "You are an expert Python programmer. You will be given a question (problem specification) and will generate a correct Python program that matches the specification and passes all tests.\n\nFormat:\n- [Standalone] Make sure that your answer consists of only one Python function at the top level. Do not wrap with a class or split into multiple functions.",
+  "keep": [],
+  "bn": "তুমি একজন দক্ষ Python প্রোগ্রামার। তোমাকে একটি প্রশ্ন (সমস্যার বিবরণ) দেওয়া হবে, এবং তুমি বিবরণের সাথে মিলে যায় ও সব টেস্টে পাস করে এমন একটি সঠিক Python প্রোগ্রাম লিখবে।\n\nফরম্যাট:\n- [স্বয়ংসম্পূর্ণ] নিশ্চিত করো যে তোমার উত্তরে টপ লেভেলে শুধু একটিই Python ফাংশন আছে। এটিকে ক্লাসে মুড়ে দিয়ো না এবং একাধিক ফাংশনে ভাগ করো না।"
+ },
+ {
+  "id": "instruction#full_prompt_lcb",
+  "en": "### Question:\n[[QUESTION]]\n\n### Format: [[FORMATTING_PREAMBLE]]\n[[FORMATTING]]\n\n### Answer: (use the provided format with backticks)\n",
+  "keep": [
+   "[[FORMATTING]]",
+   "[[FORMATTING_PREAMBLE]]",
+   "[[QUESTION]]"
+  ],
+  "bn": "### প্রশ্ন:\n[[QUESTION]]\n\n### ফরম্যাট: [[FORMATTING_PREAMBLE]]\n[[FORMATTING]]\n\n### উত্তর: (ব্যাকটিক ব্যবহার করে দেওয়া ফরম্যাট অনুসরণ করো)\n"
+ },
+ {
+  "id": "instruction#full_prompt_humaneval",
+  "en": "You must generate a valid Python function that satisfies the following instruction:\n\nInstruction:\n\n[[INSTRUCTION]]\n\nRules:\n- [Format] You must only return the Python function, matching the signature exactly.\n- [Validity] The Python function must be valid and executable. Do not include any other text or comments. (```python```)",
+  "keep": [
+   "[[INSTRUCTION]]",
+   "`python`"
+  ],
+  "bn": "তোমাকে এমন একটি বৈধ Python ফাংশন তৈরি করতে হবে যা নিচের নির্দেশনা পূরণ করে:\n\nনির্দেশনা:\n\n[[INSTRUCTION]]\n\nনিয়ম:\n- [ফরম্যাট] তুমি শুধু Python ফাংশনটি রিটার্ন করবে, সিগনেচার হুবহু মিলিয়ে।\n- [বৈধতা] Python ফাংশনটি বৈধ ও চালানোর উপযোগী হতে হবে। অন্য কোনো লেখা বা কমেন্ট দিয়ো না। (```python```)"
+ },
+ {
+  "id": "instruction#formatting_preamble",
+  "en": "You will use the following starter code to write the solution to the problem and enclose your code within delimiters.",
+  "keep": [],
+  "bn": "তুমি নিচের স্টার্টার কোড ব্যবহার করে সমস্যাটির সমাধান লিখবে এবং তোমার কোড ডিলিমিটারের ভেতরে রাখবে।"
+ },
+ {
+  "id": "instruction#complete_line",
+  "en": "Complete the following incomplete function signature:",
+  "keep": [],
+  "bn": "নিচের অসম্পূর্ণ ফাংশন সিগনেচারটি সম্পূর্ণ করো:"
+ }
+]

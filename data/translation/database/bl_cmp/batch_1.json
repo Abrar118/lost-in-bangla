@@ -1,0 +1,17 @@
+[
+  {
+    "id": "sharded-spider-val-689-medium#question",
+    "problem": "'voter' (intended as 'vote-er', 'of the vote') reads as the English word 'voter', changing 'all votes' to 'all voters'.",
+    "fix": "Sob vote er vote id, phone number ar state list koro."
+  },
+  {
+    "id": "sharded-spider-val-689-medium#shard3",
+    "problem": "'voter' (intended as 'vote-er', 'of the vote') reads as the English word 'voter', changing 'each vote' to 'each voter'.",
+    "fix": "Protita vote er sathe jukto phone number-o rakho"
+  },
+  {
+    "id": "sharded-spider-val-689-medium#shard4",
+    "problem": "'voter' (intended as 'vote-er', 'of the vote') reads as the English word 'voter', changing 'each vote' to 'each voter'.",
+    "fix": "List e protita vote er vote id dao"
+  }
+]

@@ -1,0 +1,718 @@
+[
+ {
+  "id": "sharded-HumanEval/93#question",
+  "bl": "\ndef encode(message):\n    \"\"\"\n    Emon ekti function lekho ja ekti message ney ebong shetike emonbhabe encode kore jate\n    shob okkhorer case ulte jay, ar message-er shob shorbornoke ingreji bornomalay shei\n    shorborner 2 ghor pore asha okkhor diye bodle dey.\n    Dhore nao shudhu okkhor thakbe.\n\n    Udahoron:\n    >>> encode('test')\n    'TGST'\n    >>> encode('This is a message')\n    'tHKS KS C MGSSCGG'\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard1",
+  "bl": "Ekta message-ke uniquebhabe encode korbo kibhabe?"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard2",
+  "bl": "Tomake kaj korar jonno ekta message dichchhi"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard3",
+  "bl": "Boro hater okkhor chhoto hater koro ar chhoto hatergulo boro hater koro"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard4",
+  "bl": "Shorbornogulo bodle dao"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard5",
+  "bl": "Protita shorborner bornomala onujayi dui ghor porer okkhorta bebohar koro"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard6",
+  "bl": "Ingreji bornomalar moddhei thako"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard7",
+  "bl": "Kono shongkha ba chinho nei, shudhu okkhor"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard8",
+  "bl": "Jemon, 'This is a message' hoye jay 'tHKS KS C MGSSCGG'"
+ },
+ {
+  "id": "sharded-HumanEval/97#question",
+  "bl": "\ndef multiply(a, b):\n    \"\"\"Emon function-ti shompurno koro ja duti purnoshongkha ney ebong\n    tader ekok ghorer ongker gunfol return kore.\n    Dhore nao input shobshomoy boidho.\n    Udahoron:\n    multiply(148, 412) er return howa uchit 16.\n    multiply(19, 28) er return howa uchit 72.\n    multiply(2020, 1851) er return howa uchit 0.\n    multiply(14,-15) er return howa uchit 20.\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/97#shard1",
+  "bl": "Duto shongkhar shesh ongko duto gun koro"
+ },
+ {
+  "id": "sharded-HumanEval/97#shard2",
+  "bl": "Function-ta duto purnoshongkha niye kaj kore"
+ },
+ {
+  "id": "sharded-HumanEval/97#shard3",
+  "bl": "Bhul input niye chinta korte hobe na"
+ },
+ {
+  "id": "sharded-HumanEval/97#shard4",
+  "bl": "2020 ar 1851 hole folafol 0"
+ },
+ {
+  "id": "sharded-HumanEval/97#shard5",
+  "bl": "14 ar -15 hole folafol 20"
+ },
+ {
+  "id": "sharded-HumanEval/98#question",
+  "bl": "\ndef count_upper(s):\n    \"\"\"\n    Ekti string s dewa achhe, jor index-e thaka boro hater shorborner shongkha gonona koro.\n\n    Jemon:\n    count_upper('aBCdEf') return kore 1\n    count_upper('abcdefg') return kore 0\n    count_upper('dBBE') return kore 0\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/98#shard1",
+  "bl": "Boro hater shorborno gonona koro"
+ },
+ {
+  "id": "sharded-HumanEval/98#shard2",
+  "bl": "Amader kachhe prothome ekta string achhe"
+ },
+ {
+  "id": "sharded-HumanEval/98#shard3",
+  "bl": "Shorborner jonno shudhu jor obosthangulo dekho"
+ },
+ {
+  "id": "sharded-HumanEval/98#shard4",
+  "bl": "Jemon, 'aBCdEf' er jonno return kore 1"
+ },
+ {
+  "id": "sharded-HumanEval/99#question",
+  "bl": "\ndef closest_integer(value):\n    '''\n    Emon ekti function toiri koro ja ekti shongkha nirdeshkari man (string) ney\n    ebong tar shobcheye kachher integer-ti return kore. Shongkha-ti duti integer theke\n    shoman durotte hole, shetike shunno theke durer dike round koro.\n\n    Udahoron\n    >>> closest_integer(\"10\")\n    10\n    >>> closest_integer(\"15.3\")\n    15\n\n    Note:\n    Shunno theke durer dike round korar mane holo, dewa shongkha-ti duti integer theke\n    shoman durotte thakle jeti shunno theke shobcheye beshi dure shetii tomar return kora uchit.\n    Jemon closest_integer(\"14.5\") return kora uchit 15 ebong closest_integer(\"-14.5\")\n    return kora uchit -15.\n    '''\n"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard1",
+  "bl": "Shobcheye kachher purnoshongkha ber koro"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard2",
+  "bl": "Input holo ekta string jeta dekhte shongkhar moto"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard3",
+  "bl": "Thik majhkhane porle shunno theke durer dike round koro"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard4",
+  "bl": "Shoman durotto hole shunno theke jeta beshi dure shetai jete"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard5",
+  "bl": "14.5 hole 15 er dike jao"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard6",
+  "bl": "-14.5 hole -15 er dike jao"
+ },
+ {
+  "id": "sharded-livecodebench/2727#question",
+  "bl": "Tomake string-er ekti 0-indexed array details dewa hoyechhe. details-er protiti element ekjon jatrir totthyo dey, ja doirgho 15 er ekti string-e shongkuchito kora achhe. System-ti emon:\n\nProthom doshti character niye jatrider phone number gothito.\nPorer character-ti byaktir gender bojhay.\nEr porer duti character byaktir boyosh bojhate bebohrito hoy.\nShesh duti character oi byaktir jonno boraddo seat nirdharon kore.\n\nJe jatrider boyosh 60 bochhorer cheye strictly beshi, tader shongkha return koro.\n\nUdahoron 1:\n\nInput: details = [\"7868190130M7522\",\"5303914400F9211\",\"9273338290F4010\"]\nOutput: 2\nByakkha: Index 0, 1 o 2 er jatrider boyosh 75, 92 o 40. Otoeb, 60 bochhorer beshi boyoshi lok achhe 2 jon.\n\nUdahoron 2:\n\nInput: details = [\"1313579440F2036\",\"2921522980M5644\"]\nOutput: 0\nByakkha: Kono jatrir boyosh-i 60 er beshi noy.\n\n\nShimaboddhota:\n\n1 <= details.length <= 100\ndetails[i].length == 15\ndetails[i] te '0' theke '9' porjonto ongko thake.\ndetails[i][10] hoy 'M' othoba 'F' othoba 'O'.\nJatrider phone number o seat numbergulo shobi alada alada."
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard1",
+  "bl": "60 bochhorer beshi boyoshi jatri gunte hobe?"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard2",
+  "bl": "Protiti jatrir totthyo 15 character-er ekta string"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard3",
+  "bl": "Amra ei stringgulor ekta list niye kaj korchhi"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard4",
+  "bl": "Prothom 10ta character phone number"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard5",
+  "bl": "11tom character theke gender bojha jay"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard6",
+  "bl": "Boyosh 11tom ar 12tom character-e dekhano achhe"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard7",
+  "bl": "List-e shorbochcho 100ta entry thakte pare"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard8",
+  "bl": "Protiti string thik 15 character lomba"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard9",
+  "bl": "Phone ar seat number repeat hoy na"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard10",
+  "bl": "Jemon, jatri \"7868190130M7522\" er boyosh 60 er beshi"
+ },
+ {
+  "id": "sharded-livecodebench/2728#question",
+  "bl": "Tomake ekti 0-indexed 2D integer array nums dewa hoyechhe. Shurute tomar score 0. Matrix khali na howa porjonto nicher operationgulo koro:\n\nMatrix-er protiti shari theke shobcheye boro shongkha-ti bechhe niye shoriye felo. Duti shongkha shoman hole konti bachha holo tate kichhu jay ashe na.\nDhap 1 e shorano shongkhagulor moddhe shobcheye boro shongkha-ti khuje ber koro. Shei shongkha-ti tomar score-e jog koro.\n\nChuranto score-ti return koro.\n\nUdahoron 1:\n\nInput: nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]]\nOutput: 15\nByakkha: Prothom operation-e amra 7, 6, 6 ebong 3 shoriye feli. Tarpor score-e 7 jog kori. Erpor amra 2, 4, 5 ebong 2 shorai. Score-e 5 jog kori. Shobsheshe amra 1, 2, 3 ebong 1 shorai. Score-e 3 jog kori. Otoeb, amader churanto score 7 + 5 + 3 = 15.\n\nUdahoron 2:\n\nInput: nums = [[1]]\nOutput: 1\nByakkha: Amra 1 shoriye uttore jog kori. Amra 1 return kori.\n\nShimaboddhota:\n\n1 <= nums.length <= 300\n1 <= nums[i].length <= 500\n0 <= nums[i][j] <= 10^3"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard1",
+  "bl": "Matrix-e kichhu operation korar por churanto score koto?"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard2",
+  "bl": "Protiti shari theke shobcheye boro shongkha-ta tule nite thako, shegulo shoriye felo, tarpor ogulor moddhe shobcheye borota bechhe score-e jog koro"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard3",
+  "bl": "Amra nums namer ekta 0-indexed 2D integer array niye kaj korchhi"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard4",
+  "bl": "Score shunno diye shuru koro"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard5",
+  "bl": "Matrix-e shorbochcho 300ta shari thakte pare"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard6",
+  "bl": "Protiti sharite shorbochcho 500ta shongkha thakte pare"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard7",
+  "bl": "Matrix-er shongkhagulo 0 theke 1000 er moddhe"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard8",
+  "bl": "Udahoron: nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]] hole score sheshe hoy 15"
+ },
+ {
+  "id": "sharded-livecodebench/2754#question",
+  "bl": "Tomake ekti 0-indexed integer array nums dewa hoyechhe, ja ekti porikkhay shikkharthider score nirdesh kore. Shikkhok shikkharthider khali noy emon ekti dol gothon korte chan jar shokti shorbochcho, jekhane index i_0, i_1, i_2, ... , i_k er shikkharthider ekti doler shokti shonggayito hoy nums[i_0] * nums[i_1] * nums[i_2] * ... * nums[i_k​] hishebe.\nShikkhok je dolti toiri korte paren tar shorbochcho shokti return koro.\n\nUdahoron 1:\n\nInput: nums = [3,-1,-5,2,5,-9]\nOutput: 1350\nByakkha: Shorbochcho shoktir ekti dol gothoner ekti upay holo index [0,2,3,4,5] er shikkharthider dole newa. Tader shokti 3 * (-5) * 2 * 5 * (-9) = 1350, ar amra dekhate pari je etii shorbottom.\n\nUdahoron 2:\n\nInput: nums = [-4,-5,-4]\nOutput: 20\nByakkha: Index [0, 1] er shikkharthider dole nao. Tahole folafol shokti hobe 20. Er cheye beshi shokti pawa shombhob noy.\n\nShimaboddhota:\n\n1 <= nums.length <= 13\n-9 <= nums[i] <= 9"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard1",
+  "bl": "Ekta shikkharthi doler shorbochcho shokti ber koro"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard2",
+  "bl": "Doler shokti holo tader scoregulor gunfol"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard3",
+  "bl": "Shudhu khali noy emon ekta dol dorkar jar shokti shombhabbo shobcheye beshi"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard4",
+  "bl": "Jemon, shikkharthi [3, -1, -5, 2, 5, -9] er moddhe index [0,2,3,4,5] niye dol korle shorbochcho shokti pawa jay, 1350"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard5",
+  "bl": "Input holo ekta porikkhar score-er array (0-indexed)"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard6",
+  "bl": "Array-r size 1 theke 13 er moddhe hote pare"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard7",
+  "bl": "Score -9 theke 9 porjonto hoy"
+ },
+ {
+  "id": "sharded-livecodebench/2755#question",
+  "bl": "Tomake ekti 0-indexed string s ebong shobder ekti dictionary dictionary dewa hoyechhe. Tomake s ke ek ba ekadhik overlap-na-kora substring-e bhag korte hobe, jate protiti substring dictionary te thake. s e kichhu barti character thakte pare ja kono substring-e nei.\ns ke shobcheye bhalobhabe bhag korle baki thaka barti character-er shorbonimno shongkha return koro.\n\nUdahoron 1:\n\nInput: s = \"leetscode\", dictionary = [\"leet\",\"code\",\"leetcode\"]\nOutput: 1\nByakkha: Amra s ke duti substring-e bhag korte pari: index 0 theke 3 porjonto \"leet\" ebong index 5 theke 8 porjonto \"code\". Obebohrito character achhe matro 1ti (index 4 e), tai amra 1 return kori.\n\n\nUdahoron 2:\n\nInput: s = \"sayhelloworld\", dictionary = [\"hello\",\"world\"]\nOutput: 3\nByakkha: Amra s ke duti substring-e bhag korte pari: index 3 theke 7 porjonto \"hello\" ebong index 8 theke 12 porjonto \"world\". Index 0, 1, 2 er charactergulo kono substring-e bebohrito hoyni, tai shegulo barti character hishebe gonno. Otoeb, amra 3 return kori.\n\n\nShimaboddhota:\n\n1 <= s.length <= 50\n1 <= dictionary.length <= 50\n1 <= dictionary[i].length <= 50\ndictionary[i] ebong s shudhu ingreji chhoto hater okkhor diye gothito\ndictionary te shob shobdo alada alada"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard1",
+  "bl": "String bhag korar por shobcheye kom koyta character baki thake?"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard2",
+  "bl": "Amar kachhe ekta string ar dictionary-r shobdogulor ekta list achhe"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard3",
+  "bl": "String-take dictionary te pawa jay emon ongshe bhag korte hobe"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard4",
+  "bl": "Shudhu overlap chhara bhag koro"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard5",
+  "bl": "Udahoron: 'leetscode' ke ['leet','code','leetcode'] diye bhag korle 1ta character baki thake"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard6",
+  "bl": "Arekta udahoron: ['hello','world'] diye 'sayhelloworld' e 3ta character baki thake"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard7",
+  "bl": "String-er doirgho shorbochcho 50 hote pare"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard8",
+  "bl": "dictionary te shorbochcho 50ta shobdo thakte pare"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard9",
+  "bl": "dictionary r protita shobdo shorbochcho 50 character lomba hote pare"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard10",
+  "bl": "Shob character ingreji chhoto hater okkhor"
+ },
+ {
+  "id": "sharded-livecodebench/2756#question",
+  "bl": "Tomake ekti integer array prices dewa hoyechhe, ja ekti dokaner bibhinno chocolate-er dam nirdesh kore. Tomake ekti matro integer money-o dewa hoyechhe, ja tomar shurute thaka takar poriman.\nTomake thik duti chocolate emonbhabe kinte hobe jate tomar kachhe kichhu non-negative oboshishto taka thake. Tumi je duti chocolate kinbe tader damer jogfol shorbonimno korte chao.\nDuti chocolate kenar por tomar kachhe joto taka oboshishto thakbe ta return koro. Denay na pore duti chocolate kenar kono upay na thakle money return koro. Mone rakhbe, oboshishto taka oboshyoi non-negative hote hobe.\n\nUdahoron 1:\n\nInput: prices = [1,2,2], money = 3\nOutput: 0\nByakkha: Jothakrome 1 ebong 2 unit damer chocolate duti keno. Erpor tomar kachhe 3 - 3 = 0 unit taka thakbe. Otoeb, amra 0 return kori.\n\nUdahoron 2:\n\nInput: prices = [3,2,3], money = 3\nOutput: 3\nByakkha: Denay na pore 2ti chocolate kena shombhob noy, tai amra 3 return kori.\n\n\nShimaboddhota:\n\n2 <= prices.length <= 50\n1 <= prices[i] <= 100\n1 <= money <= 100"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard1",
+  "bl": "Duto chocolate kenar por koto taka baki thake?"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard2",
+  "bl": "Amake thik duto chocolate kinte hobe ar taka jeno negative na hoye jay"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard3",
+  "bl": "Oi duto chocolate-er mot dam jotota shombhob kom rakhar cheshta koro"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard4",
+  "bl": "Denay na pore duto chocolate kena na gele, amar kachhe shurute joto taka chhilo shetai return koro"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard5",
+  "bl": "Amar kachhe kaj korar jonno chocolate-er damer ekta array achhe"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard6",
+  "bl": "Shurute amar kachhe ekta nogod takar poriman-o achhe"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard7",
+  "bl": "Udahoron: dam jodi [1, 2, 2] hoy ar amar kachhe 3 taka thake, tahole 0 baki thake"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard8",
+  "bl": "Chocolate-er damer shongkha 2 theke 50 er moddhe"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard9",
+  "bl": "Protiti chocolate-er dam 1 theke 100 er moddhe"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard10",
+  "bl": "Shurur takar poriman 1 theke 100 er moddhe"
+ },
+ {
+  "id": "sharded-livecodebench/2779#question",
+  "bl": "n doirgher ekti 0-indexed array nums achhe. Shurute shob element ronghin (man 0).\nTomake ekti 2D integer array queries dewa hoyechhe, jekhane queries[i] = [index_i, color_i].\nProtiti query-r jonno tumi array nums er index_i index-tike color_i ronge rangao.\nqueries er shoman doirgher ekti array answer return koro, jekhane answer[i] holo i^th query-r por eki ronger pashapashi element-er shongkha.\nAro anushthanikbhabe, answer[i] holo emon index j er shongkha, jekhane 0 <= j < n - 1 ebong nums[j] == nums[j + 1] ebong nums[j] != 0, i^th query-r por.\n\nUdahoron 1:\n\nInput: n = 4, queries = [[0,2],[1,2],[3,1],[1,1],[2,1]]\nOutput: [0,1,1,0,2]\nByakkha: Shurute array nums = [0,0,0,0], jekhane 0 array-r ronghin element bojhay.\n- 1^st query-r por nums = [2,0,0,0]. Eki ronger pashapashi element-er shongkha 0.\n- 2^nd query-r por nums = [2,2,0,0]. Eki ronger pashapashi element-er shongkha 1.\n- 3^rd query-r por nums = [2,2,0,1]. Eki ronger pashapashi element-er shongkha 1.\n- 4^th query-r por nums = [2,1,0,1]. Eki ronger pashapashi element-er shongkha 0.\n- 5^th query-r por nums = [2,1,1,1]. Eki ronger pashapashi element-er shongkha 2.\n\nUdahoron 2:\n\nInput: n = 1, queries = [[0,100000]]\nOutput: [0]\nByakkha: Shurute array nums = [0], jekhane 0 array-r ronghin element bojhay.\n- 1^st query-r por nums = [100000]. Eki ronger pashapashi element-er shongkha 0.\n\n\nShimaboddhota:\n\n1 <= n <= 10^5\n1 <= queries.length <= 10^5\nqueries[i].length == 2\n0 <= index_i <= n - 1\n1 <=  color_i <= 10^5"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard1",
+  "bl": "Protiti query-r por eki ronger pashapashi jorar shongkha koto?"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard2",
+  "bl": "Eki ronger jora gono, kintu jegulo ekhono shunno shegulo bad dao"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard3",
+  "bl": "Dewa obosthan-tike query-r rong diye rangiye array update koro"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard4",
+  "bl": "Query-gulo holo duto shongkhar list, ja bole kon index-e rong korte hobe ar kon rong bebohar korte hobe"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard5",
+  "bl": "Amader kachhe n doirgher ekta zero-indexed array achhe"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard6",
+  "bl": "Shurute array-r shob element ronghin, tai shobi 0"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard7",
+  "bl": "Array-r doirgho n shorbochcho 100,000 hote pare"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard8",
+  "bl": "Shorbochcho 100,000ta query thakte pare"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard9",
+  "bl": "Query-gulote array-r doirgher moddhe boidho index thake"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard10",
+  "bl": "Udahoron: n = 4 (doirgho), queries holo [[0,2], [1,2], [3,1]], tahole output hobe [0,1,1]"
+ },
+ {
+  "id": "sharded-livecodebench/2785#question",
+  "bl": "Tomake n ti integer-er ekti 0-indexed permutation nums dewa hoyechhe.\nEkti permutation-ke semi-ordered bola hoy jodi prothom shongkha-ti 1 er shoman hoy ebong shesh shongkha-ti n er shoman hoy. nums ke semi-ordered permutation banano porjonto tumi nicher operation-ti jotobar khushi korte paro:\n\nnums er duti pashapashi element bechhe niye shegulo swap koro.\n\nnums ke semi-ordered permutation banate shorbonimno kototi operation lage ta return koro.\nEkti permutation holo 1 theke n porjonto integer-er n doirgher ekti onukrom, jekhane protiti shongkha thik ekbar thake.\n\nUdahoron 1:\n\nInput: nums = [2,1,4,3]\nOutput: 2\nByakkha: Nicher operation-er onukrom bebohar kore amra permutation-tike semi-ordered banate pari:\n1 - i = 0 ebong j = 1 swap koro. Permutation-ti hoye jay [1,2,4,3].\n2 - i = 2 ebong j = 3 swap koro. Permutation-ti hoye jay [1,2,3,4].\nEti proman kora jay je dutir kom operation-er emon kono onukrom nei ja nums ke semi-ordered permutation banay.\n\nUdahoron 2:\n\nInput: nums = [2,4,1,3]\nOutput: 3\nByakkha: Nicher operation-er onukrom bebohar kore amra permutation-tike semi-ordered banate pari:\n1 - i = 1 ebong j = 2 swap koro. Permutation-ti hoye jay [2,1,4,3].\n2 - i = 0 ebong j = 1 swap koro. Permutation-ti hoye jay [1,2,4,3].\n3 - i = 2 ebong j = 3 swap koro. Permutation-ti hoye jay [1,2,3,4].\nEti proman kora jay je tintir kom operation-er emon kono onukrom nei ja nums ke semi-ordered permutation banay.\n\nUdahoron 3:\n\nInput: nums = [1,3,4,2,5]\nOutput: 0\nByakkha: Permutation-ti age thekei ekti semi-ordered permutation.\n\n\nShimaboddhota:\n\n2 <= nums.length == n <= 50\n1 <= nums[i] <= 50\nnums ekti permutation."
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard1",
+  "bl": "nums ke semi-ordered korte koyta swap lage?"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard2",
+  "bl": "Semi-ordered permutation shuru hoy 1 diye ar shesh hoy n diye"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard3",
+  "bl": "Ami shudhu pashapashi thaka duto shongkha swap korte pari"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard4",
+  "bl": "Ami ekta 0-indexed list dekhchhi jeta 1 theke n porjonto shongkhar permutation"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard5",
+  "bl": "Jemon nums jodi [2,1,4,3] hoy, thik korte 2ta swap lage"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard6",
+  "bl": "Array-r doirgho komopokkhe 2, 50 er beshi noy"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard7",
+  "bl": "Eta 1 theke n porjonto shongkhar ekta mishron, protita ekbar kore achhe"
+ },
+ {
+  "id": "sharded-livecodebench/2786#question",
+  "bl": "Tomake 0 theke 9 porjonto ongko diye gothito ekti 0-indexed string s dewa hoyechhe.\nt er bhetore eki ongker shorbochcho ekti pashapashi jora thakle string t ke semi-repetitive bola hoy. Jemon, 0010, 002020, 0123, 2002 ebong 54944 semi-repetitive, ar 00101022 ebong 1101234883 noy.\ns er bhetore shobcheye lomba semi-repetitive substring-er doirgho return koro.\nSubstring holo string-er bhetorer character-er ekti obichchhinno onukrom, ja khali noy.\n\nUdahoron 1:\n\nInput: s = \"52233\"\nOutput: 4\nByakkha: Shobcheye lomba semi-repetitive substring holo \"5223\", ja i = 0 theke shuru hoye j = 3 e shesh hoy.\n\nUdahoron 2:\n\nInput: s = \"5494\"\nOutput: 4\nByakkha: s ekti semi-repetitive string, tai uttor 4.\n\nUdahoron 3:\n\nInput: s = \"1111111\"\nOutput: 2\nByakkha: Shobcheye lomba semi-repetitive substring holo \"11\", ja i = 0 theke shuru hoye j = 1 e shesh hoy.\n\n\nShimaboddhota:\n\n1 <= s.length <= 50\n'0' <= s[i] <= '9'"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard1",
+  "bl": "Shobcheye lomba semi-repetitive substring-er doirgho koto?"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard2",
+  "bl": "Semi-repetitive string mane eki ongker shorbochcho ektai jora pashapashi thakte pare"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard3",
+  "bl": "String-ta shudhu 0 theke 9 porjonto ongko diye toiri"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard4",
+  "bl": "String-er doirgho 1 theke 50 hote pare"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard5",
+  "bl": "String-er protiti character '0' ar '9' er moddhe"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard6",
+  "bl": "Udahoron: '52233' e shobcheye lomba semi-repetitive ongsho holo '5223', jar doirgho 4"
+ },
+ {
+  "id": "sharded-livecodebench/2791#question",
+  "bl": "n jon bondhu ekti khela khelchhe. Bondhura ekti britte boshe achhe ebong ghorir katar dike 1 theke n porjonto number dewa achhe. Aro anushthanikbhabe, 1 <= i < n er jonno i^th bondhu theke ghorir katar dike egole (i+1)^th bondhur kachhe pouchhano jay, ar n^th bondhu theke ghorir katar dike egole 1^st bondhur kachhe pouchhano jay.\nKhelar niyomgulo erokom:\n1^st bondhu ball-ti pay.\n\nErpor 1^st bondhu ball-ti emon bondhuke pass kore je tar theke ghorir katar dike k dhap dure.\nErpor je bondhu ball-ti pay, she ball-ti emon bondhuke pass korbe je tar theke ghorir katar dike 2 * k dhap dure.\nErpor je bondhu ball-ti pay, she ball-ti emon bondhuke pass korbe je tar theke ghorir katar dike 3 * k dhap dure, ebhabe cholte thakbe.\n\nOnno kothay, i^th bare, ball dhore thaka bondhu sheti emon bondhuke pass korbe je tar theke ghorir katar dike i * k dhap dure.\nKono bondhu ditiyobar ball-ti pele khela shesh hoy.\nKhelar loser holo shei bondhura jara puro khelay ball-ti payni.\nBondhur shongkha n ebong ekti integer k dewa thakle, khelar loserder chhoto theke boro krome shajiye array answer return koro.\n\nUdahoron 1:\n\nInput: n = 5, k = 2\nOutput: [4,5]\nByakkha: Khela-ti ebhabe chole:\n1) 1^st bondhu theke shuru kore ball-ti tar theke 2 dhap durer bondhuke pass kora hoy - 3^rd bondhu.\n2) 3^rd bondhu ball-ti tar theke 4 dhap durer bondhuke pass kore - 2^nd bondhu.\n3) 2^nd bondhu ball-ti tar theke 6 dhap durer bondhuke pass kore  - 3^rd bondhu.\n4) Khela shesh hoy, karon 3^rd bondhu ditiyobar ball-ti pay.\n\nUdahoron 2:\n\nInput: n = 4, k = 4\nOutput: [2,3,4]\nByakkha: Khela-ti ebhabe chole:\n1) 1^st bondhu theke shuru kore ball-ti tar theke 4 dhap durer bondhuke pass kora hoy - 1^st bondhu.\n2) Khela shesh hoy, karon 1^st bondhu ditiyobar ball-ti pay.\n\n\nShimaboddhota:\n\n1 <= k <= n <= 50"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard1",
+  "bl": "Bondhuder britte khelar loser kara?"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard2",
+  "bl": "Keu duibar ball pelei khela shesh"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard3",
+  "bl": "i number bare ball ghorir katar dike i * k dhap pass hoy"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard4",
+  "bl": "Bondhura ekta britte boshe, tader number 1 theke n"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard5",
+  "bl": "Prothom bondhu shobshomoy ball niye shuru kore"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard6",
+  "bl": "Loser tara jara kokhono ball payni"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard7",
+  "bl": "k ar n er man 1 theke 50 er moddhe"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard8",
+  "bl": "Udahoron: n=5 ar k=2 hole loser 4 ar 5"
+ },
+ {
+  "id": "sharded-livecodebench/2792#question",
+  "bl": "Doirgho n er ekti 0-indexed array derived pawa jay doirgho n er ekti binary array original er pashapashi mangulor bitwise XOR (⊕) niye.\nBisheshbhabe, [0, n - 1] shimar protiti index i er jonno:\n\nJodi i = n - 1 hoy, tahole derived[i] = original[i] ⊕ original[0].\nOnnothay, derived[i] = original[i] ⊕ original[i + 1].\n\nEkti array derived dewa thakle, tomar kaj holo nirdharon kora emon kono boidho binary array original achhe ki na ja theke derived toiri hote parto.\nEmon array thakle true, nahole false return koro.\n\nBinary array holo emon array jate shudhu 0 ebong 1 thake\n\n\nUdahoron 1:\n\nInput: derived = [1,1,0]\nOutput: true\nByakkha: derived dey emon ekti boidho original array holo [0,1,0].\nderived[0] = original[0] ⊕ original[1] = 0 ⊕ 1 = 1\nderived[1] = original[1] ⊕ original[2] = 1 ⊕ 0 = 1\nderived[2] = original[2] ⊕ original[0] = 0 ⊕ 0 = 0\n\nUdahoron 2:\n\nInput: derived = [1,1]\nOutput: true\nByakkha: derived dey emon ekti boidho original array holo [0,1].\nderived[0] = original[0] ⊕ original[1] = 1\nderived[1] = original[1] ⊕ original[0] = 1\n\nUdahoron 3:\n\nInput: derived = [1,0]\nOutput: false\nByakkha: derived dey emon kono boidho original array nei.\n\n\nShimaboddhota:\n\nn == derived.length\n1 <= n <= 10^5\nderived er mangulo hoy 0 othoba 1"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard1",
+  "bl": "derived theke ki original binary array-ta ber kora jay?"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard2",
+  "bl": "derived array-ta original array-r pashapashi mangulor XOR kore banano hoy"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard3",
+  "bl": "Shesh element-er jonno, derived[i] shoman original[i] XOR original[0]"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard4",
+  "bl": "Noile derived element shoman original[i] XOR original[i+1]"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard5",
+  "bl": "Amake true ba false return korte hobe, ekta boidho original achhe ki na tar opor nirbhor kore"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard6",
+  "bl": "original ar derived array-te shudhu 0 ar 1 thake"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard7",
+  "bl": "Array-ta besh lomba hote pare, 100,000 element porjonto"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard8",
+  "bl": "Jemon, [1,1,0] ekta boidho original theke ashte pare, tai uttor true"
+ },
+ {
+  "id": "sharded-livecodebench/2800#question",
+  "bl": "Tomake shudhu ingreji boro hater okkhor diye gothito ekti string s dewa hoyechhe.\nTumi ei string-er opor kichhu operation chalate paro, jekhane ek operation-e tumi s theke substring \"AB\" othoba \"CD\" er jekono ekti-ke shoriye felte paro.\nJe string-ti pawa jete pare tar shombhabbo shorbonimno doirgho return koro.\nLokkho koro, substring shoranor por string-ti jure jay ebong notun \"AB\" ba \"CD\" substring toiri hote pare.\n\nUdahoron 1:\n\nInput: s = \"ABFCACDB\"\nOutput: 2\nByakkha: Amra nicher operationgulo korte pari:\n- Substring \"ABFCACDB\" shorao, tahole s = \"FCACDB\".\n- Substring \"FCACDB\" shorao, tahole s = \"FCAB\".\n- Substring \"FCAB\" shorao, tahole s = \"FC\".\nTai string-tir folafol doirgho 2.\nDekhano jay je etii amader pawa shombhabbo shorbonimno doirgho.\nUdahoron 2:\n\nInput: s = \"ACBBD\"\nOutput: 5\nByakkha: String-tir opor amra kono operation korte pari na, tai doirgho eki thake.\n\n\nShimaboddhota:\n\n1 <= s.length <= 100\ns shudhu ingreji boro hater okkhor diye gothito."
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard1",
+  "bl": "AB ba CD shoriye shobcheye chhoto koto doirgho pawa jay?"
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard2",
+  "bl": "Ami ekbare AB ba CD er ekta kore ber kore nite pari"
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard3",
+  "bl": "Shoranor por string-ta jure giye aro AB ba CD toiri hote pare"
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard4",
+  "bl": "Input shudhu ingreji boro hater okkhor"
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard5",
+  "bl": "String-er doirgho 1 theke 100 er moddhe"
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard6",
+  "bl": "Udahoron: 'ABFCACDB' e doirgho komiye 2 e ana jay"
+ },
+ {
+  "id": "sharded-livecodebench/2802#question",
+  "bl": "Ekti dhonatmok integer n dewa thakle, n er punishment number return koro.\nn er punishment number shonggayito hoy emon shob integer i er borger jogfol hishebe, jekhane:\n\n1 <= i <= n\ni * i er doshomik rup-ke emon obichchhinno substring-e bhag kora jay jate ei substring-gulor integer maner jogfol i er shoman hoy.\n\n\nUdahoron 1:\n\nInput: n = 10\nOutput: 182\nByakkha: Proshner shorto puron kore emon thik 3ti integer i achhe:\n- 1, karon 1 * 1 = 1\n- 9, karon 9 * 9 = 81 ebong 81 ke 8 + 1 e bhag kora jay.\n- 10, karon 10 * 10 = 100 ebong 100 ke 10 + 0 e bhag kora jay.\nOtoeb, 10 er punishment number 1 + 81 + 100 = 182\n\nUdahoron 2:\n\nInput: n = 37\nOutput: 1478\nByakkha: Proshner shorto puron kore emon thik 4ti integer i achhe:\n- 1, karon 1 * 1 = 1.\n- 9, karon 9 * 9 = 81 ebong 81 ke 8 + 1 e bhag kora jay.\n- 10, karon 10 * 10 = 100 ebong 100 ke 10 + 0 e bhag kora jay.\n- 36, karon 36 * 36 = 1296 ebong 1296 ke 1 + 29 + 6 e bhag kora jay.\nOtoeb, 37 er punishment number 1 + 81 + 100 + 1296 = 1478\n\n\nShimaboddhota:\n\n1 <= n <= 1000"
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard1",
+  "bl": "n er punishment number koto?"
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard2",
+  "bl": "Punishment number? Oi i gulor borger jogfol, jegulor i * i ke emon ongshe bhag kora jay jader jogfol i hoy"
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard3",
+  "bl": "n 1 theke 1000 er jekono kichhu hote pare"
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard4",
+  "bl": "Udahoron: n = 10 hole 182 hoy"
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard5",
+  "bl": "Arekta udahoron: n = 37 hole 1478 hoy"
+ },
+ {
+  "id": "sharded-livecodebench/2811#question",
+  "bl": "Tomake duti integer n ebong k dewa hoyechhe.\nBhinno bhinno dhonatmok integer-er ekti array-ke k-avoiding array bola hoy jodi emon kono jora bhinno element na thake jader jogfol k.\nn doirgher ekti k-avoiding array-r shombhabbo shorbonimno jogfol return koro.\n\nUdahoron 1:\n\nInput: n = 5, k = 4\nOutput: 18\nByakkha: k-avoiding array [1,2,4,5,6] bibechona koro, jar jogfol 18.\nEti proman kora jay je 18 er cheye kom jogfoler kono k-avoiding array nei.\n\nUdahoron 2:\n\nInput: n = 2, k = 6\nOutput: 3\nByakkha: Amra array [1,2] toiri korte pari, jar jogfol 3.\nEti proman kora jay je 3 er cheye kom jogfoler kono k-avoiding array nei.\n\n\nShimaboddhota:\n\n1 <= n, k <= 50"
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard1",
+  "bl": "Doirgho n er k-avoiding array-r shorbonimno jogfol koto?"
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard2",
+  "bl": "k-avoiding mane emon kono duto shongkha nei jader jogfol k"
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard3",
+  "bl": "Input-e duto shongkha dewa thake, n ar k"
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard4",
+  "bl": "n ar k dutoi 1 theke 50 er moddhe"
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard5",
+  "bl": "Jemon, n 5 ar k 4 hole folafol 18"
+ },
+ {
+  "id": "sharded-livecodebench/2812#question",
+  "bl": "Tomake duti integer num ebong t dewa hoyechhe.\nNicher operation-ti t barer beshi na proyog kore jodi ekti integer x ke num er shoman banano jay, tahole x ke orjonjoggo (achievable) bola hoy:\n\nx ke 1 barao othoba komao, ebong eki shathe num ke 1 barao othoba komao.\n\nShombhabbo shorbochcho orjonjoggo shongkha-ti return koro. Proman kora jay je komopokkhe ekti orjonjoggo shongkha achhe.\n\nUdahoron 1:\n\nInput: num = 4, t = 1\nOutput: 6\nByakkha: Shorbochcho orjonjoggo shongkha holo x = 6; ei operation-ti korar por eti num er shoman hote pare:\n1- x ke 1 komao ebong num ke 1 barao. Ekhon x = 5 ebong num = 5.\nProman kora jay je 6 er cheye boro kono orjonjoggo shongkha nei.\n\n\nUdahoron 2:\n\nInput: num = 3, t = 2\nOutput: 7\nByakkha: Shorbochcho orjonjoggo shongkha holo x = 7; ei operationgulo korar por x hobe num er shoman:\n1- x ke 1 komao ebong num ke 1 barao. Ekhon x = 6 ebong num = 4.\n2- x ke 1 komao ebong num ke 1 barao. Ekhon x = 5 ebong num = 5.\nProman kora jay je 7 er cheye boro kono orjonjoggo shongkha nei.\n\n\nShimaboddhota:\n\n1 <= num, t <= 50"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard1",
+  "bl": "Shorbochcho orjonjoggo shongkha koto?"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard2",
+  "bl": "x tokhoni orjonjoggo jokhon t bar chale sheta num er shoman hote pare, protibar x ar num dutokei 1 kore jekono dike shoriye"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard3",
+  "bl": "Duto shongkha niye shuru: num ar t"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard4",
+  "bl": "num ar t dutoi 1 theke 50 er moddhe"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard5",
+  "bl": "Shobshomoy ontoto ekta x thake jeta kaj kore"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard6",
+  "bl": "Jemon, num = 4 ar t = 1 hole shorbochcho x holo 6"
+ },
+ {
+  "id": "sharded-livecodebench/2816#question",
+  "bl": "Tomake ingreji chhoto hater okkhor diye gothito ekti string s dewa hoyechhe, ebong er opor tomake operation korar onumoti dewa hoyechhe. Ek operation-e tumi s er ekti character-ke onno ekti ingreji chhoto hater okkhor diye bodlate paro.\nTomar kaj holo shombhabbo shorbonimno shongkhok operation-e s ke ekti palindrome banano. Shorbonimno shongkhok operation-e ekadhik palindrome banano gele lexicographically shobcheye chhototi banao.\nEki doirgher duti string a o b er moddhe a lexicographically b er cheye chhoto hoy, jodi je prothom obosthane a o b bhinno, shekhane a er okkhor-ti bornomalay b er onurup okkhorer age ashe.\nFolafol palindrome string-ti return koro.\n\nUdahoron 1:\n\nInput: s = \"egcfe\"\nOutput: \"efcfe\"\nByakkha: \"egcfe\" ke palindrome bananor shorbonimno operation shongkha 1, ebong ekti character poriborton kore amra lexicographically shobcheye chhoto je palindrome string pai ta holo \"efcfe\", 'g' poriborton kore.\n\nUdahoron 2:\n\nInput: s = \"abcd\"\nOutput: \"abba\"\nByakkha: \"abcd\" ke palindrome bananor shorbonimno operation shongkha 2, ebong duti character poriborton kore amra lexicographically shobcheye chhoto je palindrome string pai ta holo \"abba\".\n\nUdahoron 3:\n\nInput: s = \"seven\"\nOutput: \"neven\"\nByakkha: \"seven\" ke palindrome bananor shorbonimno operation shongkha 1, ebong ekti character poriborton kore amra lexicographically shobcheye chhoto je palindrome string pai ta holo \"neven\".\n\n\nShimaboddhota:\n\n1 <= s.length <= 1000\ns shudhu ingreji chhoto hater okkhor diye gothito."
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard1",
+  "bl": "Ekta string-ke shobcheye kom poriborton-e palindrome banabo kibhabe?"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard2",
+  "bl": "Proti chale ekta character-ke onno jekono chhoto hater okkhorer shathe swap korte paro"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard3",
+  "bl": "Tie hole bornanukrome jeta prothom ashe sheta bechhe nao"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard4",
+  "bl": "Jemon, 'egcfe' ke palindrome 'efcfe' banano shombhob matro ekta poriborton-e"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard5",
+  "bl": "String-ta shudhu chhoto hater okkhor diye toiri"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard6",
+  "bl": "Lexicographically chhoto mane prothom jekhane parthokko shekhane bornomalay ager okkhor"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard7",
+  "bl": "String-ta 1 theke 1000 character porjonto lomba hote pare"
+ },
+ {
+  "id": "sharded-livecodebench/2817#question",
+  "bl": "Tomake doirgho n er ekti 0-indexed binary string s dewa hoyechhe, jar opor tumi dui dhoroner operation chalate paro:\n\nEkti index i bechhe niye index 0 theke index i porjonto (dutisoho) shob character ulte dao, khoroch i + 1\nEkti index i bechhe niye index i theke index n - 1 porjonto (dutisoho) shob character ulte dao, khoroch n - i\n\nString-er shob character shoman korte shorbonimno khoroch return koro.\nEkti character ultano mane tar man '0' hole '1' hoye jay ebong ultotao.\n\nUdahoron 1:\n\nInput: s = \"0011\"\nOutput: 2\nByakkha: i = 2 diye ditiyo operation chaliye s = \"0000\" pawa jay, khoroch 2. Dekhano jay je shob character shoman korar shorbonimno khoroch 2.\n\nUdahoron 2:\n\nInput: s = \"010101\"\nOutput: 9\nByakkha: i = 2 diye prothom operation chaliye s = \"101101\" pawa jay, khoroch 3.\ni = 1 diye prothom operation chaliye s = \"011101\" pawa jay, khoroch 2.\ni = 0 diye prothom operation chaliye s = \"111101\" pawa jay, khoroch 1.\ni = 4 diye ditiyo operation chaliye s = \"111110\" pawa jay, khoroch 2.\ni = 5 diye ditiyo operation chaliye s = \"111111\" pawa jay, khoroch 1.\nShob character shoman korar mot khoroch 9. Dekhano jay je shob character shoman korar shorbonimno khoroch 9.\n\n\nShimaboddhota:\n\n1 <= s.length == n <= 10^5\ns[i] hoy '0' noyto '1'"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard1",
+  "bl": "Shob bit shoman korar shobcheye kom khoroch koto?"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard2",
+  "bl": "Ami shuru theke index i porjonto shob character flip korte pari, khoroch i+1"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard3",
+  "bl": "Ami index i theke shesh porjonto-o flip korte pari, khoroch n-i"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard4",
+  "bl": "Ekta 0-indexed binary string niye kaj korchhi"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard5",
+  "bl": "Bit flip kora mane '0' ke '1' ba ultota kora"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard6",
+  "bl": "String-er protiti character hoy 0 noyto 1"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard7",
+  "bl": "String-er doirgho 1 theke 100,000 hote pare"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard8",
+  "bl": "Jemon udahorone, '0011' ke 2 khoroche shob shoman kora jay"
+ },
+ {
+  "id": "sharded-livecodebench/2819#question",
+  "bl": "String hishebe dewa ekti dhonatmok integer num er shesher shunnogulo bad diye integer-ti string hishebe return koro.\n\nUdahoron 1:\n\nInput: num = \"51230100\"\nOutput: \"512301\"\nByakkha: Integer \"51230100\" er sheshe 2ti shunno achhe, amra shegulo shoriye integer \"512301\" return kori.\n\nUdahoron 2:\n\nInput: num = \"123\"\nOutput: \"123\"\nByakkha: Integer \"123\" er sheshe kono shunno nei, amra integer \"123\" return kori.\n\n\nShimaboddhota:\n\n1 <= num.length <= 1000\nnum shudhu ongko diye gothito.\nnum er shurute kono shunno nei."
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard1",
+  "bl": "Ekta shongkhar string theke shesher shunno shorabo kibhabe?"
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard2",
+  "bl": "Shongkha-ta string hishebe dewa"
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard3",
+  "bl": "Shongkhar string 1000 ongko porjonto lomba hote pare"
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard4",
+  "bl": "String-ta shudhu ongko diye toiri"
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard5",
+  "bl": "Shongkhar string-er shurute kono shunno nei"
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard6",
+  "bl": "Jemon, shesher shunno bad dile '51230100' hoye jay '512301'"
+ },
+ {
+  "id": "sharded-livecodebench/2825#question",
+  "bl": "Ekti 0-indexed string s dewa thakle, nicher operation-ti jotobar khushi barbar chalao:\n\nString-e ekti index i bechhe nao ebong dhoro obosthan i e thaka character-ti c. i er bame c er shobcheye kachher occurrence-ti (jodi thake) ebong i er dane c er shobcheye kachher occurrence-ti (jodi thake) muchhe felo.\n\nTomar kaj holo uporer operation-ti jotobar khushi chaliye s er doirgho shorbonimno kora.\nNyunotom kora string-er doirgho nirdesh kore emon ekti integer return koro.\n\nUdahoron 1:\n\nInput: s = \"aaabc\"\nOutput: 3\nByakkha: Ei udahorone s holo \"aaabc\". Amra index 1 er character 'a' bechhe niye shuru korte pari. Tarpor index 1 er bamer shobcheye kachher 'a' (jeti index 0 te) ebong index 1 er daner shobcheye kachher 'a' (jeti index 2 te) shoriye feli. Ei operation-er por string-ti hoye jay \"abc\". Erpor string-er opor amra ar je operation-i chalai, ta oporibortito thakbe. Otoeb, nyunotom kora string-er doirgho 3.\nUdahoron 2:\n\nInput: s = \"cbbd\"\nOutput: 3\nByakkha: Ekhane amra index 1 er character 'b' diye shuru korte pari. Index 1 er bame 'b' nei, kintu dane index 2 e ekti achhe, tai amra index 2 er 'b' muchhe feli. String-ti hoye jay \"cbd\" ebong erporer operationgulo etike oporibortito rakhbe. Otoeb, nyunotom doirgho 3.\n\nUdahoron 3:\n\nInput: s = \"dddaaa\"\nOutput: 2\nByakkha: Ekhane amra index 1 er character 'd' diye shuru korte pari. Er bame shobcheye kachher 'd' index 0 te, ar dane shobcheye kachher 'd' index 2 te. Amra index 0 ebong 2 dutoi muchhe feli, fole string-ti hoy \"daaa\". Notun string-e amra index 2 er character 'a' bechhe nite pari. Er bame shobcheye kachher 'a' index 1 e, ar dane shobcheye kachher 'a' index 3 e. Amra dutoi muchhe feli, ebong string-ti hoy \"da\". Etike ar chhoto kora jay na, tai nyunotom doirgho 2.\n\n\n\nShimaboddhota:\n\n1 <= s.length <= 100\ns e shudhu ingreji chhoto hater okkhor achhe"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard1",
+  "bl": "Ekta nirdishto muchhe felar koushole string-ta kotota chhoto hote pare?"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard2",
+  "bl": "Ami string-er ekta obosthan bechhe niye dui pashe kachhakachhi eki okkhor khuje shegulo muchhe felte pari"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard3",
+  "bl": "Shombhabbo shob muchhe felar por string-er doirgho-tai shudhu return korte hobe"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard4",
+  "bl": "Input holo 0-bhittik indexing-er ekta string"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard5",
+  "bl": "String-er doirgho 1 theke 100"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard6",
+  "bl": "String-e shudhu chhoto hater okkhor achhe"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard7",
+  "bl": "Jemon, \"aaabc\" chhoto hoye 3 hoye jay"
+ }
+]

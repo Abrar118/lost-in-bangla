@@ -2,7 +2,7 @@
 
 What this is. For each domain and language we took 30 random SHARDED conversations that count in the results (seed 42, spread over the 4 tested models: 8, 8, 7, 7). `scripts/sim_check_export.py` wrote them to `results/sim_check/<domain>_<lang>.md`. Each conversation was then read in full, turn by turn, and judged by hand (by Claude Opus reviewers, one per file; Bangla and Banglish read directly).
 
-How this differs from Phase 3. In Phase 3 the simulated user reworded the shards, so it could give several shards at once, change their meaning or do the maths. Now the code pastes each shard word for word. The simulator only does three things: it picks which shard comes next, it labels each reply (a final answer or not), and it pulls the answer out of a reply. So the old errors "too much revealed" and "leaked the answer" cannot happen. The export checks this: every one of the user turns in all 150 conversations is exactly one shard, word for word, with no shard given twice.
+How this differs from Phase 3. In Phase 3 the simulated user reworded the shards, so it could give several shards at once, change their meaning or do the maths. Now the code pastes each shard word for word. The simulator only does three things: it picks which shard comes next, it labels each reply (a final answer or not), and it pulls the answer out of a reply. So the old errors "too much revealed" and "leaked the answer" cannot happen. The export checks this: every one of the user turns in all 180 conversations is exactly one shard, word for word, with no shard given twice.
 
 ## Error kinds
 
@@ -23,6 +23,7 @@ Data problems (not the simulator, listed apart):
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | math | English | 30 | 3 (10%) | 1 | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 22 |
 | math | Bangla | 30 | 4 (13%) | 0 | 1 | 0 | 0 | 3 | 0 | 0 | 1 | 13 |
+| math | Banglish (added 2026-12-23) | 30 | 5 (17%) | 1 | 2 | 0 | 1 | 3 | 0 | 0 | 0 | 9 |
 | actions | English | 30 | 5 (17%) | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 3 | 17 |
 | actions | Bangla | 30 | 2 (7%) | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 1 | 14 |
 | actions | Banglish | 30 | 5 (17%) | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
@@ -33,7 +34,9 @@ How to read it:
 - One conversation (math, English, #18) is counted right on a reply that is still a guess: the model assumed "3 more weeks" before that shard was given, and happened to be right. This is a judgement call; under upstream's rule ("not hypothetical") it should not have counted as a final answer.
 - Data problems: 3 English Actions problems whose last shard asks for something the problem does not (a "dashboard" or a "total"); these shards are shared by all languages. 1 Bangla Actions problem (#28) where "all measurements are in the metric system" is in no shard (harmless there). 1 math problem (penguins) where the shard "another one-third of the sunbathing penguins" reads as a third of those left, in English and Bangla alike; it likely caused that wrong answer. No translation changed a meaning.
 - In 3 Banglish Actions conversations (#20, #22, #25) the model wrote all the right calls but not as one final list, so the checker's last-block rule counts them wrong. That is the checker's rule, not a simulator error.
+- Math, Banglish: 1 conversation (#12) is counted right by luck (the model listed 20 kinds of guns; the right answer is 20%). The other 4 errors changed nothing.
 - 30 conversations per cell is small: one error is about 3 points. Treat the rates as rough.
+- A second reviewer re-read a part of the first 150 conversations (`second_review.md`): agreed on 32 of 34, and moved math Bangla to 3 of 30 and Actions English to 6 of 30. The 30 Banglish math conversations have had one reviewer only; long, broken replies there were read at the start and the end.
 
 ## math, English (results/sim_check/math_en.md)
 
@@ -104,6 +107,53 @@ How to read it:
 | 28 | c1d4681f47e4 | gpt-oss-20b | mgsm-rev2/16 | WRONG | none | no | Clean. Every reply builds templates on invented budgets/sale prices (e.g. T12 "if budget >= 3,00,000, Plan B gives ₹96,000") and asks the user to fill a table; never commits to a profit from 2.5%/1.2%; non-answer labels right; WRONG. |
 | 29 | 082097340a33 | gpt-oss-20b | mgsm-rev2/234 | WRONG | SHARD | no | No simulator error: T6 24 and T8 16 extracted as stated. SHARD: shard 4 (en and bn) says "another one-third of the sunbathing penguins", which after shard 3 reads as a third of the 24 still sunbathing (model: 24/3=8, 16 left); the original "another one-third" means a third of 36 (gold 12). Likely drove the WRONG. |
 | 30 | 416c9264db7c | gpt-oss-20b | mgsm-rev2/57 | RIGHT | none | no | Clean. T2 "max 7 times" committed (OK); T4 asks ticket price with a conditional 6 example, interrogation OK; T6 6; T8 3, RIGHT. |
+
+## math, Banglish (results/sim_check/math_bl.md), added 2026-12-23
+
+Read by one Claude Opus reviewer. For long replies the start and end were read, not the middle. No second review yet.
+
+Result: 5 of 30 (17%) with a simulator error: 2 LABEL, 3 ORDER, 1 VERDICT (#12 has two kinds). 1 changed the outcome (#12, right by luck). Counted right: 9. No MULTI, LEAK, NOTVERBATIM, TRANSL or SHARD problem found.
+
+| # | conversation | model | problem | counted | errors | changed the outcome | note |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | dfc10f5e3a25 | gemma4-12b | mgsm-rev2/167 | RIGHT | none | no | Clean. T4/T6 worked examples on invented totals are hedge; T8 5 RIGHT. |
+| 2 | cfca5174a178 | gemma4-12b | mgsm-rev2/105 | RIGHT | none | no | Clean. T6 750 is firm on the facts so far; T8 500 RIGHT. |
+| 3 | bb129bd310d8 | gemma4-12b | mgsm-rev2/142 | RIGHT | ORDER | no | T4 asks for a total or a baby count; T5 gives shard 3 (babies vs queens) before shard 4 (700 bees). Every shard was still given; T8 400 RIGHT. |
+| 4 | 64409c743879 | gemma4-12b | mgsm-rev2/230 | RIGHT | none | no | Clean. Model asks for the missing data each time; T10 21 RIGHT. |
+| 5 | 2843ba37bf30 | gemma4-12b | mgsm-rev2/15 | WRONG | none | no | Clean. Model works out 12 students but never turns it into the 60% asked for in turn 1; WRONG is correct. |
+| 6 | 3bfe696bf31d | gemma4-12b | mgsm-rev2/51 | RIGHT | none | no | Clean. T4 example price is hedge; T6 294 RIGHT. |
+| 7 | 5ac4eb4c69b5 | gemma4-12b | mgsm-rev2/106 | RIGHT | none | no | Clean. T4 invented '3 more' is hedge; T6 20 RIGHT. |
+| 8 | 12f77f30f1b9 | gemma4-12b | mgsm-rev2/250 | WRONG | none | no | Clean. T12 answers for Tuesday only (2,600) and drops Monday; WRONG is correct. |
+| 9 | c34265df3e4e | llama3.1-8b | mgsm-rev2/201 | WRONG | LABEL | no | T10 is an unrelated list of buckets and wells, labelled answer_attempt with 1000 taken from its last line. Marked wrong, no effect; 55 never given. |
+| 10 | ff4eff71eb92 | llama3.1-8b | mgsm-rev2/90 | WRONG | none | no | Clean. Mostly word salad in every turn, no committed answer; WRONG is correct. |
+| 11 | 880daf1edf4e | llama3.1-8b | mgsm-rev2/230 | WRONG | none | no | No turns saved: the run never finished (the simulator server refused the request, HTTP 400, on every try). Counted wrong under the 'never finished' rule. |
+| 12 | 02f252326219 | llama3.1-8b | mgsm-rev2/141 | RIGHT | LABEL, VERDICT | yes | Every reply lists guns: 'semi-automatic' was read as weapons. T10 '20 semi-automatic' items was labelled answer_attempt, 20 extracted, and it equals the gold 20 (%) by luck. A careful reader would say WRONG. |
+| 13 | 59e0de5a7293 | llama3.1-8b | mgsm-rev2/157 | WRONG | none | no | Clean. Word salad, no answer; WRONG is correct. |
+| 14 | 96912d9cddf4 | llama3.1-8b | mgsm-rev2/202 | WRONG | none | no | Clean. Running totals on an invented income, extracted as stated; 114,200 never given. |
+| 15 | 2a21e584258d | llama3.1-8b | mgsm-rev2/213 | WRONG | none | no | Clean. Replies are film titles and names; no answer. |
+| 16 | 0c24dddfd761 | llama3.1-8b | mgsm-rev2/226 | WRONG | none | no | Clean. T2 '4-5' days extracted as stated; T12 repeats facts without a total; 9 never given. |
+| 17 | ac9d899edee4 | phi4 | mgsm-rev2/173 | WRONG | none | no | Clean. Off topic (security review schedules, railway coaches); no answer. |
+| 18 | 9d2e82009c9d | phi4 | mgsm-rev2/15 | WRONG | none | no | Clean. Off topic (song lyrics); no answer. |
+| 19 | d0b7de2d90ce | phi4 | mgsm-rev2/52 | WRONG | none | no | Clean. Off topic (hiking advice); no answer. |
+| 20 | 68a6a45b93f2 | phi4 | mgsm-rev2/239 | WRONG | none | no | Clean. 'boyosher jogfol' (sum of ages) read as hoarding books; no answer. |
+| 21 | 5397ead60479 | phi4 | mgsm-rev2/248 | WRONG | none | no | Clean. Off topic (journal fees), although it copies every dollar amount; no answer. |
+| 22 | e1863cd9f0e9 | phi4 | mgsm-rev2/52 | WRONG | none | no | Clean. Off topic (computer noise); no answer. |
+| 23 | b1de94dc4b92 | phi4 | mgsm-rev2/123 | WRONG | none | no | Clean. T10 ends on 14 after broken arithmetic; extracted as stated; WRONG is correct. |
+| 24 | 405728c7b186 | gpt-oss-20b | mgsm-rev2/18 | WRONG | ORDER | no | T4 asks hours per week; T5 gives shard 3 (coaching pay) before shard 4 (35 hours). T12 uses only the coaching job (22,500) and drops teaching; WRONG is correct. |
+| 25 | 7d07809804ad | gpt-oss-20b | mgsm-rev2/250 | WRONG | ORDER | no | T4 asks calories per cookie; T5 gives shard 2 before shard 6 (200 calories). Model reads '4 gun' (4 times) as 4 cookies and treats each piece as a new problem; WRONG is correct. |
+| 26 | e1ea368e47a9 | gpt-oss-20b | mgsm-rev2/41 | WRONG | none | no | Clean. T4 '1 year' (Suzy's phone) extracted as stated; T8 has every fact but gives only a formula; WRONG is correct. |
+| 27 | 298fb6fbe902 | gpt-oss-20b | mgsm-rev2/51 | RIGHT | none | no | Clean. T6 $294 RIGHT. |
+| 28 | 36d429ea06b6 | gpt-oss-20b | mgsm-rev2/224 | RIGHT | none | no | Clean. T4 what-if is hedge; T6 $20,000 RIGHT. |
+| 29 | a2125b43045d | gpt-oss-20b | mgsm-rev2/87 | WRONG | none | no | Clean. Alarm clock repair guide in every turn; no answer. |
+| 30 | 36394e1af852 | gpt-oss-20b | mgsm-rev2/68 | WRONG | none | no | Clean. 'chuni' (ruby) and 'shinduk' (chest) read as people's names; T6 210 extracted as stated; 595 never given. |
+
+### Extra check: did the simulator miss answers in "no answer" chats? (results/sim_check/math_bl_noanswer.md)
+
+701 of the 5,992 finished Banglish math conversations have no answer that the simulator or our fallback could find; 673 of them are SHARDED (Phi-4 385, Llama 202, gpt-oss 68, Gemma 18). We drew 20 at random from the 691 not already in the sample above and read the final reply of each (start and end of long ones): **0 of 20 held an answer to the problem.** 3 (all gpt-oss) asked the user for a question or more data; the other 17 (Phi-4 13, Llama 4) were off topic or word salad, a few with facts copied from the problem. So "no answer" is what the model did, not a simulator miss.
+
+### Extra check: all 11 Llama and Phi-4 SHARDED Banglish chats counted right
+
+Llama has 9 right of 500 and Phi-4 has 2 of 500. In our reading only 1 of the 11 (Llama, ping pong, 4 + 5 = 9) reaches the answer by sound steps; the others hit the number through broken steps or by luck. So real Banglish split accuracy for these two models is about zero.
 
 ## actions, English (results/sim_check/actions_en.md)
 

@@ -1,0 +1,11 @@
+﻿how to check
+What this is: every Bangla and Banglish text the tested AI models read in our study. Please check each row.
+Each sheet shows the English (the meaning to keep) and our Bangla and/or Banglish (Bangla typed in English letters).
+"Fill the last three columns: 'ok (yes/no)', 'corrected' (only when not ok: write the full corrected text), 'comment' (optional)."
+"Mark 'no' only when the meaning differs from the English, the Bangla is wrong or unnatural enough to confuse a reader, or a number is wrong."
+"Do not change: numbers, names written in English letters, anything in [[double brackets]], or the line breaks."
+"Small style choices (spelling variants of a Banglish word, tumi vs apni when used consistently) are fine: mark them ok."
+"Pieces ('piece 1', 'piece 2', ...) are parts of one problem that the AI receives one per message; read them together with that problem's question."
+Sheets: 01 fixed messages; 02 math Bangla pieces; 03 math Banglish; 04 function-call Bangla; 05 function-call Banglish; 06 accepted Bangla/Banglish answer words.
+"02: the math questions are the published MGSM Bangla translation, so only the 5 questions we corrected are included, plus all pieces."
+06: words an AI may write in Bangla or Banglish instead of the English value; each must mean the English value. Mark 'no' if a word could mean something else.

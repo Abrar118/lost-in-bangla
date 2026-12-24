@@ -39,13 +39,17 @@ ACT = args.domain == "actions"
 CFG = load_config()
 PHASE = "actions" if ACT else "main"
 LANGS = ("en", "bn", "bl") if ACT else ("en", "bn")
+if not ACT and any('"language": "bl"' in f.read_text(encoding="utf-8") for f in (ROOT / "results" / "logs").glob("main_*.jsonl")):
+    LANGS = ("en", "bn", "bl")      # math Banglish (2026-12-11), once its runs are in the main logs (same rule as main_report.py)
 TARGETS = LANGS[1:]
 NAME = {"en": "English", "bn": "Bangla", "bl": "Banglish"}
 SETTINGS = ("FULL", "CONCAT", "SHARDED")
 LOGS, AN, PLOTS = ROOT / "results" / "logs", ROOT / "results" / "analysis", ROOT / "results" / "plots"
 OUT = ROOT / "results" / ("analysis_report_actions.md" if ACT else "analysis_report.md")
 REPORT = ROOT / "results" / ("actions_report.md" if ACT else "main_report.md")
-COLOR = {"en": "#257de0", "bn": "#f47230", "bl": "#00b894"}     # fixed categorical order (dataviz default palette slots 1-3)
+COLOR = {"en": "#0072B2", "bn": "#D55E00", "bl": "#E69F00"}     # Okabe-Ito colors, made for color-blind readers (checked with a validator)
+HATCH = {"en": "", "bn": "///", "bl": "..."}                    # second cue on bars, so no reader needs the color
+LINE = {"en": ("-", "o"), "bn": ("--", "s"), "bl": (":", "^")}  # second cue on lines: dash pattern and marker shape
 
 PROBLEMS = {p["task_id"]: p for p in json.load(open(ROOT / "data" / "final" / ("actions.json" if ACT else "main.json"), encoding="utf-8"))["problems"]}
 NSH = {(pid, l): len(p[l]["shards"]) for pid, p in PROBLEMS.items() for l in LANGS}
@@ -339,7 +343,7 @@ def bl_label(text, bl_lex, en_lex):
 
 EN_REPLY_WORDS = {w.lower() for m in models for r in KEPT[m] if r["language"] == "en" for t in r["turns"] if t["role"] == "assistant"
                   for w in WORD.findall(clean(t["text"]))}
-if ACT:
+if "bl" in LANGS:
     BL_LEX = data_words("bl", PROBLEMS) - data_words("en", PROBLEMS)
     EN_LEX = data_words("en", PROBLEMS) | EN_REPLY_WORDS
     half = np.random.default_rng(args.seed).permutation(sorted(PROBLEMS))
@@ -390,7 +394,7 @@ print("analysis 2 collected", flush=True)
 
 rng = np.random.default_rng(args.seed)
 sample = []
-for (m, lang), pool in sorted(POOL.items()):
+for (m, lang), pool in sorted(POOL.items(), key=lambda kv: kv[0] if ACT else (kv[0][1] == "bl", kv[0])):      # math: Bangla first, so the sample checked before Banglish existed stays the same
     by = defaultdict(list)
     for x in pool:
         by[x["label"]].append(x)
@@ -690,7 +694,11 @@ def style(ax):
     ax.spines[["top", "right"]].set_visible(False)
     ax.grid(axis="y", color="#e5e5e5", lw=0.8)
     ax.set_axisbelow(True)
-    ax.tick_params(labelsize=8, colors="#666666")
+    ax.tick_params(labelsize=8, colors="#444444")
+
+
+def bars(ax, x, ys, l):
+    return ax.bar(x, ys, w - 0.03, color=COLOR[l], hatch=HATCH[l], edgecolor="white", linewidth=0, label=NAME[l])
 
 
 fig, axes = plt.subplots(1, len(models), figsize=(3.3 * len(models), 3.4), sharey=True)
@@ -698,16 +706,17 @@ w = 0.8 / len(LANGS)
 for ax, m in zip(axes, models):
     for j, l in enumerate(LANGS):
         ys = [100 * np.mean([x for (p, ll, s), xs in CELL[m].items() if ll == l and s == st for x in xs]) for st in SETTINGS]
-        ax.bar(np.arange(3) + (j - (len(LANGS) - 1) / 2) * w, ys, w - 0.02, color=COLOR[l], label=NAME[l])
+        ax.bar_label(bars(ax, np.arange(3) + (j - (len(LANGS) - 1) / 2) * w, ys, l), fmt="%.0f", fontsize=7.5, color="#191919", padding=1)
     ax.set_xticks(range(3), SETTINGS)
     ax.set_title(m, fontsize=10, color="#191919")
-    ax.set_ylim(0, 100)
+    ax.set_ylim(0, 105)
+    ax.set_yticks(range(0, 101, 20))
     style(ax)
 axes[0].set_ylabel("P (% right)", fontsize=9)
-axes[0].legend(frameon=False, fontsize=8)
 fig.suptitle(f"{'Actions' if ACT else 'Math'}: P by setting and language", fontsize=11)
-fig.tight_layout()
-fig.savefig(PLOTS / f"{args.domain}_p_by_setting.png", dpi=150)
+fig.legend(*axes[0].get_legend_handles_labels(), loc="upper center", bbox_to_anchor=(0.5, 0.93), ncols=len(LANGS), frameon=False, fontsize=9, handlelength=2.6, handleheight=1.3)
+fig.tight_layout(rect=(0, 0, 1, 0.9))
+fig.savefig(PLOTS / f"{args.domain}_p_by_setting.png", dpi=200)
 plt.close(fig)
 
 BUCKETS = ["never", "1-25%", "26-50%", "51-75%", "76-99%", "100%"]
@@ -717,29 +726,30 @@ def bucket(v):
     return 0 if v is None else 5 if v >= 1 else 1 if v <= 0.25 else 2 if v <= 0.5 else 3 if v <= 0.75 else 4
 
 
-fig, axes = plt.subplots(2, len(models), figsize=(3.3 * len(models), 6.4))
+fig, axes = plt.subplots(2, len(models), figsize=(3.3 * len(models), 7.2))
 for c, m in enumerate(models):
     ax = axes[0, c]
     for j, l in enumerate(LANGS):
         v = FIRST[(m, l)]
         h = np.bincount([bucket(x) for x in v], minlength=6) / max(len(v), 1) * 100
-        ax.bar(np.arange(6) + (j - (len(LANGS) - 1) / 2) * w, h, w - 0.02, color=COLOR[l], label=NAME[l])
+        bars(ax, np.arange(6) + (j - (len(LANGS) - 1) / 2) * w, h, l)
     ax.set_xticks(range(6), BUCKETS, rotation=35)
     ax.set_title(m, fontsize=10)
     style(ax)
     ax = axes[1, c]
     for l in LANGS:
         xs = [i for i in sorted(BYTURN[(m, l)]) if len(BYTURN[(m, l)][i]) >= 20]
-        ax.plot([i + 1 for i in xs], [np.mean(BYTURN[(m, l)][i]) for i in xs], color=COLOR[l], lw=2, marker="o", ms=4, label=NAME[l])
+        ax.plot([i + 1 for i in xs], [np.mean(BYTURN[(m, l)][i]) for i in xs], color=COLOR[l], lw=2, ls=LINE[l][0], marker=LINE[l][1], ms=6, mec="white", mew=0.8, label=NAME[l])
     ax.set_xlabel("reply number", fontsize=8)
     ax.set_ylim(bottom=0)
     style(ax)
 axes[0, 0].set_ylabel("% of conversations\n(shards revealed at first answer)", fontsize=8)
 axes[1, 0].set_ylabel("mean visible tokens per reply", fontsize=8)
-axes[0, 0].legend(frameon=False, fontsize=8)
 fig.suptitle(f"{'Actions' if ACT else 'Math'} SHARDED: when the first answer comes, and reply length per reply (replies with 20+ conversations)", fontsize=10)
-fig.tight_layout()
-fig.savefig(PLOTS / f"{args.domain}_analysis1.png", dpi=150)
+for row, y in ((0, 0.965), (1, 0.475)):
+    fig.legend(*axes[row, 0].get_legend_handles_labels(), loc="upper center", bbox_to_anchor=(0.5, y), ncols=len(LANGS), frameon=False, fontsize=9, handlelength=3.2, handleheight=1.3)
+fig.tight_layout(rect=(0, 0, 1, 0.93), h_pad=5)
+fig.savefig(PLOTS / f"{args.domain}_analysis1.png", dpi=200)
 plt.close(fig)
 
 OUT.write_text("\n".join(out) + "\n", encoding="utf-8")

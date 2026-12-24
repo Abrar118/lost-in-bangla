@@ -1,0 +1,1118 @@
+[
+ {
+  "id": "sharded-livecodebench/2881#question",
+  "en": "Given an array of strings words and a character separator, split each string in words by separator.\nReturn an array of strings containing the new strings formed after the splits, excluding empty strings.\nNotes\n\nseparator is used to determine where the split should occur, but it is not included as part of the resulting strings.\nA split may result in more than two strings.\nThe resulting strings must maintain the same order as they were initially given.\n\n \nExample 1:\n\nInput: words = [\"one.two.three\",\"four.five\",\"six\"], separator = \".\"\nOutput: [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"]\nExplanation: In this example we split as follows:\n\n\"one.two.three\" splits into \"one\", \"two\", \"three\"\n\"four.five\" splits into \"four\", \"five\"\n\"six\" splits into \"six\" \n\nHence, the resulting array is [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"].\nExample 2:\n\nInput: words = [\"$easy$\",\"$problem$\"], separator = \"$\"\nOutput: [\"easy\",\"problem\"]\nExplanation: In this example we split as follows: \n\n\"$easy$\" splits into \"easy\" (excluding empty strings)\n\"$problem$\" splits into \"problem\" (excluding empty strings)\n\nHence, the resulting array is [\"easy\",\"problem\"].\n\nExample 3:\n\nInput: words = [\"|||\"], separator = \"|\"\nOutput: []\nExplanation: In this example the resulting split of \"|||\" will contain only empty strings, so we return an empty array []. \n \nConstraints:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 20\ncharacters in words[i] are either lowercase English letters or characters from the string \".,|$#@\" (excluding the quotes)\nseparator is a character from the string \".,|$#@\" (excluding the quotes)",
+  "keep": [
+   "\".,|$#@\"",
+   "1 <= words.length <= 100",
+   "1 <= words[i].length <= 20",
+   "[\"easy\",\"problem\"]",
+   "[\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"]",
+   "[]",
+   "words = [\"$easy$\",\"$problem$\"], separator = \"$\"",
+   "words = [\"one.two.three\",\"four.five\",\"six\"], separator = \".\"",
+   "words = [\"|||\"], separator = \"|\""
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard1",
+  "en": "split strings in array by a separator?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard2",
+  "en": "need to exclude any empty strings from the result",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard3",
+  "en": "don't include the separator in the result strings",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard4",
+  "en": "splitting can create more than two parts",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard5",
+  "en": "keep the same order as the original strings",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard6",
+  "en": "array can be of up to 100 strings",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard7",
+  "en": "each string is up to 20 characters long",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard8",
+  "en": "strings have lowercase letters or special chars like .,|$#@",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard9",
+  "en": "separator is one of these: .,|$#@",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2881#shard10",
+  "en": "an example is splitting '|||', which gives empty results",
+  "keep": [
+   "'|||'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2882#question",
+  "en": "Given two positive integers n and x.\nReturn the number of ways n can be expressed as the sum of the x^th power of unique positive integers, in other words, the number of sets of unique integers [n_1, n_2, ..., n_k] where n = n_1^x + n_2^x + ... + n_k^x.\nSince the result can be very large, return it modulo 10^9 + 7.\nFor example, if n = 160 and x = 3, one way to express n is n = 2^3 + 3^3 + 5^3.\n \nExample 1:\n\nInput: n = 10, x = 2\nOutput: 1\nExplanation: We can express n as the following: n = 3^2 + 1^2 = 10.\nIt can be shown that it is the only way to express 10 as the sum of the 2^nd power of unique integers.\n\nExample 2:\n\nInput: n = 4, x = 1\nOutput: 2\nExplanation: We can express n in the following ways:\n- n = 4^1 = 4.\n- n = 3^1 + 1^1 = 4.\n\n \nConstraints:\n\n1 <= n <= 300\n1 <= x <= 5",
+  "keep": [
+   "- n = 3^1 + 1^1 = 4.",
+   "- n = 4^1 = 4.",
+   "1 <= n <= 300",
+   "1 <= x <= 5",
+   "[n_1, n_2, ..., n_k]",
+   "n = 10, x = 2",
+   "n = 4, x = 1"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard1",
+  "en": "ways to express n as sum of unique powers?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard2",
+  "en": "don't forget to mod the result by 10^9 + 7 because the outcome may be very large",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard3",
+  "en": "I'm starting with two integers, n and x",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard4",
+  "en": "n is the target number, x is the number of power ",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard5",
+  "en": "like, for n=10 and x=2, there’s exactly 1 way: 3^2 + 1^2",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard6",
+  "en": "n is between 1 and 300",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2882#shard7",
+  "en": "x will range from 1 to 5",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2883#question",
+  "en": "Given a binary string s, partition the string into one or more substrings such that each substring is beautiful.\nA string is beautiful if:\n\nIt doesn't contain leading zeros.\nIt's the binary representation of a number that is a power of 5.\n\nReturn the minimum number of substrings in such partition. If it is impossible to partition the string s into beautiful substrings, return -1.\nA substring is a contiguous sequence of characters in a string.\n \nExample 1:\n\nInput: s = \"1011\"\nOutput: 2\nExplanation: We can paritition the given string into [\"101\", \"1\"].\n- The string \"101\" does not contain leading zeros and is the binary representation of integer 5^1 = 5.\n- The string \"1\" does not contain leading zeros and is the binary representation of integer 5^0 = 1.\nIt can be shown that 2 is the minimum number of beautiful substrings that s can be partitioned into.\n\nExample 2:\n\nInput: s = \"111\"\nOutput: 3\nExplanation: We can paritition the given string into [\"1\", \"1\", \"1\"].\n- The string \"1\" does not contain leading zeros and is the binary representation of integer 5^0 = 1.\nIt can be shown that 3 is the minimum number of beautiful substrings that s can be partitioned into.\n\nExample 3:\n\nInput: s = \"0\"\nOutput: -1\nExplanation: We can not partition the given string into beautiful substrings.\n\n \nConstraints:\n\n1 <= s.length <= 15\ns[i] is either '0' or '1'.",
+  "keep": [
+   "'0'",
+   "'1'",
+   "-1",
+   "1 <= s.length <= 15",
+   "2",
+   "3",
+   "[\"1\", \"1\", \"1\"]",
+   "[\"101\", \"1\"]",
+   "s = \"0\"",
+   "s = \"1011\"",
+   "s = \"111\"",
+   "s[i]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard1",
+  "en": "what's the fewest cuts for beautiful binary parts?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard2",
+  "en": "a substring is beautiful if it has no leading zeros and is a binary form of a power of 5",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard3",
+  "en": "I have to split the whole binary string into such beautiful parts",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard4",
+  "en": "if I can't do it, should just return -1",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard5",
+  "en": "for example, '1011' splits into ['101', '1']",
+  "keep": [
+   "'1011'",
+   "['101', '1']"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard6",
+  "en": "'0' can't be split into beautiful substrings at all",
+  "keep": [
+   "'0'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard7",
+  "en": "the string can be up to 15 characters long",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2883#shard8",
+  "en": "every character in the string is either a '0' or '1'",
+  "keep": [
+   "'0'",
+   "'1'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2886#question",
+  "en": "Your laptop keyboard is faulty, and whenever you type a character 'i' on it, it reverses the string that you have written. Typing other characters works as expected.\nYou are given a 0-indexed string s, and you type each character of s using your faulty keyboard.\nReturn the final string that will be present on your laptop screen.\n \nExample 1:\n\nInput: s = \"string\"\nOutput: \"rtsng\"\nExplanation: \nAfter typing first character, the text on the screen is \"s\".\nAfter the second character, the text is \"st\". \nAfter the third character, the text is \"str\".\nSince the fourth character is an 'i', the text gets reversed and becomes \"rts\".\nAfter the fifth character, the text is \"rtsn\". \nAfter the sixth character, the text is \"rtsng\". \nTherefore, we return \"rtsng\".\n\nExample 2:\n\nInput: s = \"poiinter\"\nOutput: \"ponter\"\nExplanation: \nAfter the first character, the text on the screen is \"p\".\nAfter the second character, the text is \"po\". \nSince the third character you type is an 'i', the text gets reversed and becomes \"op\". \nSince the fourth character you type is an 'i', the text gets reversed and becomes \"po\".\nAfter the fifth character, the text is \"pon\".\nAfter the sixth character, the text is \"pont\". \nAfter the seventh character, the text is \"ponte\". \nAfter the eighth character, the text is \"ponter\". \nTherefore, we return \"ponter\".\n \nConstraints:\n\n1 <= s.length <= 100\ns consists of lowercase English letters.\ns[0] != 'i'",
+  "keep": [
+   "\"op\"",
+   "\"p\"",
+   "\"po\"",
+   "\"pon\"",
+   "\"pont\"",
+   "\"ponte\"",
+   "\"ponter\"",
+   "\"rts\"",
+   "\"rtsn\"",
+   "\"rtsng\"",
+   "\"s\"",
+   "\"st\"",
+   "\"str\"",
+   "'i'",
+   "1 <= s.length <= 100",
+   "s = \"poiinter\"",
+   "s = \"string\"",
+   "s[0]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard1",
+  "en": "what's the final string if you type out with the faulty keyboard?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard2",
+  "en": "when I hit 'i', the string gets flipped around",
+  "keep": [
+   "'i'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard3",
+  "en": "I gotta type each character of this string with my glitchy keyboard",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard4",
+  "en": "all characters except 'i' type normally",
+  "keep": [
+   "'i'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard5",
+  "en": "string length is between 1 and 100",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard6",
+  "en": "the string's all lowercase English letters",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard7",
+  "en": "the string doesn't start with 'i'",
+  "keep": [
+   "'i'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2886#shard8",
+  "en": "example: 'string' ends up as 'rtsng'",
+  "keep": [
+   "'rtsng'",
+   "'string'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2887#question",
+  "en": "Given a 0-indexed string s, permute s to get a new string t such that:\n\nAll consonants remain in their original places. More formally, if there is an index i with 0 <= i < s.length such that s[i] is a consonant, then t[i] = s[i].\nThe vowels must be sorted in the nondecreasing order of their ASCII values. More formally, for pairs of indices i, j with 0 <= i < j < s.length such that s[i] and s[j] are vowels, then t[i] must not have a higher ASCII value than t[j].\n\nReturn the resulting string.\nThe vowels are 'a', 'e', 'i', 'o', and 'u', and they can appear in lowercase or uppercase. Consonants comprise all letters that are not vowels.\n \nExample 1:\n\nInput: s = \"lEetcOde\"\nOutput: \"lEOtcede\"\nExplanation: 'E', 'O', and 'e' are the vowels in s; 'l', 't', 'c', and 'd' are all consonants. The vowels are sorted according to their ASCII values, and the consonants remain in the same places.\n\nExample 2:\n\nInput: s = \"lYmpH\"\nOutput: \"lYmpH\"\nExplanation: There are no vowels in s (all characters in s are consonants), so we return \"lYmpH\".\n\n \nConstraints:\n\n1 <= s.length <= 10^5\ns consists only of letters of the English alphabet in uppercase and lowercase.",
+  "keep": [
+   "\"lEOtcede\"",
+   "'E'",
+   "'O'",
+   "'a'",
+   "'c'",
+   "'d'",
+   "'e'",
+   "'i'",
+   "'l'",
+   "'o'",
+   "'t'",
+   "'u'",
+   "1 <= s.length <= 10^5",
+   "s = \"lEetcOde\"",
+   "s = \"lYmpH\"",
+   "s[i]",
+   "s[j]",
+   "t[i]",
+   "t[j]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard1",
+  "en": "sort vowels by ASCII in a string?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard2",
+  "en": "leave all consonants where they are",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard3",
+  "en": "you're rearranging s to form another string t",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard4",
+  "en": "vowels include a, e, i, o, u in any case",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard5",
+  "en": "string is up to 100,000 letters, only alphabetic",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2887#shard6",
+  "en": "check example: 'lEetcOde' becomes 'lEOtcede'",
+  "keep": [
+   "'lEOtcede'",
+   "'lEetcOde'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2888#question",
+  "en": "An element x of an integer array arr of length m is dominant if freq(x) * 2 > m, where freq(x) is the number of occurrences of x in arr. Note that this definition implies that arr can have at most one dominant element.\nYou are given a 0-indexed integer array nums of length n with one dominant element.\nYou can split nums at an index i into two arrays nums[0, ..., i] and nums[i + 1, ..., n - 1], but the split is only valid if:\n\n0 <= i < n - 1\nnums[0, ..., i], and nums[i + 1, ..., n - 1] have the same dominant element.\n\nHere, nums[i, ..., j] denotes the subarray of nums starting at index i and ending at index j, both ends being inclusive. Particularly, if j < i then nums[i, ..., j] denotes an empty subarray.\nReturn the minimum index of a valid split. If no valid split exists, return -1.\n \nExample 1:\n\nInput: nums = [1,2,2,2]\nOutput: 2\nExplanation: We can split the array at index 2 to obtain arrays [1,2,2] and [2]. \nIn array [1,2,2], element 2 is dominant since it occurs twice in the array and 2 * 2 > 3. \nIn array [2], element 2 is dominant since it occurs once in the array and 1 * 2 > 1.\nBoth [1,2,2] and [2] have the same dominant element as nums, so this is a valid split. \nIt can be shown that index 2 is the minimum index of a valid split. \nExample 2:\n\nInput: nums = [2,1,3,1,1,1,7,1,2,1]\nOutput: 4\nExplanation: We can split the array at index 4 to obtain arrays [2,1,3,1,1] and [1,7,1,2,1].\nIn array [2,1,3,1,1], element 1 is dominant since it occurs thrice in the array and 3 * 2 > 5.\nIn array [1,7,1,2,1], element 1 is dominant since it occurs thrice in the array and 3 * 2 > 5.\nBoth [2,1,3,1,1] and [1,7,1,2,1] have the same dominant element as nums, so this is a valid split.\nIt can be shown that index 4 is the minimum index of a valid split.\nExample 3:\n\nInput: nums = [3,3,3,3,7,2,2]\nOutput: -1\nExplanation: It can be shown that there is no valid split.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\nnums has exactly one dominant element.",
+  "keep": [
+   "-1",
+   "0 <= i < n - 1",
+   "1 <= nums.length <= 10^5",
+   "1 <= nums[i] <= 10^9",
+   "4",
+   "[0, ..., i]",
+   "[1,2,2]",
+   "[1,7,1,2,1]",
+   "[2,1,3,1,1]",
+   "[2]",
+   "[i + 1, ..., n - 1]",
+   "nums = [1,2,2,2]",
+   "nums = [2,1,3,1,1,1,7,1,2,1]",
+   "nums = [3,3,3,3,7,2,2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard1",
+  "en": "find smallest valid split index or return -1",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard2",
+  "en": "to split nums, both parts must share the dominant element",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard3",
+  "en": "a dominant element means it appears more than half the time in an array",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard4",
+  "en": "I got an array nums with exactly one dominant element to start with",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard5",
+  "en": "no need to look for more than one dominant element in nums",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard6",
+  "en": "nums can be pretty big, up to 100,000 elements",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard7",
+  "en": "each number in nums can be as large as a billion",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2888#shard8",
+  "en": "example case: splitting [1,2,2,2] at index 2 is valid with 2 as dominant",
+  "keep": [
+   "[1,2,2,2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2891#question",
+  "en": "You are given a 0-indexed array nums and a non-negative integer k.\nIn one operation, you can do the following:\n\nChoose an index i that hasn't been chosen before from the range [0, nums.length - 1].\nReplace nums[i] with any integer from the range [nums[i] - k, nums[i] + k].\n\nThe beauty of the array is the length of the longest subsequence consisting of equal elements.\nReturn the maximum possible beauty of the array nums after applying the operation any number of times.\nNote that you can apply the operation to each index only once.\nA subsequence of an array is a new array generated from the original array by deleting some elements (possibly none) without changing the order of the remaining elements.\n \nExample 1:\n\nInput: nums = [4,6,1,2], k = 2\nOutput: 3\nExplanation: In this example, we apply the following operations:\n- Choose index 1, replace it with 4 (from range [4,8]), nums = [4,4,1,2].\n- Choose index 3, replace it with 4 (from range [0,4]), nums = [4,4,1,4].\nAfter the applied operations, the beauty of the array nums is 3 (subsequence consisting of indices 0, 1, and 3).\nIt can be proven that 3 is the maximum possible length we can achieve.\n\nExample 2:\n\nInput: nums = [1,1,1,1], k = 10\nOutput: 4\nExplanation: In this example we don't have to apply any operations.\nThe beauty of the array nums is 4 (whole array).\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n0 <= nums[i], k <= 10^5",
+  "keep": [
+   "0 <= nums[i], k <= 10^5",
+   "1 <= nums.length <= 10^5",
+   "3",
+   "[0, nums.length - 1]",
+   "[0,4]",
+   "[4,4,1,2]",
+   "[4,4,1,4]",
+   "[4,8]",
+   "nums = [1,1,1,1], k = 10",
+   "nums = [4,6,1,2], k = 2"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard1",
+  "en": "How can I get the maximum beauty of the array by doing some operations?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard2",
+  "en": "beauty means the length of the longest same number sequence I can make",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard3",
+  "en": "I can replace any one number with anything between plus/minus k in one operation",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard4",
+  "en": "let's say i can only pick each number in the array once for changing",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard5",
+  "en": "starting array is labeled from 0 and there's a non-negative integer k",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard6",
+  "en": "array length is between 1 and 100,000 ",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard7",
+  "en": "numbers in the array and k can be up to 100,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard8",
+  "en": "a subsequence is made by picking some numbers in order without rearranging",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2891#shard9",
+  "en": "example: with nums [4,6,1,2] and k 2, the best I can get is beauty of 3",
+  "keep": [
+   "[4,6,1,2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2892#question",
+  "en": "You are given an integer array nums. We consider an array good if it is a permutation of an array base[n].\nbase[n] = [1, 2, ..., n - 1, n, n] (in other words, it is an array of length n + 1 which contains 1 to n - 1 exactly once, plus two occurrences of n). For example, base[1] = [1, 1] and base[3] = [1, 2, 3, 3].\nReturn true if the given array is good, otherwise return false.\nNote: A permutation of integers represents an arrangement of these numbers.\n \nExample 1:\n\nInput: nums = [2, 1, 3]\nOutput: false\nExplanation: Since the maximum element of the array is 3, the only candidate n for which this array could be a permutation of base[n], is n = 3. However, base[3] has four elements but array nums has three. Therefore, it can not be a permutation of base[3] = [1, 2, 3, 3]. So the answer is false.\n\nExample 2:\n\nInput: nums = [1, 3, 3, 2]\nOutput: true\nExplanation: Since the maximum element of the array is 3, the only candidate n for which this array could be a permutation of base[n], is n = 3. It can be seen that nums is a permutation of base[3] = [1, 2, 3, 3] (by swapping the second and fourth elements in nums, we reach base[3]). Therefore, the answer is true.\nExample 3:\n\nInput: nums = [1, 1]\nOutput: true\nExplanation: Since the maximum element of the array is 1, the only candidate n for which this array could be a permutation of base[n], is n = 1. It can be seen that nums is a permutation of base[1] = [1, 1]. Therefore, the answer is true.\nExample 4:\n\nInput: nums = [3, 4, 4, 1, 2, 1]\nOutput: false\nExplanation: Since the maximum element of the array is 4, the only candidate n for which this array could be a permutation of base[n], is n = 4. However, base[4] has five elements but array nums has six. Therefore, it can not be a permutation of base[4] = [1, 2, 3, 4, 4]. So the answer is false.\n\n \nConstraints:\n\n1 <= nums.length <= 100\n1 <= num[i] <= 200",
+  "keep": [
+   "1 <= num[i] <= 200",
+   "1 <= nums.length <= 100",
+   "[1, 2, ..., n - 1, n, n]",
+   "[1, 2, 3, 3]",
+   "[1, 2, 3, 4, 4]",
+   "base[1]",
+   "base[3]",
+   "base[4]",
+   "base[n]",
+   "false",
+   "nums = [1, 1]",
+   "nums = [1, 3, 3, 2]",
+   "nums = [2, 1, 3]",
+   "nums = [3, 4, 4, 1, 2, 1]",
+   "true"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard1",
+  "en": "check if my array is \"good\"",
+  "keep": [
+   "\"good\""
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard2",
+  "en": "an array is called good if it's a permutation of base[n]",
+  "keep": [
+   "base[n]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard3",
+  "en": "base[n] looks like [1, 2, ..., n-1, n, n], meaning 1 to n-1 once, and n twice",
+  "keep": [
+   "[1, 2, ..., n-1, n, n]",
+   "base[n]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard4",
+  "en": "the input is an integer array nums",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard5",
+  "en": "example: [1, 3, 3, 2] is a good array",
+  "keep": [
+   "[1, 3, 3, 2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard6",
+  "en": "array length is between 1 and 100",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2892#shard7",
+  "en": "each element in the array is between 1 and 200",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2893#question",
+  "en": "You are given a 0-indexed integer array nums and a positive integer x.\nYou are initially at position 0 in the array and you can visit other positions according to the following rules:\n\nIf you are currently in position i, then you can move to any position j such that i < j.\nFor each position i that you visit, you get a score of nums[i].\nIf you move from a position i to a position j and the parities of nums[i] and nums[j] differ, then you lose a score of x.\n\nReturn the maximum total score you can get.\nNote that initially you have nums[0] points.\n \nExample 1:\n\nInput: nums = [2,3,6,1,9,2], x = 5\nOutput: 13\nExplanation: We can visit the following positions in the array: 0 -> 2 -> 3 -> 4.\nThe corresponding values are 2, 6, 1 and 9. Since the integers 6 and 1 have different parities, the move 2 -> 3 will make you lose a score of x = 5.\nThe total score will be: 2 + 6 + 1 + 9 - 5 = 13.\n\nExample 2:\n\nInput: nums = [2,4,6,8], x = 3\nOutput: 20\nExplanation: All the integers in the array have the same parities, so we can visit all of them without losing any score.\nThe total score is: 2 + 4 + 6 + 8 = 20.\n\n \nConstraints:\n\n2 <= nums.length <= 10^5\n1 <= nums[i], x <= 10^6",
+  "keep": [
+   "1 <= nums[i], x <= 10^6",
+   "13",
+   "2 <= nums.length <= 10^5",
+   "20",
+   "nums = [2,3,6,1,9,2], x = 5",
+   "nums = [2,4,6,8], x = 3",
+   "nums[0]",
+   "nums[j]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard1",
+  "en": "what's the max score I can get by moving through the array?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard2",
+  "en": "start at index 0 and go anywhere to your right; get points from each the value at that index ",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard3",
+  "en": "you lose x points if your next visited value differ in even/odd parity from where you were",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard4",
+  "en": "I got an array of numbers and a positive integer x for subtracting points",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard5",
+  "en": "your score starts with the value at nums[0]",
+  "keep": [
+   "nums[0]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard6",
+  "en": "for example, with nums = [2,3,6,1,9,2] and x = 5, max score is 13",
+  "keep": [
+   "[2,3,6,1,9,2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard7",
+  "en": "array length ranges from 2 to 100,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2893#shard8",
+  "en": "values in nums and value of x can be up to a million",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2916#question",
+  "en": "You are given an array nums of length n and an integer m. You need to determine if it is possible to split the array into n non-empty arrays by performing a series of steps.\nIn each step, you can select an existing array (which may be the result of previous steps) with a length of at least two and split it into two subarrays, if, for each resulting subarray, at least one of the following holds:\n\nThe length of the subarray is one, or\nThe sum of elements of the subarray is greater than or equal to m.\n\nReturn true if you can split the given array into n arrays, otherwise return false.\nNote: A subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [2, 2, 1], m = 4\nOutput: true\nExplanation: We can split the array into [2, 2] and [1] in the first step. Then, in the second step, we can split [2, 2] into [2] and [2]. As a result, the answer is true.\nExample 2:\n\nInput: nums = [2, 1, 3], m = 5 \nOutput: false\nExplanation: We can try splitting the array in two different ways: the first way is to have [2, 1] and [3], and the second way is to have [2] and [1, 3]. However, both of these ways are not valid. So, the answer is false.\nExample 3:\n\nInput: nums = [2, 3, 3, 2, 3], m = 6\nOutput: true\nExplanation: We can split the array into [2, 3, 3, 2] and [3] in the first step. Then, in the second step, we can split [2, 3, 3, 2] into [2, 3, 3] and [2]. Then, in the third step, we can split [2, 3, 3] into [2] and [3, 3]. And in the last step we can split [3, 3] into [3] and [3]. As a result, the answer is true.\n\n \nConstraints:\n\n1 <= n == nums.length <= 100\n1 <= nums[i] <= 100\n1 <= m <= 200",
+  "keep": [
+   "1 <= m <= 200",
+   "1 <= n == nums.length <= 100",
+   "1 <= nums[i] <= 100",
+   "[1, 3]",
+   "[1]",
+   "[2, 1]",
+   "[2, 2]",
+   "[2, 3, 3, 2]",
+   "[2, 3, 3]",
+   "[2]",
+   "[3, 3]",
+   "[3]",
+   "false",
+   "nums = [2, 1, 3], m = 5",
+   "nums = [2, 2, 1], m = 4",
+   "nums = [2, 3, 3, 2, 3], m = 6",
+   "true"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard1",
+  "en": "can I split the array into n arrays?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard2",
+  "en": "I can split an array into two as long as it has at least two elements",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard3",
+  "en": "each new part from a split needs to be either one element long or have a sum at least m",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard4",
+  "en": "I've got an array named nums of length n and a number m to work with",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard5",
+  "en": "you need to continue splitting following the rule and see if you can end up with n arrays",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard6",
+  "en": "the array's length n is between 1 and 100",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard7",
+  "en": "every element in nums is between 1 and 100",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard8",
+  "en": "the number m is between 1 and 200",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2916#shard9",
+  "en": "for example, splitting [2, 2, 1] with m as 4 is possible",
+  "keep": [
+   "[2, 2, 1]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2917#question",
+  "en": "Given a 0-indexed integer array nums of length n and an integer target, return the number of pairs (i, j) where 0 <= i < j < n and nums[i] + nums[j] < target.\n \nExample 1:\n\nInput: nums = [-1,1,2,3,1], target = 2\nOutput: 3\nExplanation: There are 3 pairs of indices that satisfy the conditions in the statement:\n- (0, 1) since 0 < 1 and nums[0] + nums[1] = 0 < target\n- (0, 2) since 0 < 2 and nums[0] + nums[2] = 1 < target \n- (0, 4) since 0 < 4 and nums[0] + nums[4] = 0 < target\nNote that (0, 3) is not counted since nums[0] + nums[3] is not strictly less than the target.\n\nExample 2:\n\nInput: nums = [-6,2,5,-2,-7,-1,3], target = -2\nOutput: 10\nExplanation: There are 10 pairs of indices that satisfy the conditions in the statement:\n- (0, 1) since 0 < 1 and nums[0] + nums[1] = -4 < target\n- (0, 3) since 0 < 3 and nums[0] + nums[3] = -8 < target\n- (0, 4) since 0 < 4 and nums[0] + nums[4] = -13 < target\n- (0, 5) since 0 < 5 and nums[0] + nums[5] = -7 < target\n- (0, 6) since 0 < 6 and nums[0] + nums[6] = -3 < target\n- (1, 4) since 1 < 4 and nums[1] + nums[4] = -5 < target\n- (3, 4) since 3 < 4 and nums[3] + nums[4] = -9 < target\n- (3, 5) since 3 < 5 and nums[3] + nums[5] = -3 < target\n- (4, 5) since 4 < 5 and nums[4] + nums[5] = -8 < target\n- (4, 6) since 4 < 6 and nums[4] + nums[6] = -4 < target\n\n \nConstraints:\n\n1 <= nums.length == n <= 50\n-50 <= nums[i], target <= 50",
+  "keep": [
+   "-50 <= nums[i], target <= 50",
+   "1 <= nums.length == n <= 50",
+   "10",
+   "nums = [-1,1,2,3,1], target = 2",
+   "nums = [-6,2,5,-2,-7,-1,3], target = -2",
+   "nums[0]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[4]",
+   "nums[5]",
+   "nums[6]",
+   "nums[j]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard1",
+  "en": "how many pairs have a sum less than the target?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard2",
+  "en": "I've got a zero-indexed array and a target number to work with",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard3",
+  "en": "the array can be from 1 to 50 elements long",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard4",
+  "en": "the numbers in the array and the target can be between -50 and 50",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2917#shard5",
+  "en": "example: with nums [-1, 1, 2, 3, 1] and target 2, the result is 3",
+  "keep": [
+   "[-1, 1, 2, 3, 1]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2920#question",
+  "en": "You are given a 0-indexed array nums containing n integers.\nAt each second, you perform the following operation on the array:\n\nFor every index i in the range [0, n - 1], replace nums[i] with either nums[i], nums[(i - 1 + n) % n], or nums[(i + 1) % n].\n\nNote that all the elements get replaced simultaneously.\nReturn the minimum number of seconds needed to make all elements in the array nums equal.\n \nExample 1:\n\nInput: nums = [1,2,1,2]\nOutput: 1\nExplanation: We can equalize the array in 1 second in the following way:\n- At 1^st second, replace values at each index with [nums[3],nums[1],nums[3],nums[3]]. After replacement, nums = [2,2,2,2].\nIt can be proven that 1 second is the minimum amount of seconds needed for equalizing the array.\n\nExample 2:\n\nInput: nums = [2,1,3,3,2]\nOutput: 2\nExplanation: We can equalize the array in 2 seconds in the following way:\n- At 1^st second, replace values at each index with [nums[0],nums[2],nums[2],nums[2],nums[3]]. After replacement, nums = [2,3,3,3,3].\n- At 2^nd second, replace values at each index with [nums[1],nums[1],nums[2],nums[3],nums[4]]. After replacement, nums = [3,3,3,3,3].\nIt can be proven that 2 seconds is the minimum amount of seconds needed for equalizing the array.\n\nExample 3:\n\nInput: nums = [5,5,5,5]\nOutput: 0\nExplanation: We don't need to perform any operations as all elements in the initial array are the same.\n\n \nConstraints:\n\n1 <= n == nums.length <= 10^5\n1 <= nums[i] <= 10^9",
+  "keep": [
+   "1 <= n == nums.length <= 10^5",
+   "1 <= nums[i] <= 10^9",
+   "[(i + 1) % n]",
+   "[(i - 1 + n) % n]",
+   "[0, n - 1]",
+   "[2,2,2,2]",
+   "[2,3,3,3,3]",
+   "[3,3,3,3,3]",
+   "nums = [1,2,1,2]",
+   "nums = [2,1,3,3,2]",
+   "nums = [5,5,5,5]",
+   "nums[0]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[4]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard1",
+  "en": "how fast can all array items be the same?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard2",
+  "en": "each second, I can swap each number to itself, the one before it, or the one after it in the array",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard3",
+  "en": "swapping happens at the same time, not one by one",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard4",
+  "en": "working with a 0-indexed integer array",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard5",
+  "en": "array size is up to 100k and numbers go up to a billion",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2920#shard6",
+  "en": "for example, [1,2,1,2] can be all equal in 1 second",
+  "keep": [
+   "[1,2,1,2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2954#question",
+  "en": "You are given an integer array nums and two positive integers m and k.\nReturn the maximum sum out of all almost unique subarrays of length k of nums. If no such subarray exists, return 0.\nA subarray of nums is almost unique if it contains at least m distinct elements.\nA subarray is a contiguous non-empty sequence of elements within an array.\n \nExample 1:\n\nInput: nums = [2,6,7,3,1,7], m = 3, k = 4\nOutput: 18\nExplanation: There are 3 almost unique subarrays of size k = 4. These subarrays are [2, 6, 7, 3], [6, 7, 3, 1], and [7, 3, 1, 7]. Among these subarrays, the one with the maximum sum is [2, 6, 7, 3] which has a sum of 18.\n\nExample 2:\n\nInput: nums = [5,9,9,2,4,5,4], m = 1, k = 3\nOutput: 23\nExplanation: There are 5 almost unique subarrays of size k. These subarrays are [5, 9, 9], [9, 9, 2], [9, 2, 4], [2, 4, 5], and [4, 5, 4]. Among these subarrays, the one with the maximum sum is [5, 9, 9] which has a sum of 23.\n\nExample 3:\n\nInput: nums = [1,2,1,2,1,2,1], m = 3, k = 3\nOutput: 0\nExplanation: There are no subarrays of size k = 3 that contain at least m = 3 distinct elements in the given array [1,2,1,2,1,2,1]. Therefore, no almost unique subarrays exist, and the maximum sum is 0.\n\n \nConstraints:\n\n1 <= nums.length <= 2 * 10^4\n1 <= m <= k <= nums.length\n1 <= nums[i] <= 10^9",
+  "keep": [
+   "1 <= m <= k <= nums.length",
+   "1 <= nums.length <= 2 * 10^4",
+   "1 <= nums[i] <= 10^9",
+   "18",
+   "23",
+   "[2, 4, 5]",
+   "[2, 6, 7, 3]",
+   "[4, 5, 4]",
+   "[5, 9, 9]",
+   "[6, 7, 3, 1]",
+   "[7, 3, 1, 7]",
+   "[9, 2, 4]",
+   "[9, 9, 2]",
+   "nums = [1,2,1,2,1,2,1], m = 3, k = 3",
+   "nums = [2,6,7,3,1,7], m = 3, k = 4",
+   "nums = [5,9,9,2,4,5,4], m = 1, k = 3"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard1",
+  "en": "I need max sum of almost unique slices of an array",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard2",
+  "en": "a subarray is 'almost unique' if it has at least m different numbers",
+  "keep": [
+   "'almost unique'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard3",
+  "en": "each subarray has to be of length k",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard4",
+  "en": "if there isn’t a valid subarray at all, just return 0",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard5",
+  "en": "we're dealing with an integer array and two numbers, m for the uniqueness criterion and k for the subarray length",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard6",
+  "en": "array length can be up to 20,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard7",
+  "en": "m and k are positive and m is no more than k",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard8",
+  "en": "each number in the array is between 1 and a billion",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2954#shard9",
+  "en": "example: with nums = [1,2,1,2,1,2,1], m = 3, k = 3, no valid subarray exists, so the output is 0",
+  "keep": [
+   "[1,2,1,2,1,2,1]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2955#question",
+  "en": "Initially, you have a bank account balance of 100 dollars.\nYou are given an integer purchaseAmount representing the amount you will spend on a purchase in dollars.\nAt the store where you will make the purchase, the purchase amount is rounded to the nearest multiple of 10. In other words, you pay a non-negative amount, roundedAmount, such that roundedAmount is a multiple of 10 and abs(roundedAmount - purchaseAmount) is minimized.\nIf there is more than one nearest multiple of 10, the largest multiple is chosen.\nReturn an integer denoting your account balance after making a purchase worth purchaseAmount dollars from the store.\nNote: 0 is considered to be a multiple of 10 in this problem.\n \nExample 1:\n\nInput: purchaseAmount = 9\nOutput: 90\nExplanation: In this example, the nearest multiple of 10 to 9 is 10. Hence, your account balance becomes 100 - 10 = 90.\n\nExample 2:\n\nInput: purchaseAmount = 15\nOutput: 80\nExplanation: In this example, there are two nearest multiples of 10 to 15: 10 and 20. So, the larger multiple, 20, is chosen.\nHence, your account balance becomes 100 - 20 = 80.\n\n \nConstraints:\n\n0 <= purchaseAmount <= 100",
+  "keep": [
+   "0 <= purchaseAmount <= 100",
+   "80",
+   "90",
+   "purchaseAmount = 15",
+   "purchaseAmount = 9",
+   "roundedAmount"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard1",
+  "en": "bank balance left after a purchase?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard2",
+  "en": "the thing is, the store rounds the purchase amount to the nearest multiple of 10",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard3",
+  "en": "if there's a tie in rounding, the bigger multiple of 10 is chosen",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard4",
+  "en": "starting balance is 100 bucks",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard5",
+  "en": "you also get a number showing how much you're spending",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard6",
+  "en": "the purchase amount will be between 0 and 100",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2955#shard7",
+  "en": "for instance, if you're spending 15, the output is 80",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2977#question",
+  "en": "Given an array of strings words and a string s, determine if s is an acronym of words.\nThe string s is considered an acronym of words if it can be formed by concatenating the first character of each string in words in order. For example, \"ab\" can be formed from [\"apple\", \"banana\"], but it can't be formed from [\"bear\", \"aardvark\"].\nReturn true if s is an acronym of words, and false otherwise. \n \nExample 1:\n\nInput: words = [\"alice\",\"bob\",\"charlie\"], s = \"abc\"\nOutput: true\nExplanation: The first character in the words \"alice\", \"bob\", and \"charlie\" are 'a', 'b', and 'c', respectively. Hence, s = \"abc\" is the acronym. \n\nExample 2:\n\nInput: words = [\"an\",\"apple\"], s = \"a\"\nOutput: false\nExplanation: The first character in the words \"an\" and \"apple\" are 'a' and 'a', respectively. \nThe acronym formed by concatenating these characters is \"aa\". \nHence, s = \"a\" is not the acronym.\n\nExample 3:\n\nInput: words = [\"never\",\"gonna\",\"give\",\"up\",\"on\",\"you\"], s = \"ngguoy\"\nOutput: true\nExplanation: By concatenating the first character of the words in the array, we get the string \"ngguoy\". \nHence, s = \"ngguoy\" is the acronym.\n\n \nConstraints:\n\n1 <= words.length <= 100\n1 <= words[i].length <= 10\n1 <= s.length <= 100\nwords[i] and s consist of lowercase English letters.",
+  "keep": [
+   "\"aa\"",
+   "\"aardvark\"",
+   "\"ab\"",
+   "\"banana\"",
+   "\"bear\"",
+   "'a'",
+   "'b'",
+   "'c'",
+   "1 <= s.length <= 100",
+   "1 <= words.length <= 100",
+   "1 <= words[i].length <= 10",
+   "false",
+   "true",
+   "words = [\"alice\",\"bob\",\"charlie\"], s = \"abc\"",
+   "words = [\"an\",\"apple\"], s = \"a\"",
+   "words = [\"never\",\"gonna\",\"give\",\"up\",\"on\",\"you\"], s = \"ngguoy\""
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard1",
+  "en": "can I form a specific acronym given words?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard2",
+  "en": "the acronym should match up with the first letter of each string in words, lined up in order",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard3",
+  "en": "Return true if it is possible, false if not",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard4",
+  "en": "I have the list of words and the target acronym s to make",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard5",
+  "en": "words can have up to 100 strings",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard6",
+  "en": "each word in words can be up to 10 letters long",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard7",
+  "en": "s can be up to 100 letters long",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard8",
+  "en": "let's assume both words and s are all lowercase letters",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2977#shard9",
+  "en": "like, if words are ['alice', 'bob', 'charlie'], and s is 'abc', it should return true",
+  "keep": [
+   "'abc'",
+   "'alice'",
+   "'bob'",
+   "'charlie'"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2979#question",
+  "en": "You are given an integer n representing the number of houses on a number line, numbered from 0 to n - 1.\nAdditionally, you are given a 2D integer array offers where offers[i] = [start_i, end_i, gold_i], indicating that i^th buyer wants to buy all the houses from start_i to end_i for gold_i amount of gold.\nAs a salesman, your goal is to maximize your earnings by strategically selecting and selling houses to buyers.\nReturn the maximum amount of gold you can earn.\nNote that different buyers can't buy the same house, and some houses may remain unsold.\n \nExample 1:\n\nInput: n = 5, offers = [[0,0,1],[0,2,2],[1,3,2]]\nOutput: 3\nExplanation: There are 5 houses numbered from 0 to 4 and there are 3 purchase offers.\nWe sell houses in the range [0,0] to 1^st buyer for 1 gold and houses in the range [1,3] to 3^rd buyer for 2 golds.\nIt can be proven that 3 is the maximum amount of gold we can achieve.\n\nExample 2:\n\nInput: n = 5, offers = [[0,0,1],[0,2,10],[1,3,2]]\nOutput: 10\nExplanation: There are 5 houses numbered from 0 to 4 and there are 3 purchase offers.\nWe sell houses in the range [0,2] to 2^nd buyer for 10 golds.\nIt can be proven that 10 is the maximum amount of gold we can achieve.\n\n \nConstraints:\n\n1 <= n <= 10^5\n1 <= offers.length <= 10^5\noffers[i].length == 3\n0 <= start_i <= end_i <= n - 1\n1 <= gold_i <= 10^3",
+  "keep": [
+   "0 <= start_i <= end_i <= n - 1",
+   "1 <= gold_i <= 10^3",
+   "1 <= n <= 10^5",
+   "1 <= offers.length <= 10^5",
+   "[0,0]",
+   "[0,2]",
+   "[1,3]",
+   "n = 5, offers = [[0,0,1],[0,2,10],[1,3,2]]",
+   "n = 5, offers = [[0,0,1],[0,2,2],[1,3,2]]",
+   "offers[i]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard1",
+  "en": "how much gold can I make from house offers?",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard2",
+  "en": "I need to figure out the best way to sell the houses to make the most gold",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard3",
+  "en": "offers array gives the range of houses each buyer wants (low, high) and how much gold they'd offer",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard4",
+  "en": "buyers can't share houses, so no overlapping sales to the same house",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard5",
+  "en": "we have n houses lined up, numbered from 0 to n-1",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard6",
+  "en": "for example given 5 houses and the offers are [[0,0,1],[0,2,2],[1,3,2]], I can get 3 as the max profit",
+  "keep": [
+   "[0,0,1]",
+   "[0,2,2]",
+   "[1,3,2]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard7",
+  "en": "there could be up to 100,000 houses and offers",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard8",
+  "en": "each offer is a triplet of numbers (low, high, gold)",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard9",
+  "en": "offer ranges fit within the house numbers",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2979#shard10",
+  "en": "each offer gives between 1 and 1000 gold",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2998#question",
+  "en": "You are given two positive integers low and high.\nAn integer x consisting of 2 * n digits is symmetric if the sum of the first n digits of x is equal to the sum of the last n digits of x. Numbers with an odd number of digits are never symmetric.\nReturn the number of symmetric integers in the range [low, high].\n \nExample 1:\n\nInput: low = 1, high = 100\nOutput: 9\nExplanation: There are 9 symmetric integers between 1 and 100: 11, 22, 33, 44, 55, 66, 77, 88, and 99.\n\nExample 2:\n\nInput: low = 1200, high = 1230\nOutput: 4\nExplanation: There are 4 symmetric integers between 1200 and 1230: 1203, 1212, 1221, and 1230.\n\n \nConstraints:\n\n1 <= low <= high <= 10^4",
+  "keep": [
+   "1 <= low <= high <= 10^4",
+   "9",
+   "low = 1, high = 100",
+   "low = 1200, high = 1230"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard1",
+  "en": "count the number of symmetric numbers in a range",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard2",
+  "en": "a number is symmetric if the sum of its first half of digits equals the sum of the last half",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard3",
+  "en": "symmetric numbers have to have an even number of digits ",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard4",
+  "en": "I'm given a range with two positive numbers to look for the symmetric numbers",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard5",
+  "en": "the values for low and high are between 1 and 10,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/2998#shard6",
+  "en": "example: between 1 and 100, there are 9 symmetric numbers",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/3000#question",
+  "en": "You are given a 0-indexed integer array nums and an integer x.\nFind the minimum absolute difference between two elements in the array that are at least x indices apart.\nIn other words, find two indices i and j such that abs(i - j) >= x and abs(nums[i] - nums[j]) is minimized.\nReturn an integer denoting the minimum absolute difference between two elements that are at least x indices apart.\n \nExample 1:\n\nInput: nums = [4,3,2,4], x = 2\nOutput: 0\nExplanation: We can select nums[0] = 4 and nums[3] = 4. \nThey are at least 2 indices apart, and their absolute difference is the minimum, 0. \nIt can be shown that 0 is the optimal answer.\n\nExample 2:\n\nInput: nums = [5,3,2,10,15], x = 1\nOutput: 1\nExplanation: We can select nums[1] = 3 and nums[2] = 2.\nThey are at least 1 index apart, and their absolute difference is the minimum, 1.\nIt can be shown that 1 is the optimal answer.\n\nExample 3:\n\nInput: nums = [1,2,3,4], x = 3\nOutput: 3\nExplanation: We can select nums[0] = 1 and nums[3] = 4.\nThey are at least 3 indices apart, and their absolute difference is the minimum, 3.\nIt can be shown that 3 is the optimal answer.\n\n \nConstraints:\n\n1 <= nums.length <= 10^5\n1 <= nums[i] <= 10^9\n0 <= x < nums.length",
+  "keep": [
+   "0 <= x < nums.length",
+   "1 <= nums.length <= 10^5",
+   "1 <= nums[i] <= 10^9",
+   "nums = [1,2,3,4], x = 3",
+   "nums = [4,3,2,4], x = 2",
+   "nums = [5,3,2,10,15], x = 1",
+   "nums[0]",
+   "nums[1]",
+   "nums[2]",
+   "nums[3]",
+   "nums[j]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard1",
+  "en": "Get the smallest diff between numbers in an array",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard2",
+  "en": "the pair has to be least x apart",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard3",
+  "en": "we're dealing with a zero-indexed array and an integer x",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard4",
+  "en": "for nums = [4,3,2,4] and x = 2, the result is 0",
+  "keep": [
+   "[4,3,2,4]"
+  ]
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard5",
+  "en": "the number of elements can be as large as 100,000",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard6",
+  "en": "each number in the array can be up to a billion",
+  "keep": []
+ },
+ {
+  "id": "sharded-livecodebench/3000#shard7",
+  "en": "x is non-negative and less than the length of nums",
+  "keep": []
+ },
+ {
+  "id": "instruction#system_prompt",
+  "en": "You are an expert Python programmer. You will be given a question (problem specification) and will generate a correct Python program that matches the specification and passes all tests.\n\nFormat:\n- [Standalone] Make sure that your answer consists of only one Python function at the top level. Do not wrap with a class or split into multiple functions.",
+  "keep": []
+ },
+ {
+  "id": "instruction#full_prompt_lcb",
+  "en": "### Question:\n[[QUESTION]]\n\n### Format: [[FORMATTING_PREAMBLE]]\n[[FORMATTING]]\n\n### Answer: (use the provided format with backticks)\n",
+  "keep": [
+   "[[FORMATTING]]",
+   "[[FORMATTING_PREAMBLE]]",
+   "[[QUESTION]]"
+  ]
+ },
+ {
+  "id": "instruction#full_prompt_humaneval",
+  "en": "You must generate a valid Python function that satisfies the following instruction:\n\nInstruction:\n\n[[INSTRUCTION]]\n\nRules:\n- [Format] You must only return the Python function, matching the signature exactly.\n- [Validity] The Python function must be valid and executable. Do not include any other text or comments. (```python```)",
+  "keep": [
+   "[[INSTRUCTION]]",
+   "`python`"
+  ]
+ },
+ {
+  "id": "instruction#formatting_preamble",
+  "en": "You will use the following starter code to write the solution to the problem and enclose your code within delimiters.",
+  "keep": []
+ },
+ {
+  "id": "instruction#complete_line",
+  "en": "Complete the following incomplete function signature:",
+  "keep": []
+ }
+]

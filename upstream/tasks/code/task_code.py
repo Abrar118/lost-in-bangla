@@ -9,7 +9,7 @@ import ast
 
 
 from task_base import Task
-from tasks.code.eval_code import check_correctness
+from code_sandbox import check_correctness  # OUR EDIT: src/code_sandbox.py, upstream's test code in a locked-down process
 
 
 class TaskCode(Task):
@@ -49,7 +49,7 @@ class TaskCode(Task):
 
     # use LCB system prompt for all samples
     def generate_system_prompt(self, sample: Dict[str, Any]) -> str:
-        return self.system_prompt_lcb
+        return sample.get("system_prompt") or self.system_prompt_lcb  # OUR EDIT: translated message
 
     def load_test_cases(self, sample):
         public_test_cases = json.loads(sample["public_test_cases"])  # type: ignore
@@ -117,7 +117,7 @@ class TaskCode(Task):
     def get_formatting_preamble(self, sample: Dict[str, Any]) -> Tuple[str, str]:
         """Outputs the formatting preamble and the starter code block"""
         # https://github.com/LiveCodeBench/LiveCodeBench/blob/main/lcb_runner/prompts/code_generation.py#L33
-        call_preamble = "You will use the following starter code to write the solution to the problem and enclose your code within delimiters."
+        call_preamble = sample.get("formatting_preamble") or "You will use the following starter code to write the solution to the problem and enclose your code within delimiters."  # OUR EDIT
 
         return call_preamble, f"```python\n{sample['starter_code'] if sample['starter_code'] else '# YOUR CODE HERE'}\n```"
 
@@ -130,17 +130,18 @@ class TaskCode(Task):
             raise ValueError(f"Invalid source: {sample.get('source')}")
 
     def _populate_fully_specific_prompt_lcb(self, sample: Dict[str, Any]) -> str:
-        query = sample["question_content"]
+        query = sample.get("question") or sample["question_content"]  # OUR EDIT: translated question and template
         formatting_preamble, starter_code = self.get_formatting_preamble(sample)
 
-        return self.fully_specified_prompt_lcb.replace("[[QUESTION]]", query) \
+        return (sample.get("full_prompt") or self.fully_specified_prompt_lcb).replace("[[QUESTION]]", query) \
             .replace("[[FORMATTING_PREAMBLE]]", formatting_preamble) \
             .replace("[[FORMATTING]]", starter_code)
 
     def _populate_fully_specific_prompt_humaneval(self, sample: Dict[str, Any]) -> str:
-        user_query = sample["prompt"]
+        user_query = sample.get("question") or sample["prompt"]  # OUR EDIT: translated question and template
+        complete = sample.get("complete_line") or "Complete the following incomplete function signature:"
         # wrap with python code block
-        return self.fully_specified_prompt_humaneval.replace("[[INSTRUCTION]]", f"Complete the following incomplete function signature:\n```python\n{user_query}\n```")
+        return (sample.get("full_prompt") or self.fully_specified_prompt_humaneval).replace("[[INSTRUCTION]]", f"{complete}\n```python\n{user_query}\n```")
 
     def populate_concat_prompt(self, sample: Dict[str, Any]) -> str:
         if sample.get("source") in ["lcb_easy", "lcb_medium"]:
@@ -157,7 +158,7 @@ class TaskCode(Task):
 
         formatting_preamble, starter_code = self.get_formatting_preamble(sample)
 
-        return self.fully_specified_prompt_lcb.replace("[[QUESTION]]", query) \
+        return (sample.get("full_prompt") or self.fully_specified_prompt_lcb).replace("[[QUESTION]]", query) \
             .replace("[[FORMATTING_PREAMBLE]]", formatting_preamble) \
             .replace("[[FORMATTING]]", starter_code)
 
@@ -166,7 +167,7 @@ class TaskCode(Task):
         for shard in sample["shards"][1:]:
             query += f"- {shard['shard']}\n"
 
-        return self.fully_specified_prompt_humaneval.replace("[[INSTRUCTION]]", query)
+        return (sample.get("full_prompt") or self.fully_specified_prompt_humaneval).replace("[[INSTRUCTION]]", query)  # OUR EDIT
 
     def process_original_sample(self, sample: Dict[str, Any]) -> Dict[str, Any]:
         """Process python sample for annotation UI display"""
@@ -195,7 +196,7 @@ class TaskCode(Task):
 
         if "class Solution" in text:
             # the task_python_eval.py handles the function extraction.
-            return [c for c in code_blocks if "class Solution" in c][-1]
+            return ([c for c in code_blocks if "class Solution" in c] or [""])[-1]  # OUR EDIT: no such code block = no answer (it crashed)
 
         # If we found code blocks, try each one from last to first
         if code_blocks:

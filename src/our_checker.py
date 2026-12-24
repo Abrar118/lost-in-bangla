@@ -22,8 +22,8 @@ def to_number(text):
 
 
 _BOXED = re.compile(r"\\boxed\{((?:[^{}]|\{[^{}]*\})*)\}")
-_MARK = re.compile(r"final answer|the answer is|answer\s*[:：]|\*\*answer|উত্তর", re.I)   # "উত্তর" = answer
-_CONCLUDE = re.compile(r"\b(?:therefore|thus|hence|so,|that is,|i\.e\.)|অতএব|সুতরাং|অর্থাৎ|এইভাবে|এভাবে|তাই,", re.I)   # therefore, so, that is, thus
+_MARK = re.compile(r"final answer|the answer is|answer\s*[:：]|\*\*answer|উত্তর|\b(?:uttor|uttar)\b", re.I)   # "উত্তর" / Banglish "uttor" = answer
+_CONCLUDE = re.compile(r"\b(?:therefore|thus|hence|so,|that is,|i\.e\.)|অতএব|সুতরাং|অর্থাৎ|এইভাবে|এভাবে|তাই,|\b(?:otoeb|shutorang|sutorang|orthat|tai,)", re.I)   # therefore, so, that is, thus (English, Bangla, Banglish)
 _BOLD = re.compile(r"\*\*([^*]*\d[^*]*)\*\*")
 _THIN = chr(0x2009) + chr(0x202F)
 
@@ -58,6 +58,8 @@ def gold_answer(sample):
 def check_ours(extracted_answer, sample):
     if sample.get("task") == "actions":
         return check_actions(extracted_answer, sample)
+    if sample.get("task") == "code":
+        return check_code(extracted_answer, sample)
     got, gold = to_number(extracted_answer), to_number(gold_answer(sample))
     return got is not None and gold is not None and got == gold
 
@@ -177,6 +179,32 @@ def check_actions(reply, sample, strict=False):
         return False
 
 
+def check_code(code, sample):
+    """Code: upstream's extraction and upstream's tests. One difference: upstream gives the function its expected name by replacing the
+    model's name everywhere in the text, which breaks code whose function is called e.g. "sum" or "f"; we add the expected name as a
+    second name instead."""
+    from tasks.code.task_code import TaskCode
+    from code_sandbox import check_correctness
+    code = (code or "").replace("```python", "").replace("```", "")
+    want = sample["metadata"]["func_name"]
+    try:
+        tree = ast.parse(code)
+    except (SyntaxError, ValueError):
+        return False
+    cls = next((n for n in tree.body if isinstance(n, ast.ClassDef) and n.name == "Solution"), None)
+    names = [n.name for n in (cls or tree).body if isinstance(n, ast.FunctionDef)]
+    if not names:
+        return False
+    if want not in names:
+        public = [n for n in names if not n.startswith("_")] or names
+        code += f"\nSolution.{want} = Solution.{public[0]}\n" if cls else f"\n{want} = {names[-1]}\n"
+    if "prompt" in sample:      # HumanEval: the imports of the given function header
+        imports = [ast.unparse(n) for n in ast.parse(sample["prompt"]).body if isinstance(n, (ast.Import, ast.ImportFrom))]
+        code = "\n".join(imports + [code])
+    results, _ = check_correctness(sample, code, TaskCode.load_test_cases(None, sample), timeout=6)
+    return bool(results) and all(r is True for r in results)
+
+
 if __name__ == "__main__":  # self-test: python src/our_checker.py
     bn = lambda s: "".join(chr(0x9E6 + int(c)) for c in s)
     cases = [("18", "18", True), ("18.00", "18", True), ("$1,234", "1234", True), ("The answer is 18.", "18", True),
@@ -188,7 +216,9 @@ if __name__ == "__main__":  # self-test: python src/our_checker.py
     fb = [("12/20 x 100 = 60%\n\nঅতএব, মোট ছাত্রছাত্রীর " + bn("60") + "% হিপ-হপ নৃত্যে ভর্তি।", 60),
           ("400 / 4 = 100 pounds\n\nSo, David does 100 pounds of laundry.", 100),
           ("Answer: **7**\n\nTherefore, 9 more steps.", 7),       # an answer marker still wins over a concluding word
-          ("If n = 1, time = 5 hours. Tell me n.", None)]          # no marker, no concluding word: still no answer
+          ("If n = 1, time = 5 hours. Tell me n.", None),          # no marker, no concluding word: still no answer
+          ("12 + 6 = 18\n\nUttor: Janet protidin $18 ay kore.", 18),   # Banglish answer label (math Banglish, 2026-12-11)
+          ("16 - 3 - 4 = 9, 9 x 2 = 18\n\nShutorang, Janet 18 dollar pay.", 18)]   # Banglish concluding word
     for reply, want in fb:
         assert fallback_answer(reply) == want, (reply, want)
     print("our_checker.py: all checks passed")

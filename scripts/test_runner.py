@@ -164,6 +164,55 @@ with open(fake_root / "half.jsonl", "w", encoding="utf-8") as f:
     f.write(json.dumps(recs[0], ensure_ascii=False) + chr(10))
 assert not conv_log.done_keys(fake_root / "half.jsonl")
 user_agent.UserAgent.pick_verbatim = real_pick
+
+# RECAP: the source SHARDED conversation word for word, plus the recap message (translated template around the CONCAT prompt)
+import records  # noqa: E402
+(fake_root / "data" / "final" / "recap_message.json").write_text((real_root / "data" / "final" / "recap_message.json").read_text(encoding="utf-8"), encoding="utf-8")
+src_recs, _ = run4("sharded", "bn_recap_src")
+logs = fake_root / rc.CFG["paths"]["logs_dir"]
+logs.mkdir(parents=True)
+(logs / "srcphase_llama3.1-8b.jsonl").write_text(json.dumps(src_recs[0], ensure_ascii=False) + chr(10), encoding="utf-8")
+sources = rc.load_sources("srcphase", "llama3.1-8b", "bn")
+assert list(sources) == [("mgsm-rev2/1", 0)], sources
+
+
+def run_recap(source):
+    samples, _ = rc.load_set("pilot", "bn")
+    s = dict(samples[0], recap_message=rc.recap_template("bn"))
+    log = fake_root / f"recap_{len(list(fake_root.glob('recap_*')))}.jsonl"
+    args = SimpleNamespace(phase="test4", model="llama3.1-8b", language="bn", dataset="data/final/pilot.json", checker="ours", source_phase="srcphase")
+    rc.run_one({"sample": s, "setting": "recap", "run": 0, "args": args, "log_path": log, "source": source})
+    return [json.loads(l) for l in open(log, encoding="utf-8")], log, s
+
+
+src = sources[("mgsm-rev2/1", 0)]
+recs, log, s = run_recap(src)
+r = recs[0]
+want = rc.recap_template("bn").replace("[[SAMPLE_TEXT]]", BN_QA.replace("[[QUESTION]]", "".join(f"- {x['shard']}" + chr(10) for x in shards_bn)))
+assert len(recs) == 1 and r["error"] is None and r["flags"] == [] and r["setting"] == "RECAP", (r["error"], r["flags"])
+assert r["turns"][:len(src["turns"])] == src["turns"] and len(r["turns"]) == len(src["turns"]) + 2
+assert users(r)[-1] == want and "[[" not in want and r["turns"][-1]["role"] == "assistant"
+assert r["correct_ours"] and r["source_conversation_id"] == src["conversation_id"] and r["source_correct_ours"] and r["source_error"] is None
+assert r["turn_checks"][:-1] == src["turn_checks"] and r["turn_checks"][-1]["turn"] == len(r["turns"]) - 1 and r["turn_checks"][-1]["shards_revealed"] == 4
+assert r["shard_order"] == src["shard_order"] and ("mgsm-rev2/1", "RECAP", "bn", 0, "llama3.1-8b") in conv_log.done_keys(log)
+tested_calls = [p for p in r["seed"]["per_request"]]
+assert len(r["simulator_calls"]) == 2 and len(tested_calls) == 3      # one reply, one turn check, one extraction
+# A recap reply that is wrong is scored wrong even if the source was right (upstream: the recap reply decides)
+ANSWER["text"] = "999"
+recs, _, _ = run_recap(src)
+assert recs[0]["error"] is None and not recs[0]["correct_ours"] and recs[0]["source_correct_ours"]
+ANSWER["text"] = "3360"
+# A source that never finished (context full): no recap is run; done, and counted wrong like the source
+broken = dict(src, error="Exception: Failed ... HTTP Error 400: Bad Request", correct_ours=False)
+recs, log, _ = run_recap(broken)
+assert recs[0]["error"].startswith("source SHARDED conversation did not finish") and recs[0]["source_error"] and recs[0]["turns"] == []
+assert ("mgsm-rev2/1", "RECAP", "bn", 0, "llama3.1-8b") in conv_log.done_keys(log)
+kept = records.final_records(recs)[0]
+assert len(kept) == 1 and kept[0]["correct_ours"] is False
+# The flag check catches a recap whose earlier turns differ from the source
+bad = [{"role": t["role"], "content": t["text"] + ("x" if t["role"] == "assistant" else "")} for t in src["turns"]] + [{"role": "user", "content": want}, {"role": "assistant", "content": "a"}]
+assert rc.check_flags("recap", s, rc.TaskWithChecker(__import__("tasks").get_task("math"), "ours", []), bad, src) == ["the earlier turns are not the source SHARDED conversation"]
+print("RECAP checks passed")
 rc.ROOT = real_root
 print("Phase 4 checks passed")
 print("test_runner.py: all checks passed")

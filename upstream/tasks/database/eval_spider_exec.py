@@ -1,4 +1,4 @@
-import os, re, asyncio, sqlite3, threading, tqdm, random, json
+import os, re, asyncio, sqlite3, threading, time, tqdm, random, json
 from typing import Tuple, Any, List, Set
 from itertools import product
 from collections import defaultdict
@@ -9,6 +9,7 @@ from utils import print_colored
 
 threadLock = threading.Lock()
 TIMEOUT = 60
+MAX_ROWS = 1_000_000  # OUR EDIT
 EXEC_TMP_DIR = 'tmp/'
 
 def permute_tuple(element: Tuple, perm: Tuple) -> Tuple:
@@ -124,7 +125,11 @@ def get_cursor_from_path(sqlite_path: str):
     try:
         if not os.path.exists(sqlite_path):
             print("Openning a new connection %s" % sqlite_path)
-        connection = sqlite3.connect(sqlite_path)
+        # OUR EDIT: read-only (a model's DROP or DELETE must not change the test data), and a query is stopped after TIMEOUT
+        # seconds: asyncio.wait_for below cannot interrupt sqlite, so a runaway query would have blocked forever
+        connection = sqlite3.connect(f"file:{os.path.abspath(sqlite_path)}?mode=ro", uri=True)
+        deadline = time.monotonic() + TIMEOUT
+        connection.set_progress_handler(lambda: time.monotonic() > deadline, 100_000)
     except Exception as e:
         print(sqlite_path)
         raise e
@@ -138,7 +143,9 @@ async def exec_on_db_(sqlite_path: str, query: str) -> Tuple[str, Any]:
     cursor = get_cursor_from_path(sqlite_path)
     try:
         cursor.execute(query)
-        result = cursor.fetchall()
+        result = cursor.fetchmany(MAX_ROWS + 1)  # OUR EDIT: a runaway join must not fill the memory
+        if len(result) > MAX_ROWS:
+            raise ValueError("too many rows")
         cursor.close()
         cursor.connection.close()
         return "result", result

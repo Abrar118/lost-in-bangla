@@ -17,7 +17,10 @@ endpoints:
   tested: http://127.0.0.1:8080/v1   # the runner and the tested model are both on the Mac, so this stays local
 
 seed_salt: 42            # mixed into every per-request seed (problem, setting, language, run)
-request_timeout_s: 900   # local models are slow; upstream used 30 s
+request_timeout_s: 1800  # whole request, last-resort stop only (longest healthy one in the logs: 643 s; max_tokens ends every reply). Was 900 (2026-12-12)
+request_idle_timeout_s:  # no bytes for this long = stuck: fail and retry (requests are streamed, so a long healthy reply never hits it)
+  tested: 120            # own slot, no queue; longest prompt processing in the Mac server logs: 21 s
+  simulator: 300         # one slot, so a request can wait behind the other workers' requests (each at most 1024 tokens)
 request_retries: 3
 
 # Sampling for the tested models. Same for every model and both languages (matches the paper).
@@ -27,6 +30,7 @@ tested_sampling:
   top_k: 0
   min_p: 0.0
 tested_max_tokens: 8192  # Raised from 4096 on 2026-11-29: gpt-oss at high reasoning had 3 of 32 cut-offs at 4096. Was a GUESS. Upstream used 1000, which cuts Bangla off more. Phase 2 checks the cut-off rate.
+tested_max_tokens_by_set: {database: 4096, code: 4096}   # user, 2026-12-24: new tasks only, same for all models (<set>/<model> can override). Math and Actions keep 8192, as in the finished runs
 
 # Simulator: upstream sets only the temperature per call (0.0 for the checker/extractor, 1.0 for the user).
 # Everything else is llama-server's own default. Extra settings could go here; empty means "upstream's".
@@ -39,7 +43,7 @@ simulator:
   sha256: 64b53b64c7aa39f20a7e54bd80582fe595b1d745624ee8a72e92508c0326d810   # certutil, Windows, 2026-11-25
   files:
     windows: E:/LLMs/qwen3.8/Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf
-  server: {host: 0.0.0.0, port: 8081, ctx_size: 16384, gpu_layers: 99, parallel: 1, extra_args: [--cache-ram, 0]}
+  server: {host: 0.0.0.0, port: 8081, ctx_size: 32768, gpu_layers: 99, parallel: 1, extra_args: [--cache-ram, 0]}
   # Thinking off: sent with every request. Checked in the logs (no reasoning text should appear).
   request_extra: {chat_template_kwargs: {enable_thinking: false}}
 
@@ -84,3 +88,23 @@ tested_models:
     server: {host: 127.0.0.1, port: 8080, ctx_size: 16384, gpu_layers: 99, parallel: 1, extra_args: [--cache-ram, 0]}
     run_slots: 4   # Phase 2: 1.48x at 4, peak 14.0 GB
     request_extra: {chat_template_kwargs: {reasoning_effort: medium}}   # medium: high gave no clear gain in a 60-problem check (2026-11-29), at 2.6x the tokens
+  qwen3.5-9b:   # added 2026-12-23 (user). Same family as the simulator; the user lifted the 2026-12-11 rule. Hand-check 30 of its chats for simulator bias
+    quant: Q4_K_M
+    sha256: d784ce9eda1a5a7b51e8f705a9e6310844bf4f173654d115823c775fdea56d43   # measured 2026-12-23 (shasum -a 256); matches Hugging Face's listed hash
+    licence: Apache-2.0
+    source: bartowski/Qwen_Qwen3.5-9B-GGUF
+    files:
+      mac: /Users/orion-abrar/Code/masters/Thesis/models/qwen3.5/Qwen_Qwen3.5-9B-Q4_K_M.gguf
+    server: {host: 127.0.0.1, port: 8080, ctx_size: 16384, gpu_layers: 99, parallel: 1, extra_args: [--cache-ram, 0]}
+    run_slots: 4   # 2026-12-23: 4 slots of 16384 use 8.5 GB, about 79 tokens/s together; 2026-12-24 test: 6 and 8 slots only 10-11% faster
+    request_extra: {chat_template_kwargs: {enable_thinking: false}}   # thinking off, as for Gemma
+  tigerllm-12b:   # added 2026-12-23 (user): the Bangla-trained model of the roster. Built on Gemma 3 12B, so not the simulator's family
+    quant: Q4_K_M
+    sha256: ef9267d4a3808bdab75ad0b35234fc34348491a43a9503c80f53a89bbf4df374   # Hugging Face's listed hash; the download is checked against it
+    licence: CC BY 4.0 (model card; Gemma 3 terms may also apply, not checked by us yet)
+    source: mradermacher/TigerLLM-12B-it-GGUF (from md-nishat-008/TigerLLM-12B-it)
+    files:
+      mac: /Users/orion-abrar/models/lost-in-bangla/tigerllm-12b/TigerLLM-12B-it.Q4_K_M.gguf
+    server: {host: 127.0.0.1, port: 8080, ctx_size: 16384, gpu_layers: 99, parallel: 1, extra_args: [--cache-ram, 0]}
+    run_slots: 4   # 2026-12-24: loads and answers at 4 slots of 16384, no cut-offs in 8 Bangla prompts and 8 multi-turn chats
+    request_extra: {}

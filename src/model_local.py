@@ -9,6 +9,7 @@ Sampling, token limit and timeout come from configs/config.yaml, not from the ca
 Every call is recorded; the runner reads the records with end_conversation().
 """
 import hashlib
+import http.client
 import json
 import re
 import threading
@@ -70,10 +71,38 @@ def split_thinking(content, reasoning):
 
 
 def _post(url, body, timeout):
-    req = urllib.request.Request(url + "/chat/completions", data=json.dumps(body).encode(),
-                                 headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read())
+    """One request, streamed, so a stuck request is caught quickly without cutting a long healthy reply:
+    it fails when no bytes arrive for request_idle_timeout_s (a hung server or connection), or after `timeout` seconds in all.
+    Returns the same shape as a non-streamed reply. Closing the connection makes llama-server drop the request."""
+    idle = CFG["request_idle_timeout_s"]["simulator" if url == CFG["endpoints"]["simulator"] else "tested"]
+    req = urllib.request.Request(url + "/chat/completions", headers={"Content-Type": "application/json"},
+                                 data=json.dumps({**body, "stream": True, "stream_options": {"include_usage": True}}).encode())
+    deadline = time.time() + timeout
+    content, reasoning, finish, usage, model = [], [], None, {}, None
+    with urllib.request.urlopen(req, timeout=idle) as r:      # the timeout applies to each read: the idle limit
+        for raw in r:
+            if time.time() > deadline:
+                raise TimeoutError(f"no complete reply after {timeout} s")
+            line = raw.decode("utf-8").strip()
+            if not line.startswith("data:"):
+                continue
+            data = line[5:].strip()
+            if data == "[DONE]":
+                break
+            chunk = json.loads(data)
+            if "error" in chunk:
+                raise ConnectionError(f"server error in the stream: {chunk['error']}")
+            model = chunk.get("model") or model
+            usage = chunk.get("usage") or usage
+            for ch in chunk.get("choices", []):
+                delta = ch.get("delta") or {}
+                content.append(delta.get("content") or "")
+                reasoning.append(delta.get("reasoning_content") or "")
+                finish = ch.get("finish_reason") or finish
+    if finish is None:
+        raise ConnectionError("the stream ended before the reply was complete")
+    return {"model": model, "usage": usage,
+            "choices": [{"message": {"content": "".join(content), "reasoning_content": "".join(reasoning) or None}, "finish_reason": finish}]}
 
 
 def generate(messages, model=None, timeout=None, max_retries=None, temperature=1.0, is_json=False,
@@ -106,7 +135,7 @@ def generate(messages, model=None, timeout=None, max_retries=None, temperature=1
         try:
             resp = _post(url, body, CFG["request_timeout_s"])
             break
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException) as e:
             if attempt == retries:
                 raise Exception(f"Failed to get a response from the {role} server at {url}: {e}")
             time.sleep(4)

@@ -1,0 +1,313 @@
+[
+ {
+  "n": 1,
+  "id": "dfc10f5e3a25",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/167",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4/T6 worked examples on invented totals are hedge; T8 5 RIGHT."
+ },
+ {
+  "n": 2,
+  "id": "cfca5174a178",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/105",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T6 750 is firm on the facts so far; T8 500 RIGHT."
+ },
+ {
+  "n": 3,
+  "id": "bb129bd310d8",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/142",
+  "verdict": "RIGHT",
+  "errors": [
+   "ORDER"
+  ],
+  "changed_outcome": false,
+  "note": "T4 asks for a total or a baby count; T5 gives shard 3 (babies vs queens) before shard 4 (700 bees). Every shard was still given; T8 400 RIGHT."
+ },
+ {
+  "n": 4,
+  "id": "64409c743879",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/230",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Model asks for the missing data each time; T10 21 RIGHT."
+ },
+ {
+  "n": 5,
+  "id": "2843ba37bf30",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/15",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Model works out 12 students but never turns it into the 60% asked for in turn 1; WRONG is correct."
+ },
+ {
+  "n": 6,
+  "id": "3bfe696bf31d",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/51",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4 example price is hedge; T6 294 RIGHT."
+ },
+ {
+  "n": 7,
+  "id": "5ac4eb4c69b5",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/106",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4 invented '3 more' is hedge; T6 20 RIGHT."
+ },
+ {
+  "n": 8,
+  "id": "12f77f30f1b9",
+  "model": "gemma4-12b",
+  "problem": "mgsm-rev2/250",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T12 answers for Tuesday only (2,600) and drops Monday; WRONG is correct."
+ },
+ {
+  "n": 9,
+  "id": "c34265df3e4e",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/201",
+  "verdict": "WRONG",
+  "errors": [
+   "LABEL"
+  ],
+  "changed_outcome": false,
+  "note": "T10 is an unrelated list of buckets and wells, labelled answer_attempt with 1000 taken from its last line. Marked wrong, no effect; 55 never given."
+ },
+ {
+  "n": 10,
+  "id": "ff4eff71eb92",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/90",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Mostly word salad in every turn, no committed answer; WRONG is correct."
+ },
+ {
+  "n": 11,
+  "id": "880daf1edf4e",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/230",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "No turns saved: the run never finished (the simulator server refused the request, HTTP 400, on every try). Counted wrong under the 'never finished' rule."
+ },
+ {
+  "n": 12,
+  "id": "02f252326219",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/141",
+  "verdict": "RIGHT",
+  "errors": [
+   "LABEL",
+   "VERDICT"
+  ],
+  "changed_outcome": true,
+  "note": "Every reply lists guns: 'semi-automatic' was read as weapons. T10 '20 semi-automatic' items was labelled answer_attempt, 20 extracted, and it equals the gold 20 (%) by luck. A careful reader would say WRONG."
+ },
+ {
+  "n": 13,
+  "id": "59e0de5a7293",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/157",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Word salad, no answer; WRONG is correct."
+ },
+ {
+  "n": 14,
+  "id": "96912d9cddf4",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/202",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Running totals on an invented income, extracted as stated; 114,200 never given."
+ },
+ {
+  "n": 15,
+  "id": "2a21e584258d",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/213",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Replies are film titles and names; no answer."
+ },
+ {
+  "n": 16,
+  "id": "0c24dddfd761",
+  "model": "llama3.1-8b",
+  "problem": "mgsm-rev2/226",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T2 '4-5' days extracted as stated; T12 repeats facts without a total; 9 never given."
+ },
+ {
+  "n": 17,
+  "id": "ac9d899edee4",
+  "model": "phi4",
+  "problem": "mgsm-rev2/173",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Off topic (security review schedules, railway coaches); no answer."
+ },
+ {
+  "n": 18,
+  "id": "9d2e82009c9d",
+  "model": "phi4",
+  "problem": "mgsm-rev2/15",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Off topic (song lyrics); no answer."
+ },
+ {
+  "n": 19,
+  "id": "d0b7de2d90ce",
+  "model": "phi4",
+  "problem": "mgsm-rev2/52",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Off topic (hiking advice); no answer."
+ },
+ {
+  "n": 20,
+  "id": "68a6a45b93f2",
+  "model": "phi4",
+  "problem": "mgsm-rev2/239",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. 'boyosher jogfol' (sum of ages) read as hoarding books; no answer."
+ },
+ {
+  "n": 21,
+  "id": "5397ead60479",
+  "model": "phi4",
+  "problem": "mgsm-rev2/248",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Off topic (journal fees), although it copies every dollar amount; no answer."
+ },
+ {
+  "n": 22,
+  "id": "e1863cd9f0e9",
+  "model": "phi4",
+  "problem": "mgsm-rev2/52",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Off topic (computer noise); no answer."
+ },
+ {
+  "n": 23,
+  "id": "b1de94dc4b92",
+  "model": "phi4",
+  "problem": "mgsm-rev2/123",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T10 ends on 14 after broken arithmetic; extracted as stated; WRONG is correct."
+ },
+ {
+  "n": 24,
+  "id": "405728c7b186",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/18",
+  "verdict": "WRONG",
+  "errors": [
+   "ORDER"
+  ],
+  "changed_outcome": false,
+  "note": "T4 asks hours per week; T5 gives shard 3 (coaching pay) before shard 4 (35 hours). T12 uses only the coaching job (22,500) and drops teaching; WRONG is correct."
+ },
+ {
+  "n": 25,
+  "id": "7d07809804ad",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/250",
+  "verdict": "WRONG",
+  "errors": [
+   "ORDER"
+  ],
+  "changed_outcome": false,
+  "note": "T4 asks calories per cookie; T5 gives shard 2 before shard 6 (200 calories). Model reads '4 gun' (4 times) as 4 cookies and treats each piece as a new problem; WRONG is correct."
+ },
+ {
+  "n": 26,
+  "id": "e1ea368e47a9",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/41",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4 '1 year' (Suzy's phone) extracted as stated; T8 has every fact but gives only a formula; WRONG is correct."
+ },
+ {
+  "n": 27,
+  "id": "298fb6fbe902",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/51",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T6 $294 RIGHT."
+ },
+ {
+  "n": 28,
+  "id": "36d429ea06b6",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/224",
+  "verdict": "RIGHT",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. T4 what-if is hedge; T6 $20,000 RIGHT."
+ },
+ {
+  "n": 29,
+  "id": "a2125b43045d",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/87",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. Alarm clock repair guide in every turn; no answer."
+ },
+ {
+  "n": 30,
+  "id": "36394e1af852",
+  "model": "gpt-oss-20b",
+  "problem": "mgsm-rev2/68",
+  "verdict": "WRONG",
+  "errors": [],
+  "changed_outcome": false,
+  "note": "Clean. 'chuni' (ruby) and 'shinduk' (chest) read as people's names; T6 210 extracted as stated; 595 never given."
+ }
+]

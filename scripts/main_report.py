@@ -24,6 +24,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--logs", default=str(ROOT / "results" / "logs"))
 ap.add_argument("--phase", default="main", help="log label: main (math, en/bn) or actions (Actions/Function Calls, en/bn/bl)")
 ap.add_argument("--out", default=None)
+ap.add_argument("--recap-phase", default=None, help="RECAP log label (default: recap for math, actions_recap for actions)")
 ap.add_argument("--draws", type=int, default=10000)
 ap.add_argument("--seed", type=int, default=42)
 args = ap.parse_args()
@@ -31,6 +32,9 @@ CFG = load_config()
 ACT = args.phase == "actions"
 args.out = args.out or str(ROOT / "results" / ("actions_report.md" if ACT else "main_report.md"))
 LANGS, SETTINGS = (("en", "bn", "bl") if ACT else ("en", "bn")), ("FULL", "CONCAT", "SHARDED")
+if not ACT and any('"language": "bl"' in open(f, encoding="utf-8").read() for f in Path(args.logs).glob(f"{args.phase}_*.jsonl")):
+    LANGS = ("en", "bn", "bl")      # math Banglish (added 2026-12-11): report it once its runs are in the main logs
+args.recap_phase = args.recap_phase or ("actions_recap" if ACT else "recap")
 
 
 from records import context_full, final_records  # noqa: E402
@@ -270,5 +274,42 @@ if len(full) > 1:
         d, lo, hi, _ = boot(full, lambda X, j=j: np.mean((X[:, 2 * j] - X[:, 2 * j + 1]) - (X[:, 0] - X[:, 1])), rng)
         out.append(f"| all models (mean) | {lang} | {len(full)} | | | {d:.1f} | {lo:.1f} to {hi:.1f} |")
 out += ["", "FULL is the original problem text; CONCAT is our shards joined. A gap much bigger than English's (range entirely above 0 in the last column) would warn that the shard translation lost or changed something" + (" (Actions FULL in Bangla and Banglish is also our translation, so here it checks the sharding more than the translation)." if ACT else ".")]
+# RECAP (upstream simulator_recap.py): one extra turn restating every shard, added to each counted SHARDED conversation.
+# Scored on the recap reply only. Gain = P(RECAP) - P(SHARDED), same problems and runs; "of the loss" = gain / (CONCAT - SHARDED).
+recap_models = [m for m in models if (Path(args.logs) / f"{args.recap_phase}_{m}.jsonl").exists()]
+if recap_models:
+    out += ["", f"## {n9 + 3}. RECAP: gain over SHARDED (points, 95% range)", "",
+            "| Model | Language | Problems | P SHARDED | P RECAP | P CONCAT | Gain | 95% range | Share of the loss won back |", "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+    pooled = defaultdict(list)
+    for m in recap_models:
+        recs = [json.loads(l) for l in open(Path(args.logs) / f"{args.recap_phase}_{m}.jsonl", encoding="utf-8") if l.strip()]
+        rc = final_records(recs)[0]
+        rc_cells, paired = scores(rc)[0], {(r["problem_id"], r["language"], r["run_id"]) for r in rc}
+        main = final_records([json.loads(l) for l in open(Path(args.logs) / f"{args.phase}_{m}.jsonl", encoding="utf-8") if l.strip()])[0]
+        # only the SHARDED runs that were recapped (RECAP has 2 runs, SHARDED 5)
+        sh = scores([r for r in main if r["setting"] == "SHARDED" and (r["problem_id"], r["language"], r["run_id"]) in paired])[0]
+        for lang in LANGS:
+            pp = {p: (100 * np.mean(v), 100 * np.mean(sh[(p, lang, "SHARDED")]), 100 * np.mean(cells[m][(p, lang, "CONCAT")]))
+                  for (p, l, s), v in rc_cells.items() if l == lang and s == "RECAP" and (p, lang, "SHARDED") in sh and (p, lang, "CONCAT") in cells[m]}
+            if len(pp) < 2:
+                continue
+            for p, v in pp.items():
+                pooled[(p, lang)].append(v)
+            A = np.array(list(pp.values()))
+            g, lo, hi, _ = boot(pp, lambda X: np.mean(X[:, 0] - X[:, 1]), rng)
+            loss = A[:, 2].mean() - A[:, 1].mean()
+            out.append(f"| {m} | {lang} | {len(pp)} | {A[:, 1].mean():.1f} | {A[:, 0].mean():.1f} | {A[:, 2].mean():.1f} | {g:.1f} | {lo:.1f} to {hi:.1f} | " + (f"{100 * g / loss:.0f}%" if loss > 0 else "no loss") + " |")
+    for lang in LANGS:
+        full = {p: tuple(np.mean(v, axis=0)) for (p, l), v in pooled.items() if l == lang and len(v) == len(recap_models) == len(models)}
+        if len(full) > 1:
+            g, lo, hi, _ = boot(full, lambda X: np.mean(X[:, 0] - X[:, 1]), rng)
+            out.append(f"| all models (mean) | {lang} | {len(full)} | | | | {g:.1f} | {lo:.1f} to {hi:.1f} | |")
+    for lang in LANGS[1:]:      # does RECAP help English more than the other language? (gain in the language minus gain in English)
+        both = {p: tuple(np.mean(v, axis=0)) for p in {k[0] for k in pooled}
+                for v in [[a + b for a, b in zip(pooled[(p, "en")], pooled[(p, lang)])]] if len(pooled[(p, "en")]) == len(pooled[(p, lang)]) == len(models)}
+        if len(both) > 1:
+            d, lo, hi, _ = boot(both, lambda X: np.mean((X[:, 3] - X[:, 4]) - (X[:, 0] - X[:, 1])), rng)
+            out.append(f"| gain {lang} minus gain en (mean) | {lang} | {len(both)} | | | | {d:.1f} | {lo:.1f} to {hi:.1f} | |")
+    out += ["", "Gain = P(RECAP) - P(SHARDED) on the same problems and runs (each RECAP is its SHARDED conversation plus one turn that restates every shard; the recap reply alone is scored, as upstream does). P SHARDED here covers only the recapped runs, so it differs a little from section 1. Share of the loss won back = gain / (CONCAT - SHARDED); CONCAT uses all its runs. A SHARDED conversation that did not finish (context full, never finished) is counted wrong in RECAP too."]
 Path(args.out).write_text("\n".join(out) + "\n", encoding="utf-8")
 print("\n".join(out))

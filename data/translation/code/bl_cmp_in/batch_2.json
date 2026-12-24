@@ -1,0 +1,1512 @@
+[
+ {
+  "id": "sharded-HumanEval/93#question",
+  "en": "\ndef encode(message):\n    \"\"\"\n    Write a function that takes a message, and encodes in such a \n    way that it swaps case of all letters, replaces all vowels in \n    the message with the letter that appears 2 places ahead of that \n    vowel in the english alphabet. \n    Assume only letters. \n    \n    Examples:\n    >>> encode('test')\n    'TGST'\n    >>> encode('This is a message')\n    'tHKS KS C MGSSCGG'\n    \"\"\"\n",
+  "keep": [
+   "'TGST'",
+   "'This is a message'",
+   "'tHKS KS C MGSSCGG'",
+   "'test'"
+  ],
+  "bl": "\ndef encode(message):\n    \"\"\"\n    Emon ekti function lekho ja ekti message ney ebong shetike emonbhabe encode kore jate\n    shob okkhorer case ulte jay, ar message-er shob shorbornoke ingreji bornomalay shei\n    shorborner 2 ghor pore asha okkhor diye bodle dey.\n    Dhore nao shudhu okkhor thakbe.\n\n    Udahoron:\n    >>> encode('test')\n    'TGST'\n    >>> encode('This is a message')\n    'tHKS KS C MGSSCGG'\n    \"\"\"\n",
+  "en_bt": "\ndef encode(message):\n    \"\"\"\n    Write a function that takes a message and encodes it in such a way that\n    the case of all letters is flipped, and replaces all vowels in the message\n    with the letter that comes 2 places after that vowel in the English alphabet.\n    Assume there will be only letters.\n\n    Examples:\n    >>> encode('test')\n    'TGST'\n    >>> encode('This is a message')\n    'tHKS KS C MGSSCGG'\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard1",
+  "en": "How to encode a message uniquely?",
+  "keep": [],
+  "bl": "Ekta message-ke uniquebhabe encode korbo kibhabe?",
+  "en_bt": "How do I encode a message uniquely?"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard2",
+  "en": "I'm giving you a message to work on",
+  "keep": [],
+  "bl": "Tomake kaj korar jonno ekta message dichchhi",
+  "en_bt": "I am giving you a message to work on"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard3",
+  "en": "Change uppercase letters to lowercase and vice versa",
+  "keep": [],
+  "bl": "Boro hater okkhor chhoto hater koro ar chhoto hatergulo boro hater koro",
+  "en_bt": "Make uppercase letters lowercase and the lowercase ones uppercase"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard4",
+  "en": "Switch out the vowels",
+  "keep": [],
+  "bl": "Shorbornogulo bodle dao",
+  "en_bt": "Change the vowels"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard5",
+  "en": "Use the letter two spots after each vowel alphabetically",
+  "keep": [],
+  "bl": "Protita shorborner bornomala onujayi dui ghor porer okkhorta bebohar koro",
+  "en_bt": "For each vowel, use the letter two places later in alphabetical order"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard6",
+  "en": "Stick to the English alphabet",
+  "keep": [],
+  "bl": "Ingreji bornomalar moddhei thako",
+  "en_bt": "Stay within the English alphabet"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard7",
+  "en": "No numbers or symbols, just letters",
+  "keep": [],
+  "bl": "Kono shongkha ba chinho nei, shudhu okkhor",
+  "en_bt": "No numbers or symbols, only letters"
+ },
+ {
+  "id": "sharded-HumanEval/93#shard8",
+  "en": "For example, 'This is a message' becomes 'tHKS KS C MGSSCGG'",
+  "keep": [
+   "'This is a message'",
+   "'tHKS KS C MGSSCGG'"
+  ],
+  "bl": "Jemon, 'This is a message' hoye jay 'tHKS KS C MGSSCGG'",
+  "en_bt": "For example, 'This is a message' becomes 'tHKS KS C MGSSCGG'"
+ },
+ {
+  "id": "sharded-HumanEval/97#question",
+  "en": "\ndef multiply(a, b):\n    \"\"\"Complete the function that takes two integers and returns \n    the product of their unit digits.\n    Assume the input is always valid.\n    Examples:\n    multiply(148, 412) should return 16.\n    multiply(19, 28) should return 72.\n    multiply(2020, 1851) should return 0.\n    multiply(14,-15) should return 20.\n    \"\"\"\n",
+  "keep": [],
+  "bl": "\ndef multiply(a, b):\n    \"\"\"Emon function-ti shompurno koro ja duti purnoshongkha ney ebong\n    tader ekok ghorer ongker gunfol return kore.\n    Dhore nao input shobshomoy boidho.\n    Udahoron:\n    multiply(148, 412) er return howa uchit 16.\n    multiply(19, 28) er return howa uchit 72.\n    multiply(2020, 1851) er return howa uchit 0.\n    multiply(14,-15) er return howa uchit 20.\n    \"\"\"\n",
+  "en_bt": "\ndef multiply(a, b):\n    \"\"\"Complete this function that takes two integers and returns\n    the product of their units digits.\n    Assume the input is always valid.\n    Examples:\n    multiply(148, 412) should return 16.\n    multiply(19, 28) should return 72.\n    multiply(2020, 1851) should return 0.\n    multiply(14,-15) should return 20.\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/97#shard1",
+  "en": "Multiply the last digits of two numbers",
+  "keep": [],
+  "bl": "Duto shongkhar shesh ongko duto gun koro",
+  "en_bt": "Multiply the last digits of two numbers"
+ },
+ {
+  "id": "sharded-HumanEval/97#shard2",
+  "en": "The function works with two whole numbers",
+  "keep": [],
+  "bl": "Function-ta duto purnoshongkha niye kaj kore",
+  "en_bt": "The function works with two integers"
+ },
+ {
+  "id": "sharded-HumanEval/97#shard3",
+  "en": "No need to worry about bad input",
+  "keep": [],
+  "bl": "Bhul input niye chinta korte hobe na",
+  "en_bt": "You don't have to worry about wrong input"
+ },
+ {
+  "id": "sharded-HumanEval/97#shard4",
+  "en": "For 2020 and 1851, the result is 0",
+  "keep": [],
+  "bl": "2020 ar 1851 hole folafol 0",
+  "en_bt": "For 2020 and 1851 the result is 0"
+ },
+ {
+  "id": "sharded-HumanEval/97#shard5",
+  "en": "For 14 and -15, the result is 20",
+  "keep": [],
+  "bl": "14 ar -15 hole folafol 20",
+  "en_bt": "For 14 and -15 the result is 20"
+ },
+ {
+  "id": "sharded-HumanEval/98#question",
+  "en": "\ndef count_upper(s):\n    \"\"\"\n    Given a string s, count the number of uppercase vowels in even indices.\n    \n    For example:\n    count_upper('aBCdEf') returns 1\n    count_upper('abcdefg') returns 0\n    count_upper('dBBE') returns 0\n    \"\"\"\n",
+  "keep": [
+   "'aBCdEf'",
+   "'abcdefg'",
+   "'dBBE'"
+  ],
+  "bl": "\ndef count_upper(s):\n    \"\"\"\n    Ekti string s dewa achhe, jor index-e thaka boro hater shorborner shongkha gonona koro.\n\n    Jemon:\n    count_upper('aBCdEf') return kore 1\n    count_upper('abcdefg') return kore 0\n    count_upper('dBBE') return kore 0\n    \"\"\"\n",
+  "en_bt": "\ndef count_upper(s):\n    \"\"\"\n    Given a string s, count the number of uppercase vowels at even indices.\n\n    For example:\n    count_upper('aBCdEf') returns 1\n    count_upper('abcdefg') returns 0\n    count_upper('dBBE') returns 0\n    \"\"\"\n"
+ },
+ {
+  "id": "sharded-HumanEval/98#shard1",
+  "en": "Count uppercase vowels",
+  "keep": [],
+  "bl": "Boro hater shorborno gonona koro",
+  "en_bt": "Count the uppercase vowels"
+ },
+ {
+  "id": "sharded-HumanEval/98#shard2",
+  "en": "We start with a string",
+  "keep": [],
+  "bl": "Amader kachhe prothome ekta string achhe",
+  "en_bt": "First, we have a string"
+ },
+ {
+  "id": "sharded-HumanEval/98#shard3",
+  "en": "Check only even positions for vowels",
+  "keep": [],
+  "bl": "Shorborner jonno shudhu jor obosthangulo dekho",
+  "en_bt": "Look only at the even positions for vowels"
+ },
+ {
+  "id": "sharded-HumanEval/98#shard4",
+  "en": "For example, 'aBCdEf' returns 1",
+  "keep": [
+   "'aBCdEf'"
+  ],
+  "bl": "Jemon, 'aBCdEf' er jonno return kore 1",
+  "en_bt": "For example, for 'aBCdEf' it returns 1"
+ },
+ {
+  "id": "sharded-HumanEval/99#question",
+  "en": "\ndef closest_integer(value):\n    '''\n    Create a function that takes a value (string) representing a number\n    and returns the closest integer to it. If the number is equidistant\n    from two integers, round it away from zero.\n\n    Examples\n    >>> closest_integer(\"10\")\n    10\n    >>> closest_integer(\"15.3\")\n    15\n\n    Note:\n    Rounding away from zero means that if the given number is equidistant\n    from two integers, the one you should return is the one that is the\n    farthest from zero. For example closest_integer(\"14.5\") should\n    return 15 and closest_integer(\"-14.5\") should return -15.\n    '''\n",
+  "keep": [
+   "\"-14.5\"",
+   "\"10\"",
+   "\"14.5\"",
+   "\"15.3\""
+  ],
+  "bl": "\ndef closest_integer(value):\n    '''\n    Emon ekti function toiri koro ja ekti shongkha nirdeshkari man (string) ney\n    ebong tar shobcheye kachher integer-ti return kore. Shongkha-ti duti integer theke\n    shoman durotte hole, shetike shunno theke durer dike round koro.\n\n    Udahoron\n    >>> closest_integer(\"10\")\n    10\n    >>> closest_integer(\"15.3\")\n    15\n\n    Note:\n    Shunno theke durer dike round korar mane holo, dewa shongkha-ti duti integer theke\n    shoman durotte thakle jeti shunno theke shobcheye beshi dure shetii tomar return kora uchit.\n    Jemon closest_integer(\"14.5\") return kora uchit 15 ebong closest_integer(\"-14.5\")\n    return kora uchit -15.\n    '''\n",
+  "en_bt": "\ndef closest_integer(value):\n    '''\n    Create a function that takes a value (string) representing a number\n    and returns the integer closest to it. If the number is equidistant from two\n    integers, round it away from zero.\n\n    Examples\n    >>> closest_integer(\"10\")\n    10\n    >>> closest_integer(\"15.3\")\n    15\n\n    Note:\n    Rounding away from zero means that if the given number is equidistant\n    from two integers, you should return the one that is farthest from zero.\n    For example closest_integer(\"14.5\") should return 15 and closest_integer(\"-14.5\")\n    should return -15.\n    '''\n"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard1",
+  "en": "Find the nearest whole number",
+  "keep": [],
+  "bl": "Shobcheye kachher purnoshongkha ber koro",
+  "en_bt": "Find the closest integer"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard2",
+  "en": "The input is a string that looks like a number",
+  "keep": [],
+  "bl": "Input holo ekta string jeta dekhte shongkhar moto",
+  "en_bt": "The input is a string that looks like a number"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard3",
+  "en": "Round away from zero when smack in the middle",
+  "keep": [],
+  "bl": "Thik majhkhane porle shunno theke durer dike round koro",
+  "en_bt": "If it falls exactly in the middle, round away from zero"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard4",
+  "en": "Farthest from zero wins in a tie",
+  "keep": [],
+  "bl": "Shoman durotto hole shunno theke jeta beshi dure shetai jete",
+  "en_bt": "If the distance is equal, the one farther from zero wins"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard5",
+  "en": "For 14.5, aim for 15",
+  "keep": [],
+  "bl": "14.5 hole 15 er dike jao",
+  "en_bt": "For 14.5, go toward 15"
+ },
+ {
+  "id": "sharded-HumanEval/99#shard6",
+  "en": "For -14.5, aim for -15",
+  "keep": [],
+  "bl": "-14.5 hole -15 er dike jao",
+  "en_bt": "For -14.5, go toward -15"
+ },
+ {
+  "id": "sharded-livecodebench/2727#question",
+  "en": "You are given a 0-indexed array of strings details. Each element of details provides information about a given passenger compressed into a string of length 15. The system is such that:\n\nThe first ten characters consist of the phone number of passengers.\nThe next character denotes the gender of the person.\nThe following two characters are used to indicate the age of the person.\nThe last two characters determine the seat allotted to that person.\n\nReturn the number of passengers who are strictly more than 60 years old.\n \nExample 1:\n\nInput: details = [\"7868190130M7522\",\"5303914400F9211\",\"9273338290F4010\"]\nOutput: 2\nExplanation: The passengers at indices 0, 1, and 2 have ages 75, 92, and 40. Thus, there are 2 people who are over 60 years old.\n\nExample 2:\n\nInput: details = [\"1313579440F2036\",\"2921522980M5644\"]\nOutput: 0\nExplanation: None of the passengers are older than 60.\n\n \nConstraints:\n\n1 <= details.length <= 100\ndetails[i].length == 15\ndetails[i] consists of digits from '0' to '9'.\ndetails[i][10] is either 'M' or 'F' or 'O'.\nThe phone numbers and seat numbers of the passengers are distinct.",
+  "keep": [
+   "'0'",
+   "'9'",
+   "'F'",
+   "'M'",
+   "'O'",
+   "1 <= details.length <= 100",
+   "[10]",
+   "details = [\"1313579440F2036\",\"2921522980M5644\"]",
+   "details = [\"7868190130M7522\",\"5303914400F9211\",\"9273338290F4010\"]",
+   "details[i]"
+  ],
+  "bl": "Tomake string-er ekti 0-indexed array details dewa hoyechhe. details-er protiti element ekjon jatrir totthyo dey, ja doirgho 15 er ekti string-e shongkuchito kora achhe. System-ti emon:\n\nProthom doshti character niye jatrider phone number gothito.\nPorer character-ti byaktir gender bojhay.\nEr porer duti character byaktir boyosh bojhate bebohrito hoy.\nShesh duti character oi byaktir jonno boraddo seat nirdharon kore.\n\nJe jatrider boyosh 60 bochhorer cheye strictly beshi, tader shongkha return koro.\n\nUdahoron 1:\n\nInput: details = [\"7868190130M7522\",\"5303914400F9211\",\"9273338290F4010\"]\nOutput: 2\nByakkha: Index 0, 1 o 2 er jatrider boyosh 75, 92 o 40. Otoeb, 60 bochhorer beshi boyoshi lok achhe 2 jon.\n\nUdahoron 2:\n\nInput: details = [\"1313579440F2036\",\"2921522980M5644\"]\nOutput: 0\nByakkha: Kono jatrir boyosh-i 60 er beshi noy.\n\n\nShimaboddhota:\n\n1 <= details.length <= 100\ndetails[i].length == 15\ndetails[i] te '0' theke '9' porjonto ongko thake.\ndetails[i][10] hoy 'M' othoba 'F' othoba 'O'.\nJatrider phone number o seat numbergulo shobi alada alada.",
+  "en_bt": "You are given a 0-indexed array of strings details. Each element of details gives information about a passenger, compressed into a string of length 15. The system is like this:\n\nThe first ten characters make up the passengers' phone number.\nThe next character denotes the person's gender.\nThe following two characters are used to denote the person's age.\nThe last two characters determine the seat allotted to that person.\n\nReturn the number of passengers whose age is strictly more than 60 years.\n\nExample 1:\n\nInput: details = [\"7868190130M7522\",\"5303914400F9211\",\"9273338290F4010\"]\nOutput: 2\nExplanation: The ages of the passengers at index 0, 1 and 2 are 75, 92 and 40. Therefore, there are 2 people older than 60.\n\nExample 2:\n\nInput: details = [\"1313579440F2036\",\"2921522980M5644\"]\nOutput: 0\nExplanation: No passenger's age is more than 60.\n\n\nConstraints:\n\n1 <= details.length <= 100\ndetails[i].length == 15\ndetails[i] has digits from '0' to '9'.\ndetails[i][10] is 'M' or 'F' or 'O'.\nThe phone numbers and seat numbers of the passengers are all different."
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard1",
+  "en": "count passengers older than 60?",
+  "keep": [],
+  "bl": "60 bochhorer beshi boyoshi jatri gunte hobe?",
+  "en_bt": "Do I have to count the passengers older than 60?"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard2",
+  "en": "each passenger info is a 15-char string",
+  "keep": [],
+  "bl": "Protiti jatrir totthyo 15 character-er ekta string",
+  "en_bt": "Each passenger's information is a 15-character string"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard3",
+  "en": "we're dealing with a list of these strings",
+  "keep": [],
+  "bl": "Amra ei stringgulor ekta list niye kaj korchhi",
+  "en_bt": "We are working with a list of these strings"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard4",
+  "en": "first 10 chars are the phone number",
+  "keep": [],
+  "bl": "Prothom 10ta character phone number",
+  "en_bt": "The first 10 characters are the phone number"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard5",
+  "en": "11th character tells you the gender ",
+  "keep": [],
+  "bl": "11tom character theke gender bojha jay",
+  "en_bt": "The gender can be understood from the 11th character"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard6",
+  "en": "age is shown in the 11th and 12th characters ",
+  "keep": [],
+  "bl": "Boyosh 11tom ar 12tom character-e dekhano achhe",
+  "en_bt": "The age is shown in the 11th and 12th characters"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard7",
+  "en": "the list can have up to 100 entries",
+  "keep": [],
+  "bl": "List-e shorbochcho 100ta entry thakte pare",
+  "en_bt": "The list can have at most 100 entries"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard8",
+  "en": "each string is exactly 15 characters long",
+  "keep": [],
+  "bl": "Protiti string thik 15 character lomba",
+  "en_bt": "Each string is exactly 15 characters long"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard9",
+  "en": "phone and seat numbers don't repeat",
+  "keep": [],
+  "bl": "Phone ar seat number repeat hoy na",
+  "en_bt": "Phone and seat numbers do not repeat"
+ },
+ {
+  "id": "sharded-livecodebench/2727#shard10",
+  "en": "for example, the passenger: \"7868190130M7522\" is over 60",
+  "keep": [
+   "\"7868190130M7522\""
+  ],
+  "bl": "Jemon, jatri \"7868190130M7522\" er boyosh 60 er beshi",
+  "en_bt": "For example, the age of passenger \"7868190130M7522\" is more than 60"
+ },
+ {
+  "id": "sharded-livecodebench/2728#question",
+  "en": "You are given a 0-indexed 2D integer array nums. Initially, your score is 0. Perform the following operations until the matrix becomes empty:\n\nFrom each row in the matrix, select the largest number and remove it. In the case of a tie, it does not matter which number is chosen.\nIdentify the highest number amongst all those removed in step 1. Add that number to your score.\n\nReturn the final score.\n \nExample 1:\n\nInput: nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]]\nOutput: 15\nExplanation: In the first operation, we remove 7, 6, 6, and 3. We then add 7 to our score. Next, we remove 2, 4, 5, and 2. We add 5 to our score. Lastly, we remove 1, 2, 3, and 1. We add 3 to our score. Thus, our final score is 7 + 5 + 3 = 15.\n\nExample 2:\n\nInput: nums = [[1]]\nOutput: 1\nExplanation: We remove 1 and add it to the answer. We return 1.\n \nConstraints:\n\n1 <= nums.length <= 300\n1 <= nums[i].length <= 500\n0 <= nums[i][j] <= 10^3",
+  "keep": [
+   "0 <= nums[i][j] <= 10^3",
+   "1 <= nums.length <= 300",
+   "1 <= nums[i].length <= 500",
+   "15",
+   "nums = [[1]]",
+   "nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]]"
+  ],
+  "bl": "Tomake ekti 0-indexed 2D integer array nums dewa hoyechhe. Shurute tomar score 0. Matrix khali na howa porjonto nicher operationgulo koro:\n\nMatrix-er protiti shari theke shobcheye boro shongkha-ti bechhe niye shoriye felo. Duti shongkha shoman hole konti bachha holo tate kichhu jay ashe na.\nDhap 1 e shorano shongkhagulor moddhe shobcheye boro shongkha-ti khuje ber koro. Shei shongkha-ti tomar score-e jog koro.\n\nChuranto score-ti return koro.\n\nUdahoron 1:\n\nInput: nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]]\nOutput: 15\nByakkha: Prothom operation-e amra 7, 6, 6 ebong 3 shoriye feli. Tarpor score-e 7 jog kori. Erpor amra 2, 4, 5 ebong 2 shorai. Score-e 5 jog kori. Shobsheshe amra 1, 2, 3 ebong 1 shorai. Score-e 3 jog kori. Otoeb, amader churanto score 7 + 5 + 3 = 15.\n\nUdahoron 2:\n\nInput: nums = [[1]]\nOutput: 1\nByakkha: Amra 1 shoriye uttore jog kori. Amra 1 return kori.\n\nShimaboddhota:\n\n1 <= nums.length <= 300\n1 <= nums[i].length <= 500\n0 <= nums[i][j] <= 10^3",
+  "en_bt": "You are given a 0-indexed 2D integer array nums. At the start your score is 0. Perform the operations below until the matrix is empty:\n\nFrom each row of the matrix, pick the largest number and remove it. If two numbers are equal, it does not matter which one is picked.\nFind the largest number among the numbers removed in step 1. Add that number to your score.\n\nReturn the final score.\n\nExample 1:\n\nInput: nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]]\nOutput: 15\nExplanation: In the first operation we remove 7, 6, 6 and 3. Then we add 7 to the score. Next we remove 2, 4, 5 and 2. We add 5 to the score. Finally we remove 1, 2, 3 and 1. We add 3 to the score. Therefore, our final score is 7 + 5 + 3 = 15.\n\nExample 2:\n\nInput: nums = [[1]]\nOutput: 1\nExplanation: We remove 1 and add it to the answer. We return 1.\n\nConstraints:\n\n1 <= nums.length <= 300\n1 <= nums[i].length <= 500\n0 <= nums[i][j] <= 10^3"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard1",
+  "en": "what's the final score after some matrix operations?",
+  "keep": [],
+  "bl": "Matrix-e kichhu operation korar por churanto score koto?",
+  "en_bt": "What is the final score after performing some operations on the matrix?"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard2",
+  "en": "keep picking the largest number from each row, remove those, pick the biggest from those and add it to the score",
+  "keep": [],
+  "bl": "Protiti shari theke shobcheye boro shongkha-ta tule nite thako, shegulo shoriye felo, tarpor ogulor moddhe shobcheye borota bechhe score-e jog koro",
+  "en_bt": "Keep picking up the largest number from each row, remove them, then pick the largest among those and add it to the score"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard3",
+  "en": "we're working with a 0-indexed 2D integer array called nums",
+  "keep": [],
+  "bl": "Amra nums namer ekta 0-indexed 2D integer array niye kaj korchhi",
+  "en_bt": "We are working with a 0-indexed 2D integer array called nums"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard4",
+  "en": "start off with a score of zero",
+  "keep": [],
+  "bl": "Score shunno diye shuru koro",
+  "en_bt": "Start with a score of zero"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard5",
+  "en": "matrix can have up to 300 rows",
+  "keep": [],
+  "bl": "Matrix-e shorbochcho 300ta shari thakte pare",
+  "en_bt": "The matrix can have at most 300 rows"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard6",
+  "en": "each row can have up to 500 numbers",
+  "keep": [],
+  "bl": "Protiti sharite shorbochcho 500ta shongkha thakte pare",
+  "en_bt": "Each row can have at most 500 numbers"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard7",
+  "en": "numbers in the matrix range from 0 to 1000",
+  "keep": [],
+  "bl": "Matrix-er shongkhagulo 0 theke 1000 er moddhe",
+  "en_bt": "The numbers in the matrix are between 0 and 1000"
+ },
+ {
+  "id": "sharded-livecodebench/2728#shard8",
+  "en": "example: for nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]], score ends up being 15",
+  "keep": [
+   "[3,2,1]",
+   "[6,4,2]",
+   "[6,5,3]",
+   "[7,2,1]"
+  ],
+  "bl": "Udahoron: nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]] hole score sheshe hoy 15",
+  "en_bt": "Example: for nums = [[7,2,1],[6,4,2],[6,5,3],[3,2,1]] the score ends up as 15"
+ },
+ {
+  "id": "sharded-livecodebench/2754#question",
+  "en": "You are given a 0-indexed integer array nums representing the score of students in an exam. The teacher would like to form one non-empty group of students with maximal strength, where the strength of a group of students of indices i_0, i_1, i_2, ... , i_k is defined as nums[i_0] * nums[i_1] * nums[i_2] * ... * nums[i_k​].\nReturn the maximum strength of a group the teacher can create.\n \nExample 1:\n\nInput: nums = [3,-1,-5,2,5,-9]\nOutput: 1350\nExplanation: One way to form a group of maximal strength is to group the students at indices [0,2,3,4,5]. Their strength is 3 * (-5) * 2 * 5 * (-9) = 1350, which we can show is optimal.\n\nExample 2:\n\nInput: nums = [-4,-5,-4]\nOutput: 20\nExplanation: Group the students at indices [0, 1] . Then, we’ll have a resulting strength of 20. We cannot achieve greater strength.\n\n \nConstraints:\n\n1 <= nums.length <= 13\n-9 <= nums[i] <= 9",
+  "keep": [
+   "-9 <= nums[i] <= 9",
+   "1 <= nums.length <= 13",
+   "1350",
+   "20",
+   "[0, 1]",
+   "[0,2,3,4,5]",
+   "i_k",
+   "nums = [-4,-5,-4]",
+   "nums = [3,-1,-5,2,5,-9]",
+   "nums[i_0]",
+   "nums[i_1]",
+   "nums[i_2]"
+  ],
+  "bl": "Tomake ekti 0-indexed integer array nums dewa hoyechhe, ja ekti porikkhay shikkharthider score nirdesh kore. Shikkhok shikkharthider khali noy emon ekti dol gothon korte chan jar shokti shorbochcho, jekhane index i_0, i_1, i_2, ... , i_k er shikkharthider ekti doler shokti shonggayito hoy nums[i_0] * nums[i_1] * nums[i_2] * ... * nums[i_k​] hishebe.\nShikkhok je dolti toiri korte paren tar shorbochcho shokti return koro.\n\nUdahoron 1:\n\nInput: nums = [3,-1,-5,2,5,-9]\nOutput: 1350\nByakkha: Shorbochcho shoktir ekti dol gothoner ekti upay holo index [0,2,3,4,5] er shikkharthider dole newa. Tader shokti 3 * (-5) * 2 * 5 * (-9) = 1350, ar amra dekhate pari je etii shorbottom.\n\nUdahoron 2:\n\nInput: nums = [-4,-5,-4]\nOutput: 20\nByakkha: Index [0, 1] er shikkharthider dole nao. Tahole folafol shokti hobe 20. Er cheye beshi shokti pawa shombhob noy.\n\nShimaboddhota:\n\n1 <= nums.length <= 13\n-9 <= nums[i] <= 9",
+  "en_bt": "You are given a 0-indexed integer array nums, which represents the scores of students in an exam. The teacher wants to form one non-empty group of students with the maximum strength, where the strength of a group of students at indices i_0, i_1, i_2, ... , i_k is defined as nums[i_0] * nums[i_1] * nums[i_2] * ... * nums[i_k​].\nReturn the maximum strength of the group the teacher can create.\n\nExample 1:\n\nInput: nums = [3,-1,-5,2,5,-9]\nOutput: 1350\nExplanation: One way to form a group of maximum strength is to put the students at indices [0,2,3,4,5] in the group. Their strength is 3 * (-5) * 2 * 5 * (-9) = 1350, and we can show that this is the best.\n\nExample 2:\n\nInput: nums = [-4,-5,-4]\nOutput: 20\nExplanation: Put the students at indices [0, 1] in the group. Then the resulting strength will be 20. It is not possible to get more strength than this.\n\nConstraints:\n\n1 <= nums.length <= 13\n-9 <= nums[i] <= 9"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard1",
+  "en": "find the max strength of a student group",
+  "keep": [],
+  "bl": "Ekta shikkharthi doler shorbochcho shokti ber koro",
+  "en_bt": "Find the maximum strength of a group of students"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard2",
+  "en": "group's strength is the product of their scores",
+  "keep": [],
+  "bl": "Doler shokti holo tader scoregulor gunfol",
+  "en_bt": "The strength of a group is the product of their scores"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard3",
+  "en": "only need one non-empty group with the highest possible strength",
+  "keep": [],
+  "bl": "Shudhu khali noy emon ekta dol dorkar jar shokti shombhabbo shobcheye beshi",
+  "en_bt": "Only one non-empty group is needed whose strength is the highest possible"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard4",
+  "en": "for example, grouping indices [0,2,3,4,5] for the students [3, -1, -5, 2, 5, -9] gives the highest strength of 1350",
+  "keep": [
+   "[0,2,3,4,5]",
+   "[3, -1, -5, 2, 5, -9]"
+  ],
+  "bl": "Jemon, shikkharthi [3, -1, -5, 2, 5, -9] er moddhe index [0,2,3,4,5] niye dol korle shorbochcho shokti pawa jay, 1350",
+  "en_bt": "For example, among students [3, -1, -5, 2, 5, -9], forming a group with indices [0,2,3,4,5] gives the maximum strength, 1350"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard5",
+  "en": "input is an array of scores (0-indexed) from an exam",
+  "keep": [],
+  "bl": "Input holo ekta porikkhar score-er array (0-indexed)",
+  "en_bt": "The input is an array of exam scores (0-indexed)"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard6",
+  "en": "array size can be between 1 and 13",
+  "keep": [],
+  "bl": "Array-r size 1 theke 13 er moddhe hote pare",
+  "en_bt": "The size of the array can be between 1 and 13"
+ },
+ {
+  "id": "sharded-livecodebench/2754#shard7",
+  "en": "scores range from -9 to 9",
+  "keep": [],
+  "bl": "Score -9 theke 9 porjonto hoy",
+  "en_bt": "Scores range from -9 to 9"
+ },
+ {
+  "id": "sharded-livecodebench/2755#question",
+  "en": "You are given a 0-indexed string s and a dictionary of words dictionary. You have to break s into one or more non-overlapping substrings such that each substring is present in dictionary. There may be some extra characters in s which are not present in any of the substrings.\nReturn the minimum number of extra characters left over if you break up s optimally.\n \nExample 1:\n\nInput: s = \"leetscode\", dictionary = [\"leet\",\"code\",\"leetcode\"]\nOutput: 1\nExplanation: We can break s in two substrings: \"leet\" from index 0 to 3 and \"code\" from index 5 to 8. There is only 1 unused character (at index 4), so we return 1.\n\n\nExample 2:\n\nInput: s = \"sayhelloworld\", dictionary = [\"hello\",\"world\"]\nOutput: 3\nExplanation: We can break s in two substrings: \"hello\" from index 3 to 7 and \"world\" from index 8 to 12. The characters at indices 0, 1, 2 are not used in any substring and thus are considered as extra characters. Hence, we return 3.\n\n \nConstraints:\n\n1 <= s.length <= 50\n1 <= dictionary.length <= 50\n1 <= dictionary[i].length <= 50\ndictionary[i] and s consists of only lowercase English letters\ndictionary contains distinct words",
+  "keep": [
+   "1 <= dictionary.length <= 50",
+   "1 <= dictionary[i].length <= 50",
+   "1 <= s.length <= 50",
+   "3",
+   "s = \"leetscode\", dictionary = [\"leet\",\"code\",\"leetcode\"]",
+   "s = \"sayhelloworld\", dictionary = [\"hello\",\"world\"]"
+  ],
+  "bl": "Tomake ekti 0-indexed string s ebong shobder ekti dictionary dictionary dewa hoyechhe. Tomake s ke ek ba ekadhik overlap-na-kora substring-e bhag korte hobe, jate protiti substring dictionary te thake. s e kichhu barti character thakte pare ja kono substring-e nei.\ns ke shobcheye bhalobhabe bhag korle baki thaka barti character-er shorbonimno shongkha return koro.\n\nUdahoron 1:\n\nInput: s = \"leetscode\", dictionary = [\"leet\",\"code\",\"leetcode\"]\nOutput: 1\nByakkha: Amra s ke duti substring-e bhag korte pari: index 0 theke 3 porjonto \"leet\" ebong index 5 theke 8 porjonto \"code\". Obebohrito character achhe matro 1ti (index 4 e), tai amra 1 return kori.\n\n\nUdahoron 2:\n\nInput: s = \"sayhelloworld\", dictionary = [\"hello\",\"world\"]\nOutput: 3\nByakkha: Amra s ke duti substring-e bhag korte pari: index 3 theke 7 porjonto \"hello\" ebong index 8 theke 12 porjonto \"world\". Index 0, 1, 2 er charactergulo kono substring-e bebohrito hoyni, tai shegulo barti character hishebe gonno. Otoeb, amra 3 return kori.\n\n\nShimaboddhota:\n\n1 <= s.length <= 50\n1 <= dictionary.length <= 50\n1 <= dictionary[i].length <= 50\ndictionary[i] ebong s shudhu ingreji chhoto hater okkhor diye gothito\ndictionary te shob shobdo alada alada",
+  "en_bt": "You are given a 0-indexed string s and a dictionary of words dictionary. You have to split s into one or more non-overlapping substrings such that each substring is in dictionary. There may be some extra characters in s that are not in any substring.\nReturn the minimum number of extra characters left over if s is split in the best way.\n\nExample 1:\n\nInput: s = \"leetscode\", dictionary = [\"leet\",\"code\",\"leetcode\"]\nOutput: 1\nExplanation: We can split s into two substrings: \"leet\" from index 0 to 3 and \"code\" from index 5 to 8. There is only 1 unused character (at index 4), so we return 1.\n\n\nExample 2:\n\nInput: s = \"sayhelloworld\", dictionary = [\"hello\",\"world\"]\nOutput: 3\nExplanation: We can split s into two substrings: \"hello\" from index 3 to 7 and \"world\" from index 8 to 12. The characters at indices 0, 1, 2 are not used in any substring, so they count as extra characters. Therefore, we return 3.\n\n\nConstraints:\n\n1 <= s.length <= 50\n1 <= dictionary.length <= 50\n1 <= dictionary[i].length <= 50\ndictionary[i] and s consist only of lowercase English letters\nall words in dictionary are different"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard1",
+  "en": "minimum leftover characters after splitting string?",
+  "keep": [],
+  "bl": "String bhag korar por shobcheye kom koyta character baki thake?",
+  "en_bt": "After splitting the string, what is the fewest number of characters left over?"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard2",
+  "en": "I got a string and a list of dictionary words ",
+  "keep": [],
+  "bl": "Amar kachhe ekta string ar dictionary-r shobdogulor ekta list achhe",
+  "en_bt": "I have a string and a list of dictionary words"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard3",
+  "en": "need to split the string into parts found in the dictionary",
+  "keep": [],
+  "bl": "String-take dictionary te pawa jay emon ongshe bhag korte hobe",
+  "en_bt": "The string has to be split into parts that are found in the dictionary"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard4",
+  "en": "Only split without overlaps",
+  "keep": [],
+  "bl": "Shudhu overlap chhara bhag koro",
+  "en_bt": "Split only without overlap"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard5",
+  "en": "example: splitting 'leetscode' gives 1 leftover using ['leet','code','leetcode']",
+  "keep": [
+   "'code'",
+   "'leet'",
+   "'leetcode'",
+   "'leetscode'"
+  ],
+  "bl": "Udahoron: 'leetscode' ke ['leet','code','leetcode'] diye bhag korle 1ta character baki thake",
+  "en_bt": "Example: splitting 'leetscode' with ['leet','code','leetcode'] leaves 1 character"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard6",
+  "en": "another example: 'sayhelloworld' leaves 3 leftover with ['hello','world']",
+  "keep": [
+   "'hello'",
+   "'sayhelloworld'",
+   "'world'"
+  ],
+  "bl": "Arekta udahoron: ['hello','world'] diye 'sayhelloworld' e 3ta character baki thake",
+  "en_bt": "Another example: with ['hello','world'], 3 characters are left over in 'sayhelloworld'"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard7",
+  "en": "string length can be up to 50",
+  "keep": [],
+  "bl": "String-er doirgho shorbochcho 50 hote pare",
+  "en_bt": "The length of the string can be at most 50"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard8",
+  "en": "dictionary can have up to 50 words",
+  "keep": [],
+  "bl": "dictionary te shorbochcho 50ta shobdo thakte pare",
+  "en_bt": "The dictionary can have at most 50 words"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard9",
+  "en": "each dictionary word can be up to 50 characters long",
+  "keep": [],
+  "bl": "dictionary r protita shobdo shorbochcho 50 character lomba hote pare",
+  "en_bt": "Each word of the dictionary can be at most 50 characters long"
+ },
+ {
+  "id": "sharded-livecodebench/2755#shard10",
+  "en": "all characters are lowercase English letters",
+  "keep": [],
+  "bl": "Shob character ingreji chhoto hater okkhor",
+  "en_bt": "All characters are lowercase English letters"
+ },
+ {
+  "id": "sharded-livecodebench/2756#question",
+  "en": "You are given an integer array prices representing the prices of various chocolates in a store. You are also given a single integer money, which represents your initial amount of money.\nYou must buy exactly two chocolates in such a way that you still have some non-negative leftover money. You would like to minimize the sum of the prices of the two chocolates you buy.\nReturn the amount of money you will have leftover after buying the two chocolates. If there is no way for you to buy two chocolates without ending up in debt, return money. Note that the leftover must be non-negative.\n \nExample 1:\n\nInput: prices = [1,2,2], money = 3\nOutput: 0\nExplanation: Purchase the chocolates priced at 1 and 2 units respectively. You will have 3 - 3 = 0 units of money afterwards. Thus, we return 0.\n\nExample 2:\n\nInput: prices = [3,2,3], money = 3\nOutput: 3\nExplanation: You cannot buy 2 chocolates without going in debt, so we return 3.\n\n \nConstraints:\n\n2 <= prices.length <= 50\n1 <= prices[i] <= 100\n1 <= money <= 100",
+  "keep": [
+   "1 <= money <= 100",
+   "1 <= prices[i] <= 100",
+   "2 <= prices.length <= 50",
+   "prices = [1,2,2], money = 3",
+   "prices = [3,2,3], money = 3"
+  ],
+  "bl": "Tomake ekti integer array prices dewa hoyechhe, ja ekti dokaner bibhinno chocolate-er dam nirdesh kore. Tomake ekti matro integer money-o dewa hoyechhe, ja tomar shurute thaka takar poriman.\nTomake thik duti chocolate emonbhabe kinte hobe jate tomar kachhe kichhu orinatmok oboshishto taka thake. Tumi je duti chocolate kinbe tader damer jogfol shorbonimno korte chao.\nDuti chocolate kenar por tomar kachhe joto taka oboshishto thakbe ta return koro. Denay na pore duti chocolate kenar kono upay na thakle money return koro. Mone rakhbe, oboshishto taka oboshyoi orinatmok hote hobe.\n\nUdahoron 1:\n\nInput: prices = [1,2,2], money = 3\nOutput: 0\nByakkha: Jothakrome 1 ebong 2 unit damer chocolate duti keno. Erpor tomar kachhe 3 - 3 = 0 unit taka thakbe. Otoeb, amra 0 return kori.\n\nUdahoron 2:\n\nInput: prices = [3,2,3], money = 3\nOutput: 3\nByakkha: Denay na pore 2ti chocolate kena shombhob noy, tai amra 3 return kori.\n\n\nShimaboddhota:\n\n2 <= prices.length <= 50\n1 <= prices[i] <= 100\n1 <= money <= 100",
+  "en_bt": "You are given an integer array prices, which represents the prices of various chocolates in a shop. You are also given a single integer money, which is the amount of money you have at the start.\nYou must buy exactly two chocolates in such a way that you have some negative leftover money. You want to minimize the sum of the prices of the two chocolates you buy.\nReturn the amount of money you will have left after buying the two chocolates. If there is no way to buy two chocolates without going into debt, return money. Remember, the leftover money must be negative.\n\nExample 1:\n\nInput: prices = [1,2,2], money = 3\nOutput: 0\nExplanation: Buy the two chocolates priced 1 and 2 units respectively. Then you will have 3 - 3 = 0 units of money. Therefore, we return 0.\n\nExample 2:\n\nInput: prices = [3,2,3], money = 3\nOutput: 3\nExplanation: It is not possible to buy 2 chocolates without going into debt, so we return 3.\n\n\nConstraints:\n\n2 <= prices.length <= 50\n1 <= prices[i] <= 100\n1 <= money <= 100"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard1",
+  "en": "how much money is left after buying two chocolates?",
+  "keep": [],
+  "bl": "Duto chocolate kenar por koto taka baki thake?",
+  "en_bt": "How much money is left after buying two chocolates?"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard2",
+  "en": "I need to buy exactly two chocolates and can't end up with negative money",
+  "keep": [],
+  "bl": "Amake thik duto chocolate kinte hobe ar taka jeno negative na hoye jay",
+  "en_bt": "I have to buy exactly two chocolates and the money should not become negative"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard3",
+  "en": "try to minimize the cost of those two chocolates",
+  "keep": [],
+  "bl": "Oi duto chocolate-er mot dam jotota shombhob kom rakhar cheshta koro",
+  "en_bt": "Try to keep the total price of those two chocolates as low as possible"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard4",
+  "en": "if I can't buy two chocolates without debt, just return the initial money I have",
+  "keep": [],
+  "bl": "Denay na pore duto chocolate kena na gele, amar kachhe shurute joto taka chhilo shetai return koro",
+  "en_bt": "If two chocolates cannot be bought without going into debt, return the amount of money I had at the start"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard5",
+  "en": "I've got an array of chocolate prices to work with",
+  "keep": [],
+  "bl": "Amar kachhe kaj korar jonno chocolate-er damer ekta array achhe",
+  "en_bt": "I have an array of chocolate prices to work with"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard6",
+  "en": "there's also an initial amount of cash I start with",
+  "keep": [],
+  "bl": "Shurute amar kachhe ekta nogod takar poriman-o achhe",
+  "en_bt": "At the start I also have an amount of cash"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard7",
+  "en": "example: if prices are [1, 2, 2] and I've got 3 cash, I end up with 0 leftover",
+  "keep": [
+   "[1, 2, 2]"
+  ],
+  "bl": "Udahoron: dam jodi [1, 2, 2] hoy ar amar kachhe 3 taka thake, tahole 0 baki thake",
+  "en_bt": "Example: if the prices are [1, 2, 2] and I have 3 taka, then 0 is left"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard8",
+  "en": "the number of chocolate prices is between 2 and 50",
+  "keep": [],
+  "bl": "Chocolate-er damer shongkha 2 theke 50 er moddhe",
+  "en_bt": "The number of chocolate prices is between 2 and 50"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard9",
+  "en": "each chocolate price is between 1 and 100",
+  "keep": [],
+  "bl": "Protiti chocolate-er dam 1 theke 100 er moddhe",
+  "en_bt": "The price of each chocolate is between 1 and 100"
+ },
+ {
+  "id": "sharded-livecodebench/2756#shard10",
+  "en": "the initial amount of money is between 1 and 100",
+  "keep": [],
+  "bl": "Shurur takar poriman 1 theke 100 er moddhe",
+  "en_bt": "The starting amount of money is between 1 and 100"
+ },
+ {
+  "id": "sharded-livecodebench/2779#question",
+  "en": "There is a 0-indexed array nums of length n. Initially, all elements are uncolored (has a value of 0).\nYou are given a 2D integer array queries where queries[i] = [index_i, color_i].\nFor each query, you color the index index_i with the color color_i in the array nums.\nReturn an array answer of the same length as queries where answer[i] is the number of adjacent elements with the same color after the i^th query.\nMore formally, answer[i] is the number of indices j, such that 0 <= j < n - 1 and nums[j] == nums[j + 1] and nums[j] != 0 after the i^th query.\n \nExample 1:\n\nInput: n = 4, queries = [[0,2],[1,2],[3,1],[1,1],[2,1]]\nOutput: [0,1,1,0,2]\nExplanation: Initially array nums = [0,0,0,0], where 0 denotes uncolored elements of the array.\n- After the 1^st query nums = [2,0,0,0]. The count of adjacent elements with the same color is 0.\n- After the 2^nd query nums = [2,2,0,0]. The count of adjacent elements with the same color is 1.\n- After the 3^rd query nums = [2,2,0,1]. The count of adjacent elements with the same color is 1.\n- After the 4^th query nums = [2,1,0,1]. The count of adjacent elements with the same color is 0.\n- After the 5^th query nums = [2,1,1,1]. The count of adjacent elements with the same color is 2.\n\nExample 2:\n\nInput: n = 1, queries = [[0,100000]]\nOutput: [0]\nExplanation: Initially array nums = [0], where 0 denotes uncolored elements of the array.\n- After the 1^st query nums = [100000]. The count of adjacent elements with the same color is 0.\n\n \nConstraints:\n\n1 <= n <= 10^5\n1 <= queries.length <= 10^5\nqueries[i].length == 2\n0 <= index_i <= n - 1\n1 <=  color_i <= 10^5",
+  "keep": [
+   "0 <= index_i <= n - 1",
+   "1 <=  color_i <= 10^5",
+   "1 <= n <= 10^5",
+   "1 <= queries.length <= 10^5",
+   "[0,0,0,0]",
+   "[0,1,1,0,2]",
+   "[0]",
+   "[100000]",
+   "[2,0,0,0]",
+   "[2,1,0,1]",
+   "[2,1,1,1]",
+   "[2,2,0,0]",
+   "[2,2,0,1]",
+   "[j + 1]",
+   "answer[i]",
+   "n = 1, queries = [[0,100000]]",
+   "n = 4, queries = [[0,2],[1,2],[3,1],[1,1],[2,1]]",
+   "nums[j]",
+   "queries[i]"
+  ],
+  "bl": "n doirgher ekti 0-indexed array nums achhe. Shurute shob element ronghin (man 0).\nTomake ekti 2D integer array queries dewa hoyechhe, jekhane queries[i] = [index_i, color_i].\nProtiti query-r jonno tumi array nums er index_i index-tike color_i ronge rangao.\nqueries er shoman doirgher ekti array answer return koro, jekhane answer[i] holo i^th query-r por eki ronger pashapashi element-er shongkha.\nAro anushthanikbhabe, answer[i] holo emon index j er shongkha, jekhane 0 <= j < n - 1 ebong nums[j] == nums[j + 1] ebong nums[j] != 0, i^th query-r por.\n\nUdahoron 1:\n\nInput: n = 4, queries = [[0,2],[1,2],[3,1],[1,1],[2,1]]\nOutput: [0,1,1,0,2]\nByakkha: Shurute array nums = [0,0,0,0], jekhane 0 array-r ronghin element bojhay.\n- 1^st query-r por nums = [2,0,0,0]. Eki ronger pashapashi element-er shongkha 0.\n- 2^nd query-r por nums = [2,2,0,0]. Eki ronger pashapashi element-er shongkha 1.\n- 3^rd query-r por nums = [2,2,0,1]. Eki ronger pashapashi element-er shongkha 1.\n- 4^th query-r por nums = [2,1,0,1]. Eki ronger pashapashi element-er shongkha 0.\n- 5^th query-r por nums = [2,1,1,1]. Eki ronger pashapashi element-er shongkha 2.\n\nUdahoron 2:\n\nInput: n = 1, queries = [[0,100000]]\nOutput: [0]\nByakkha: Shurute array nums = [0], jekhane 0 array-r ronghin element bojhay.\n- 1^st query-r por nums = [100000]. Eki ronger pashapashi element-er shongkha 0.\n\n\nShimaboddhota:\n\n1 <= n <= 10^5\n1 <= queries.length <= 10^5\nqueries[i].length == 2\n0 <= index_i <= n - 1\n1 <=  color_i <= 10^5",
+  "en_bt": "There is a 0-indexed array nums of length n. At the start all elements are uncolored (value 0).\nYou are given a 2D integer array queries, where queries[i] = [index_i, color_i].\nFor each query, you color the index index_i of the array nums with the color color_i.\nReturn an array answer of the same length as queries, where answer[i] is the number of adjacent elements of the same color after the i^th query.\nMore formally, answer[i] is the number of indices j such that 0 <= j < n - 1 and nums[j] == nums[j + 1] and nums[j] != 0, after the i^th query.\n\nExample 1:\n\nInput: n = 4, queries = [[0,2],[1,2],[3,1],[1,1],[2,1]]\nOutput: [0,1,1,0,2]\nExplanation: At the start the array nums = [0,0,0,0], where 0 denotes an uncolored element of the array.\n- After the 1^st query nums = [2,0,0,0]. The number of adjacent elements of the same color is 0.\n- After the 2^nd query nums = [2,2,0,0]. The number of adjacent elements of the same color is 1.\n- After the 3^rd query nums = [2,2,0,1]. The number of adjacent elements of the same color is 1.\n- After the 4^th query nums = [2,1,0,1]. The number of adjacent elements of the same color is 0.\n- After the 5^th query nums = [2,1,1,1]. The number of adjacent elements of the same color is 2.\n\nExample 2:\n\nInput: n = 1, queries = [[0,100000]]\nOutput: [0]\nExplanation: At the start the array nums = [0], where 0 denotes an uncolored element of the array.\n- After the 1^st query nums = [100000]. The number of adjacent elements of the same color is 0.\n\n\nConstraints:\n\n1 <= n <= 10^5\n1 <= queries.length <= 10^5\nqueries[i].length == 2\n0 <= index_i <= n - 1\n1 <=  color_i <= 10^5"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard1",
+  "en": "number of same-color adjacent pairs after each query?",
+  "keep": [],
+  "bl": "Protiti query-r por eki ronger pashapashi jorar shongkha koto?",
+  "en_bt": "What is the number of adjacent pairs of the same color after each query?"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard2",
+  "en": "count pairs of the same color and ignore if they are still zero",
+  "keep": [],
+  "bl": "Eki ronger jora gono, kintu jegulo ekhono shunno shegulo bad dao",
+  "en_bt": "Count the pairs of the same color, but leave out those that are still empty"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard3",
+  "en": "update the array by coloring the given position with the queried color",
+  "keep": [],
+  "bl": "Dewa obosthan-tike query-r rong diye rangiye array update koro",
+  "en_bt": "Update the array by coloring the given position with the query's color"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard4",
+  "en": "queries are a list of two numbers that tell which index to color and what color to use",
+  "keep": [],
+  "bl": "Query-gulo holo duto shongkhar list, ja bole kon index-e rong korte hobe ar kon rong bebohar korte hobe",
+  "en_bt": "The queries are a list of two numbers, which says which index to color and which color to use"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard5",
+  "en": "we have a zero-indexed array of length n",
+  "keep": [],
+  "bl": "Amader kachhe n doirgher ekta zero-indexed array achhe",
+  "en_bt": "We have a zero-indexed array of length n"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard6",
+  "en": "start with all elements in the array uncolored, so they are all 0",
+  "keep": [],
+  "bl": "Shurute array-r shob element ronghin, tai shobi 0",
+  "en_bt": "At the start all elements of the array are uncolored, so all are 0"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard7",
+  "en": "the array length n can be up to 100,000",
+  "keep": [],
+  "bl": "Array-r doirgho n shorbochcho 100,000 hote pare",
+  "en_bt": "The array length n can be at most 100,000"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard8",
+  "en": "we can have up to 100,000 queries",
+  "keep": [],
+  "bl": "Shorbochcho 100,000ta query thakte pare",
+  "en_bt": "There can be at most 100,000 queries"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard9",
+  "en": "queries contain indexes valid within the array length",
+  "keep": [],
+  "bl": "Query-gulote array-r doirgher moddhe boidho index thake",
+  "en_bt": "The queries contain valid indices within the length of the array"
+ },
+ {
+  "id": "sharded-livecodebench/2779#shard10",
+  "en": "example: n = 4 (length), queries are[[0,2], [1,2], [3,1]], then the output will be [0,1,1]",
+  "keep": [
+   "[0,1,1]",
+   "[0,2]",
+   "[1,2]",
+   "[3,1]"
+  ],
+  "bl": "Udahoron: n = 4 (doirgho), queries holo [[0,2], [1,2], [3,1]], tahole output hobe [0,1,1]",
+  "en_bt": "Example: n = 4 (length), queries are [[0,2], [1,2], [3,1]], then the output will be [0,1,1]"
+ },
+ {
+  "id": "sharded-livecodebench/2785#question",
+  "en": "You are given a 0-indexed permutation of n integers nums.\nA permutation is called semi-ordered if the first number equals 1 and the last number equals n. You can perform the below operation as many times as you want until you make nums a semi-ordered permutation:\n\nPick two adjacent elements in nums, then swap them.\n\nReturn the minimum number of operations to make nums a semi-ordered permutation.\nA permutation is a sequence of integers from 1 to n of length n containing each number exactly once.\n \nExample 1:\n\nInput: nums = [2,1,4,3]\nOutput: 2\nExplanation: We can make the permutation semi-ordered using these sequence of operations: \n1 - swap i = 0 and j = 1. The permutation becomes [1,2,4,3].\n2 - swap i = 2 and j = 3. The permutation becomes [1,2,3,4].\nIt can be proved that there is no sequence of less than two operations that make nums a semi-ordered permutation. \n\nExample 2:\n\nInput: nums = [2,4,1,3]\nOutput: 3\nExplanation: We can make the permutation semi-ordered using these sequence of operations:\n1 - swap i = 1 and j = 2. The permutation becomes [2,1,4,3].\n2 - swap i = 0 and j = 1. The permutation becomes [1,2,4,3].\n3 - swap i = 2 and j = 3. The permutation becomes [1,2,3,4].\nIt can be proved that there is no sequence of less than three operations that make nums a semi-ordered permutation.\n\nExample 3:\n\nInput: nums = [1,3,4,2,5]\nOutput: 0\nExplanation: The permutation is already a semi-ordered permutation.\n\n \nConstraints:\n\n2 <= nums.length == n <= 50\n1 <= nums[i] <= 50\nnums is a permutation.",
+  "keep": [
+   "1 <= nums[i] <= 50",
+   "2 <= nums.length == n <= 50",
+   "[1,2,3,4]",
+   "[1,2,4,3]",
+   "nums = [1,3,4,2,5]",
+   "nums = [2,1,4,3]",
+   "nums = [2,4,1,3]"
+  ],
+  "bl": "Tomake n ti integer-er ekti 0-indexed permutation nums dewa hoyechhe.\nEkti permutation-ke semi-ordered bola hoy jodi prothom shongkha-ti 1 er shoman hoy ebong shesh shongkha-ti n er shoman hoy. nums ke semi-ordered permutation banano porjonto tumi nicher operation-ti jotobar khushi korte paro:\n\nnums er duti pashapashi element bechhe niye shegulo swap koro.\n\nnums ke semi-ordered permutation banate shorbonimno kototi operation lage ta return koro.\nEkti permutation holo 1 theke n porjonto integer-er n doirgher ekti onukrom, jekhane protiti shongkha thik ekbar thake.\n\nUdahoron 1:\n\nInput: nums = [2,1,4,3]\nOutput: 2\nByakkha: Nicher operation-er onukrom bebohar kore amra permutation-tike semi-ordered banate pari:\n1 - i = 0 ebong j = 1 swap koro. Permutation-ti hoye jay [1,2,4,3].\n2 - i = 2 ebong j = 3 swap koro. Permutation-ti hoye jay [1,2,3,4].\nEti proman kora jay je dutir kom operation-er emon kono onukrom nei ja nums ke semi-ordered permutation banay.\n\nUdahoron 2:\n\nInput: nums = [2,4,1,3]\nOutput: 3\nByakkha: Nicher operation-er onukrom bebohar kore amra permutation-tike semi-ordered banate pari:\n1 - i = 1 ebong j = 2 swap koro. Permutation-ti hoye jay [2,1,4,3].\n2 - i = 0 ebong j = 1 swap koro. Permutation-ti hoye jay [1,2,4,3].\n3 - i = 2 ebong j = 3 swap koro. Permutation-ti hoye jay [1,2,3,4].\nEti proman kora jay je tintir kom operation-er emon kono onukrom nei ja nums ke semi-ordered permutation banay.\n\nUdahoron 3:\n\nInput: nums = [1,3,4,2,5]\nOutput: 0\nByakkha: Permutation-ti age thekei ekti semi-ordered permutation.\n\n\nShimaboddhota:\n\n2 <= nums.length == n <= 50\n1 <= nums[i] <= 50\nnums ekti permutation.",
+  "en_bt": "You are given a 0-indexed permutation nums of n integers.\nA permutation is called semi-ordered if the first number equals 1 and the last number equals n. You can perform the operation below as many times as you like until you make nums a semi-ordered permutation:\n\nPick two adjacent elements of nums and swap them.\n\nReturn the minimum number of operations needed to make nums a semi-ordered permutation.\nA permutation is a sequence of length n of the integers from 1 to n, where each number appears exactly once.\n\nExample 1:\n\nInput: nums = [2,1,4,3]\nOutput: 2\nExplanation: We can make the permutation semi-ordered using the following sequence of operations:\n1 - Swap i = 0 and j = 1. The permutation becomes [1,2,4,3].\n2 - Swap i = 2 and j = 3. The permutation becomes [1,2,3,4].\nIt can be proven that there is no sequence of fewer than two operations that makes nums a semi-ordered permutation.\n\nExample 2:\n\nInput: nums = [2,4,1,3]\nOutput: 3\nExplanation: We can make the permutation semi-ordered using the following sequence of operations:\n1 - Swap i = 1 and j = 2. The permutation becomes [2,1,4,3].\n2 - Swap i = 0 and j = 1. The permutation becomes [1,2,4,3].\n3 - Swap i = 2 and j = 3. The permutation becomes [1,2,3,4].\nIt can be proven that there is no sequence of fewer than three operations that makes nums a semi-ordered permutation.\n\nExample 3:\n\nInput: nums = [1,3,4,2,5]\nOutput: 0\nExplanation: The permutation is already a semi-ordered permutation.\n\n\nConstraints:\n\n2 <= nums.length == n <= 50\n1 <= nums[i] <= 50\nnums is a permutation."
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard1",
+  "en": "how many swaps to make nums semi-ordered?",
+  "keep": [],
+  "bl": "nums ke semi-ordered korte koyta swap lage?",
+  "en_bt": "How many swaps are needed to make nums semi-ordered?"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard2",
+  "en": "a semi-ordered permutation starts with 1 and ends with n",
+  "keep": [],
+  "bl": "Semi-ordered permutation shuru hoy 1 diye ar shesh hoy n diye",
+  "en_bt": "A semi-ordered permutation starts with 1 and ends with n"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard3",
+  "en": "I can only swap two back-to-back numbers",
+  "keep": [],
+  "bl": "Ami shudhu pashapashi thaka duto shongkha swap korte pari",
+  "en_bt": "I can only swap two adjacent numbers"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard4",
+  "en": "I'm looking at a 0-indexed list that's a permutation of numbers from 1 to n",
+  "keep": [],
+  "bl": "Ami ekta 0-indexed list dekhchhi jeta 1 theke n porjonto shongkhar permutation",
+  "en_bt": "I am looking at a 0-indexed list that is a permutation of the numbers from 1 to n"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard5",
+  "en": "like if nums is [2,1,4,3], it takes 2 swaps to fix",
+  "keep": [
+   "[2,1,4,3]"
+  ],
+  "bl": "Jemon nums jodi [2,1,4,3] hoy, thik korte 2ta swap lage",
+  "en_bt": "For example, if nums is [2,1,4,3], it takes 2 swaps to fix it"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard6",
+  "en": "array length is at least 2, no more than 50",
+  "keep": [],
+  "bl": "Array-r doirgho komopokkhe 2, 50 er beshi noy",
+  "en_bt": "The length of the array is at least 2, not more than 50"
+ },
+ {
+  "id": "sharded-livecodebench/2785#shard7",
+  "en": "it's a mix of numbers from 1 to n, each showing up once",
+  "keep": [],
+  "bl": "Eta 1 theke n porjonto shongkhar ekta mishron, protita ekbar kore achhe",
+  "en_bt": "It is a mix of the numbers from 1 to n, each appearing once"
+ },
+ {
+  "id": "sharded-livecodebench/2786#question",
+  "en": "You are given a 0-indexed string s that consists of digits from 0 to 9.\nA string t is called a semi-repetitive if there is at most one consecutive pair of the same digits inside t. For example, 0010, 002020, 0123, 2002, and 54944 are semi-repetitive while 00101022, and 1101234883 are not.\nReturn the length of the longest semi-repetitive substring inside s.\nA substring is a contiguous non-empty sequence of characters within a string.\n \nExample 1:\n\nInput: s = \"52233\"\nOutput: 4\nExplanation: The longest semi-repetitive substring is \"5223\", which starts at i = 0 and ends at j = 3. \n\nExample 2:\n\nInput: s = \"5494\"\nOutput: 4\nExplanation: s is a semi-reptitive string, so the answer is 4.\n\nExample 3:\n\nInput: s = \"1111111\"\nOutput: 2\nExplanation: The longest semi-repetitive substring is \"11\", which starts at i = 0 and ends at j = 1.\n\n \nConstraints:\n\n1 <= s.length <= 50\n'0' <= s[i] <= '9'",
+  "keep": [
+   "\"11\"",
+   "\"5223\"",
+   "'0' <= s[i] <= '9'",
+   "1 <= s.length <= 50",
+   "s = \"1111111\"",
+   "s = \"52233\"",
+   "s = \"5494\""
+  ],
+  "bl": "Tomake 0 theke 9 porjonto ongko diye gothito ekti 0-indexed string s dewa hoyechhe.\nt er bhetore eki ongker shorbochcho ekti pashapashi jora thakle string t ke semi-repetitive bola hoy. Jemon, 0010, 002020, 0123, 2002 ebong 54944 semi-repetitive, ar 00101022 ebong 1101234883 noy.\ns er bhetore shobcheye lomba semi-repetitive substring-er doirgho return koro.\nSubstring holo string-er bhetorer character-er ekti obichchhinno onukrom, ja khali noy.\n\nUdahoron 1:\n\nInput: s = \"52233\"\nOutput: 4\nByakkha: Shobcheye lomba semi-repetitive substring holo \"5223\", ja i = 0 theke shuru hoye j = 3 e shesh hoy.\n\nUdahoron 2:\n\nInput: s = \"5494\"\nOutput: 4\nByakkha: s ekti semi-repetitive string, tai uttor 4.\n\nUdahoron 3:\n\nInput: s = \"1111111\"\nOutput: 2\nByakkha: Shobcheye lomba semi-repetitive substring holo \"11\", ja i = 0 theke shuru hoye j = 1 e shesh hoy.\n\n\nShimaboddhota:\n\n1 <= s.length <= 50\n'0' <= s[i] <= '9'",
+  "en_bt": "You are given a 0-indexed string s made of digits from 0 to 9.\nA string t is called semi-repetitive if there is at most one adjacent pair of the same digit inside t. For example, 0010, 002020, 0123, 2002 and 54944 are semi-repetitive, and 00101022 and 1101234883 are not.\nReturn the length of the longest semi-repetitive substring inside s.\nA substring is a contiguous, non-empty sequence of characters within a string.\n\nExample 1:\n\nInput: s = \"52233\"\nOutput: 4\nExplanation: The longest semi-repetitive substring is \"5223\", which starts at i = 0 and ends at j = 3.\n\nExample 2:\n\nInput: s = \"5494\"\nOutput: 4\nExplanation: s is a semi-repetitive string, so the answer is 4.\n\nExample 3:\n\nInput: s = \"1111111\"\nOutput: 2\nExplanation: The longest semi-repetitive substring is \"11\", which starts at i = 0 and ends at j = 1.\n\n\nConstraints:\n\n1 <= s.length <= 50\n'0' <= s[i] <= '9'"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard1",
+  "en": "longest semi-repetitive substring length?",
+  "keep": [],
+  "bl": "Shobcheye lomba semi-repetitive substring-er doirgho koto?",
+  "en_bt": "What is the length of the longest semi-repetitive substring?"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard2",
+  "en": "a semi-repetitive string means only one pair of same digits can be next to each other max",
+  "keep": [],
+  "bl": "Semi-repetitive string mane eki ongker shorbochcho ektai jora pashapashi thakte pare",
+  "en_bt": "A semi-repetitive string means at most one pair of the same digit can be adjacent"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard3",
+  "en": "the string is just digits from 0 to 9",
+  "keep": [],
+  "bl": "String-ta shudhu 0 theke 9 porjonto ongko diye toiri",
+  "en_bt": "The string is made only of digits from 0 to 9"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard4",
+  "en": "the string length can be from 1 to 50",
+  "keep": [],
+  "bl": "String-er doirgho 1 theke 50 hote pare",
+  "en_bt": "The length of the string can be 1 to 50"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard5",
+  "en": "each character in the string is between '0' and '9'",
+  "keep": [
+   "'0'",
+   "'9'"
+  ],
+  "bl": "String-er protiti character '0' ar '9' er moddhe",
+  "en_bt": "Each character of the string is between '0' and '9'"
+ },
+ {
+  "id": "sharded-livecodebench/2786#shard6",
+  "en": "example: in '52233', longest semi-repetitive part is '5223', which is of length 4",
+  "keep": [
+   "'5223'",
+   "'52233'"
+  ],
+  "bl": "Udahoron: '52233' e shobcheye lomba semi-repetitive ongsho holo '5223', jar doirgho 4",
+  "en_bt": "Example: in '52233' the longest semi-repetitive part is '5223', whose length is 4"
+ },
+ {
+  "id": "sharded-livecodebench/2791#question",
+  "en": "There are n friends that are playing a game. The friends are sitting in a circle and are numbered from 1 to n in clockwise order. More formally, moving clockwise from the i^th friend brings you to the (i+1)^th friend for 1 <= i < n, and moving clockwise from the n^th friend brings you to the 1^st friend.\nThe rules of the game are as follows:\n1^st friend receives the ball.\n\nAfter that, 1^st friend passes it to the friend who is k steps away from them in the clockwise direction.\nAfter that, the friend who receives the ball should pass it to the friend who is 2 * k steps away from them in the clockwise direction.\nAfter that, the friend who receives the ball should pass it to the friend who is 3 * k steps away from them in the clockwise direction, and so on and so forth.\n\nIn other words, on the i^th turn, the friend holding the ball should pass it to the friend who is i * k steps away from them in the clockwise direction.\nThe game is finished when some friend receives the ball for the second time.\nThe losers of the game are friends who did not receive the ball in the entire game.\nGiven the number of friends, n, and an integer k, return the array answer, which contains the losers of the game in the ascending order.\n \nExample 1:\n\nInput: n = 5, k = 2\nOutput: [4,5]\nExplanation: The game goes as follows:\n1) Start at 1^st friend and pass the ball to the friend who is 2 steps away from them - 3^rd friend.\n2) 3^rd friend passes the ball to the friend who is 4 steps away from them - 2^nd friend.\n3) 2^nd friend passes the ball to the friend who is 6 steps away from them  - 3^rd friend.\n4) The game ends as 3^rd friend receives the ball for the second time.\n\nExample 2:\n\nInput: n = 4, k = 4\nOutput: [2,3,4]\nExplanation: The game goes as follows:\n1) Start at the 1^st friend and pass the ball to the friend who is 4 steps away from them - 1^st friend.\n2) The game ends as 1^st friend receives the ball for the second time.\n\n \nConstraints:\n\n1 <= k <= n <= 50",
+  "keep": [
+   "1 <= k <= n <= 50",
+   "[2,3,4]",
+   "[4,5]",
+   "n = 4, k = 4",
+   "n = 5, k = 2"
+  ],
+  "bl": "n jon bondhu ekti khela khelchhe. Bondhura ekti britte boshe achhe ebong ghorir katar dike 1 theke n porjonto number dewa achhe. Aro anushthanikbhabe, 1 <= i < n er jonno i^th bondhu theke ghorir katar dike egole (i+1)^th bondhur kachhe pouchhano jay, ar n^th bondhu theke ghorir katar dike egole 1^st bondhur kachhe pouchhano jay.\nKhelar niyomgulo erokom:\n1^st bondhu ball-ti pay.\n\nErpor 1^st bondhu ball-ti emon bondhuke pass kore je tar theke ghorir katar dike k dhap dure.\nErpor je bondhu ball-ti pay, she ball-ti emon bondhuke pass korbe je tar theke ghorir katar dike 2 * k dhap dure.\nErpor je bondhu ball-ti pay, she ball-ti emon bondhuke pass korbe je tar theke ghorir katar dike 3 * k dhap dure, ebhabe cholte thakbe.\n\nOnno kothay, i^th bare, ball dhore thaka bondhu sheti emon bondhuke pass korbe je tar theke ghorir katar dike i * k dhap dure.\nKono bondhu ditiyobar ball-ti pele khela shesh hoy.\nKhelar loser holo shei bondhura jara puro khelay ball-ti payni.\nBondhur shongkha n ebong ekti integer k dewa thakle, khelar loserder chhoto theke boro krome shajiye array answer return koro.\n\nUdahoron 1:\n\nInput: n = 5, k = 2\nOutput: [4,5]\nByakkha: Khela-ti ebhabe chole:\n1) 1^st bondhu theke shuru kore ball-ti tar theke 2 dhap durer bondhuke pass kora hoy - 3^rd bondhu.\n2) 3^rd bondhu ball-ti tar theke 4 dhap durer bondhuke pass kore - 2^nd bondhu.\n3) 2^nd bondhu ball-ti tar theke 6 dhap durer bondhuke pass kore  - 3^rd bondhu.\n4) Khela shesh hoy, karon 3^rd bondhu ditiyobar ball-ti pay.\n\nUdahoron 2:\n\nInput: n = 4, k = 4\nOutput: [2,3,4]\nByakkha: Khela-ti ebhabe chole:\n1) 1^st bondhu theke shuru kore ball-ti tar theke 4 dhap durer bondhuke pass kora hoy - 1^st bondhu.\n2) Khela shesh hoy, karon 1^st bondhu ditiyobar ball-ti pay.\n\n\nShimaboddhota:\n\n1 <= k <= n <= 50",
+  "en_bt": "n friends are playing a game. The friends are sitting in a circle and are numbered from 1 to n in clockwise order. More formally, moving clockwise from the i^th friend for 1 <= i < n brings you to the (i+1)^th friend, and moving clockwise from the n^th friend brings you to the 1^st friend.\nThe rules of the game are as follows:\nThe 1^st friend receives the ball.\n\nThen the 1^st friend passes the ball to the friend who is k steps away from them clockwise.\nThen the friend who receives the ball will pass it to the friend who is 2 * k steps away from them clockwise.\nThen the friend who receives the ball will pass it to the friend who is 3 * k steps away from them clockwise, and it goes on like this.\n\nIn other words, on the i^th turn, the friend holding the ball will pass it to the friend who is i * k steps away from them clockwise.\nThe game ends when some friend receives the ball for the second time.\nThe losers of the game are those friends who did not receive the ball in the whole game.\nGiven the number of friends n and an integer k, return the array answer of the losers of the game sorted in ascending order.\n\nExample 1:\n\nInput: n = 5, k = 2\nOutput: [4,5]\nExplanation: The game goes like this:\n1) Starting from the 1^st friend, the ball is passed to the friend 2 steps away - the 3^rd friend.\n2) The 3^rd friend passes the ball to the friend 4 steps away - the 2^nd friend.\n3) The 2^nd friend passes the ball to the friend 6 steps away - the 3^rd friend.\n4) The game ends, because the 3^rd friend receives the ball for the second time.\n\nExample 2:\n\nInput: n = 4, k = 4\nOutput: [2,3,4]\nExplanation: The game goes like this:\n1) Starting from the 1^st friend, the ball is passed to the friend 4 steps away - the 1^st friend.\n2) The game ends, because the 1^st friend receives the ball for the second time.\n\n\nConstraints:\n\n1 <= k <= n <= 50"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard1",
+  "en": "Who are the game losers in a circle of friends?",
+  "keep": [],
+  "bl": "Bondhuder britte khelar loser kara?",
+  "en_bt": "Who are the losers of the friends' circle game?"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard2",
+  "en": "Game ends once someone gets the ball twice",
+  "keep": [],
+  "bl": "Keu duibar ball pelei khela shesh",
+  "en_bt": "As soon as someone gets the ball twice, the game is over"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard3",
+  "en": "Ball passes i * k steps clockwise each turn i",
+  "keep": [],
+  "bl": "i number bare ball ghorir katar dike i * k dhap pass hoy",
+  "en_bt": "On turn number i the ball is passed i * k steps clockwise"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard4",
+  "en": "Friends sit in a circle numbered 1 to n",
+  "keep": [],
+  "bl": "Bondhura ekta britte boshe, tader number 1 theke n",
+  "en_bt": "The friends sit in a circle, their numbers are 1 to n"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard5",
+  "en": "First friend always starts with the ball",
+  "keep": [],
+  "bl": "Prothom bondhu shobshomoy ball niye shuru kore",
+  "en_bt": "The first friend always starts with the ball"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard6",
+  "en": "Losers are those who never got the ball",
+  "keep": [],
+  "bl": "Loser tara jara kokhono ball payni",
+  "en_bt": "The losers are those who never got the ball"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard7",
+  "en": "k and n values are between 1 and 50",
+  "keep": [],
+  "bl": "k ar n er man 1 theke 50 er moddhe",
+  "en_bt": "The values of k and n are between 1 and 50"
+ },
+ {
+  "id": "sharded-livecodebench/2791#shard8",
+  "en": "Example: For n=5 and k=2, losers are 4 and 5",
+  "keep": [],
+  "bl": "Udahoron: n=5 ar k=2 hole loser 4 ar 5",
+  "en_bt": "Example: for n=5 and k=2 the losers are 4 and 5"
+ },
+ {
+  "id": "sharded-livecodebench/2792#question",
+  "en": "A 0-indexed array derived with length n is derived by computing the bitwise XOR (⊕) of adjacent values in a binary array original of length n.\nSpecifically, for each index i in the range [0, n - 1]:\n\nIf i = n - 1, then derived[i] = original[i] ⊕ original[0].\nOtherwise, derived[i] = original[i] ⊕ original[i + 1].\n\nGiven an array derived, your task is to determine whether there exists a valid binary array original that could have formed derived.\nReturn true if such an array exists or false otherwise.\n\nA binary array is an array containing only 0's and 1's\n\n \nExample 1:\n\nInput: derived = [1,1,0]\nOutput: true\nExplanation: A valid original array that gives derived is [0,1,0].\nderived[0] = original[0] ⊕ original[1] = 0 ⊕ 1 = 1 \nderived[1] = original[1] ⊕ original[2] = 1 ⊕ 0 = 1\nderived[2] = original[2] ⊕ original[0] = 0 ⊕ 0 = 0\n\nExample 2:\n\nInput: derived = [1,1]\nOutput: true\nExplanation: A valid original array that gives derived is [0,1].\nderived[0] = original[0] ⊕ original[1] = 1\nderived[1] = original[1] ⊕ original[0] = 1\n\nExample 3:\n\nInput: derived = [1,0]\nOutput: false\nExplanation: There is no valid original array that gives derived.\n\n \nConstraints:\n\nn == derived.length\n1 <= n <= 10^5\nThe values in derived are either 0's or 1's",
+  "keep": [
+   "1 <= n <= 10^5",
+   "[0, n - 1]",
+   "[0,1,0]",
+   "[0,1]",
+   "[i + 1]",
+   "derived = [1,0]",
+   "derived = [1,1,0]",
+   "derived = [1,1]",
+   "derived[0]",
+   "derived[1]",
+   "derived[2]",
+   "derived[i]",
+   "false",
+   "original[0]",
+   "original[1]",
+   "original[2]",
+   "original[i]",
+   "true"
+  ],
+  "bl": "Doirgho n er ekti 0-indexed array derived pawa jay doirgho n er ekti binary array original er pashapashi mangulor bitwise XOR (⊕) niye.\nBisheshbhabe, [0, n - 1] shimar protiti index i er jonno:\n\nJodi i = n - 1 hoy, tahole derived[i] = original[i] ⊕ original[0].\nOnnothay, derived[i] = original[i] ⊕ original[i + 1].\n\nEkti array derived dewa thakle, tomar kaj holo nirdharon kora emon kono boidho binary array original achhe ki na ja theke derived toiri hote parto.\nEmon array thakle true, nahole false return koro.\n\nBinary array holo emon array jate shudhu 0 ebong 1 thake\n\n\nUdahoron 1:\n\nInput: derived = [1,1,0]\nOutput: true\nByakkha: derived dey emon ekti boidho original array holo [0,1,0].\nderived[0] = original[0] ⊕ original[1] = 0 ⊕ 1 = 1\nderived[1] = original[1] ⊕ original[2] = 1 ⊕ 0 = 1\nderived[2] = original[2] ⊕ original[0] = 0 ⊕ 0 = 0\n\nUdahoron 2:\n\nInput: derived = [1,1]\nOutput: true\nByakkha: derived dey emon ekti boidho original array holo [0,1].\nderived[0] = original[0] ⊕ original[1] = 1\nderived[1] = original[1] ⊕ original[0] = 1\n\nUdahoron 3:\n\nInput: derived = [1,0]\nOutput: false\nByakkha: derived dey emon kono boidho original array nei.\n\n\nShimaboddhota:\n\nn == derived.length\n1 <= n <= 10^5\nderived er mangulo hoy 0 othoba 1",
+  "en_bt": "A 0-indexed array derived of length n is obtained by taking the bitwise XOR (⊕) of adjacent values of a binary array original of length n.\nSpecifically, for each index i in the range [0, n - 1]:\n\nIf i = n - 1, then derived[i] = original[i] ⊕ original[0].\nOtherwise, derived[i] = original[i] ⊕ original[i + 1].\n\nGiven an array derived, your task is to determine whether there is a valid binary array original from which derived could have been formed.\nReturn true if such an array exists, otherwise false.\n\nA binary array is an array that contains only 0 and 1\n\n\nExample 1:\n\nInput: derived = [1,1,0]\nOutput: true\nExplanation: A valid original array that gives derived is [0,1,0].\nderived[0] = original[0] ⊕ original[1] = 0 ⊕ 1 = 1\nderived[1] = original[1] ⊕ original[2] = 1 ⊕ 0 = 1\nderived[2] = original[2] ⊕ original[0] = 0 ⊕ 0 = 0\n\nExample 2:\n\nInput: derived = [1,1]\nOutput: true\nExplanation: A valid original array that gives derived is [0,1].\nderived[0] = original[0] ⊕ original[1] = 1\nderived[1] = original[1] ⊕ original[0] = 1\n\nExample 3:\n\nInput: derived = [1,0]\nOutput: false\nExplanation: There is no valid original array that gives derived.\n\n\nConstraints:\n\nn == derived.length\n1 <= n <= 10^5\nThe values of derived are 0 or 1"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard1",
+  "en": "can I find the original binary array from derived?",
+  "keep": [],
+  "bl": "derived theke ki original binary array-ta ber kora jay?",
+  "en_bt": "Can the original binary array be found from derived?"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard2",
+  "en": "the derived array is made by XORing adjacent values of the original array",
+  "keep": [],
+  "bl": "derived array-ta original array-r pashapashi mangulor XOR kore banano hoy",
+  "en_bt": "The derived array is made by XORing adjacent values of the original array"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard3",
+  "en": "for the last element, derived[i] equals original[i] XOR original[0]",
+  "keep": [
+   "derived[i]",
+   "original[0]",
+   "original[i]"
+  ],
+  "bl": "Shesh element-er jonno, derived[i] shoman original[i] XOR original[0]",
+  "en_bt": "For the last element, derived[i] equals original[i] XOR original[0]"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard4",
+  "en": "otherwise derived element equals original[i] XOR original[i+1]",
+  "keep": [
+   "[i+1]",
+   "original[i]"
+  ],
+  "bl": "Noile derived element shoman original[i] XOR original[i+1]",
+  "en_bt": "Otherwise the derived element equals original[i] XOR original[i+1]"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard5",
+  "en": "I need to return true or false depending on whether a valid original exists",
+  "keep": [],
+  "bl": "Amake true ba false return korte hobe, ekta boidho original achhe ki na tar opor nirbhor kore",
+  "en_bt": "I have to return true or false, depending on whether a valid original exists"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard6",
+  "en": "original and derived arrays are just 0's and 1's",
+  "keep": [],
+  "bl": "original ar derived array-te shudhu 0 ar 1 thake",
+  "en_bt": "The original and derived arrays contain only 0 and 1"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard7",
+  "en": "the array can be pretty long, up to 100,000 elements",
+  "keep": [],
+  "bl": "Array-ta besh lomba hote pare, 100,000 element porjonto",
+  "en_bt": "The array can be quite long, up to 100,000 elements"
+ },
+ {
+  "id": "sharded-livecodebench/2792#shard8",
+  "en": "for example, [1,1,0] can come from a valid original so the answer is true",
+  "keep": [
+   "[1,1,0]"
+  ],
+  "bl": "Jemon, [1,1,0] ekta boidho original theke ashte pare, tai uttor true",
+  "en_bt": "For example, [1,1,0] can come from a valid original, so the answer is true"
+ },
+ {
+  "id": "sharded-livecodebench/2800#question",
+  "en": "You are given a string s consisting only of uppercase English letters.\nYou can apply some operations to this string where, in one operation, you can remove any occurrence of one of the substrings \"AB\" or \"CD\" from s.\nReturn the minimum possible length of the resulting string that you can obtain.\nNote that the string concatenates after removing the substring and could produce new \"AB\" or \"CD\" substrings.\n \nExample 1:\n\nInput: s = \"ABFCACDB\"\nOutput: 2\nExplanation: We can do the following operations:\n- Remove the substring \"ABFCACDB\", so s = \"FCACDB\".\n- Remove the substring \"FCACDB\", so s = \"FCAB\".\n- Remove the substring \"FCAB\", so s = \"FC\".\nSo the resulting length of the string is 2.\nIt can be shown that it is the minimum length that we can obtain.\nExample 2:\n\nInput: s = \"ACBBD\"\nOutput: 5\nExplanation: We cannot do any operations on the string so the length remains the same.\n\n \nConstraints:\n\n1 <= s.length <= 100\ns consists only of uppercase English letters.",
+  "keep": [
+   "\"AB\"",
+   "\"CD\"",
+   "\"FC\"",
+   "\"FCAB\"",
+   "\"FCACDB\"",
+   "1 <= s.length <= 100",
+   "2",
+   "5",
+   "s = \"ABFCACDB\"",
+   "s = \"ACBBD\""
+  ],
+  "bl": "Tomake shudhu ingreji boro hater okkhor diye gothito ekti string s dewa hoyechhe.\nTumi ei string-er opor kichhu operation chalate paro, jekhane ek operation-e tumi s theke substring \"AB\" othoba \"CD\" er jekono ekti-ke shoriye felte paro.\nJe string-ti pawa jete pare tar shombhabbo shorbonimno doirgho return koro.\nLokkho koro, substring shoranor por string-ti jure jay ebong notun \"AB\" ba \"CD\" substring toiri hote pare.\n\nUdahoron 1:\n\nInput: s = \"ABFCACDB\"\nOutput: 2\nByakkha: Amra nicher operationgulo korte pari:\n- Substring \"ABFCACDB\" shorao, tahole s = \"FCACDB\".\n- Substring \"FCACDB\" shorao, tahole s = \"FCAB\".\n- Substring \"FCAB\" shorao, tahole s = \"FC\".\nTai string-tir folafol doirgho 2.\nDekhano jay je etii amader pawa shombhabbo shorbonimno doirgho.\nUdahoron 2:\n\nInput: s = \"ACBBD\"\nOutput: 5\nByakkha: String-tir opor amra kono operation korte pari na, tai doirgho eki thake.\n\n\nShimaboddhota:\n\n1 <= s.length <= 100\ns shudhu ingreji boro hater okkhor diye gothito.",
+  "en_bt": "You are given a string s made only of uppercase English letters.\nYou can apply some operations on this string, where in one operation you can remove any one of the substrings \"AB\" or \"CD\" from s.\nReturn the minimum possible length of the string that can be obtained.\nNote that after removing a substring the string joins together and new \"AB\" or \"CD\" substrings may be formed.\n\nExample 1:\n\nInput: s = \"ABFCACDB\"\nOutput: 2\nExplanation: We can do the following operations:\n- Remove the substring \"ABFCACDB\", then s = \"FCACDB\".\n- Remove the substring \"FCACDB\", then s = \"FCAB\".\n- Remove the substring \"FCAB\", then s = \"FC\".\nSo the resulting length of the string is 2.\nIt can be shown that this is the minimum possible length we can get.\nExample 2:\n\nInput: s = \"ACBBD\"\nOutput: 5\nExplanation: We cannot do any operation on the string, so the length stays the same.\n\n\nConstraints:\n\n1 <= s.length <= 100\ns is made only of uppercase English letters."
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard1",
+  "en": "what's the shortest length I can get by removing AB or CD?",
+  "keep": [],
+  "bl": "AB ba CD shoriye shobcheye chhoto koto doirgho pawa jay?",
+  "en_bt": "What is the smallest length that can be obtained by removing AB or CD?"
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard2",
+  "en": "I can take out one of AB or CD one at a time",
+  "keep": [],
+  "bl": "Ami ekbare AB ba CD er ekta kore ber kore nite pari",
+  "en_bt": "I can take out one AB or CD at a time"
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard3",
+  "en": "after removing, the string might join up and form more AB or CD",
+  "keep": [],
+  "bl": "Shoranor por string-ta jure giye aro AB ba CD toiri hote pare",
+  "en_bt": "After removal the string can join up and form more AB or CD"
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard4",
+  "en": "the input is just uppercase English letters",
+  "keep": [],
+  "bl": "Input shudhu ingreji boro hater okkhor",
+  "en_bt": "The input is only uppercase English letters"
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard5",
+  "en": "length of the string is between 1 and 100",
+  "keep": [],
+  "bl": "String-er doirgho 1 theke 100 er moddhe",
+  "en_bt": "The length of the string is between 1 and 100"
+ },
+ {
+  "id": "sharded-livecodebench/2800#shard6",
+  "en": "Example: In 'ABFCACDB', you can get down to a length of 2",
+  "keep": [
+   "'ABFCACDB'"
+  ],
+  "bl": "Udahoron: 'ABFCACDB' e doirgho komiye 2 e ana jay",
+  "en_bt": "Example: in 'ABFCACDB' the length can be reduced down to 2"
+ },
+ {
+  "id": "sharded-livecodebench/2802#question",
+  "en": "Given a positive integer n, return the punishment number of n.\nThe punishment number of n is defined as the sum of the squares of all integers i such that:\n\n1 <= i <= n\nThe decimal representation of i * i can be partitioned into contiguous substrings such that the sum of the integer values of these substrings equals i.\n\n \nExample 1:\n\nInput: n = 10\nOutput: 182\nExplanation: There are exactly 3 integers i that satisfy the conditions in the statement:\n- 1 since 1 * 1 = 1\n- 9 since 9 * 9 = 81 and 81 can be partitioned into 8 + 1.\n- 10 since 10 * 10 = 100 and 100 can be partitioned into 10 + 0.\nHence, the punishment number of 10 is 1 + 81 + 100 = 182\n\nExample 2:\n\nInput: n = 37\nOutput: 1478\nExplanation: There are exactly 4 integers i that satisfy the conditions in the statement:\n- 1 since 1 * 1 = 1. \n- 9 since 9 * 9 = 81 and 81 can be partitioned into 8 + 1. \n- 10 since 10 * 10 = 100 and 100 can be partitioned into 10 + 0. \n- 36 since 36 * 36 = 1296 and 1296 can be partitioned into 1 + 29 + 6.\nHence, the punishment number of 37 is 1 + 81 + 100 + 1296 = 1478\n\n \nConstraints:\n\n1 <= n <= 1000",
+  "keep": [
+   "1 <= i <= n",
+   "1 <= n <= 1000",
+   "1478",
+   "182",
+   "n = 10",
+   "n = 37"
+  ],
+  "bl": "Ekti dhonatmok integer n dewa thakle, n er punishment number return koro.\nn er punishment number shonggayito hoy emon shob integer i er borger jogfol hishebe, jekhane:\n\n1 <= i <= n\ni * i er doshomik rup-ke emon obichchhinno substring-e bhag kora jay jate ei substring-gulor integer maner jogfol i er shoman hoy.\n\n\nUdahoron 1:\n\nInput: n = 10\nOutput: 182\nByakkha: Proshner shorto puron kore emon thik 3ti integer i achhe:\n- 1, karon 1 * 1 = 1\n- 9, karon 9 * 9 = 81 ebong 81 ke 8 + 1 e bhag kora jay.\n- 10, karon 10 * 10 = 100 ebong 100 ke 10 + 0 e bhag kora jay.\nOtoeb, 10 er punishment number 1 + 81 + 100 = 182\n\nUdahoron 2:\n\nInput: n = 37\nOutput: 1478\nByakkha: Proshner shorto puron kore emon thik 4ti integer i achhe:\n- 1, karon 1 * 1 = 1.\n- 9, karon 9 * 9 = 81 ebong 81 ke 8 + 1 e bhag kora jay.\n- 10, karon 10 * 10 = 100 ebong 100 ke 10 + 0 e bhag kora jay.\n- 36, karon 36 * 36 = 1296 ebong 1296 ke 1 + 29 + 6 e bhag kora jay.\nOtoeb, 37 er punishment number 1 + 81 + 100 + 1296 = 1478\n\n\nShimaboddhota:\n\n1 <= n <= 1000",
+  "en_bt": "Given a positive integer n, return the punishment number of n.\nThe punishment number of n is defined as the sum of the squares of all integers i such that:\n\n1 <= i <= n\nThe decimal representation of i * i can be split into contiguous substrings such that the sum of the integer values of these substrings equals i.\n\n\nExample 1:\n\nInput: n = 10\nOutput: 182\nExplanation: There are exactly 3 integers i that satisfy the condition of the problem:\n- 1, because 1 * 1 = 1\n- 9, because 9 * 9 = 81 and 81 can be split into 8 + 1.\n- 10, because 10 * 10 = 100 and 100 can be split into 10 + 0.\nTherefore, the punishment number of 10 is 1 + 81 + 100 = 182\n\nExample 2:\n\nInput: n = 37\nOutput: 1478\nExplanation: There are exactly 4 integers i that satisfy the condition of the problem:\n- 1, because 1 * 1 = 1.\n- 9, because 9 * 9 = 81 and 81 can be split into 8 + 1.\n- 10, because 10 * 10 = 100 and 100 can be split into 10 + 0.\n- 36, because 36 * 36 = 1296 and 1296 can be split into 1 + 29 + 6.\nTherefore, the punishment number of 37 is 1 + 81 + 100 + 1296 = 1478\n\n\nConstraints:\n\n1 <= n <= 1000"
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard1",
+  "en": "what's the punishment number for n?",
+  "keep": [],
+  "bl": "n er punishment number koto?",
+  "en_bt": "What is the punishment number of n?"
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard2",
+  "en": "punishment number? sum of squares of numbers i where i * i can be split into parts adding up to i",
+  "keep": [],
+  "bl": "Punishment number? Oi i gulor borger jogfol, jegulor i * i ke emon ongshe bhag kora jay jader jogfol i hoy",
+  "en_bt": "Punishment number? The sum of the squares of those i whose i * i can be split into parts whose sum is i"
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard3",
+  "en": "n can be anything from 1 to 1000",
+  "keep": [],
+  "bl": "n 1 theke 1000 er jekono kichhu hote pare",
+  "en_bt": "n can be anything from 1 to 1000"
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard4",
+  "en": "example: n = 10 gives 182",
+  "keep": [],
+  "bl": "Udahoron: n = 10 hole 182 hoy",
+  "en_bt": "Example: for n = 10 it is 182"
+ },
+ {
+  "id": "sharded-livecodebench/2802#shard5",
+  "en": "another example: n = 37 gives 1478",
+  "keep": [],
+  "bl": "Arekta udahoron: n = 37 hole 1478 hoy",
+  "en_bt": "Another example: for n = 37 it is 1478"
+ },
+ {
+  "id": "sharded-livecodebench/2811#question",
+  "en": "You are given two integers, n and k.\nAn array of distinct positive integers is called a k-avoiding array if there does not exist any pair of distinct elements that sum to k.\nReturn the minimum possible sum of a k-avoiding array of length n.\n \nExample 1:\n\nInput: n = 5, k = 4\nOutput: 18\nExplanation: Consider the k-avoiding array [1,2,4,5,6], which has a sum of 18.\nIt can be proven that there is no k-avoiding array with a sum less than 18.\n\nExample 2:\n\nInput: n = 2, k = 6\nOutput: 3\nExplanation: We can construct the array [1,2], which has a sum of 3.\nIt can be proven that there is no k-avoiding array with a sum less than 3.\n\n \nConstraints:\n\n1 <= n, k <= 50",
+  "keep": [
+   "1 <= n, k <= 50",
+   "18",
+   "3",
+   "[1,2,4,5,6]",
+   "[1,2]",
+   "n = 2, k = 6",
+   "n = 5, k = 4"
+  ],
+  "bl": "Tomake duti integer n ebong k dewa hoyechhe.\nBhinno bhinno dhonatmok integer-er ekti array-ke k-avoiding array bola hoy jodi emon kono jora bhinno element na thake jader jogfol k.\nn doirgher ekti k-avoiding array-r shombhabbo shorbonimno jogfol return koro.\n\nUdahoron 1:\n\nInput: n = 5, k = 4\nOutput: 18\nByakkha: k-avoiding array [1,2,4,5,6] bibechona koro, jar jogfol 18.\nEti proman kora jay je 18 er cheye kom jogfoler kono k-avoiding array nei.\n\nUdahoron 2:\n\nInput: n = 2, k = 6\nOutput: 3\nByakkha: Amra array [1,2] toiri korte pari, jar jogfol 3.\nEti proman kora jay je 3 er cheye kom jogfoler kono k-avoiding array nei.\n\n\nShimaboddhota:\n\n1 <= n, k <= 50",
+  "en_bt": "You are given two integers n and k.\nAn array of distinct positive integers is called a k-avoiding array if there is no pair of distinct elements whose sum is k.\nReturn the minimum possible sum of a k-avoiding array of length n.\n\nExample 1:\n\nInput: n = 5, k = 4\nOutput: 18\nExplanation: Consider the k-avoiding array [1,2,4,5,6], whose sum is 18.\nIt can be proven that there is no k-avoiding array with a sum less than 18.\n\nExample 2:\n\nInput: n = 2, k = 6\nOutput: 3\nExplanation: We can construct the array [1,2], whose sum is 3.\nIt can be proven that there is no k-avoiding array with a sum less than 3.\n\n\nConstraints:\n\n1 <= n, k <= 50"
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard1",
+  "en": "min sum of k-avoiding array of length n?",
+  "keep": [],
+  "bl": "Doirgho n er k-avoiding array-r shorbonimno jogfol koto?",
+  "en_bt": "What is the minimum sum of a k-avoiding array of length n?"
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard2",
+  "en": "k-avoiding means no two numbers add up to k",
+  "keep": [],
+  "bl": "k-avoiding mane emon kono duto shongkha nei jader jogfol k",
+  "en_bt": "k-avoiding means there are no two numbers whose sum is k"
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard3",
+  "en": "the input gives two numbers, n and k",
+  "keep": [],
+  "bl": "Input-e duto shongkha dewa thake, n ar k",
+  "en_bt": "Two numbers are given in the input, n and k"
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard4",
+  "en": "both n and k range from 1 to 50",
+  "keep": [],
+  "bl": "n ar k dutoi 1 theke 50 er moddhe",
+  "en_bt": "Both n and k are between 1 and 50"
+ },
+ {
+  "id": "sharded-livecodebench/2811#shard5",
+  "en": "for example, if n is 5 and k is 4, the result is 18",
+  "keep": [],
+  "bl": "Jemon, n 5 ar k 4 hole folafol 18",
+  "en_bt": "For example, if n is 5 and k is 4, the result is 18"
+ },
+ {
+  "id": "sharded-livecodebench/2812#question",
+  "en": "You are given two integers, num and t.\nAn integer x is called achievable if it can become equal to num after applying the following operation no more than t times:\n\nIncrease or decrease x by 1, and simultaneously increase or decrease num by 1.\n\nReturn the maximum possible achievable number. It can be proven that there exists at least one achievable number.\n \nExample 1:\n\nInput: num = 4, t = 1\nOutput: 6\nExplanation: The maximum achievable number is x = 6; it can become equal to num after performing this operation:\n1- Decrease x by 1, and increase num by 1. Now, x = 5 and num = 5. \nIt can be proven that there is no achievable number larger than 6.\n\n\nExample 2:\n\nInput: num = 3, t = 2\nOutput: 7\nExplanation: The maximum achievable number is x = 7; after performing these operations, x will equal num: \n1- Decrease x by 1, and increase num by 1. Now, x = 6 and num = 4.\n2- Decrease x by 1, and increase num by 1. Now, x = 5 and num = 5.\nIt can be proven that there is no achievable number larger than 7.\n\n \nConstraints:\n\n1 <= num, t <= 50",
+  "keep": [
+   "1 <= num, t <= 50",
+   "6",
+   "7",
+   "num = 3, t = 2",
+   "num = 4, t = 1"
+  ],
+  "bl": "Tomake duti integer num ebong t dewa hoyechhe.\nNicher operation-ti t barer beshi na proyog kore jodi ekti integer x ke num er shoman banano jay, tahole x ke orjonjoggo (achievable) bola hoy:\n\nx ke 1 barao othoba komao, ebong eki shathe num ke 1 barao othoba komao.\n\nShombhabbo shorbochcho orjonjoggo shongkha-ti return koro. Proman kora jay je komopokkhe ekti orjonjoggo shongkha achhe.\n\nUdahoron 1:\n\nInput: num = 4, t = 1\nOutput: 6\nByakkha: Shorbochcho orjonjoggo shongkha holo x = 6; ei operation-ti korar por eti num er shoman hote pare:\n1- x ke 1 komao ebong num ke 1 barao. Ekhon x = 5 ebong num = 5.\nProman kora jay je 6 er cheye boro kono orjonjoggo shongkha nei.\n\n\nUdahoron 2:\n\nInput: num = 3, t = 2\nOutput: 7\nByakkha: Shorbochcho orjonjoggo shongkha holo x = 7; ei operationgulo korar por x hobe num er shoman:\n1- x ke 1 komao ebong num ke 1 barao. Ekhon x = 6 ebong num = 4.\n2- x ke 1 komao ebong num ke 1 barao. Ekhon x = 5 ebong num = 5.\nProman kora jay je 7 er cheye boro kono orjonjoggo shongkha nei.\n\n\nShimaboddhota:\n\n1 <= num, t <= 50",
+  "en_bt": "You are given two integers num and t.\nAn integer x is called achievable if it can be made equal to num by applying the operation below no more than t times:\n\nIncrease or decrease x by 1, and at the same time increase or decrease num by 1.\n\nReturn the maximum possible achievable number. It can be proven that there is at least one achievable number.\n\nExample 1:\n\nInput: num = 4, t = 1\nOutput: 6\nExplanation: The maximum achievable number is x = 6; after doing this operation it can become equal to num:\n1- Decrease x by 1 and increase num by 1. Now x = 5 and num = 5.\nIt can be proven that there is no achievable number larger than 6.\n\n\nExample 2:\n\nInput: num = 3, t = 2\nOutput: 7\nExplanation: The maximum achievable number is x = 7; after doing these operations x will be equal to num:\n1- Decrease x by 1 and increase num by 1. Now x = 6 and num = 4.\n2- Decrease x by 1 and increase num by 1. Now x = 5 and num = 5.\nIt can be proven that there is no achievable number larger than 7.\n\n\nConstraints:\n\n1 <= num, t <= 50"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard1",
+  "en": "what's the max achievable number?",
+  "keep": [],
+  "bl": "Shorbochcho orjonjoggo shongkha koto?",
+  "en_bt": "What is the maximum achievable number?"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard2",
+  "en": "x can only be achievable if in t moves it can match num, moving both x and num by 1 each time to either direction",
+  "keep": [],
+  "bl": "x tokhoni orjonjoggo jokhon t bar chale sheta num er shoman hote pare, protibar x ar num dutokei 1 kore jekono dike shoriye",
+  "en_bt": "x is achievable only when it can become equal to num in t moves, each time shifting both x and num by 1 in either direction"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard3",
+  "en": "starting with two numbers: num and t",
+  "keep": [],
+  "bl": "Duto shongkha niye shuru: num ar t",
+  "en_bt": "Start with two numbers: num and t"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard4",
+  "en": "both num and t are between 1 and 50",
+  "keep": [],
+  "bl": "num ar t dutoi 1 theke 50 er moddhe",
+  "en_bt": "Both num and t are between 1 and 50"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard5",
+  "en": "there's always at least one x that works",
+  "keep": [],
+  "bl": "Shobshomoy ontoto ekta x thake jeta kaj kore",
+  "en_bt": "There is always at least one x that works"
+ },
+ {
+  "id": "sharded-livecodebench/2812#shard6",
+  "en": "for example, with num = 4 and t = 1, max x is 6",
+  "keep": [],
+  "bl": "Jemon, num = 4 ar t = 1 hole shorbochcho x holo 6",
+  "en_bt": "For example, if num = 4 and t = 1, the maximum x is 6"
+ },
+ {
+  "id": "sharded-livecodebench/2816#question",
+  "en": "You are given a string s consisting of lowercase English letters, and you are allowed to perform operations on it. In one operation, you can replace a character in s with another lowercase English letter.\nYour task is to make s a palindrome with the minimum number of operations possible. If there are multiple palindromes that can be made using the minimum number of operations, make the lexicographically smallest one.\nA string a is lexicographically smaller than a string b (of the same length) if in the first position where a and b differ, string a has a letter that appears earlier in the alphabet than the corresponding letter in b.\nReturn the resulting palindrome string.\n \nExample 1:\n\nInput: s = \"egcfe\"\nOutput: \"efcfe\"\nExplanation: The minimum number of operations to make \"egcfe\" a palindrome is 1, and the lexicographically smallest palindrome string we can get by modifying one character is \"efcfe\", by changing 'g'.\n\nExample 2:\n\nInput: s = \"abcd\"\nOutput: \"abba\"\nExplanation: The minimum number of operations to make \"abcd\" a palindrome is 2, and the lexicographically smallest palindrome string we can get by modifying two characters is \"abba\".\n\nExample 3:\n\nInput: s = \"seven\"\nOutput: \"neven\"\nExplanation: The minimum number of operations to make \"seven\" a palindrome is 1, and the lexicographically smallest palindrome string we can get by modifying one character is \"neven\".\n\n \nConstraints:\n\n1 <= s.length <= 1000\ns consists of only lowercase English letters.",
+  "keep": [
+   "\"abba\"",
+   "\"efcfe\"",
+   "\"neven\"",
+   "'g'",
+   "1 <= s.length <= 1000",
+   "s = \"abcd\"",
+   "s = \"egcfe\"",
+   "s = \"seven\""
+  ],
+  "bl": "Tomake ingreji chhoto hater okkhor diye gothito ekti string s dewa hoyechhe, ebong er opor tomake operation korar onumoti dewa hoyechhe. Ek operation-e tumi s er ekti character-ke onno ekti ingreji chhoto hater okkhor diye bodlate paro.\nTomar kaj holo shombhabbo shorbonimno shongkhok operation-e s ke ekti palindrome banano. Shorbonimno shongkhok operation-e ekadhik palindrome banano gele lexicographically shobcheye chhototi banao.\nEki doirgher duti string a o b er moddhe a lexicographically b er cheye chhoto hoy, jodi je prothom obosthane a o b bhinno, shekhane a er okkhor-ti bornomalay b er onurup okkhorer age ashe.\nFolafol palindrome string-ti return koro.\n\nUdahoron 1:\n\nInput: s = \"egcfe\"\nOutput: \"efcfe\"\nByakkha: \"egcfe\" ke palindrome bananor shorbonimno operation shongkha 1, ebong ekti character poriborton kore amra lexicographically shobcheye chhoto je palindrome string pai ta holo \"efcfe\", 'g' poriborton kore.\n\nUdahoron 2:\n\nInput: s = \"abcd\"\nOutput: \"abba\"\nByakkha: \"abcd\" ke palindrome bananor shorbonimno operation shongkha 2, ebong duti character poriborton kore amra lexicographically shobcheye chhoto je palindrome string pai ta holo \"abba\".\n\nUdahoron 3:\n\nInput: s = \"seven\"\nOutput: \"neven\"\nByakkha: \"seven\" ke palindrome bananor shorbonimno operation shongkha 1, ebong ekti character poriborton kore amra lexicographically shobcheye chhoto je palindrome string pai ta holo \"neven\".\n\n\nShimaboddhota:\n\n1 <= s.length <= 1000\ns shudhu ingreji chhoto hater okkhor diye gothito.",
+  "en_bt": "You are given a string s made of lowercase English letters, and you are allowed to perform operations on it. In one operation you can replace one character of s with another lowercase English letter.\nYour task is to make s a palindrome in the minimum possible number of operations. If multiple palindromes can be made in the minimum number of operations, make the lexicographically smallest one.\nOf two strings a and b of the same length, a is lexicographically smaller than b if, at the first position where a and b differ, the letter of a comes earlier in the alphabet than the corresponding letter of b.\nReturn the resulting palindrome string.\n\nExample 1:\n\nInput: s = \"egcfe\"\nOutput: \"efcfe\"\nExplanation: The minimum number of operations to make \"egcfe\" a palindrome is 1, and the lexicographically smallest palindrome string we get by changing one character is \"efcfe\", by changing 'g'.\n\nExample 2:\n\nInput: s = \"abcd\"\nOutput: \"abba\"\nExplanation: The minimum number of operations to make \"abcd\" a palindrome is 2, and the lexicographically smallest palindrome string we get by changing two characters is \"abba\".\n\nExample 3:\n\nInput: s = \"seven\"\nOutput: \"neven\"\nExplanation: The minimum number of operations to make \"seven\" a palindrome is 1, and the lexicographically smallest palindrome string we get by changing one character is \"neven\".\n\n\nConstraints:\n\n1 <= s.length <= 1000\ns is made only of lowercase English letters."
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard1",
+  "en": "how to turn a string into a palindrome with fewest changes?",
+  "keep": [],
+  "bl": "Ekta string-ke shobcheye kom poriborton-e palindrome banabo kibhabe?",
+  "en_bt": "How do I make a string a palindrome with the fewest changes?"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard2",
+  "en": "you can swap one character with any other lowercase letter in each move",
+  "keep": [],
+  "bl": "Proti chale ekta character-ke onno jekono chhoto hater okkhorer shathe swap korte paro",
+  "en_bt": "On each move you can swap one character with any other lowercase letter"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard3",
+  "en": "if there's a tie, pick the alphabetically first option",
+  "keep": [],
+  "bl": "Tie hole bornanukrome jeta prothom ashe sheta bechhe nao",
+  "en_bt": "In case of a tie, pick the one that comes first in alphabetical order"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard4",
+  "en": "for example, turning 'egcfe' into a palindrome 'efcfe' is possible with just one change",
+  "keep": [
+   "'efcfe'",
+   "'egcfe'"
+  ],
+  "bl": "Jemon, 'egcfe' ke palindrome 'efcfe' banano shombhob matro ekta poriborton-e",
+  "en_bt": "For example, it is possible to make 'egcfe' the palindrome 'efcfe' with just one change"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard5",
+  "en": "the string is made up of only lowercase letters",
+  "keep": [],
+  "bl": "String-ta shudhu chhoto hater okkhor diye toiri",
+  "en_bt": "The string is made only of lowercase letters"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard6",
+  "en": "lexicographically smaller means an earlier alphabet letter on the first difference",
+  "keep": [],
+  "bl": "Lexicographically chhoto mane prothom jekhane parthokko shekhane bornomalay ager okkhor",
+  "en_bt": "Lexicographically smaller means an earlier letter of the alphabet at the first point of difference"
+ },
+ {
+  "id": "sharded-livecodebench/2816#shard7",
+  "en": "the string can be anywhere from 1 to 1000 characters long",
+  "keep": [],
+  "bl": "String-ta 1 theke 1000 character porjonto lomba hote pare",
+  "en_bt": "The string can be from 1 to 1000 characters long"
+ },
+ {
+  "id": "sharded-livecodebench/2817#question",
+  "en": "You are given a 0-indexed binary string s of length n on which you can apply two types of operations:\n\nChoose an index i and invert all characters from index 0 to index i (both inclusive), with a cost of i + 1\nChoose an index i and invert all characters from index i to index n - 1 (both inclusive), with a cost of n - i\n\nReturn the minimum cost to make all characters of the string equal.\nInvert a character means if its value is '0' it becomes '1' and vice-versa.\n \nExample 1:\n\nInput: s = \"0011\"\nOutput: 2\nExplanation: Apply the second operation with i = 2 to obtain s = \"0000\" for a cost of 2. It can be shown that 2 is the minimum cost to make all characters equal.\n\nExample 2:\n\nInput: s = \"010101\"\nOutput: 9\nExplanation: Apply the first operation with i = 2 to obtain s = \"101101\" for a cost of 3.\nApply the first operation with i = 1 to obtain s = \"011101\" for a cost of 2. \nApply the first operation with i = 0 to obtain s = \"111101\" for a cost of 1. \nApply the second operation with i = 4 to obtain s = \"111110\" for a cost of 2.\nApply the second operation with i = 5 to obtain s = \"111111\" for a cost of 1. \nThe total cost to make all characters equal is 9. It can be shown that 9 is the minimum cost to make all characters equal.\n\n \nConstraints:\n\n1 <= s.length == n <= 10^5\ns[i] is either '0' or '1'",
+  "keep": [
+   "\"0000\"",
+   "\"011101\"",
+   "\"101101\"",
+   "\"111101\"",
+   "\"111110\"",
+   "\"111111\"",
+   "'0'",
+   "'1'",
+   "1 <= s.length == n <= 10^5",
+   "2",
+   "9",
+   "s = \"0011\"",
+   "s = \"010101\"",
+   "s[i]"
+  ],
+  "bl": "Tomake doirgho n er ekti 0-indexed binary string s dewa hoyechhe, jar opor tumi dui dhoroner operation chalate paro:\n\nEkti index i bechhe niye index 0 theke index i porjonto (dutisoho) shob character ulte dao, khoroch i + 1\nEkti index i bechhe niye index i theke index n - 1 porjonto (dutisoho) shob character ulte dao, khoroch n - i\n\nString-er shob character shoman korte shorbonimno khoroch return koro.\nEkti character ultano mane tar man '0' hole '1' hoye jay ebong ultotao.\n\nUdahoron 1:\n\nInput: s = \"0011\"\nOutput: 2\nByakkha: i = 2 diye ditiyo operation chaliye s = \"0000\" pawa jay, khoroch 2. Dekhano jay je shob character shoman korar shorbonimno khoroch 2.\n\nUdahoron 2:\n\nInput: s = \"010101\"\nOutput: 9\nByakkha: i = 2 diye prothom operation chaliye s = \"101101\" pawa jay, khoroch 3.\ni = 1 diye prothom operation chaliye s = \"011101\" pawa jay, khoroch 2.\ni = 0 diye prothom operation chaliye s = \"111101\" pawa jay, khoroch 1.\ni = 4 diye ditiyo operation chaliye s = \"111110\" pawa jay, khoroch 2.\ni = 5 diye ditiyo operation chaliye s = \"111111\" pawa jay, khoroch 1.\nShob character shoman korar mot khoroch 9. Dekhano jay je shob character shoman korar shorbonimno khoroch 9.\n\n\nShimaboddhota:\n\n1 <= s.length == n <= 10^5\ns[i] hoy '0' noyto '1'",
+  "en_bt": "You are given a 0-indexed binary string s of length n, on which you can apply two kinds of operations:\n\nPick an index i and flip all characters from index 0 to index i (both inclusive), cost i + 1\nPick an index i and flip all characters from index i to index n - 1 (both inclusive), cost n - i\n\nReturn the minimum cost to make all characters of the string equal.\nFlipping a character means that if its value is '0' it becomes '1' and vice versa.\n\nExample 1:\n\nInput: s = \"0011\"\nOutput: 2\nExplanation: Applying the second operation with i = 2 gives s = \"0000\", cost 2. It can be shown that the minimum cost to make all characters equal is 2.\n\nExample 2:\n\nInput: s = \"010101\"\nOutput: 9\nExplanation: Applying the first operation with i = 2 gives s = \"101101\", cost 3.\nApplying the first operation with i = 1 gives s = \"011101\", cost 2.\nApplying the first operation with i = 0 gives s = \"111101\", cost 1.\nApplying the second operation with i = 4 gives s = \"111110\", cost 2.\nApplying the second operation with i = 5 gives s = \"111111\", cost 1.\nThe total cost of making all characters equal is 9. It can be shown that the minimum cost to make all characters equal is 9.\n\n\nConstraints:\n\n1 <= s.length == n <= 10^5\ns[i] is either '0' or '1'"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard1",
+  "en": "what's the lowest cost to make all bits the same?",
+  "keep": [],
+  "bl": "Shob bit shoman korar shobcheye kom khoroch koto?",
+  "en_bt": "What is the lowest cost to make all bits equal?"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard2",
+  "en": "I can flip all chars from the start up to index i, and it costs i+1",
+  "keep": [],
+  "bl": "Ami shuru theke index i porjonto shob character flip korte pari, khoroch i+1",
+  "en_bt": "I can flip all characters from the start up to index i, cost i+1"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard3",
+  "en": "I can also flip from index i to the end, and it costs n-i",
+  "keep": [],
+  "bl": "Ami index i theke shesh porjonto-o flip korte pari, khoroch n-i",
+  "en_bt": "I can also flip from index i to the end, cost n-i"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard4",
+  "en": "working with a 0-indexed binary string",
+  "keep": [],
+  "bl": "Ekta 0-indexed binary string niye kaj korchhi",
+  "en_bt": "I am working with a 0-indexed binary string"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard5",
+  "en": "flipping a bit means changing '0' to '1' or the other way around",
+  "keep": [
+   "'0'",
+   "'1'"
+  ],
+  "bl": "Bit flip kora mane '0' ke '1' ba ultota kora",
+  "en_bt": "Flipping a bit means making '0' into '1' or the reverse"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard6",
+  "en": "each character in the string is either 0 or 1",
+  "keep": [],
+  "bl": "String-er protiti character hoy 0 noyto 1",
+  "en_bt": "Each character of the string is either 0 or 1"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard7",
+  "en": "string length can be from 1 to 100,000",
+  "keep": [],
+  "bl": "String-er doirgho 1 theke 100,000 hote pare",
+  "en_bt": "The length of the string can be 1 to 100,000"
+ },
+ {
+  "id": "sharded-livecodebench/2817#shard8",
+  "en": "like in the example, '0011' can be made all equal with a cost of 2",
+  "keep": [
+   "'0011'"
+  ],
+  "bl": "Jemon udahorone, '0011' ke 2 khoroche shob shoman kora jay",
+  "en_bt": "For example, in the example, '0011' can be made all equal at a cost of 2"
+ },
+ {
+  "id": "sharded-livecodebench/2819#question",
+  "en": "Given a positive integer num represented as a string, return the integer num without trailing zeros as a string.\n \nExample 1:\n\nInput: num = \"51230100\"\nOutput: \"512301\"\nExplanation: Integer \"51230100\" has 2 trailing zeros, we remove them and return integer \"512301\".\n\nExample 2:\n\nInput: num = \"123\"\nOutput: \"123\"\nExplanation: Integer \"123\" has no trailing zeros, we return integer \"123\".\n\n \nConstraints:\n\n1 <= num.length <= 1000\nnum consists of only digits.\nnum doesn't have any leading zeros.",
+  "keep": [
+   "\"512301\"",
+   "1 <= num.length <= 1000",
+   "num = \"123\"",
+   "num = \"51230100\""
+  ],
+  "bl": "String hishebe dewa ekti dhonatmok integer num er shesher shunnogulo bad diye integer-ti string hishebe return koro.\n\nUdahoron 1:\n\nInput: num = \"51230100\"\nOutput: \"512301\"\nByakkha: Integer \"51230100\" er sheshe 2ti shunno achhe, amra shegulo shoriye integer \"512301\" return kori.\n\nUdahoron 2:\n\nInput: num = \"123\"\nOutput: \"123\"\nByakkha: Integer \"123\" er sheshe kono shunno nei, amra integer \"123\" return kori.\n\n\nShimaboddhota:\n\n1 <= num.length <= 1000\nnum shudhu ongko diye gothito.\nnum er shurute kono shunno nei.",
+  "en_bt": "Remove the trailing zeros of a positive integer num given as a string and return the integer as a string.\n\nExample 1:\n\nInput: num = \"51230100\"\nOutput: \"512301\"\nExplanation: The integer \"51230100\" has 2 zeros at the end, we remove them and return the integer \"512301\".\n\nExample 2:\n\nInput: num = \"123\"\nOutput: \"123\"\nExplanation: The integer \"123\" has no zeros at the end, we return the integer \"123\".\n\n\nConstraints:\n\n1 <= num.length <= 1000\nnum consists only of digits.\nnum has no zeros at the start."
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard1",
+  "en": "remove trailing zeros from a number string?",
+  "keep": [],
+  "bl": "Ekta shongkhar string theke shesher shunno shorabo kibhabe?",
+  "en_bt": "How do I remove the trailing zeros from a number string?"
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard2",
+  "en": "the number is given as a string",
+  "keep": [],
+  "bl": "Shongkha-ta string hishebe dewa",
+  "en_bt": "The number is given as a string"
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard3",
+  "en": "the number string can be up to 1000 digits long",
+  "keep": [],
+  "bl": "Shongkhar string 1000 ongko porjonto lomba hote pare",
+  "en_bt": "The number string can be up to 1000 digits long"
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard4",
+  "en": "the string is made up of digits only",
+  "keep": [],
+  "bl": "String-ta shudhu ongko diye toiri",
+  "en_bt": "The string is made only of digits"
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard5",
+  "en": "there aren't any leading zeros in the number string",
+  "keep": [],
+  "bl": "Shongkhar string-er shurute kono shunno nei",
+  "en_bt": "The number string has no zeros at the start"
+ },
+ {
+  "id": "sharded-livecodebench/2819#shard6",
+  "en": "for example, '51230100' becomes '512301' after dropping trailing zeros",
+  "keep": [
+   "'512301'",
+   "'51230100'"
+  ],
+  "bl": "Jemon, shesher shunno bad dile '51230100' hoye jay '512301'",
+  "en_bt": "For example, removing the trailing zeros, '51230100' becomes '512301'"
+ },
+ {
+  "id": "sharded-livecodebench/2825#question",
+  "en": "Given a 0-indexed string s, repeatedly perform the following operation any number of times:\n\nChoose an index i in the string, and let c be the character in position i. Delete the closest occurrence of c to the left of i (if any) and the closest occurrence of c to the right of i (if any).\n\nYour task is to minimize the length of s by performing the above operation any number of times.\nReturn an integer denoting the length of the minimized string.\n \nExample 1:\n\nInput: s = \"aaabc\"\nOutput: 3\nExplanation: In this example, s is \"aaabc\". We can start by selecting the character 'a' at index 1. We then remove the closest 'a' to the left of index 1, which is at index 0, and the closest 'a' to the right of index 1, which is at index 2. After this operation, the string becomes \"abc\". Any further operation we perform on the string will leave it unchanged. Therefore, the length of the minimized string is 3.\nExample 2:\n\nInput: s = \"cbbd\"\nOutput: 3\nExplanation: For this we can start with character 'b' at index 1. There is no occurrence of 'b' to the left of index 1, but there is one to the right at index 2, so we delete the 'b' at index 2. The string becomes \"cbd\" and further operations will leave it unchanged. Hence, the minimized length is 3. \n\nExample 3:\n\nInput: s = \"dddaaa\"\nOutput: 2\nExplanation: For this, we can start with the character 'd' at index 1. The closest occurrence of a 'd' to its left is at index 0, and the closest occurrence of a 'd' to its right is at index 2. We delete both index 0 and 2, so the string becomes \"daaa\". In the new string, we can select the character 'a' at index 2. The closest occurrence of an 'a' to its left is at index 1, and the closest occurrence of an 'a' to its right is at index 3. We delete both of them, and the string becomes \"da\". We cannot minimize this further, so the minimized length is 2.\n\n \n \nConstraints:\n\n1 <= s.length <= 100\ns contains only lowercase English letters",
+  "keep": [
+   "\"abc\"",
+   "\"cbd\"",
+   "\"da\"",
+   "\"daaa\"",
+   "'a'",
+   "'b'",
+   "'d'",
+   "1 <= s.length <= 100",
+   "2",
+   "3",
+   "s = \"aaabc\"",
+   "s = \"cbbd\"",
+   "s = \"dddaaa\""
+  ],
+  "bl": "Ekti 0-indexed string s dewa thakle, nicher operation-ti jotobar khushi barbar chalao:\n\nString-e ekti index i bechhe nao ebong dhoro obosthan i e thaka character-ti c. i er bame c er shobcheye kachher occurrence-ti (jodi thake) ebong i er dane c er shobcheye kachher occurrence-ti (jodi thake) muchhe felo.\n\nTomar kaj holo uporer operation-ti jotobar khushi chaliye s er doirgho shorbonimno kora.\nNyunotom kora string-er doirgho nirdesh kore emon ekti integer return koro.\n\nUdahoron 1:\n\nInput: s = \"aaabc\"\nOutput: 3\nByakkha: Ei udahorone s holo \"aaabc\". Amra index 1 er character 'a' bechhe niye shuru korte pari. Tarpor index 1 er bamer shobcheye kachher 'a' (jeti index 0 te) ebong index 1 er daner shobcheye kachher 'a' (jeti index 2 te) shoriye feli. Ei operation-er por string-ti hoye jay \"abc\". Erpor string-er opor amra ar je operation-i chalai, ta oporibortito thakbe. Otoeb, nyunotom kora string-er doirgho 3.\nUdahoron 2:\n\nInput: s = \"cbbd\"\nOutput: 3\nByakkha: Ekhane amra index 1 er character 'b' diye shuru korte pari. Index 1 er bame 'b' nei, kintu dane index 2 e ekti achhe, tai amra index 2 er 'b' muchhe feli. String-ti hoye jay \"cbd\" ebong erporer operationgulo etike oporibortito rakhbe. Otoeb, nyunotom doirgho 3.\n\nUdahoron 3:\n\nInput: s = \"dddaaa\"\nOutput: 2\nByakkha: Ekhane amra index 1 er character 'd' diye shuru korte pari. Er bame shobcheye kachher 'd' index 0 te, ar dane shobcheye kachher 'd' index 2 te. Amra index 0 ebong 2 dutoi muchhe feli, fole string-ti hoy \"daaa\". Notun string-e amra index 2 er character 'a' bechhe nite pari. Er bame shobcheye kachher 'a' index 1 e, ar dane shobcheye kachher 'a' index 3 e. Amra dutoi muchhe feli, ebong string-ti hoy \"da\". Etike ar chhoto kora jay na, tai nyunotom doirgho 2.\n\n\n\nShimaboddhota:\n\n1 <= s.length <= 100\ns e shudhu ingreji chhoto hater okkhor achhe",
+  "en_bt": "Given a 0-indexed string s, perform the operation below repeatedly as many times as you like:\n\nPick an index i in the string and let c be the character at position i. Delete the closest occurrence of c to the left of i (if any) and the closest occurrence of c to the right of i (if any).\n\nYour task is to minimize the length of s by performing the above operation as many times as you like.\nReturn an integer denoting the length of the minimized string.\n\nExample 1:\n\nInput: s = \"aaabc\"\nOutput: 3\nExplanation: In this example s is \"aaabc\". We can start by picking the character 'a' at index 1. Then we remove the closest 'a' to the left of index 1 (which is at index 0) and the closest 'a' to the right of index 1 (which is at index 2). After this operation the string becomes \"abc\". Any operation we perform on the string after this will leave it unchanged. Therefore, the length of the minimized string is 3.\nExample 2:\n\nInput: s = \"cbbd\"\nOutput: 3\nExplanation: Here we can start with the character 'b' at index 1. There is no 'b' to the left of index 1, but there is one to the right at index 2, so we delete the 'b' at index 2. The string becomes \"cbd\" and further operations will leave it unchanged. Therefore, the minimum length is 3.\n\nExample 3:\n\nInput: s = \"dddaaa\"\nOutput: 2\nExplanation: Here we can start with the character 'd' at index 1. The closest 'd' to its left is at index 0, and the closest 'd' to its right is at index 2. We delete both index 0 and 2, so the string becomes \"daaa\". In the new string we can pick the character 'a' at index 2. The closest 'a' to its left is at index 1, and the closest 'a' to its right is at index 3. We delete both, and the string becomes \"da\". It cannot be made any smaller, so the minimum length is 2.\n\n\n\nConstraints:\n\n1 <= s.length <= 100\ns contains only lowercase English letters"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard1",
+  "en": "how short can the string get with a specific deletion strategy?",
+  "keep": [],
+  "bl": "Ekta nirdishto muchhe felar koushole string-ta kotota chhoto hote pare?",
+  "en_bt": "How small can the string become with a particular deletion technique?"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard2",
+  "en": "I can pick a position in the string, find the same letter nearby on both sides, and delete them",
+  "keep": [],
+  "bl": "Ami string-er ekta obosthan bechhe niye dui pashe kachhakachhi eki okkhor khuje shegulo muchhe felte pari",
+  "en_bt": "I can pick a position in the string, find the same letter nearby on both sides and delete them"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard3",
+  "en": "just need to return the length of the string after all possible deletions",
+  "keep": [],
+  "bl": "Shombhabbo shob muchhe felar por string-er doirgho-tai shudhu return korte hobe",
+  "en_bt": "After all possible deletions, only the length of the string has to be returned"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard4",
+  "en": "the input is a string with 0-based indexing",
+  "keep": [],
+  "bl": "Input holo 0-bhittik indexing-er ekta string",
+  "en_bt": "The input is a string with 0-based indexing"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard5",
+  "en": "the string length goes from 1 to 100",
+  "keep": [],
+  "bl": "String-er doirgho 1 theke 100",
+  "en_bt": "The length of the string is 1 to 100"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard6",
+  "en": "only lowercase letters are in the string",
+  "keep": [],
+  "bl": "String-e shudhu chhoto hater okkhor achhe",
+  "en_bt": "The string has only lowercase letters"
+ },
+ {
+  "id": "sharded-livecodebench/2825#shard7",
+  "en": "like, with \"aaabc\", it shrinks down to 3",
+  "keep": [
+   "\"aaabc\""
+  ],
+  "bl": "Jemon, \"aaabc\" chhoto hoye 3 hoye jay",
+  "en_bt": "For example, \"aaabc\" shrinks and becomes 3"
+ }
+]

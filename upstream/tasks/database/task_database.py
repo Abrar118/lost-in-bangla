@@ -29,7 +29,7 @@ class TaskDatabase(Task):
         return "If the response contains a complete SQL query (and not just partial or templated SQL used as an example), then it is an answer attempt. You must only extract the SQL query, nothing before or after, as it will be executed as is."
 
     def generate_system_prompt(self, sample: Dict[str, Any]) -> str:
-        return self.system_prompt.replace("[[SCHEMA]]", sample["schema_sql"])
+        return (sample.get("system_prompt") or self.system_prompt).replace("[[SCHEMA]]", sample["schema_sql"])  # OUR EDIT: translated message
 
     def evaluator_function(self, extracted_answer: str, sample: Dict[str, Any]) -> bool:
         # simpler and easier than using parsing, based on this paper
@@ -52,14 +52,14 @@ class TaskDatabase(Task):
         return {"score": score}
 
     def populate_fully_specific_prompt(self, sample: Dict[str, Any]) -> str:
-        return self.fully_specified_prompt.replace("[[DATABASE_SCHEMA]]", sample["schema_sql"]).replace("[[USER_QUERY]]", sample["fully_specified_question"])
+        return (sample.get("full_prompt") or self.fully_specified_prompt).replace("[[DATABASE_SCHEMA]]", sample["schema_sql"]).replace("[[USER_QUERY]]", sample.get("question") or sample["fully_specified_question"])  # OUR EDIT
 
     def populate_concat_prompt(self, sample: Dict[str, Any]) -> str:
-        user_query = "Consider all the following:\n"
+        user_query = (sample.get("concat_header") or "Consider all the following:") + "\n"  # OUR EDIT
 
         for shard in sample["shards"]:
             user_query += f"- {shard['shard']}\n"
-        return self.fully_specified_prompt.replace("[[DATABASE_SCHEMA]]", sample["schema_sql"]).replace("[[USER_QUERY]]", user_query)
+        return (sample.get("full_prompt") or self.fully_specified_prompt).replace("[[DATABASE_SCHEMA]]", sample["schema_sql"]).replace("[[USER_QUERY]]", user_query)
 
     def extract_fully_specific_response(self, response: str, sample: Dict[str, Any]) -> str:
         return response["sql"]

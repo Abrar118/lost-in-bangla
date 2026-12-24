@@ -1,5 +1,8 @@
 """Run a plan without anyone watching: for each tested model start its server, run the conversations, stop the server.
-Resumable: finished conversations are skipped, and a run that stops early is restarted (up to 3 times).
+Resumable: finished conversations are skipped, so Ctrl+C and the same command again continues where it stopped.
+Fault tolerant: a conversation that errors (e.g. a stuck request, caught after 120 s with no progress) does not stop the others;
+the runner retries it at the end, a run that stops early is restarted (up to 3 times), and nothing stops the plan: what still
+fails is tried once more in a sweep at the end (fresh server). A rerun of the same command retries whatever is still left.
 Watchdog: if the tested server crashes (e.g. the Mac GPU runs out of memory), the simulator is unreachable for a minute, or no
 conversation finishes for 45 minutes, the run is stopped, the server restarted (or the simulator waited for) and the run resumed.
 
@@ -8,6 +11,8 @@ conversation finishes for 45 minutes, the run is stopped, the server restarted (
     python scripts/run_plan.py --phase noise --set pilot --models phi4 --languages en bn --settings concat sharded --runs 3
     python scripts/run_plan.py --phase actions_pilot --set actions --languages en bn bl --settings full concat sharded --runs 1 --problems 5
     python scripts/run_plan.py --phase snowball --set main --ids data/final/snowball_30.json --languages en bn --settings snowball --runs 5
+    python scripts/run_plan.py --phase recap --set main --languages en bn bl --settings recap --runs 5                 # recaps main SHARDED
+    python scripts/run_plan.py --phase actions_recap --set actions --languages en bn bl --settings recap --runs 5     # recaps actions SHARDED
 
 The simulator (Windows desktop) must be running first; the tested-model port (8080) must be free.
 Log: results/plan_<phase>.log      Status file (refreshed every 10 minutes): results/progress.md
@@ -32,16 +37,17 @@ from config import load_config  # noqa: E402
 import conv_log  # noqa: E402
 
 CFG = load_config()
-SETTING = {"full": "FULL", "concat": "CONCAT", "sharded": "SHARDED", "snowball": "SNOWBALL"}
+SETTING = {"full": "FULL", "concat": "CONCAT", "sharded": "SHARDED", "snowball": "SNOWBALL", "recap": "RECAP"}
 ap = argparse.ArgumentParser()
 ap.add_argument("--phase", required=True, help="log label, e.g. pilot, noise, main, snowball")
-ap.add_argument("--set", required=True, choices=["pilot", "main", "reserve", "actions"])
+ap.add_argument("--set", required=True, choices=["pilot", "main", "reserve", "actions", "database", "code"])
 ap.add_argument("--models", nargs="+", default=list(CFG["tested_models"]))
 ap.add_argument("--languages", nargs="+", default=["bn"], choices=["en", "bn", "bl"])
 ap.add_argument("--settings", nargs="+", required=True, choices=list(SETTING))
 ap.add_argument("--runs", type=int, required=True)
 ap.add_argument("--ids", help="only these problems: a JSON list of ids")
 ap.add_argument("--problems", type=int, help="only a seeded random sample of this many problems (same sample as run_conversations.py)")
+ap.add_argument("--source-phase", help="RECAP: phase of the SHARDED logs to recap (runner default: main, or actions for --set actions)")
 ap.add_argument("--dry-run", action="store_true")
 args = ap.parse_args()
 
@@ -136,9 +142,12 @@ def start_server(m, slots):
         if p.poll() is not None:
             break
         time.sleep(5)
-    say(f"{m}: the server did not come up (see results/serve_{m}.log); stopping the plan")
     stop(p)
-    sys.exit(1)
+    raise ServerDown(f"{m}: the server did not come up (see results/serve_{m}.log)")
+
+
+class ServerDown(Exception):
+    pass
 
 
 def restart_server(p, m, slots):
@@ -193,7 +202,7 @@ for sig in ("SIGTERM", "SIGHUP"):      # closing the terminal or 'kill' must cle
 def run_cmd(model, lang, slots):
     cmd = [sys.executable, "src/run_conversations.py", "--phase", args.phase, "--model", model, "--language", lang, "--set", args.set,
            "--settings", *args.settings, "--runs", str(args.runs), "--workers", str(slots)]
-    return cmd + (["--ids", args.ids] if args.ids else []) + (["--problems", str(args.problems)] if args.problems else [])
+    return cmd + (["--ids", args.ids] if args.ids else []) + (["--problems", str(args.problems)] if args.problems else []) + (["--source-phase", args.source_phase] if args.source_phase else [])
 
 
 total = len(args.models) * len(args.languages) * len(args.settings) * PER_CELL
@@ -205,23 +214,31 @@ for m in args.models:
         print("  server: " + " ".join([sys.executable, "scripts/serve.py", m, "--slots", str(slots)]))
         for l in args.languages:
             print("  run:    " + " ".join(run_cmd(m, l, slots)))
+say("dashboard (in another terminal): " + " ".join(["python", "scripts/dashboard.py", "--phase", args.phase, "--models", *args.models,
+                                                    "--languages", *args.languages, "--settings", *[SETTING[s] for s in args.settings],
+                                                    "--problems", str(len(ids)), "--runs", str(args.runs)]))
 if args.dry_run:
     sys.exit(0)
 
-if not up(CFG["endpoints"]["simulator"]):
-    sys.exit("The simulator is not reachable. Start it on the desktop first.")
-if up(CFG["endpoints"]["tested"]):
-    sys.exit("Something already answers on the tested-model port (8080). Stop that server first.")
-if shutil.which("caffeinate"):
-    subprocess.Popen(["caffeinate", "-i", "-w", str(os.getpid())])   # keep the Mac awake while this script runs
 
-for m in args.models:
-    if all(left(m, l) == 0 for l in args.languages):
-        say(f"{m}: nothing left, skipping")
-        continue
-    slots = CFG["tested_models"][m]["run_slots"]
-    srv = start_server(m, slots)
+def check_simulator():
+    """One tiny request through the runner's own client: the simulator must stream a whole reply with its token count."""
+    import model_local
     try:
+        r = model_local.generate_json([{"role": "user", "content": 'Reply with the JSON {"ok": true}.'}], return_metadata=True)
+    except Exception as e:
+        sys.exit(f"The simulator did not answer a test request: {e}")
+    if r["finish_reason"] is None or r["completion_tokens"] is None:
+        sys.exit(f"The simulator's streamed reply has no finish reason or token count: {r}")
+
+
+def run_model(m):
+    """Run every language of one model. Never stops the plan: what still fails is left for the retry sweep at the end."""
+    global run
+    slots = CFG["tested_models"][m]["run_slots"]
+    srv = None
+    try:
+        srv = start_server(m, slots)
         for lang in args.languages:
             prev, attempt, recoveries = None, 0, 0
             while attempt < 4:
@@ -241,20 +258,53 @@ for m in args.models:
                     run.kill()
                     run.wait()
                     if recoveries > MAX_RECOVERIES:
-                        say(f"{m} {lang}: too many recoveries; stopping the plan")
-                        sys.exit(1)
+                        say(f"{m} {lang}: too many recoveries; moving on (the retry sweep at the end tries again)")
+                        break
                     srv = restart_server(srv, m, slots)
                     prev, attempt = None, attempt - 1
-            if left(m, lang) > 5:
-                say(f"{m} {lang}: {left(m, lang)} still left after the restarts; stopping the plan")
-                sys.exit(1)
-            if left(m, lang):      # a few conversations fail every time (e.g. a runaway reply too long for the simulator): go on, list them
-                say(f"{m} {lang}: {left(m, lang)} conversation(s) fail every time; skipped, see the 'error' records in the log")
+            if left(m, lang):      # e.g. a runaway reply too long for the simulator: go on, the sweep at the end tries once more
+                say(f"{m} {lang}: {left(m, lang)} conversation(s) still fail; moving on, see the 'error' records in the log")
         write_progress()
+    except ServerDown as e:
+        say(f"{e}; skipping this model for now")
     finally:
         say(f"{m}: stopping the run and the server")
         if run is not None and run.poll() is None:
             run.kill()      # its worker threads would otherwise keep sending requests to the server
-        stop(srv)
+            run.wait()
+        if srv is not None:
+            stop(srv)
         time.sleep(8)
-say("plan finished")
+
+
+def left_all(m):
+    return sum(left(m, l) for l in args.languages)
+
+
+def on_ctrl_c(*_):
+    signal.signal(signal.SIGINT, signal.SIG_IGN)      # a second Ctrl+C must not cut the cleanup (stopping the runner and server) short
+    raise KeyboardInterrupt
+
+
+signal.signal(signal.SIGINT, on_ctrl_c)
+try:
+    if not up(CFG["endpoints"]["simulator"]):
+        sys.exit("The simulator is not reachable. Start it on the desktop first.")
+    if up(CFG["endpoints"]["tested"]):
+        sys.exit("Something already answers on the tested-model port (8080). Stop that server first.")
+    check_simulator()
+    if shutil.which("caffeinate"):
+        subprocess.Popen(["caffeinate", "-i", "-w", str(os.getpid())])   # keep the Mac awake while this script runs
+    for m in args.models:
+        if left_all(m) == 0:
+            say(f"{m}: nothing left, skipping")
+            continue
+        run_model(m)
+    for m in [m for m in args.models if left_all(m)]:      # one more try for what failed, with a fresh server
+        say(f"retry sweep: {m}, {left_all(m)} left")
+        run_model(m)
+    write_progress()
+    still = {m: left_all(m) for m in args.models if left_all(m)}
+    say("plan finished" + (f"; still not done (see the 'error' records; the same command retries them): {still}" if still else ""))
+except KeyboardInterrupt:
+    say("stopped with Ctrl+C; run the same command to continue where it stopped")
