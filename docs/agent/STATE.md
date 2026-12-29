@@ -178,3 +178,19 @@ _(date, decision, who approved)_
 - 2026-12-24 12:15: user chose the full 5 runs for the first database run, five models (no Phi-4). Qwen code test at 8192 stopped by the user after 6 of 24 chats: 1 still cut at 8192, no right answer longer than 4096 tokens. Limit for Qwen code (4096 or 8192) to be settled before the code run. Test log: code_limit8192_qwen3.5-9b.jsonl (not results).
 - 2026-12-24 12:32, user: Qwen code limit back to 4096, so all models have the same limit on code. This replaces decision (4) of 11:45.
 - 2026-12-24 12:37, user: simulator context 24576 (not 32768; 32K may not fit in 16 GB). KV cache is f16 (default, never set). Finished runs used 16384. SQL scorer now allows only reads (authorizer + 1 MB value limit); 953 pilot database answers rescored the same.
+
+## 2026-12-30: database results (5 models) and our own database checker
+- **Database main run finished for 5 models** (gemma4-12b, llama3.1-8b, qwen3.5-9b, tigerllm-12b, gpt-oss-20b): 4,815 counted conversations each, 24,075 in all, none left out (`results/logs/database_<model>.jsonl`). **Phi-4 has NOT been run** (4,815 conversations). Command: `.venv/bin/python scripts/run_plan.py --phase database --set database --models phi4 --languages en bn bl --settings full concat sharded --runs 5`. The runner still ends chats by upstream's checker; keep it so for Phi-4, so all models are treated the same.
+- **New checker `src/db_checker.py`** (user asked for a check of upstream's; both scores are reported). Upstream's checker cuts a query off at a `--` comment, fails repeated rows after removing `DISTINCT`, rejects ties and escaped names (`Has\_Pet`), and swaps any wrong value for the right one; the reference query of question 754 is always empty. The header of the file lists every difference. Test: `scripts/test_db_checker.py`. Reviewed twice by Gemini Neon (High). Effect: 809 conversations go from wrong to right, 272 from right to wrong.
+- **Report:** `.venv/bin/python scripts/main_report.py --phase database` writes `results/database_report.md` (not in git): our score in the main tables, upstream's in Appendix A, ours with extra columns allowed in Appendix B. The first run after a checker change takes about 3 minutes; verdicts are kept in `results/analysis/db_checks.json`.
+
+| Mean of 5 models | FULL en / bn / bl | CONCAT en / bn / bl | SHARDED en / bn / bl | Delta bn | Delta bl |
+| --- | --- | --- | --- | --- | --- |
+| Our checker | 85.8 / 76.7 / 50.7 | 75.5 / 65.2 / 37.0 | 48.8 / 40.8 / 25.6 | -2.4 (-5.8 to 1.0) | -15.4 (-19.4 to -11.4) |
+| Upstream's checker | 82.7 / 74.9 / 50.4 | 74.1 / 63.2 / 36.0 | 46.3 / 35.7 / 22.7 | -0.2 (-3.6 to 3.1) | -14.4 (-18.7 to -10.1) |
+| Ours, extra columns allowed | 85.9 / 77.4 / 51.5 | 78.6 / 68.9 / 40.9 | 67.0 / 56.3 / 37.7 | 1.1 (-2.3 to 4.5) | -8.4 (-11.9 to -4.9) |
+
+- Banglish CONCAT is near the floor for llama3.1-8b (2.4) and qwen3.5-9b (12.9), so their negative Delta does not show that Banglish is safer.
+- Limits: 90 SHARDED chats were ended early by upstream's checker on a value ours rejects; they count as wrong. The rules of our checker were written after the results were seen. Left as is: a tie inside question 43, and question 776 ("larger than any country in Africa") read as larger than all.
+- No last-reply fallback for database: a chat from which the simulator pulled out no query counts as wrong (user agreed 2026-12-30).
+- **Left:** Phi-4 run, then rebuild the report; `failure_analysis.py`, `analysis_04d.py`, `build_findings.py` and `findings/` do not cover database yet.
