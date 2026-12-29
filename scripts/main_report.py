@@ -1,6 +1,7 @@
 """04d tasks 1, 2, 3, 5 and 6 (SNOWBALL, math, from results/logs/snowball_<model>.jsonl when present) from the main logs: P, A90, U per model x language x setting; L_EN, L_BN, Delta and the share of score lost, with 95% ranges.
 
     python scripts/main_report.py            # reads results/logs/main_<model>.jsonl, writes results/main_report.md
+    python scripts/main_report.py --phase database   # writes results/database_report.md; our checker (src/db_checker.py); upstream's logged verdicts in Appendix A
 Rules: one record per conversation (the last one without an error). A conversation whose only outcome is the tested
 server refusing the request because it no longer fits the context window (HTTP 400) counts as wrong, reason "context full"
 (user decision 2026-12-06), also when a later retry of it finished. A conversation that failed on 3 or more attempts and never finished (it fails every time, e.g. the model wrote a reply the server could not read, or a runaway reply the simulator could not fit) counts as wrong too, reason "never finished" (user decision 2026-12-08). Other errors (e.g. server stopped) are left out and counted. Flagged-twice conversations are left out.
@@ -22,19 +23,20 @@ from our_checker import fallback_answer, gold_answer, to_number  # noqa: E402
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--logs", default=str(ROOT / "results" / "logs"))
-ap.add_argument("--phase", default="main", help="log label: main (math, en/bn) or actions (Actions/Function Calls, en/bn/bl)")
+ap.add_argument("--phase", default="main", help="log label: main (math, en/bn) or actions (Actions/Function Calls, en/bn/bl) or database (en/bn/bl)")
 ap.add_argument("--out", default=None)
 ap.add_argument("--recap-phase", default=None, help="RECAP log label (default: recap for math, actions_recap for actions)")
 ap.add_argument("--draws", type=int, default=10000)
 ap.add_argument("--seed", type=int, default=42)
 args = ap.parse_args()
 CFG = load_config()
-ACT = args.phase == "actions"
-args.out = args.out or str(ROOT / "results" / ("actions_report.md" if ACT else "main_report.md"))
-LANGS, SETTINGS = (("en", "bn", "bl") if ACT else ("en", "bn")), ("FULL", "CONCAT", "SHARDED")
-if not ACT and any('"language": "bl"' in open(f, encoding="utf-8").read() for f in Path(args.logs).glob(f"{args.phase}_*.jsonl")):
+ACT, DB = args.phase == "actions", args.phase == "database"
+MATH_PHASE = not ACT and not DB
+args.out = args.out or str(ROOT / "results" / ("actions_report.md" if ACT else "database_report.md" if DB else "main_report.md"))
+LANGS, SETTINGS = (("en", "bn") if MATH_PHASE else ("en", "bn", "bl")), ("FULL", "CONCAT", "SHARDED")
+if MATH_PHASE and any('"language": "bl"' in open(f, encoding="utf-8").read() for f in Path(args.logs).glob(f"{args.phase}_*.jsonl")):
     LANGS = ("en", "bn", "bl")      # math Banglish (added 2026-12-11): report it once its runs are in the main logs
-args.recap_phase = args.recap_phase or ("actions_recap" if ACT else "recap")
+args.recap_phase = args.recap_phase or ("recap" if MATH_PHASE else f"{args.phase}_recap")
 
 
 from records import context_full, final_records  # noqa: E402
@@ -45,14 +47,39 @@ if ACT:
     from our_checker import check_actions, parse_calls  # noqa: E402
     SAMPLE = {p["task_id"]: {k: p[k] for k in ("function", "reference_answer", "language", "test_category")}
               for p in json.load(open(ROOT / "data" / "final" / "actions.json", encoding="utf-8"))["problems"]}
-MATH = {} if ACT else {p["task_id"]: p for p in json.load(open(ROOT / "data" / "final" / "main.json", encoding="utf-8"))["problems"]}
+MATH = {} if not MATH_PHASE else {p["task_id"]: p for p in json.load(open(ROOT / "data" / "final" / "main.json", encoding="utf-8"))["problems"]}
 GOLD = {k: to_number(gold_answer(p)) for k, p in MATH.items()}
-if not ACT:
+if MATH_PHASE:
     sys.path.insert(0, str(ROOT / "upstream"))
     from tasks.math.task_math import TaskMath  # noqa: E402
     upstream_math = lambda text, pid: TaskMath.evaluator_function(None, text or "", MATH[pid]).get("score") == 1.0
 RATES = defaultdict(lambda: [0, 0, 0])   # (model, language) -> [conversations, empty final reply, no answer in the final reply]
 FB = defaultdict(lambda: [0, 0, 0])      # model -> [empty extractions, fallback found an answer, newly right]
+GEN = defaultdict(lambda: defaultdict(list))      # database: model -> cells when extra columns are allowed
+SQL = {}                                 # database: (problem, query) -> verdict of src/db_checker.py
+
+
+def check_queries(recs):
+    """Fill SQL for every answer attempt. Verdicts are kept in results/analysis/db_checks.json until the checker changes."""
+    import hashlib
+    import subprocess
+    checker = ROOT / "src" / "db_checker.py"
+    path = ROOT / "results" / "analysis" / "db_checks.json"
+    version = hashlib.sha256(checker.read_bytes()).hexdigest()
+    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    if old.get("checker") == version:
+        SQL.update({(p, q): v for p, q, v in old["verdicts"]})
+    with open(ROOT / "upstream" / CFG["paths"]["dataset"], encoding="utf-8") as f:
+        samples = {s["task_id"]: s for s in json.load(f) if s["task"] == "database"}
+    todo = sorted({(r["problem_id"], c["extracted_answer"]) for r in recs for c in r.get("turn_checks") or [] if c["extracted_answer"]} - SQL.keys())
+    if todo:
+        fields = ("task_id", "db_id", "reference_sql")
+        done = subprocess.run([sys.executable, "-W", "ignore", str(checker)], input=json.dumps([[{k: samples[p][k] for k in fields}, q] for p, q in todo]),
+                              capture_output=True, text=True, check=True).stdout
+        SQL.update(zip(todo, json.loads(done), strict=True))
+        path.write_text(json.dumps({"checker": version, "verdicts": [[p, q, v] for (p, q), v in SQL.items()]}, ensure_ascii=False), encoding="utf-8")
+
+
 SLIP = defaultdict(lambda: [0, 0])       # (model, language) -> [calls not in upstream's [..] list format, right only because our checker read them]
 
 
@@ -66,6 +93,12 @@ def correct(r):
     rate[0] += 1
     rate[1] += not (replies and (replies[-1] or "").strip())
     empty = r.get("extracted_answer") in (None, "")
+    if DB:
+        rate[2] += empty      # here: the simulator pulled out no query
+        # a right answer ends the chat, so every attempt counts: one that upstream's checker wrongly refused would have ended it
+        found = {SQL[r["problem_id"], c["extracted_answer"]] for c in r["turn_checks"] if c["extracted_answer"]}
+        GEN[r["tested_model"]][r["problem_id"], r["language"], r["setting"]].append(float(bool(found & {"right", "extra columns"})))
+        return "right" in found, bool(r["correct_upstream"])
     if ACT:
         s = SAMPLE[r["problem_id"]]
         rate[2] += not (replies and parse_calls(replies[-1], s["language"]))
@@ -119,13 +152,16 @@ def boot(per_problem, stat, rng):
 
 
 models = [m for m in CFG["tested_models"] if (Path(args.logs) / f"{args.phase}_{m}.jsonl").exists()]
-out = [f"# {'Actions/Function Calls' if ACT else 'Main'} runs report (04d tasks 1, 2, 3, 5)", "",
-       "Checker: ours (upstream AST check on the calls, written as a [..] list, name(args) inside text, JSON, or one call per line; section 8 counts answers not in upstream's list format; Appendix A scores with upstream's strict format)." if ACT else "Checker: ours, with the fallback for empty extractions (section 6). Includes the 5 fixed Bangla questions (FULL rerun).", ""]
+out = [f"# {'Actions/Function Calls' if ACT else 'Database (SQL)' if DB else 'Main'} runs report (04d tasks 1, 2, 3, 5)", "",
+       "Checker: ours (upstream AST check on the calls, written as a [..] list, name(args) inside text, JSON, or one call per line; section 8 counts answers not in upstream's list format; Appendix A scores with upstream's strict format)." if ACT else
+       "Checker: ours (src/db_checker.py: the query is run on the Spider test databases, as upstream does; its header lists the differences). Any answer attempt may be the right one. Appendix A scores with upstream's checker, Appendix B also accepts extra columns. No query pulled out by the simulator = wrong (section 7)." if DB else "Checker: ours, with the fallback for empty extractions (section 6). Includes the 5 fixed Bangla questions (FULL rerun).", ""]
 out += ["## 1. Main table", "", "| Model | Language | Setting | Problems | Conversations | P | A90 | U |", "| --- | --- | --- | --- | --- | --- | --- | --- |"]
 info, cells, strict_cells = [], {}, {}
 for m in models:
     recs = [json.loads(l) for l in open(Path(args.logs) / f"{args.phase}_{m}.jsonl", encoding="utf-8") if l.strip()]
     kept, n_full, n_stuck, n_err, n_flag = final_records(recs)
+    if DB:
+        check_queries(kept)
     cell, strict_cells[m] = scores(kept)
     cells[m] = cell
     info.append(f"| {m} | {len(kept)} | {n_full} | {n_stuck} | {n_err} | {n_flag} |")
@@ -187,14 +223,14 @@ def delta_section(cells, title):
 
 d, share = delta_section(cells, "## 2-3. Losses (CONCAT - SHARDED, points) and Delta = L_LANG - L_EN, with 95% ranges")
 out += d + share
-if not ACT:
+if MATH_PHASE:
     out += ["", "## 6. Checker fallback (empty extractions read from the last reply)", "", "| Model | Empty extractions | Fallback found an answer | Of those, right |", "| --- | --- | --- | --- |"]
     out += [f"| {m} | {FB[m][0]} | {FB[m][1]} | {FB[m][2]} |" for m in models]
-else:
+elif ACT:
     out += ["", "## 6. Checker fallback (empty extractions, last reply read; same rule as math)", "", "| Model | Empty extractions | Right when the last reply is read |", "| --- | --- | --- |"]
     out += [f"| {m} | {FB[m][0]} | {FB[m][2]} |" for m in models]
-out += ["", "## 7. Replies without an answer, per language (all counted as wrong answers; not parsing errors, checked on gpt-oss 2026-12-08)", "",
-        "| Model | Language | Conversations | Empty final reply | No " + ("function call" if ACT else "answer") + " in the final reply |", "| --- | --- | --- | --- | --- |"]
+out += ["", "## 7. Replies without an answer, per language (all counted as wrong answers" + ("" if DB else "; not parsing errors, checked on gpt-oss 2026-12-08") + ")", "",
+        "| Model | Language | Conversations | Empty final reply | " + ("No query pulled out by the simulator" if DB else "No " + ("function call" if ACT else "answer") + " in the final reply") + " |", "| --- | --- | --- | --- | --- |"]
 out += [f"| {m} | {l} | {RATES[(m, l)][0]} | {100 * RATES[(m, l)][1] / max(1, RATES[(m, l)][0]):.1f}% | {100 * RATES[(m, l)][2] / max(1, RATES[(m, l)][0]):.1f}% |" for m in models for l in LANGS]
 if ACT:
     out += ["", "## 8. Format slips per language (calls not written as upstream's plain [..] list; our checker still reads them)", "",
@@ -206,7 +242,13 @@ if ACT:
         for l in LANGS:
             out.append(f"| {m} | {l} | " + " | ".join(f"{100 * np.mean(np.concatenate([v for (p, ll, st), v in strict_cells[m].items() if ll == l and st == s])):.1f}" for s in SETTINGS) + " |")
     out += delta_section(strict_cells, "### Delta under upstream's strict format")[0]
-if not ACT:      # 04d task 6: SNOWBALL's gain over SHARDED on the same 30 problems (logs: results/logs/snowball_<model>.jsonl)
+if DB:
+    for name, title, cc in (("A", "upstream's checker (the original paper's rule)", strict_cells), ("B", "our checker, extra columns allowed (right rows, but more columns than asked)", GEN)):
+        out += ["", f"## Appendix {name}. Scores with {title}", "", "| Model | Language | P FULL | P CONCAT | P SHARDED |", "| --- | --- | --- | --- | --- |"]
+        for m in models:
+            out += [f"| {m} | {l} | " + " | ".join(f"{100 * np.mean(np.concatenate([v for (p, ll, st), v in cc[m].items() if ll == l and st == s])):.1f}" for s in SETTINGS) + " |" for l in LANGS]
+        out += delta_section(cc, f"### Delta, Appendix {name}")[0]
+if MATH_PHASE:      # 04d task 6: SNOWBALL's gain over SHARDED on the same 30 problems (logs: results/logs/snowball_<model>.jsonl)
     out += ["", "## 8. SNOWBALL: gain over SHARDED on the same 30 problems (points, 95% range)", "",
             "| Model | Language | Problems | P SHARDED | P SNOWBALL | Gain | 95% range |", "| --- | --- | --- | --- | --- | --- | --- |"]
     pooled = defaultdict(list)
@@ -251,7 +293,7 @@ for m in models:
             pairs = [(o, u) for k in cells[m] if k[1:] == (l, s) for o, u in zip(cells[m][k], strict_cells[m][k])]
             uo, ou = sum(u > o for o, u in pairs), sum(o > u for o, u in pairs)
             out.append(f"| {m} | {l} | {s} | {len(pairs)} | {uo + ou} ({100 * (uo + ou) / max(1, len(pairs)):.1f}%) | {uo} | {ou} |")
-out += ["", "Ours = the checker of the main table (section 1), including the fallback of section 6. Upstream's checker = " + ("upstream's own rule (the whole answer must parse as one [..] list of calls, as in Appendix A)." if ACT else "upstream's math checker (GSM8K-style string match on the last number).") + " Both read the same text: the simulator's extraction, or the last reply when it is empty. Conversations counted wrong without a checked answer (context full, never finished) count as agreeing."]
+out += ["", "Ours = the checker of the main table (section 1), including the fallback of section 6. Upstream's checker = " + ("upstream's own rule (the whole answer must parse as one [..] list of calls, as in Appendix A)." if ACT else "the original paper's, logged during the run (it ended the chats)." if DB else "upstream's math checker (GSM8K-style string match on the last number).") + " Both read the same text: the simulator's extraction, or the last reply when it is empty. Conversations counted wrong without a checked answer (context full, never finished) count as agreeing."]
 out += ["", f"## {n9 + 2}. FULL - CONCAT gap per language, a check on the shard translations (points, 95% range)", "",
         "| Model | Language | Problems | FULL - CONCAT | 95% range | Minus English's gap | 95% range |", "| --- | --- | --- | --- | --- | --- | --- |"]
 pooled = defaultdict(list)
@@ -273,7 +315,7 @@ if len(full) > 1:
     for j, lang in enumerate(LANGS[1:], 1):
         d, lo, hi, _ = boot(full, lambda X, j=j: np.mean((X[:, 2 * j] - X[:, 2 * j + 1]) - (X[:, 0] - X[:, 1])), rng)
         out.append(f"| all models (mean) | {lang} | {len(full)} | | | {d:.1f} | {lo:.1f} to {hi:.1f} |")
-out += ["", "FULL is the original problem text; CONCAT is our shards joined. A gap much bigger than English's (range entirely above 0 in the last column) would warn that the shard translation lost or changed something" + (" (Actions FULL in Bangla and Banglish is also our translation, so here it checks the sharding more than the translation)." if ACT else ".")]
+out += ["", "FULL is the original problem text; CONCAT is our shards joined. A gap much bigger than English's (range entirely above 0 in the last column) would warn that the shard translation lost or changed something" + (" (Actions FULL in Bangla and Banglish is also our translation, so here it checks the sharding more than the translation)." if ACT else " (Database FULL in Bangla and Banglish is also our translation, so here it checks the sharding more than the translation)." if DB else ".")]
 # RECAP (upstream simulator_recap.py): one extra turn restating every shard, added to each counted SHARDED conversation.
 # Scored on the recap reply only. Gain = P(RECAP) - P(SHARDED), same problems and runs; "of the loss" = gain / (CONCAT - SHARDED).
 recap_models = [m for m in models if (Path(args.logs) / f"{args.recap_phase}_{m}.jsonl").exists()]
